@@ -453,3 +453,29 @@ Rows 30, 47, 73, 76, 80, 84, 99, 100, 105, 106, 113, 116, 118, 120, 121, 122, 12
 - **Non-local area codes:** Charlie's On-Site (714), Sunrise Concrete (951), Mario's Garden (951) and AA Handyman (424).
 
 Checked: all 38 pages at 1440 and 390 px (no horizontal scroll, nothing past the viewport, no script errors); six desktop screenshots looked at.
+
+## 2026-12-07 — Build batch 20 (8 sites)
+
+Rows 78, 95, 114, 115, 124, 146, 187 and 188, built with the December generator entries in `tools/auto-shop-generator/sites_2026_12.py`. Each got its own palette, hero and photo pair; the generator's photo-reuse check passed. QA: Playwright at 1440 and 390, no horizontal overflow, no page errors.
+
+These were the "check the website first" rows. The domains they list are parked or placeholders (Perfect Image's is a GoDaddy "launching soon" page), so a concept site is still worth showing them.
+
+Flags for the call:
+- **General Auto Care (78):** Google hours used (8 AM); Yelp opens at 8:30, noted under the hours table. Yelp's phone (909) 626-5013 differs from the sheet's (909) 391-7173; the page uses the sheet's.
+- **Perfect Image (95):** the $399 package from the Yelp owner text is not printed. Yelp's Saturday morning hours are noted; Google says closed.
+- **European Transmission Rebuild (114):** 626 phone, not local. Hours use Yelp's (9:30–7, Mon–Sat); Google's longer hours (Sat to 10 PM, Sun mornings) are noted. Same phone as row 144 Empire Mechanic — not built separately.
+- **Hi Tech Auto Repair (124):** the Yelp owner text calls it East End Auto Repair; the page says so under the address. Google hours used, Yelp's later closing noted.
+- **D L Long Landscaping (146):** no usable hours (Yelp's 12:15 AM–11:15 PM is filler), so the page says to call. Yelp's keyword service list was not copied.
+- **Purrfect Auto Service (187, 188):** franchise locations, independently owned. Separate folders (`-pomona`, `-ontario`) so they do not collide with the existing `purrfect-auto-service` (Rio Rancho). The sheet puts 187 in Claremont; both listings say Pomona, which is what the page uses. Yelp's 4.0 leads on both because it rests on more reviews.
+- **Don Cortez Tire Services, Ontario (115):** second location of row 4 (`mockups/don-cortez-tires`), so it gets its own page with a pointer to the other shop. Saturday uses Yelp's 8 AM opening.
+
+Not built in this pass, with reasons (so nobody re-checks them):
+- 91 Chino Valley Auto Repair — same address as Auto Technik Carcare, which has a site; may be a former business. Hold until someone confirms it still runs.
+- 58 HVAC Assistance — unclear who the business is.
+- 103, 162, 174 — already have websites.
+- 134 Express Brake — its domain redirects to a parts seller; needs a call first.
+- 144, 153, 164, 167, 178 — duplicates of other rows or existing sites.
+- 172 Merchant Landscape — company site exists.
+- 180 On The Go — no phone or address.
+- 183 — closed. 186 — car wash with low ratings.
+- 5, 7, 10, 11, 12 — marked not interested.

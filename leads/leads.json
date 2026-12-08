@@ -5,7 +5,7 @@
   "do_not_edit": true,
   "counts": {
    "leads": 294,
-   "with_site": 154,
+   "with_site": 162,
    "researched": 135,
    "open_claims": 0
   }
@@ -3959,8 +3959,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "general-auto-care"
    },
    "claim": null,
    "research": {
@@ -4034,8 +4034,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: Maps 4.7/39, Yelp 4.5/26 lists generalautocare.net (did not load). Phone differs on Yelp. Check website first. See docs/handoffs/2026-11-10-open-leads-3.md.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.7/39, Yelp 4.5/26 lists generalautocare.net (did not load). Phone differs on Yelp. Check website first. See docs/handoffs/2026-11-10-open-leads-3.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 79,
@@ -5263,8 +5263,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "perfect-image-collision-center"
    },
    "claim": null,
    "research": {
@@ -5335,8 +5335,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.7/30, Yelp 4.5/10. Yelp lists perfectimagecollisioncenter.com, a Launching Soon placeholder. Check website first. See docs/handoffs/2026-11-11-open-leads-5.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.7/30, Yelp 4.5/10. Yelp lists perfectimagecollisioncenter.com, a Launching Soon placeholder. Check website first. See docs/handoffs/2026-11-11-open-leads-5.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 96,
@@ -6980,8 +6980,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "european-transmission-rebuild"
    },
    "claim": null,
    "research": {
@@ -7060,8 +7060,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.8/20, Yelp 4.6/9 as European Transmission. Yelp lists europeantransmissionrebuild.com, which looks parked. Check website first. See docs/handoffs/2026-11-11-open-leads-6.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.8/20, Yelp 4.6/9 as European Transmission. Yelp lists europeantransmissionrebuild.com, which looks parked. Check website first. See docs/handoffs/2026-11-11-open-leads-6.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 115,
@@ -7079,8 +7079,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "don-cortez-tire-services-ontario"
    },
    "claim": null,
    "research": {
@@ -7167,8 +7167,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.2/377, Yelp claimed 3.6/58. Looks like another location of row 4 Don Cortez Tire Shop, which has a site and is mid-call. Hold. See docs/handoffs/2026-11-11-open-leads-6.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.2/377, Yelp claimed 3.6/58. Looks like another location of row 4 Don Cortez Tire Shop, which has a site and is mid-call. Hold. See docs/handoffs/2026-11-11-open-leads-6.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 116,
@@ -7932,8 +7932,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "hi-tech-auto-repair-pomona"
    },
    "claim": null,
    "research": {
@@ -8013,8 +8013,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.2/42, Yelp claimed 3.5/24. Yelp lists hitechautorepairshop.com, which looks parked; owner text says East End Auto Repair. Check website first. See docs/handoffs/2026-11-11-open-leads-7.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.2/42, Yelp claimed 3.5/24. Yelp lists hitechautorepairshop.com, which looks parked; owner text says East End Auto Repair. Check website first. See docs/handoffs/2026-11-11-open-leads-7.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 125,
@@ -9695,8 +9695,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "dl-long-landscaping"
    },
    "claim": null,
    "research": {
@@ -9752,8 +9752,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.4/14 unclaimed, no hours. Yelp lists dllong.com, which looks parked. Check website first. See docs/handoffs/2026-11-11-open-leads-9.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.4/14 unclaimed, no hours. Yelp lists dllong.com, which looks parked. Check website first. See docs/handoffs/2026-11-11-open-leads-9.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 147,
@@ -12846,8 +12846,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "purrfect-auto-service-pomona"
    },
    "claim": null,
    "research": {
@@ -12930,8 +12930,8 @@
     "date_read": "2026-11-14"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 14: Maps 3.8/263, Yelp 4.0/374. Purrfect is a ~100-location franchise with a corporate site; check for a location page. Check website first. See docs/handoffs/2026-11-14-open-leads-12.md.",
-   "last_checked": "2026-11-14"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 14: Maps 3.8/263, Yelp 4.0/374. Purrfect is a ~100-location franchise with a corporate site; check for a location page. Check website first. See docs/handoffs/2026-11-14-open-leads-12.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 188,
@@ -12949,8 +12949,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "purrfect-auto-service-ontario"
    },
    "claim": null,
    "research": {
@@ -13033,8 +13033,8 @@
     "date_read": "2026-11-14"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 14: Maps 3.8/165, Yelp 4.0/126. Same franchise website question as row 187. Check website first. See docs/handoffs/2026-11-14-open-leads-12.md.",
-   "last_checked": "2026-11-14"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 14: Maps 3.8/165, Yelp 4.0/126. Same franchise website question as row 187. Check website first. See docs/handoffs/2026-11-14-open-leads-12.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 189,

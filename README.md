@@ -167,6 +167,14 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `marios-garden-service/` | Mario's Garden Service | Fontana |
 | `claremont-tire-auto-center/` | Claremont Tire & Auto Center | Montclair |
 | `fr-garcias-landscaping/` | F&R Garcia's Landscaping | Ontario |
+| `general-auto-care/` | General Auto Care | Montclair |
+| `perfect-image-collision-center/` | Perfect Image Collision Center | Fontana |
+| `european-transmission-rebuild/` | European Transmission Rebuild | Montclair |
+| `hi-tech-auto-repair-pomona/` | Hi Tech Auto Repair | Pomona |
+| `dl-long-landscaping/` | D L Long Landscaping | Chino |
+| `purrfect-auto-service-pomona/` | Purrfect Auto Service | Pomona |
+| `purrfect-auto-service-ontario/` | Purrfect Auto Service | Ontario |
+| `don-cortez-tire-services-ontario/` | Don Cortez Tire Services | Ontario |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

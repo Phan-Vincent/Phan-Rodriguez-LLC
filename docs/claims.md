@@ -209,3 +209,11 @@ Keep the table format exactly; `tools/leads/sync.py` reads it. Date is YYYY-MM-D
 | 179 | Mario's Garden Service | Andrew | build | 2026-12-07 | done |
 | 184 | Claremont Tire & Auto Center | Andrew | build | 2026-12-07 | done |
 | 185 | F&R Garcia's Landscaping | Andrew | build | 2026-12-07 | done |
+| 78 | General Auto Care | Andrew | build | 2026-12-07 | done |
+| 95 | Perfect Image Collision Center | Andrew | build | 2026-12-07 | done |
+| 114 | European Transmission Rebuild | Andrew | build | 2026-12-07 | done |
+| 124 | Hi Tech Auto Repair | Andrew | build | 2026-12-07 | done |
+| 146 | D L Long Landscaping | Andrew | build | 2026-12-07 | done |
+| 187 | Purrfect Auto Service (Pomona) | Andrew | build | 2026-12-07 | done |
+| 188 | Purrfect Auto Service (Ontario) | Andrew | build | 2026-12-07 | done |
+| 115 | Don Cortez Tire Services (Ontario) | Andrew | build | 2026-12-07 | done |
