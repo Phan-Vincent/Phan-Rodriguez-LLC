@@ -129,6 +129,44 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `handy-joe/` | Handy Joe | Fontana |
 | `eric-ellis-yard-handyman/` | Eric Ellis Yard and Handyman Services | Pomona |
 | `charlies-handyman-service/` | Charlie's Handyman Service | Rancho Cucamonga |
+| `star-hi-tech-auto/` | Star Hi-Tech Auto | Pomona |
+| `huerta-smog-repair/` | Huerta Smog & Repair | Pomona |
+| `hytech-auto-repair/` | Hytech Auto Repair | Fontana |
+| `ortega-smog-repair/` | Ortega Smog & Repair | Fontana |
+| `sanchez-auto-electric/` | Sanchez Auto Electric | Pomona |
+| `sg-mechanics-auto-repair/` | SG Mechanics Auto Repair | Fontana |
+| `foothill-automotive/` | Foothill Automotive | Pomona |
+| `sunrise-concrete/` | Sunrise Concrete | Rancho Cucamonga |
+| `a-a-auto-repair/` | A & A Auto Repair | Ontario |
+| `fontana-custom-auto-body/` | Fontana Custom Auto Body | Fontana |
+| `all-gear-transmission/` | All Gear Transmission & Differential | Montclair |
+| `sierra-lawnmower-service/` | Sierra Lawnmower Service | Fontana |
+| `ricos-auto-repair-smog/` | Ricos Auto Repair & Smog | Fontana |
+| `charlies-onsite-mobile-mechanic/` | Charlie's On-Site Mobile Mechanic | Chino |
+| `cr-automotive/` | C R Automotive | Pomona |
+| `tune-tech-pomona/` | Tune Tech | Pomona |
+| `fontana-suspension-auto-repair/` | Fontana Suspension and Auto Repair | Fontana |
+| `chino-auto-repair/` | Chino Auto Repair | Chino |
+| `rudys-autobody-juniper/` | Rudy's Autobody | Fontana |
+| `ramirez-tree-service/` | Ramirez Tree Service | Ontario |
+| `don-veverka-auto-services/` | Don Veverka Auto Services | Upland |
+| `sas-star-smog-check/` | SAS Star Certified Smog Check | Ontario |
+| `jesus-tree-service/` | Jesus Tree Service Landscaping | Chino |
+| `socal-automotive-repair/` | So.Cal Automotive Repair | Ontario |
+| `torres-truck-repair/` | Torres Truck Repair & Road Services | Fontana |
+| `pomona-car-care/` | Pomona Car Care | Pomona |
+| `dxm12-chimney-inspection/` | DXM12 Chimney Inspection Services | Fontana |
+| `a-v-auto-repair/` | A & V Auto Repair | Ontario |
+| `t4-auto-tech/` | T 4 Auto Tech | Pomona |
+| `calderon-landscaping/` | Calderon Landscaping & Grass Painting | Pomona |
+| `central-truck-body/` | Central Truck Body Inc | Fontana |
+| `almazans-landscape/` | Almazan's Landscape | Fontana |
+| `garys-automotive/` | Gary's Automotive | Fontana |
+| `p-r-auto-electric/` | P & R Auto Electric Repair | Montclair |
+| `aa-handyman-services/` | AA Handyman Services | Pomona |
+| `marios-garden-service/` | Mario's Garden Service | Fontana |
+| `claremont-tire-auto-center/` | Claremont Tire & Auto Center | Montclair |
+| `fr-garcias-landscaping/` | F&R Garcia's Landscaping | Ontario |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

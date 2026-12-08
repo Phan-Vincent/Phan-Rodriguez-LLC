@@ -441,3 +441,15 @@ Flags to know before the call:
 - **Ontario Auto Repair:** other shops with similar names sit on the same block; the page tells visitors to look for number 111.
 
 Checked: every new page at 1440 and 390 px with Playwright (no horizontal scroll, no element past the viewport, no script errors), with reduced motion for the screenshots. Photos and maps do not load in the test environment, so they were checked on the live site afterwards.
+
+### 2026-12-07 — Build batch 19: the 38 researched rows marked Low priority (Andrew's session)
+
+Rows 30, 47, 73, 76, 80, 84, 99, 100, 105, 106, 113, 116, 118, 120, 121, 122, 125, 126, 127, 129, 132, 136, 141, 142, 147, 148, 152, 155, 157, 159, 160, 163, 168, 171, 176, 179, 184 and 185. Same generator and checks as batch 18. Not built: row 172 (Merchant Landscape Services, likely a branch of a multi-office company with its own site; row 261 is the same company) and row 180 (On The Go Landscaping: no phone and no address on any listing).
+
+- **Ratings.** The handoffs marked these rows low priority mostly because of weak or conflicting ratings. Each page shows the Google rating with a link to the listing; Yelp is shown only where it is 4.0 or better (Foothill Automotive, All Gear, Don Veverka, Pomona Car Care, T 4 Auto Tech, Claremont Tire). No Yelp quotes yet for this batch: the browser was unavailable when it was built, so the pages link to the listings instead. Add quotes on a later pass.
+- **No hours on any listing:** A & A, Don Veverka, So.Cal Automotive, Pomona Car Care, A & V and T 4 Auto Tech show "call for hours".
+- **Service areas, not addresses:** Sunrise Concrete, Charlie's On-Site Mobile Mechanic, Ramirez Tree, Jesus Tree, DXM12 Chimney, Calderon, Almazan's, AA Handyman, Mario's Garden and F&R Garcia's.
+- **Ask on the call:** SG Mechanics (row 84) shares its phone with GS Auto Body Collision (row 153, not built); Central Truck Body is a parts supplier on Google, not a repair shop; Rudy's Autobody on Juniper is a different business from Rudy's Auto Works and Paint (already built); Fontana Custom Auto Body's Google hours run to 9 PM; Ortega, Ricos, Torres and All Gear have a second phone or name on Yelp; Chino Auto Repair's owner text has smog prices that are left off.
+- **Non-local area codes:** Charlie's On-Site (714), Sunrise Concrete (951), Mario's Garden (951) and AA Handyman (424).
+
+Checked: all 38 pages at 1440 and 390 px (no horizontal scroll, nothing past the viewport, no script errors); six desktop screenshots looked at.

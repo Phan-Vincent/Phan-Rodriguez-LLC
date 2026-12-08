@@ -5,7 +5,7 @@
   "do_not_edit": true,
   "counts": {
    "leads": 294,
-   "with_site": 116,
+   "with_site": 154,
    "researched": 135,
    "open_claims": 0
   }
@@ -919,8 +919,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "star-hi-tech-auto"
    },
    "claim": null,
    "research": {
@@ -982,8 +982,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: Pomona, not Claremont. Maps 4.4/89 but Yelp unclaimed 2.6/32. Low priority. See docs/handoffs.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: Pomona, not Claremont. Maps 4.4/89 but Yelp unclaimed 2.6/32. Low priority. See docs/handoffs.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 31,
@@ -2016,8 +2016,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "huerta-smog-repair"
    },
    "claim": null,
    "research": {
@@ -2080,8 +2080,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: Maps 4.3/66, Yelp unclaimed 3.1/30, no Yelp hours. Low priority. See docs/handoffs.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.3/66, Yelp unclaimed 3.1/30, no Yelp hours. Low priority. See docs/handoffs.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 48,
@@ -3519,8 +3519,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "hytech-auto-repair"
    },
    "claim": null,
    "research": {
@@ -3568,8 +3568,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: Maps 4.4/43. No Yelp page. Low priority. See docs/handoffs/2026-11-10-open-leads-3.md.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.4/43. No Yelp page. Low priority. See docs/handoffs/2026-11-10-open-leads-3.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 74,
@@ -3762,8 +3762,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "ortega-smog-repair"
    },
    "claim": null,
    "research": {
@@ -3840,8 +3840,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: Maps 4.6/39; Yelp 3.7/3 under another name and phone. Low priority. See docs/handoffs/2026-11-10-open-leads-3.md.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.6/39; Yelp 3.7/3 under another name and phone. Low priority. See docs/handoffs/2026-11-10-open-leads-3.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 77,
@@ -4139,8 +4139,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "sanchez-auto-electric"
    },
    "claim": null,
    "research": {
@@ -4204,8 +4204,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: Maps 4.3/38, Yelp claimed 3.5/6, no Yelp hours. Low priority. See docs/handoffs/2026-11-10-open-leads-4.md.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.3/38, Yelp claimed 3.5/6, no Yelp hours. Low priority. See docs/handoffs/2026-11-10-open-leads-4.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 81,
@@ -4413,8 +4413,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "sg-mechanics-auto-repair"
    },
    "claim": null,
    "research": {
@@ -4456,8 +4456,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: Maps 4.4/35. No Yelp page. Low priority. See docs/handoffs/2026-11-10-open-leads-4.md.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.4/35. No Yelp page. Low priority. See docs/handoffs/2026-11-10-open-leads-4.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 85,
@@ -5626,8 +5626,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "foothill-automotive"
    },
    "claim": null,
    "research": {
@@ -5693,8 +5693,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.3/27, Yelp 4.3/20, unclaimed on both. Address is in Pomona, not Claremont. Low priority. See docs/handoffs/2026-11-11-open-leads-5.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.3/27, Yelp 4.3/20, unclaimed on both. Address is in Pomona, not Claremont. Low priority. See docs/handoffs/2026-11-11-open-leads-5.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 100,
@@ -5712,8 +5712,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "sunrise-concrete"
    },
    "claim": null,
    "research": {
@@ -5794,8 +5794,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.3/27, Yelp 4.1/27 with a different phone (909) 463-2593, so the match is probable only. Concrete contractor. Low priority. See docs/handoffs/2026-11-11-open-leads-5.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.3/27, Yelp 4.1/27 with a different phone (909) 463-2593, so the match is probable only. Concrete contractor. Low priority. See docs/handoffs/2026-11-11-open-leads-5.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 101,
@@ -6182,8 +6182,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "a-a-auto-repair"
    },
    "claim": null,
    "research": {
@@ -6237,8 +6237,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.4/25, Yelp 5.0/3, unclaimed on both, no hours on either site. Low priority. See docs/handoffs/2026-11-11-open-leads-6.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.4/25, Yelp 5.0/3, unclaimed on both, no hours on either site. Low priority. See docs/handoffs/2026-11-11-open-leads-6.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 106,
@@ -6256,8 +6256,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "fontana-custom-auto-body"
    },
    "claim": null,
    "research": {
@@ -6330,8 +6330,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.5/24, unclaimed. The Yelp page of this name has a different address and phone and no reviews, so it is not confirmed. Low priority. See docs/handoffs/2026-11-11-open-leads-6.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.5/24, unclaimed. The Yelp page of this name has a different address and phone and no reviews, so it is not confirmed. Low priority. See docs/handoffs/2026-11-11-open-leads-6.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 107,
@@ -6894,8 +6894,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "all-gear-transmission"
    },
    "claim": null,
    "research": {
@@ -6961,8 +6961,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.3/21 with no topics, Yelp claimed 4.6/10 with a different phone (909) 985-1700. Low priority. See docs/handoffs/2026-11-11-open-leads-6.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.3/21 with no topics, Yelp claimed 4.6/10 with a different phone (909) 985-1700. Low priority. See docs/handoffs/2026-11-11-open-leads-6.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 114,
@@ -7186,8 +7186,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "sierra-lawnmower-service"
    },
    "claim": null,
    "research": {
@@ -7262,8 +7262,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.2/83, Yelp claimed 3.7/19, hours agree. Mower repair shop est. 1987, not landscaping. Low priority. See docs/handoffs/2026-11-11-open-leads-6.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.2/83, Yelp claimed 3.7/19, hours agree. Mower repair shop est. 1987, not landscaping. Low priority. See docs/handoffs/2026-11-11-open-leads-6.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 117,
@@ -7370,8 +7370,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "ricos-auto-repair-smog"
    },
    "claim": null,
    "research": {
@@ -7453,8 +7453,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.2/72, Yelp claimed 3.6/16 as Ricos Auto Repair and Service. Hours agree. Pricing is the top topic. Low priority. See docs/handoffs/2026-11-11-open-leads-7.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.2/72, Yelp claimed 3.6/16 as Ricos Auto Repair and Service. Hours agree. Pricing is the top topic. Low priority. See docs/handoffs/2026-11-11-open-leads-7.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 119,
@@ -7575,8 +7575,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "charlies-onsite-mobile-mechanic"
    },
    "claim": null,
    "research": {
@@ -7628,8 +7628,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.0/56, no Yelp page. Mobile mechanic listed as open 24 hours; do not print the address. Low priority. See docs/handoffs/2026-11-11-open-leads-7.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.0/56, no Yelp page. Mobile mechanic listed as open 24 hours; do not print the address. Low priority. See docs/handoffs/2026-11-11-open-leads-7.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 121,
@@ -7647,8 +7647,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "cr-automotive"
    },
    "claim": null,
    "research": {
@@ -7715,8 +7715,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.2/56, Yelp 3.0/10 as CR Automotive, unclaimed, no Yelp hours. Low priority. See docs/handoffs/2026-11-11-open-leads-7.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.2/56, Yelp 3.0/10 as CR Automotive, unclaimed, no Yelp hours. Low priority. See docs/handoffs/2026-11-11-open-leads-7.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 122,
@@ -7734,8 +7734,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "tune-tech-pomona"
    },
    "claim": null,
    "research": {
@@ -7813,8 +7813,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.1/54 unclaimed, Yelp claimed 3.0/35. Smog is the top topic. Low priority. See docs/handoffs/2026-11-11-open-leads-7.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.1/54 unclaimed, Yelp claimed 3.0/35. Smog is the top topic. Low priority. See docs/handoffs/2026-11-11-open-leads-7.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 123,
@@ -8032,8 +8032,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "fontana-suspension-auto-repair"
    },
    "claim": null,
    "research": {
@@ -8081,8 +8081,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.0/34, no Yelp page, generic topics only. Auto repair, not auto body. Low priority. See docs/handoffs/2026-11-11-open-leads-7.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.0/34, no Yelp page, generic topics only. Auto repair, not auto body. Low priority. See docs/handoffs/2026-11-11-open-leads-7.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 126,
@@ -8100,8 +8100,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "chino-auto-repair"
    },
    "claim": null,
    "research": {
@@ -8179,8 +8179,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.2/33 unclaimed, Yelp claimed 3.7/40, hours agree (Mon-Fri 8-5). Smog and repair. Low priority. See docs/handoffs/2026-11-11-open-leads-7.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.2/33 unclaimed, Yelp claimed 3.7/40, hours agree (Mon-Fri 8-5). Smog and repair. Low priority. See docs/handoffs/2026-11-11-open-leads-7.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 127,
@@ -8198,8 +8198,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "rudys-autobody-juniper"
    },
    "claim": null,
    "research": {
@@ -8270,8 +8270,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.2/22, no topics. Two Yelp pages share the phone: one at this address with no reviews, one at 16749 Foothill Blvd with 4.0/23. Low priority. See docs/handoffs/2026-11-11-open-leads-7.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.2/22, no topics. Two Yelp pages share the phone: one at this address with no reviews, one at 16749 Foothill Blvd with 4.0/23. Low priority. See docs/handoffs/2026-11-11-open-leads-7.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 128,
@@ -8381,8 +8381,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "ramirez-tree-service"
    },
    "claim": null,
    "research": {
@@ -8463,8 +8463,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.0/19, Yelp 2.4/18 unclaimed, filed in Ontario. No street address on either site; listed as open 24 hours. Low priority. See docs/handoffs/2026-11-11-open-leads-8.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.0/19, Yelp 2.4/18 unclaimed, filed in Ontario. No street address on either site; listed as open 24 hours. Low priority. See docs/handoffs/2026-11-11-open-leads-8.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 130,
@@ -8654,8 +8654,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "don-veverka-auto-services"
    },
    "claim": null,
    "research": {
@@ -8703,8 +8703,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.9/18, Yelp 5.0/7 as Don Veverka Automotive. No hours on either site, no topics, unclaimed on both. Low priority until called. See docs/handoffs/2026-11-11-open-leads-8.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.9/18, Yelp 5.0/7 as Don Veverka Automotive. No hours on either site, no topics, unclaimed on both. Low priority until called. See docs/handoffs/2026-11-11-open-leads-8.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 133,
@@ -8961,8 +8961,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "sas-star-smog-check"
    },
    "claim": null,
    "research": {
@@ -9002,8 +9002,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.4/18, no topics, no Yelp page. Smog inspection station, Mon-Sat 9-6. Low priority. See docs/handoffs/2026-11-11-open-leads-8.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.4/18, no topics, no Yelp page. Smog inspection station, Mon-Sat 9-6. Low priority. See docs/handoffs/2026-11-11-open-leads-8.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 137,
@@ -9366,8 +9366,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "jesus-tree-service"
    },
    "claim": null,
    "research": {
@@ -9409,8 +9409,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.3/16, one generic topic, no street address, no Yelp page. Low priority. See docs/handoffs/2026-11-11-open-leads-9.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.3/16, one generic topic, no street address, no Yelp page. Low priority. See docs/handoffs/2026-11-11-open-leads-9.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 142,
@@ -9428,8 +9428,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "socal-automotive-repair"
    },
    "claim": null,
    "research": {
@@ -9463,8 +9463,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.6/15 unclaimed, no hours, generic topics, no Yelp page. Low priority. See docs/handoffs/2026-11-11-open-leads-9.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.6/15 unclaimed, no hours, generic topics, no Yelp page. Low priority. See docs/handoffs/2026-11-11-open-leads-9.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 143,
@@ -9771,8 +9771,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "torres-truck-repair"
    },
    "claim": null,
    "research": {
@@ -9838,8 +9838,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.2/14, no topics. Truck repair, not auto body. Yelp page at same address has a different phone. Low priority. See docs/handoffs/2026-11-11-open-leads-9.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.2/14, no topics. Truck repair, not auto body. Yelp page at same address has a different phone. Low priority. See docs/handoffs/2026-11-11-open-leads-9.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 148,
@@ -9857,8 +9857,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "pomona-car-care"
    },
    "claim": null,
    "research": {
@@ -9907,8 +9907,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.8/12, no hours, no topics, unclaimed; Yelp 4.0/3. Inside a 76 station. Low priority until called. See docs/handoffs/2026-11-11-open-leads-9.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.8/12, no hours, no topics, unclaimed; Yelp 4.0/3. Inside a 76 station. Low priority until called. See docs/handoffs/2026-11-11-open-leads-9.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 149,
@@ -10183,8 +10183,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "dxm12-chimney-inspection"
    },
    "claim": null,
    "research": {
@@ -10224,8 +10224,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.2/12 unclaimed, no topics, listed 24 hours, no Yelp page. Chimney sweep, not handyman. Low priority. See docs/handoffs/2026-11-11-open-leads-9.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.2/12 unclaimed, no topics, listed 24 hours, no Yelp page. Chimney sweep, not handyman. Low priority. See docs/handoffs/2026-11-11-open-leads-9.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 153,
@@ -10398,8 +10398,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "a-v-auto-repair"
    },
    "claim": null,
    "research": {
@@ -10430,8 +10430,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.5/12 unclaimed, no hours, no topics, no Yelp page. Low priority. See docs/handoffs/2026-11-12-open-leads-10.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.5/12 unclaimed, no hours, no topics, no Yelp page. Low priority. See docs/handoffs/2026-11-12-open-leads-10.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 156,
@@ -10513,8 +10513,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "t4-auto-tech"
    },
    "claim": null,
    "research": {
@@ -10572,8 +10572,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 5.0/10 (Pomona, not Montclair), Yelp claimed 4.5/21 as T4 Auto Tech. No usable hours on either site. Low priority until called. See docs/handoffs/2026-11-12-open-leads-10.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 5.0/10 (Pomona, not Montclair), Yelp claimed 4.5/21 as T4 Auto Tech. No usable hours on either site. Low priority until called. See docs/handoffs/2026-11-12-open-leads-10.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 158,
@@ -10682,8 +10682,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "calderon-landscaping"
    },
    "claim": null,
    "research": {
@@ -10726,8 +10726,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.4/10, grass painting topic, no Yelp page. Low priority. See docs/handoffs/2026-11-12-open-leads-10.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.4/10, grass painting topic, no Yelp page. Low priority. See docs/handoffs/2026-11-12-open-leads-10.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 160,
@@ -10745,8 +10745,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "central-truck-body"
    },
    "claim": null,
    "research": {
@@ -10786,8 +10786,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.3/10 as a truck parts supplier, not a body shop. No topics, no Yelp page. Low priority. See docs/handoffs/2026-11-12-open-leads-10.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.3/10 as a truck parts supplier, not a body shop. No topics, no Yelp page. Low priority. See docs/handoffs/2026-11-12-open-leads-10.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 161,
@@ -10965,8 +10965,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "almazans-landscape"
    },
    "claim": null,
    "research": {
@@ -11044,8 +11044,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.6/9, no address. Yelp 3.4/7 is a probable match only (different phone, Pomona area). Low priority. See docs/handoffs/2026-11-12-open-leads-10.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.6/9, no address. Yelp 3.4/7 is a probable match only (different phone, Pomona area). Low priority. See docs/handoffs/2026-11-12-open-leads-10.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 164,
@@ -11348,8 +11348,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "garys-automotive"
    },
    "claim": null,
    "research": {
@@ -11408,8 +11408,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.4/7 unclaimed, no hours; Yelp 1.0/1. Engine rebuilding. Low priority. See docs/handoffs/2026-11-12-open-leads-11.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.4/7 unclaimed, no hours; Yelp 1.0/1. Engine rebuilding. Low priority. See docs/handoffs/2026-11-12-open-leads-11.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 169,
@@ -11583,8 +11583,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "p-r-auto-electric"
    },
    "claim": null,
    "research": {
@@ -11642,8 +11642,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.1/7 unclaimed, no hours; Yelp 1.0/1. Auto electrical. Low priority. See docs/handoffs/2026-11-12-open-leads-11.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.1/7 unclaimed, no hours; Yelp 1.0/1. Auto electrical. Low priority. See docs/handoffs/2026-11-12-open-leads-11.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 172,
@@ -11967,8 +11967,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "aa-handyman-services"
    },
    "claim": null,
    "research": {
@@ -12008,8 +12008,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 5.0/7, no address, no topics, 424 number, no Yelp page. Low priority. See docs/handoffs/2026-11-12-open-leads-11.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 5.0/7, no address, no topics, 424 number, no Yelp page. Low priority. See docs/handoffs/2026-11-12-open-leads-11.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 177,
@@ -12208,8 +12208,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "marios-garden-service"
    },
    "claim": null,
    "research": {
@@ -12275,8 +12275,8 @@
     "date_read": "2026-11-14"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 14: Maps 4.7/6, Yelp 5.0/1 unclaimed. 9-4 daily. Low priority. See docs/handoffs/2026-11-14-open-leads-12.md.",
-   "last_checked": "2026-11-14"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 14: Maps 4.7/6, Yelp 5.0/1 unclaimed. 9-4 daily. Low priority. See docs/handoffs/2026-11-14-open-leads-12.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 180,
@@ -12579,8 +12579,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "claremont-tire-auto-center"
    },
    "claim": null,
    "research": {
@@ -12638,8 +12638,8 @@
     "date_read": "2026-11-14"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 14: Maps 4.8/5 unclaimed, Yelp 4.0/4. Tire shop next to row 128. Low priority. See docs/handoffs/2026-11-14-open-leads-12.md.",
-   "last_checked": "2026-11-14"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 14: Maps 4.8/5 unclaimed, Yelp 4.0/4. Tire shop next to row 128. Low priority. See docs/handoffs/2026-11-14-open-leads-12.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 185,
@@ -12657,8 +12657,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "fr-garcias-landscaping"
    },
    "claim": null,
    "research": {
@@ -12730,8 +12730,8 @@
     "date_read": "2026-11-14"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 14: Maps 4.2/5 unclaimed; Yelp claimed, no rating. Mon-Sat 7-5. Low priority. See docs/handoffs/2026-11-14-open-leads-12.md.",
-   "last_checked": "2026-11-14"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 14: Maps 4.2/5 unclaimed; Yelp claimed, no rating. Mon-Sat 7-5. Low priority. See docs/handoffs/2026-11-14-open-leads-12.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 186,

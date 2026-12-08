@@ -171,3 +171,41 @@ Keep the table format exactly; `tools/leads/sync.py` reads it. Date is YYYY-MM-D
 | 177 | Handy Joe | Andrew | build | 2026-12-07 | done |
 | 181 | Eric Ellis Yard and Handyman Services | Andrew | build | 2026-12-07 | done |
 | 182 | Charlie's Handyman Service | Andrew | build | 2026-12-07 | done |
+| 30 | Star Hi-Tech Auto | Andrew | build | 2026-12-07 | done |
+| 47 | Huerta Smog & Repair | Andrew | build | 2026-12-07 | done |
+| 73 | Hytech Auto Repair | Andrew | build | 2026-12-07 | done |
+| 76 | ORTEGA SMOG & REPAIR | Andrew | build | 2026-12-07 | done |
+| 80 | Sanchez Auto Electric | Andrew | build | 2026-12-07 | done |
+| 84 | SG Mechanics Auto shop Repair | Andrew | build | 2026-12-07 | done |
+| 99 | Foothill Automotive | Andrew | build | 2026-12-07 | done |
+| 100 | Sunrise Concrete | Andrew | build | 2026-12-07 | done |
+| 105 | A & A Auto Repair | Andrew | build | 2026-12-07 | done |
+| 106 | Fontana Custom Auto Body | Andrew | build | 2026-12-07 | done |
+| 113 | All Gear Transmission & Differential | Andrew | build | 2026-12-07 | done |
+| 116 | Sierra Lawnmower Service | Andrew | build | 2026-12-07 | done |
+| 118 | Ricos Auto Repair & Smog | Andrew | build | 2026-12-07 | done |
+| 120 | Charlie's On-Site Mobile Mechanic | Andrew | build | 2026-12-07 | done |
+| 121 | C R Automotive | Andrew | build | 2026-12-07 | done |
+| 122 | Tune Tech | Andrew | build | 2026-12-07 | done |
+| 125 | Fontana Suspension and Auto Repair | Andrew | build | 2026-12-07 | done |
+| 126 | Chino Auto Repair | Andrew | build | 2026-12-07 | done |
+| 127 | Rudy's Autobody | Andrew | build | 2026-12-07 | done |
+| 129 | Ramirez Tree Service | Andrew | build | 2026-12-07 | done |
+| 132 | Don Veverka Auto Services | Andrew | build | 2026-12-07 | done |
+| 136 | SAS Star Certified Smog Check Ontario Ca | Andrew | build | 2026-12-07 | done |
+| 141 | Jesus Tree Service Landscaping | Andrew | build | 2026-12-07 | done |
+| 142 | So.Cal Automotive Repair | Andrew | build | 2026-12-07 | done |
+| 147 | Torres Truck Repair & Road Services | Andrew | build | 2026-12-07 | done |
+| 148 | Pomona Car Care | Andrew | build | 2026-12-07 | done |
+| 152 | DXM12 Chimney Inspection Services Ltd | Andrew | build | 2026-12-07 | done |
+| 155 | A & V Auto Repair | Andrew | build | 2026-12-07 | done |
+| 157 | T 4 Auto Tech | Andrew | build | 2026-12-07 | done |
+| 159 | CALDERON LANDSCAPING & GRASS PAINTING SERVICES | Andrew | build | 2026-12-07 | done |
+| 160 | Central Truck Body Inc | Andrew | build | 2026-12-07 | done |
+| 163 | Almazan's landscape | Andrew | build | 2026-12-07 | done |
+| 168 | Gary's Automotive | Andrew | build | 2026-12-07 | done |
+| 171 | P & RAuto Electric Repair | Andrew | build | 2026-12-07 | done |
+| 176 | AA Handyman Services | Andrew | build | 2026-12-07 | done |
+| 179 | Mario's Garden Service | Andrew | build | 2026-12-07 | done |
+| 184 | Claremont Tire & Auto Center | Andrew | build | 2026-12-07 | done |
+| 185 | F&R Garcia's Landscaping | Andrew | build | 2026-12-07 | done |

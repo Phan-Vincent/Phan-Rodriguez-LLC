@@ -270,8 +270,226 @@ SITES["charlies-handyman-service"]["ratings"] = [("5.0", "Yelp · 26 reviews", Y
 quotes("charlies-handyman-service", "charlies-handyman-service-rancho-cucamonga", [("Felipe B.", "…integrity, perfectionist and great quality of work.", None), ("Elizabeth F.", "He was polite, knew his business and offered a great price!", None), ("Patricia C.", "…we've never been disappointed.", None), ("L J.", "Working with Charlie was super easy.", None), ("Hank S.", "He arrived on time and was very polite…", None)])
 svc_area("charlies-handyman-service", "Serving Rancho Cucamonga", "Rancho Cucamonga, CA")
 
+# ---- Build batch 19, 2026-12-07: the researched rows marked Low priority (Google rating shown; Yelp linked only where it is 4.0 or better) ----
+_ALT.update({8986174: 'Black and white photo of a car with its hood open in a repair shop', 3855223: 'Mechanic in workwear choosing metal sockets', 34337558: 'An empty car workshop with tools and machinery', 8985728: 'Mechanic in a blue jumpsuit sitting on a tire', 15489246: 'White car being serviced by a mechanic in a garage', 29785581: 'A workbench with hand tools in a garage', 8985923: 'Black and white image of a car in a garage among tools', 833320: 'Red brake caliper and disc brake', 7019374: 'Wrenches and metal parts on a workbench', 41253517: 'Close-up of a dipstick checking the engine oil level', 13065699: 'Mechanic pouring engine oil into a car engine', 8985459: 'Mechanic in blue overalls holding an engine oil container', 13065697: 'Mechanic pouring engine oil into a car engine', 32152037: "Mechanic inspecting a car's underside in a garage", 12558900: 'House with palm trees and a landscaped garden', 32416206: 'A garden path between green hedges', 8986047: 'Mechanic in gloves working on an engine cylinder', 33146279: 'An old toolbox with wrenches and sockets on a workbench', 4480507: 'Auto shop with a covered car and equipment', 37809561: 'Young man using a polisher on a red car', 7019377: 'Mechanical tools laid out in a toolbox', 7565157: 'Worker handling camshafts and a cylinder head', 6728925: 'Close-up of a person mowing a lawn with a gas mower', 11364122: 'A person using a lawn mower in a sunny garden', 7564866: "Mechanic's hands using tools to repair an engine", 8651900: 'Close-up of a rusty car brake system', 8986044: 'An organized tool kit with wrenches, pliers and sockets', 8985702: 'Mechanic in blue coveralls and gloves inspecting an engine', 7019370: 'Mechanic adjusting valve springs in a workshop', 3817825: 'A mechanic repairing machinery in a well-equipped workshop', 16243257: 'A workshop with tools, welding equipment and storage', 19541291: 'Metal tools organized in a toolbox', 40689135: "Mechanic repairing a car's brakes in an outdoor workshop", 6106506: 'A busy auto repair workshop filled with tools and parts', 4480505: 'A vintage red car being restored in a workshop', 4489735: 'Dimly lit garage filled with car repair tools and machinery', 11349961: 'Car polishing tool in use on a red car', 17429097: 'Tow truck loading a white pickup', 35089307: 'An arborist climbing a tall bare tree', 18355077: 'Arborist using safety gear to prune trees', 4116201: 'Car being repaired in a garage with tools around', 7540627: 'Wrenches on a textured workshop surface', 8985913: 'An organized workbench in an auto repair shop', 4489762: 'Bearded mechanic in striped overalls repairing an engine', 34581908: 'A person operating a wood chipper to manage tree branches', 38936344: "A gardener's hands trimming bushes with pruning shears", 4116228: 'Old car engine on a workshop table with tools', 16243260: 'Wrenches hanging on a workshop wall', 7019607: 'Close-up of a truck chassis and tires', 5578887: 'Close-up of large truck tires', 10497629: 'Tools and machinery on a workshop workbench', 29198153: 'Vintage car with its hood open being repaired in a garage', 13543563: 'Tall brick chimneys on a rooftop under a clear sky', 16172158: 'A brick chimney surrounded by greenery', 20872011: 'Auto repair workshop with organized tools and machinery', 4480461: 'Tools arranged in an auto repair workshop', 8478261: 'Mechanic doing engine maintenance on a car outdoors', 3807297: "Mechanic inspecting a red car's engine in a garage", 4162016: 'Close-up of a lawn mower cutting fresh green grass', 38936338: 'A gardener in a blue uniform trimming hedges', 29348624: 'Row of stacked truck tires', 9576099: 'Stacked industrial tires showing tread', 40582859: 'A gardener trimming bushes in a garden', 33529055: 'A walkway lined with green hedges', 8478265: 'Mechanic in blue overalls working on an engine outdoors', 8986139: 'A mechanic fixing a car in a repair shop, black and white', 4480531: 'A toolset organized in a workshop', 8478268: 'Close-up of a mechanic repairing a car engine outdoors', 5691544: 'Worker in a checkered shirt drilling a window frame', 5691521: 'Handyman in uniform mounting a window frame', 32427439: 'Gardener trimming a green hedge outdoors', 11400230: 'Close-up of a grass cutter trimming grass', 3806252: 'Rows of stacked tires in a warehouse', 16023877: 'Black and white photo of stacked tires in a garage', 24595769: 'A man shaping a garden hedge with an electric trimmer', 4920293: 'Man using a grass cutter to trim a garden'})
+mk('star-hi-tech-auto', {'hero': 'block', 'ink': '#16181D', 'bone': '#F3F1EC', 'acc': '#B4432B', 'star': '#F2B33D', 'h1': '9.4vw', 'stretch': '78%', 'svc': 'index', 'mark': 'Star Hi-Tech', 'word': 'Star Hi-Tech', 'wordsz': '28vw'},
+   'Star Hi-Tech Auto', 'Auto repair · E Arrow Hwy, Pomona', ('Skip the dealer.', 'Open at 7 AM.'), 'Engine, electrical and general repair on East Arrow Highway in Pomona, open from 7 AM six days a week. Google reviewers call it an honest alternative to the dealership.',
+   '(909) 399-9330', '609 E Arrow Hwy<br>Pomona, CA 91767', 'Star+Hi-Tech+Auto+609+E+Arrow+Hwy+Pomona+CA', ['7:00 AM – 6:00 PM', '7:00 AM – 6:00 PM', '7:00 AM – 6:00 PM', '7:00 AM – 6:00 PM', '7:00 AM – 6:00 PM', '7:00 AM – 6:00 PM', 'Closed'], ('4.4', 89),
+   [('', [('Engine repair', 'Mentioned in Google reviews.'), ('Electrical repair', ''), ('Maintenance', 'Call with the year, make and model.')])],
+   (8986174, 3855223), svc_title='Dealer work, minus the dealer.')
+mk('huerta-smog-repair', {'hero': 'poster', 'ink': '#16201F', 'bone': '#EEF4F2', 'acc': '#0F766E', 'star': '#F5C04A', 'h1': '10.0vw', 'stretch': '82%', 'svc': 'rows', 'mark': 'Huerta', 'word': 'Huerta', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'Huerta Smog & Repair', 'Smog and repair · W Holt Ave, Pomona', ('Smog check due?', "Huerta's on Holt."), 'Smog checks and repair on West Holt Avenue in Pomona, open six days. Google reviewers mention friendly staff and honest mechanics.',
+   '(909) 865-9383', '1703 W Holt Ave<br>Pomona, CA 91768', 'Huerta+Smog+%26+Repair+1703+W+Holt+Ave+Pomona+CA', ['8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 4:00 PM', 'Closed'], ('4.3', 66),
+   [('', [('Smog checks', 'Bring your DMV notice.'), ('Oil changes', ''), ('Transmission repair', 'Including leak inspection.'), ('Routine maintenance', '')])],
+   (34337558, 8985728))
+mk('hytech-auto-repair', {'hero': 'photo', 'ink': '#1F1B16', 'bone': '#F7F3EC', 'acc': '#9A3412', 'star': '#F2C14E', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'index', 'mark': 'Hytech', 'word': 'Hytech', 'wordsz': '38vw'},
+   'Hytech Auto Repair', 'Auto repair · Mango Ave, Fontana', ('Good value.', 'Honest work.'), 'Auto repair on Mango Avenue in Fontana, open six days. Value and honesty are what Google reviewers keep coming back to, along with respectful staff.',
+   '(909) 356-4600', '8060 Mango Ave<br>Fontana, CA 92336', 'Hytech+Auto+Repair+8060+Mango+Ave+Fontana+CA', ['8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 3:00 PM', 'Closed'], ('4.4', 43),
+   [('', [('Auto repair', 'Call with the year, make and model.'), ('Quotes', 'Ask for the price before the work starts.'), ('Saturdays', 'Open 8 to 3.')])],
+   (15489246, 29785581))
+mk('ortega-smog-repair', {'hero': 'split', 'ink': '#201A16', 'bone': '#F6F1E9', 'acc': '#8C3B1F', 'star': '#E9B13B', 'h1': '6.9vw', 'stretch': '80%', 'svc': 'rows', 'mark': 'Ortega', 'word': 'Ortega', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'Ortega Smog & Repair', 'Smog and repair · Arrow Blvd, Fontana', ('Smog, oil, brakes', 'and engine swaps.'), 'Smog checks and general repair in Unit C on Arrow Boulevard in Fontana. The owner lists engine swaps, transmission service and electrical work; Google reviewers mention oil changes and honesty.',
+   '(909) 434-0575', '16375 Arrow Blvd, Unit C<br>Fontana, CA 92335', 'Ortega+Smog+%26+Repair+16375+Arrow+Blvd+Fontana+CA', ['8:00 AM – 5:30 PM', '8:00 AM – 5:30 PM', '8:00 AM – 5:30 PM', '8:00 AM – 5:30 PM', '8:00 AM – 5:30 PM', '8:00 AM – 3:00 PM', 'Closed'], ('4.6', 39),
+   [('Everyday', [('Smog checks', ''), ('Oil changes', ''), ('Brakes', ''), ('Batteries, lights and electrical', '')]), ('Bigger jobs', [('Transmission service', ''), ('Engine swaps', 'Listed by the owner.')])],
+   (8985923, 833320), find='Yelp lists the shop as Ortega Auto Repair & Mufflers.', svc_title='Smog to swaps.')
+mk('sanchez-auto-electric', {'hero': 'poster', 'ink': '#111827', 'bone': '#F3F4F6', 'acc': '#B91C1C', 'star': '#F59E0B', 'h1': '7.9vw', 'stretch': '78%', 'svc': 'index', 'mark': 'Sanchez', 'word': 'Sanchez', 'wordsz': '38vw', 'serif': True},
+   'Sanchez Auto Electric', 'Auto electrical · E 2nd St, Pomona', ('Electrical trouble?', 'Bring it to Sanchez.'), 'Auto electrical work on East 2nd Street in Pomona: batteries, charging and wiring problems, plus brakes, engine work, A/C and diagnosis. Open six days.',
+   '(909) 623-2374', '809 E 2nd St<br>Pomona, CA 91766', 'Sanchez+Auto+Electric+809+E+2nd+St+Pomona+CA', ['8:00 AM – 5:30 PM', '8:00 AM – 5:30 PM', '8:00 AM – 5:30 PM', '8:00 AM – 5:30 PM', '8:00 AM – 5:30 PM', '8:00 AM – 2:00 PM', 'Closed'], ('4.3', 38),
+   [('Electrical', [('Batteries and charging', ''), ('Wiring and electrical faults', 'Lights, starters, things that work one day and not the next.')]), ('Also', [('Brakes', ''), ('Engine repair', ''), ('A/C', ''), ('Diagnosis', '')])],
+   (7019374, 41253517))
+mk('sg-mechanics-auto-repair', {'hero': 'photo', 'ink': '#0F1F2E', 'bone': '#EEF3F6', 'acc': '#1D5F8C', 'star': '#F4B740', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'index', 'mark': 'SG Mechanics', 'word': 'SG', 'wordsz': '38vw'},
+   'SG Mechanics Auto Repair', 'Auto repair · Foothill Blvd, Fontana', ('Car trouble', 'on Foothill?'), 'General auto repair in Suite C on Foothill Boulevard in Fontana, open weekdays and Saturdays until 2:30. Google also lists GS Auto Body Collision at this number, so ask about body work when you call.',
+   '(909) 452-6061', '15867 Foothill Blvd, Ste C<br>Fontana, CA 92335', 'SG+Mechanics+Auto+Repair+15867+Foothill+Blvd+Fontana+CA', ['8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 2:30 PM', 'Closed'], ('4.4', 35),
+   [('', [('Car repair', 'Call with the year, make and model.'), ('Body work', 'Ask on the call.'), ('Saturdays', 'Open 8 to 2:30.')])],
+   (13065699, 8985459))
+mk('foothill-automotive', {'hero': 'split', 'ink': '#1E1A22', 'bone': '#F4F1F5', 'acc': '#7A2E5A', 'star': '#E8B34A', 'h1': '7.1vw', 'stretch': '86%', 'svc': 'rows', 'mark': 'Foothill Automotive', 'word': 'Foothill', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'Foothill Automotive', 'Auto repair · E Foothill Blvd, Pomona', ('Upfront on cost.', 'Careful with the car.'), 'Engine repair, oil changes and maintenance on East Foothill Boulevard in Pomona, open six days. Google reviewers talk about cost, quality work and trust.',
+   '(909) 392-4661', '377 E Foothill Blvd<br>Pomona, CA 91767', 'Foothill+Automotive+377+E+Foothill+Blvd+Pomona+CA', ['8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 2:00 PM', 'Closed'], ('4.3', 27),
+   [('', [('Engine repair', ''), ('Oil changes', ''), ('Maintenance', 'Ask what your car is due for.')])],
+   (13065697, 32152037))
+_two("foothill-automotive", ("4.3", "Google · 27 reviews", GM + "Foothill+Automotive+377+E+Foothill+Blvd+Pomona+CA"), ("4.3", "Yelp · 20 reviews", YB + "foothill-automotive-pomona"))
+mk('sunrise-concrete', {'hero': 'block', 'ink': '#0C2333', 'bone': '#EDF4F7', 'acc': '#0E6F8F', 'star': '#F2B33D', 'h1': '8.3vw', 'stretch': '80%', 'svc': 'index', 'mark': 'Sunrise Concrete', 'word': 'Sunrise', 'wordsz': '38vw'},
+   'Sunrise Concrete', 'Concrete and backyards · Rancho Cucamonga', ('Backyard remodels,', 'set in concrete.'), 'Concrete patios, stamped and textured concrete, brick and backyard remodels around Rancho Cucamonga. Backyard remodels and artificial turf are what Google reviewers mention most.',
+   '(951) 275-2929', 'Serving Rancho Cucamonga<br>Rancho Cucamonga, CA', 'Sunrise+Concrete+Rancho+Cucamonga+CA', ['8:00 AM – 3:00 PM', '8:00 AM – 3:00 PM', '8:00 AM – 3:00 PM', '8:00 AM – 3:00 PM', '8:00 AM – 3:00 PM', 'Call to confirm', 'Closed'], ('4.3', 27),
+   [('Concrete', [('Patios', ''), ('Stamped and textured concrete', ''), ('Brick and masonry', '')]), ('Backyards', [('Backyard remodels', 'The job Google reviewers mention most.'), ('Artificial turf', ''), ('Landscaping', '')])],
+   (12558900, 32416206), svc_title='Patio to whole backyard.', call_label='Call Sunrise', svc_nav='Services', hours_note='Google lists weekdays 6 AM–6 PM and Saturday 5 AM–6 PM; Yelp lists weekdays 8 AM–3 PM.')
+svc_area("sunrise-concrete", "Serving Rancho Cucamonga and nearby", "Rancho Cucamonga, CA")
+mk('a-a-auto-repair', {'hero': 'photo', 'ink': '#13161F', 'bone': '#F1F2F6', 'acc': '#3B3F9E', 'star': '#F2B632', 'h1': '8.3vw', 'stretch': '78%', 'svc': 'rows', 'mark': 'A & A Auto', 'word': 'A & A', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'A & A Auto Repair', 'Auto repair · W Holt Blvd, Ontario', ('An honest mechanic', 'on Holt Boulevard.'), 'Auto repair in Unit 1 on West Holt Boulevard in Ontario. Google reviewers call it an honest mechanic doing great work. Neither listing shows hours, so call before you come.',
+   '(909) 391-0080', '1141 W Holt Blvd, Unit 1<br>Ontario, CA 91762', 'A+%26+A+Auto+Repair+1141+W+Holt+Blvd+Ontario+CA', None, ('4.4', 25),
+   [('', [('Auto repair', 'Call with the year, make and model.'), ('Diagnosis', 'Describe what the car is doing.')])],
+   (8986047, 33146279))
+mk('fontana-custom-auto-body', {'hero': 'split', 'ink': '#172119', 'bone': '#F1F4EE', 'acc': '#2F6B3F', 'star': '#D7B44A', 'h1': '7.9vw', 'stretch': '82%', 'svc': 'index', 'mark': 'Fontana Custom', 'word': 'Custom', 'wordsz': '38vw'},
+   'Fontana Custom Auto Body', 'Auto body · Slover Ave, Fontana', ('Bumper damage?', 'Bring it to Slover.'), 'Auto body repair in Unit B on Slover Avenue in Fontana. Google reviewers recommend it, and bumper work is what they mention by name.',
+   '(909) 695-6606', '15770 Slover Ave, Unit B<br>Fontana, CA 92337', 'Fontana+Custom+Auto+Body+15770+Slover+Ave+Fontana+CA', ['8:00 AM – 6:00 PM', '8:30 AM – 9:00 PM', '8:30 AM – 9:00 PM', '8:30 AM – 9:00 PM', '8:30 AM – 9:00 PM', '8:30 AM – 9:00 PM', '8:30 AM – 9:00 PM'], ('4.5', 24),
+   [('', [('Bumper repair', 'The job reviewers mention.'), ('Body repair', 'Call with the damage and the vehicle.'), ('Paint', 'Ask for a quote.')])],
+   (4480507, 37809561), hours_note="These are Google's listed hours, which run late for a body shop.")
+mk('all-gear-transmission', {'hero': 'block', 'ink': '#1B1E16', 'bone': '#F2F2EA', 'acc': '#4D6B1F', 'star': '#DDB13F', 'h1': '10.0vw', 'stretch': '86%', 'svc': 'index', 'mark': 'All Gear', 'word': 'All Gear', 'wordsz': '38vw'},
+   'All Gear Transmission & Differential', 'Transmissions · Arrow Hwy, Montclair', ('Slipping gears?', 'Open till 7.'), 'Transmission and differential repair in Suite F on Arrow Highway in Montclair, open weekdays until 7 and Saturdays 10 to 4. Rated 4.6 on Yelp.',
+   '(909) 204-2154', '5512 Arrow Hwy, Ste F<br>Montclair, CA 91763', 'All+Gear+Transmission+%26+Differential+5512+Arrow+Hwy+Montclair+CA', ['9:30 AM – 7:00 PM', '9:30 AM – 7:00 PM', '9:30 AM – 7:00 PM', '9:30 AM – 7:00 PM', '9:30 AM – 7:00 PM', '10:00 AM – 4:00 PM', 'Closed'], ('4.3', 21),
+   [('', [('Transmission repair', ''), ('Transmission replacement', ''), ('Differentials', 'In the name. Call with the vehicle.'), ('Leak inspection', '')])],
+   (7019377, 7565157), svc_title='Gears and diffs.', hours_note='Yelp lists weekdays from 9 AM and Sundays 10 AM–4 PM; Google lists Sunday closed.')
+_two("all-gear-transmission", ("4.6", "Yelp · 10 reviews", YB + "all-gear-transmission-and-differential-montclair"), ("4.3", "Google · 21 reviews", GM + "All+Gear+Transmission+%26+Differential+5512+Arrow+Hwy+Montclair+CA"))
+mk('sierra-lawnmower-service', {'hero': 'poster', 'ink': '#1A1A17', 'bone': '#F5F3EC', 'acc': '#A16207', 'star': '#1A1A17', 'h1': '8.3vw', 'stretch': '80%', 'svc': 'rows', 'mark': 'Sierra Lawnmower', 'word': 'Sierra', 'wordsz': '38vw', 'rowsz': '6.6vw', 'on_acc': '#1A1A17'},
+   'Sierra Lawnmower Service', 'Mower repair · Sierra Ave, Fontana', ("Mower won't start?", 'Bring it in.'), 'Lawn mower repair and a mower store on Sierra Avenue in Fontana, family run since 1987. Google reviewers call it a ma-and-pa shop with a quick turnaround. Closed Tuesdays.',
+   '(909) 355-8507', '7695 Sierra Ave<br>Fontana, CA 92336', 'Sierra+Lawnmower+Service+7695+Sierra+Ave+Fontana+CA', ['9:00 AM – 4:00 PM', 'Closed', '9:00 AM – 4:00 PM', '9:00 AM – 4:00 PM', '9:00 AM – 4:00 PM', '9:00 AM – 2:00 PM', 'Closed'], ('4.2', 83),
+   [('', [('Lawn mower repair', 'The top topic in Google reviews.'), ("Won't start", 'Bring it in instead of guessing, the owner says.'), ('Mowers and parts', 'Ask what is in the store.')])],
+   (6728925, 11364122), svc_title='Fixed and back on the lawn.', about_label='The shop')
+mk('ricos-auto-repair-smog', {'hero': 'split', 'ink': '#16181D', 'bone': '#F3F1EC', 'acc': '#B4432B', 'star': '#F2B33D', 'h1': '7.5vw', 'stretch': '78%', 'svc': 'index', 'mark': 'Ricos', 'word': 'Ricos', 'wordsz': '38vw'},
+   'Ricos Auto Repair & Smog', 'Auto repair and smog · Arrow Blvd, Fontana', ('Priced fair,', 'foreign or domestic.'), 'Complete repair for foreign and domestic cars on Arrow Boulevard in Fontana, open six days. Pricing is the top topic in Google reviews, and reviewers mention a transmission swap.',
+   '(909) 574-1511', '16178 Arrow Blvd<br>Fontana, CA 92335', 'Ricos+Auto+Repair+%26+Smog+16178+Arrow+Blvd+Fontana+CA', ['8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 3:00 PM', 'Closed'], ('4.2', 72),
+   [('Upkeep', [('Scheduled maintenance', ''), ('Diagnosis', ''), ('Electrical', ''), ('A/C', '')]), ('Repair', [('Brakes and suspension', ''), ('Transmissions', 'Including swaps.'), ('Engines', '')])],
+   (7564866, 8651900), svc_title='The whole car.', find='Yelp lists it as Ricos Auto Repair and Service; ask whether smog checks are done here.')
+mk('charlies-onsite-mobile-mechanic', {'hero': 'block', 'ink': '#16201F', 'bone': '#EEF4F2', 'acc': '#0F766E', 'star': '#F5C04A', 'h1': '7.1vw', 'stretch': '82%', 'svc': 'rows', 'mark': "Charlie's Mobile", 'word': 'On-Site', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   "Charlie's On-Site Mobile Mechanic", 'Mobile mechanic · Chino', ("Car won't start?", 'The mechanic comes to you.'), 'A mobile mechanic around Chino, listed as open 24 hours. Google reviewers mention starters, batteries, a quick diagnosis and fair pricing.',
+   '(714) 390-8782', 'Serving Chino<br>Chino, CA', 'Charlie%27s+On-Site+Mobile+Mechanic+Chino+CA', ['Open 24 hours', 'Open 24 hours', 'Open 24 hours', 'Open 24 hours', 'Open 24 hours', 'Open 24 hours', 'Open 24 hours'], ('4.0', 56),
+   [('', [('Starter replacement', ''), ('Batteries', ''), ('Diagnosis where the car is', 'At home, at work or in a parking lot.'), ('Quick repairs', '')])],
+   (8986044, 8985702), call_label='Call Charlie', svc_title='Fixed where it sits.')
+svc_area("charlies-onsite-mobile-mechanic", "Serving Chino and nearby", "Chino, CA")
+SITES["charlies-onsite-mobile-mechanic"]["find"] = "A mobile service: tell Charlie where the car is when you call."
+mk('cr-automotive', {'hero': 'poster', 'ink': '#1F1B16', 'bone': '#F7F3EC', 'acc': '#9A3412', 'star': '#F2C14E', 'h1': '9.4vw', 'stretch': '86%', 'svc': 'index', 'mark': 'C R Automotive', 'word': 'C R Auto', 'wordsz': '38vw'},
+   'C R Automotive', 'Auto repair · W Holt Ave, Pomona', ('Friendly people,', 'honest mechanics.'), 'General repair and A/C work on West Holt Avenue in Pomona, open six days. Friendly staff is the top topic in Google reviews, followed by honest mechanics and quality work.',
+   '(909) 469-6678', '1715 W Holt Ave<br>Pomona, CA 91768', 'C+R+Automotive+1715+W+Holt+Ave+Pomona+CA', ['8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 4:00 PM', 'Closed'], ('4.2', 56),
+   [('', [('A/C repair', 'Mentioned in Google reviews.'), ('General repair', ''), ('Maintenance', '')])],
+   (7019370, 3817825))
+mk('tune-tech-pomona', {'hero': 'photo', 'ink': '#201A16', 'bone': '#F6F1E9', 'acc': '#8C3B1F', 'star': '#E9B13B', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'index', 'mark': 'Tune Tech', 'word': 'Tune Tech', 'wordsz': '37vw'},
+   'Tune Tech', 'Smog and repair · W Holt Ave, Pomona', ('Smog check', 'and a tune-up.'), 'Smog checks, oil changes and general repair on West Holt Avenue in Pomona. Smog is the top topic in Google reviews.',
+   '(909) 622-5131', '402 W Holt Ave<br>Pomona, CA 91768', 'Tune+Tech+402+W+Holt+Ave+Pomona+CA', ['8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 2:00 PM', 'Closed'], ('4.1', 54),
+   [('', [('Smog checks', ''), ('Oil changes', ''), ('Batteries and electrical', ''), ('Brakes', ''), ('Engine and exhaust', '')])],
+   (16243257, 19541291), hours_note='Google lists Saturday until 4 PM; Yelp lists 2 PM.')
+mk('fontana-suspension-auto-repair', {'hero': 'block', 'ink': '#111827', 'bone': '#F3F4F6', 'acc': '#B91C1C', 'star': '#F59E0B', 'h1': '8.4vw', 'stretch': '78%', 'svc': 'rows', 'mark': 'Fontana Suspension', 'word': 'Suspension', 'wordsz': '33vw', 'rowsz': '6.6vw'},
+   'Fontana Suspension and Auto Repair', 'Suspension and repair · Foothill Blvd, Fontana', ('Riding rough?', 'Start with suspension.'), 'Suspension and auto repair in Unit A on Foothill Boulevard in Fontana, open weekdays until 6 and Saturdays until 4.',
+   '(909) 320-7757', '17474 Foothill Blvd, Unit A<br>Fontana, CA 92335', 'Fontana+Suspension+and+Auto+Repair+17474+Foothill+Blvd+Fontana+CA', ['8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 4:00 PM', 'Closed'], ('4.0', 34),
+   [('', [('Suspension', 'Clunks, pulling, a rough ride.'), ('Engine and general repair', ''), ('Call first', 'Describe the problem and the vehicle.')])],
+   (40689135, 6106506))
+mk('chino-auto-repair', {'hero': 'poster', 'ink': '#0F1F2E', 'bone': '#EEF3F6', 'acc': '#1D5F8C', 'star': '#F4B740', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'index', 'mark': 'Chino Auto Repair', 'word': 'Chino', 'wordsz': '38vw'},
+   'Chino Auto Repair', 'Smog and repair · Riverside Dr, Chino', ('Failed smog?', 'Fix it here.'), 'Smog checks for cars and trucks, and repairs for failed smog tests, inside the ARCO on Riverside Drive in Chino. The owner lists ASE-certified, state-licensed technicians and computer diagnostics.',
+   '(909) 548-6300', '5715 Riverside Dr<br>Chino, CA 91710', 'Chino+Auto+Repair+5715+Riverside+Dr+Chino+CA', ['8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', 'Closed', 'Closed'], ('4.2', 33),
+   [('Smog', [('Smog checks', 'Cars, trucks and SUVs.'), ('Failed smog repair', '')]), ('Repair', [('Computer and electrical diagnostics', 'Domestic and foreign.'), ('Brakes, batteries and A/C', '')])],
+   (4480505, 4489735), find='Inside the ARCO station.', svc_title='Pass the next one.')
+mk('rudys-autobody-juniper', {'hero': 'photo', 'ink': '#1E1A22', 'bone': '#F4F1F5', 'acc': '#7A2E5A', 'star': '#E8B34A', 'h1': '9.7vw', 'stretch': '86%', 'svc': 'rows', 'mark': "Rudy's Autobody", 'word': "Rudy's", 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   "Rudy's Autobody", 'Body and frame · Juniper Ave, Fontana', ('Frame damage?', 'Straightened right.'), 'Body and frame repair on Juniper Avenue in Fontana, for foreign and domestic cars. The owner lists insurance claims, towing and an EZ Liner II frame machine for unibody and full-frame work.',
+   '(909) 822-3553', '8265 Juniper Ave<br>Fontana, CA 92335', 'Rudy%27s+Autobody+8265+Juniper+Ave+Fontana+CA', ['8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', 'Closed', 'Closed'], ('4.2', 22),
+   [('', [('Frame repair', 'Unibody and full frame, on an EZ Liner II.'), ('Body repair', 'Bumpers and rear-end damage.'), ('Insurance claims', 'Handled at the shop, the owner says.'), ('Towing', 'Ask when you call.')])],
+   (11349961, 17429097), hours_note='Google lists 8 AM–5 PM; Yelp lists 7 AM–5 PM.', find="Not the Rudy's Auto Works on Arrow Route.")
+mk('ramirez-tree-service', {'hero': 'split', 'ink': '#0C2333', 'bone': '#EDF4F7', 'acc': '#0E6F8F', 'star': '#F2B33D', 'h1': '6.6vw', 'stretch': '80%', 'svc': 'index', 'mark': 'Ramirez Tree', 'word': 'Ramirez', 'wordsz': '38vw'},
+   'Ramirez Tree Service', 'Tree service · Ontario and Rancho Cucamonga', ('Palm trees,', 'trimmed and cleaned up.'), 'Palm tree trimming, tree work, shrubs and yard clean-up around Ontario and Rancho Cucamonga, listed as open 24 hours. Palm trimming is what Google reviewers mention most.',
+   '(909) 230-3103', 'Serving Ontario and Rancho Cucamonga<br>Ontario, CA', 'Ramirez+Tree+Service+Ontario+CA', ['Open 24 hours', 'Open 24 hours', 'Open 24 hours', 'Open 24 hours', 'Open 24 hours', 'Open 24 hours', 'Open 24 hours'], ('4.0', 19),
+   [('', [('Palm tree trimming', 'The job Google reviewers mention most.'), ('Tree trimming', ''), ('Shrubs', 'Pruning and planting.'), ('Clean-up', 'Front yards and back.')])],
+   (35089307, 18355077), call_label='Call Ramirez', svc_nav='Services', about_label='The crew')
+svc_area("ramirez-tree-service", "Serving Ontario and Rancho Cucamonga", "Ontario, CA")
+mk('don-veverka-auto-services', {'hero': 'poster', 'ink': '#13161F', 'bone': '#F1F2F6', 'acc': '#3B3F9E', 'star': '#F2B632', 'h1': '8.0vw', 'stretch': '78%', 'svc': 'index', 'mark': 'Don Veverka', 'word': 'Veverka', 'wordsz': '38vw', 'serif': True},
+   'Don Veverka Auto Services', 'Auto repair · E 9th St, Upland', ('A small shop', 'with five-star reviews.'), 'Auto repair and maintenance on East 9th Street in Upland, rated 4.9 on Google and 5.0 on Yelp. Neither listing shows hours, so call before you come.',
+   '(909) 946-9150', '1462 E 9th St<br>Upland, CA 91786', 'Don+Veverka+Auto+Services+1462+E+9th+St+Upland+CA', None, ('4.9', 18),
+   [('', [('Maintenance', ''), ('Repairs', 'Call with the year, make and model.')])],
+   (4116201, 7540627), find='Yelp lists the shop as Don Veverka Automotive.')
+_two("don-veverka-auto-services", ("4.9", "Google · 18 reviews", GM + "Don+Veverka+Auto+Services+1462+E+9th+St+Upland+CA"), ("5.0", "Yelp · 7 reviews", YB + "don-veverka-automotive-upland"))
+mk('sas-star-smog-check', {'hero': 'photo', 'ink': '#172119', 'bone': '#F1F4EE', 'acc': '#2F6B3F', 'star': '#D7B44A', 'h1': '9.4vw', 'stretch': '82%', 'svc': 'rows', 'mark': 'SAS Smog Check', 'word': 'SAS', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'SAS Star Certified Smog Check', 'Smog inspection · E 4th St, Ontario', ('STAR smog check,', 'six days a week.'), 'A smog inspection station on East 4th Street in Ontario, open Monday to Saturday 9 to 6. If your DMV notice says STAR station, ask about it on the call.',
+   '(909) 638-5067', '2209 E 4th St<br>Ontario, CA 91764', 'SAS+Star+Certified+Smog+Check+2209+E+4th+St+Ontario+CA', ['9:00 AM – 6:00 PM', '9:00 AM – 6:00 PM', '9:00 AM – 6:00 PM', '9:00 AM – 6:00 PM', '9:00 AM – 6:00 PM', '9:00 AM – 6:00 PM', 'Closed'], ('4.4', 18),
+   [('', [('Smog inspection', 'Bring your DMV renewal notice.'), ('STAR certified', 'In the name. Confirm on the call.'), ('Saturdays', 'Open 9 to 6.')])],
+   (8985913, 4489762))
+mk('jesus-tree-service', {'hero': 'split', 'ink': '#1B1E16', 'bone': '#F2F2EA', 'acc': '#4D6B1F', 'star': '#DDB13F', 'h1': '7.4vw', 'stretch': '86%', 'svc': 'index', 'mark': 'Jesus Tree Service', 'word': 'Jesus Tree', 'wordsz': '33vw'},
+   'Jesus Tree Service Landscaping', 'Tree service and landscaping · Chino', ('Trees and yards,', 'around Chino.'), 'Tree service and landscaping around Chino, Monday to Saturday from 7 AM. Rated 4.3 on Google.',
+   '(909) 757-4979', 'Serving Chino<br>Chino, CA', 'Jesus+Tree+Service+Landscaping+Chino+CA', ['7:00 AM – 6:00 PM', '7:00 AM – 6:00 PM', '7:00 AM – 6:00 PM', '7:00 AM – 6:00 PM', '7:00 AM – 6:00 PM', '7:00 AM – 6:00 PM', 'Closed'], ('4.3', 16),
+   [('', [('Tree trimming', ''), ('Tree removal', 'Call to describe the tree.'), ('Landscaping', '')])],
+   (34581908, 38936344), call_label='Call now', svc_nav='Services', about_label='The crew')
+svc_area("jesus-tree-service", "Serving Chino and nearby", "Chino, CA")
+mk('socal-automotive-repair', {'hero': 'block', 'ink': '#1A1A17', 'bone': '#F5F3EC', 'acc': '#A16207', 'star': '#1A1A17', 'h1': '8.3vw', 'stretch': '80%', 'svc': 'rows', 'mark': 'So.Cal Automotive', 'word': 'So.Cal', 'wordsz': '38vw', 'rowsz': '6.6vw', 'on_acc': '#1A1A17'},
+   'So.Cal Automotive Repair', 'Auto repair · W California St, Ontario', ('Affordable repairs', 'on California Street.'), 'General auto repair on West California Street in Ontario, rated 4.6 on Google, where reviewers call it affordable. Google lists no hours, so call before you come.',
+   '(909) 241-6822', '520 W California St<br>Ontario, CA 91762', 'So.Cal+Automotive+Repair+520+W+California+St+Ontario+CA', None, ('4.6', 15),
+   [('', [('General repair', 'Call with the year, make and model.'), ('Quotes', 'Reviewers call it affordable.')])],
+   (4116228, 16243260))
+mk('torres-truck-repair', {'hero': 'photo', 'ink': '#16181D', 'bone': '#F3F1EC', 'acc': '#B4432B', 'star': '#F2B33D', 'h1': '7.7vw', 'stretch': '78%', 'svc': 'index', 'mark': 'Torres Truck', 'word': 'Torres', 'wordsz': '38vw'},
+   'Torres Truck Repair & Road Services', 'Truck repair · Boyle Ave, Fontana', ('Heavy-duty down?', 'Road service from Boyle.'), 'Truck and trailer repair in Suite A on Boyle Avenue in Fontana: heavy-duty trucks, construction equipment, roadside service, diesel smog tests, oil changes and clutch adjustment.',
+   '(909) 429-0232', '14838 Boyle Ave, Ste A<br>Fontana, CA 92337', 'Torres+Truck+Repair+14838+Boyle+Ave+Fontana+CA', ['10:00 AM – 7:00 PM', '10:00 AM – 7:00 PM', '10:00 AM – 7:00 PM', '10:00 AM – 7:00 PM', '10:00 AM – 7:00 PM', '9:00 AM – 3:00 PM', 'Closed'], ('4.2', 14),
+   [('In the shop', [('Truck and trailer repair', 'Heavy-duty included.'), ('Construction equipment', ''), ('Oil changes and clutch adjustment', '')]), ('On the road', [('Roadside service', 'Tell them where the truck is.'), ('Diesel smog tests', '')])],
+   (7019607, 5578887), hours_note='Google lists weekdays 10 AM–7 PM; Yelp lists 8 AM–5 PM Monday to Saturday.')
+mk('pomona-car-care', {'hero': 'split', 'ink': '#16201F', 'bone': '#EEF4F2', 'acc': '#0F766E', 'star': '#F5C04A', 'h1': '7.1vw', 'stretch': '82%', 'svc': 'index', 'mark': 'Pomona Car Care', 'word': 'Car Care', 'wordsz': '38vw'},
+   'Pomona Car Care', 'Auto repair · E Mission Blvd, Pomona', ('Car care', 'at the 76 on Mission.'), 'Auto repair and maintenance at the 76 station on East Mission Boulevard in Pomona, rated 4.8 on Google. Neither listing shows hours, so call before you come.',
+   '(909) 629-4863', '1207 E Mission Blvd<br>Pomona, CA 91766', 'Pomona+Car+Care+1207+E+Mission+Blvd+Pomona+CA', None, ('4.8', 12),
+   [('', [('Maintenance', ''), ('Repairs', 'Call with the year, make and model.')])],
+   (10497629, 29198153), find='At the 76 station.')
+_two("pomona-car-care", ("4.8", "Google · 12 reviews", GM + "Pomona+Car+Care+1207+E+Mission+Blvd+Pomona+CA"), ("4.0", "Yelp · 3 reviews", YB + "pomona-car-care-pomona"))
+mk('dxm12-chimney-inspection', {'hero': 'block', 'ink': '#1F1B16', 'bone': '#F7F3EC', 'acc': '#9A3412', 'star': '#F2C14E', 'h1': '8.4vw', 'stretch': '86%', 'svc': 'rows', 'mark': 'DXM12 Chimney', 'word': 'Chimney', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'DXM12 Chimney Inspection Services', 'Chimney inspection · Fontana', ('Chimney checked', 'before the first fire.'), 'Chimney inspection and sweeping around Fontana, listed as open 24 hours. Call to book an inspection before the first cold night.',
+   '(909) 382-8194', 'Serving Fontana<br>Fontana, CA', 'DXM12+Chimney+Inspection+Services+Fontana+CA', ['Open 24 hours', 'Open 24 hours', 'Open 24 hours', 'Open 24 hours', 'Open 24 hours', 'Open 24 hours', 'Open 24 hours'], ('4.2', 12),
+   [('', [('Chimney inspection', ''), ('Chimney sweeping', ''), ('Before you buy or sell', 'Ask about an inspection for the sale.')])],
+   (13543563, 16172158), call_label='Call to book', svc_nav='Services', about_label='The service')
+svc_area("dxm12-chimney-inspection", "Serving Fontana and nearby", "Fontana, CA")
+mk('a-v-auto-repair', {'hero': 'poster', 'ink': '#201A16', 'bone': '#F6F1E9', 'acc': '#8C3B1F', 'star': '#E9B13B', 'h1': '9.2vw', 'stretch': '80%', 'svc': 'index', 'mark': 'A & V Auto', 'word': 'A & V', 'wordsz': '38vw'},
+   'A & V Auto Repair', 'Auto repair · W State St, Ontario', ('Auto repair', 'in Suite H on State.'), 'Auto repair in Suite H on West State Street in Ontario, rated 4.5 on Google. Google lists no hours, so call before you come and describe the problem.',
+   '(909) 391-8699', '949 W State St, Ste H<br>Ontario, CA 91762', 'A+%26+V+Auto+Repair+949+W+State+St+Ontario+CA', None, ('4.5', 12),
+   [('', [('Auto repair', 'Call with the year, make and model.'), ('Diagnosis', '')])],
+   (20872011, 4480461))
+mk('t4-auto-tech', {'hero': 'split', 'ink': '#111827', 'bone': '#F3F4F6', 'acc': '#B91C1C', 'star': '#F59E0B', 'h1': '8.8vw', 'stretch': '78%', 'svc': 'rows', 'mark': 'T 4 Auto Tech', 'word': 'T 4', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'T 4 Auto Tech', 'Auto repair · Indian Hill Blvd, Pomona', ("Indian Hill's", 'auto tech.'), 'Auto repair on Indian Hill Boulevard in Pomona, rated 5.0 on Google and 4.5 on Yelp from 21 reviews. Neither listing shows usable hours, so call before you come.',
+   '(909) 621-2369', '708 Indian Hill Blvd<br>Pomona, CA 91767', 'T+4+Auto+Tech+708+Indian+Hill+Blvd+Pomona+CA', None, ('5.0', 10),
+   [('', [('Auto repair', 'Call with the year, make and model.'), ('Maintenance', ''), ('Wiper blades', 'Listed on Yelp.')])],
+   (8478261, 3807297))
+_two("t4-auto-tech", ("4.5", "Yelp · 21 reviews", YB + "t4-auto-tech-pomona"), ("5.0", "Google · 10 reviews", GM + "T+4+Auto+Tech+708+Indian+Hill+Blvd+Pomona+CA"))
+mk('calderon-landscaping', {'hero': 'block', 'ink': '#0F1F2E', 'bone': '#EEF3F6', 'acc': '#1D5F8C', 'star': '#F4B740', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'index', 'mark': 'Calderon', 'word': 'Calderon', 'wordsz': '38vw'},
+   'Calderon Landscaping & Grass Painting', 'Landscaping · Pomona', ('Brown lawn?', 'Paint it green.'), 'Landscaping and grass painting around Pomona, six days a week from 7 AM. Grass painting, which turns a brown or dormant lawn green, is the service Google reviewers mention.',
+   '(909) 248-6913', 'Serving Pomona<br>Pomona, CA', 'Calderon+Landscaping+%26+Grass+Painting+Pomona+CA', ['7:00 AM – 5:30 PM', '7:00 AM – 5:00 PM', '7:00 AM – 5:00 PM', '7:00 AM – 5:30 PM', '7:00 AM – 5:00 PM', '7:00 AM – 5:00 PM', 'Closed'], ('4.4', 10),
+   [('', [('Grass painting', 'Mentioned in Google reviews.'), ('Landscaping', ''), ('Yard upkeep', 'Call to describe the yard.')])],
+   (4162016, 38936338), call_label='Call Calderon', svc_nav='Services', about_label='The crew')
+svc_area("calderon-landscaping", "Serving Pomona and nearby", "Pomona, CA")
+mk('central-truck-body', {'hero': 'poster', 'ink': '#1E1A22', 'bone': '#F4F1F5', 'acc': '#7A2E5A', 'star': '#E8B34A', 'h1': '8.8vw', 'stretch': '86%', 'svc': 'index', 'mark': 'Central Truck Body', 'word': 'Central', 'wordsz': '38vw'},
+   'Central Truck Body Inc', 'Truck parts · Valley Blvd, Fontana', ('Truck body parts,', 'on Valley Boulevard.'), 'A truck parts supplier on Valley Boulevard in Fontana, open weekdays 7 to 3:30. Call with the part and the truck before you drive over.',
+   '(909) 356-0388', '14984 1/2 Valley Blvd<br>Fontana, CA 92335', 'Central+Truck+Body+Inc+14984+Valley+Blvd+Fontana+CA', ['7:00 AM – 3:30 PM', '7:00 AM – 3:30 PM', '7:00 AM – 3:30 PM', '7:00 AM – 3:30 PM', '7:00 AM – 3:30 PM', 'Closed', 'Closed'], ('4.3', 10),
+   [('', [('Truck parts', 'Call with the make, model and part.'), ('Truck bodies', 'In the name. Ask what they build or fit.'), ('Early hours', 'Open from 7 AM on weekdays.')])],
+   (29348624, 9576099), svc_label='What they supply', svc_title='Parts for working trucks.')
+mk('almazans-landscape', {'hero': 'photo', 'ink': '#0C2333', 'bone': '#EDF4F7', 'acc': '#0E6F8F', 'star': '#F2B33D', 'h1': '8.3vw', 'stretch': '80%', 'svc': 'rows', 'mark': "Almazan's", 'word': "Almazan's", 'wordsz': '37vw', 'rowsz': '6.6vw'},
+   "Almazan's Landscape", 'Landscaping · Fontana and Pomona', ('Hard-working crew,', 'finished yard.'), 'Landscaping around Fontana and Pomona, rated 4.6 on Google, where reviewers mention a hard-working crew. Ask on the call about concrete, artificial grass and irrigation.',
+   '(909) 837-7122', 'Serving Fontana and Pomona<br>Fontana, CA', 'Almazan%27s+landscape+Fontana+CA', ['6:30 AM – 7:00 PM', '6:30 AM – 7:00 PM', '6:30 AM – 7:00 PM', '6:30 AM – 7:00 PM', '6:30 AM – 7:00 PM', '6:30 AM – 7:00 PM', '7:00 AM – 6:00 PM'], ('4.6', 9),
+   [('', [('Landscaping', ''), ('Concrete and steps', 'Ask on the call.'), ('Artificial grass and irrigation', 'Ask on the call.')])],
+   (40582859, 33529055), call_label="Call Almazan's", svc_nav='Services', about_label='The crew', hours_note="These are Google's hours; another listing shows 7:30 AM–8 PM every day.")
+svc_area("almazans-landscape", "Serving Fontana and Pomona", "Fontana, CA")
+mk('garys-automotive', {'hero': 'block', 'ink': '#13161F', 'bone': '#F1F2F6', 'acc': '#3B3F9E', 'star': '#F2B632', 'h1': '9.2vw', 'stretch': '78%', 'svc': 'index', 'mark': "Gary's Automotive", 'word': "Gary's", 'wordsz': '38vw'},
+   "Gary's Automotive", 'Engines and brakes · Merrill Ave, Fontana', ('Brakes and', 'performance engines.'), 'Engine rebuilding, performance engines and brakes in Suite A on Merrill Avenue in Fontana. Rated 4.4 on Google.',
+   '(909) 823-6171', '16600 Merrill Ave, Ste A<br>Fontana, CA 92335', 'Gary%27s+Automotive+16600+Merrill+Ave+Fontana+CA', ['9:00 AM – 5:00 PM', '9:00 AM – 5:00 PM', '9:00 AM – 5:00 PM', '9:00 AM – 5:00 PM', '9:00 AM – 5:00 PM', 'Closed', 'Closed'], ('4.4', 7),
+   [('', [('Engine rebuilding', ''), ('Performance engines', ''), ('Brakes', ''), ('Maintenance', '')])],
+   (8478265, 8986139), hours_note="Google lists no hours; these are Yelp's.")
+mk('p-r-auto-electric', {'hero': 'poster', 'ink': '#172119', 'bone': '#F1F4EE', 'acc': '#2F6B3F', 'star': '#D7B44A', 'h1': '8.4vw', 'stretch': '82%', 'svc': 'rows', 'mark': 'P & R Auto Electric', 'word': 'P & R', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'P & R Auto Electric Repair', 'Auto electrical · Holt Blvd, Montclair', ('Auto electrical', 'and general mechanics.'), 'Auto electrical service and general mechanical work in Unit E1 on Holt Boulevard in Montclair. The owner describes it in Spanish: mecánica general y eléctrico.',
+   '(909) 447-4128', '5438 Holt Blvd, Unit E1<br>Montclair, CA 91763', 'P+%26+R+Auto+Electric+Repair+5438+Holt+Blvd+Montclair+CA', ['8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 3:00 PM', 'Closed'], ('4.1', 7),
+   [('', [('Auto electrical', 'Batteries, starters, wiring and lights.'), ('General mechanics', ''), ('Saturdays', 'Open 8 to 3.')])],
+   (4480531, 8478268), hours_note="Google lists no hours; these are Yelp's.")
+mk('aa-handyman-services', {'hero': 'photo', 'ink': '#1B1E16', 'bone': '#F2F2EA', 'acc': '#4D6B1F', 'star': '#DDB13F', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'index', 'mark': 'AA Handyman', 'word': 'AA', 'wordsz': '38vw'},
+   'AA Handyman Services', 'Handyman · Pomona', ('Handyman work,', 'rated 5.0.'), 'A handyman serving Pomona and nearby, Monday to Saturday 7 to 7, rated 5.0 on Google. Call to describe the job.',
+   '(424) 207-4631', 'Serving Pomona<br>Pomona, CA', 'AA+Handyman+Services+Pomona+CA', ['7:00 AM – 7:00 PM', '7:00 AM – 7:00 PM', '7:00 AM – 7:00 PM', '7:00 AM – 7:00 PM', '7:00 AM – 7:00 PM', '7:00 AM – 7:00 PM', 'Closed'], ('5.0', 7),
+   [('', [('Home repairs', 'Describe the job when you call.'), ('Installs', ''), ('Odd jobs', '')])],
+   (5691544, 5691521), call_label='Call now', svc_nav='Services', about_label='The handyman')
+svc_area("aa-handyman-services", "Serving Pomona and nearby", "Pomona, CA")
+mk('marios-garden-service', {'hero': 'split', 'ink': '#1A1A17', 'bone': '#F5F3EC', 'acc': '#A16207', 'star': '#1A1A17', 'h1': '6.6vw', 'stretch': '80%', 'svc': 'index', 'mark': "Mario's Garden", 'word': "Mario's", 'wordsz': '38vw', 'on_acc': '#1A1A17'},
+   "Mario's Garden Service", 'Gardening · Fontana', ('Lawns and gardens,', 'seven days.'), 'Gardening, landscaping and lawn service around Fontana, 9 to 4 every day of the week. Rated 4.7 on Google.',
+   '(951) 218-0569', 'Serving Fontana<br>Fontana, CA', 'Mario%27s+Garden+Service+Fontana+CA', ['9:00 AM – 4:00 PM', '9:00 AM – 4:00 PM', '9:00 AM – 4:00 PM', '9:00 AM – 4:00 PM', '9:00 AM – 4:00 PM', '9:00 AM – 4:00 PM', '9:00 AM – 4:00 PM'], ('4.7', 6),
+   [('', [('Gardening', ''), ('Lawn service', ''), ('Landscaping', '')])],
+   (32427439, 11400230), call_label='Call Mario', svc_nav='Services', about_label='The gardener')
+svc_area("marios-garden-service", "Serving Fontana and nearby", "Fontana, CA")
+mk('claremont-tire-auto-center', {'hero': 'poster', 'ink': '#16181D', 'bone': '#F3F1EC', 'acc': '#B4432B', 'star': '#F2B33D', 'h1': '10.6vw', 'stretch': '78%', 'svc': 'rows', 'mark': 'Claremont Tire', 'word': 'Claremont', 'wordsz': '37vw', 'rowsz': '6.6vw'},
+   'Claremont Tire & Auto Center', 'Tires and repair · E Arrow Hwy, Montclair', ('Tires first.', 'Repairs too.'), 'A tire shop with auto repair in Suite B on East Arrow Highway in Montclair, open weekdays. Rated 4.8 on Google.',
+   '(909) 625-3848', '4711 E Arrow Hwy, Ste B<br>Montclair, CA 91763', 'Claremont+Tire+%26+Auto+Center+4711+E+Arrow+Hwy+Montclair+CA', ['8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '8:00 AM – 5:00 PM', '9:00 AM – 5:00 PM', 'Closed', 'Closed'], ('4.8', 5),
+   [('', [('Tires', 'Call with your tire size.'), ('Repairs and maintenance', '')])],
+   (3806252, 16023877))
+_two("claremont-tire-auto-center", ("4.8", "Google · 5 reviews", GM + "Claremont+Tire+%26+Auto+Center+4711+E+Arrow+Hwy+Montclair+CA"), ("4.0", "Yelp · 4 reviews", YB + "claremont-tire-and-auto-center-montclair"))
+mk('fr-garcias-landscaping', {'hero': 'photo', 'ink': '#16201F', 'bone': '#EEF4F2', 'acc': '#0F766E', 'star': '#F5C04A', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'index', 'mark': "F&R Garcia's", 'word': "Garcia's", 'wordsz': '38vw'},
+   "F&R Garcia's Landscaping", 'Landscaping · Ontario', ('Trees, shrubs', 'and sprinklers.'), 'Landscaping, tree care, gardening and irrigation in Ontario, Monday to Saturday from 7 AM. Rated 4.2 on Google.',
+   '(909) 292-5122', 'Serving Ontario<br>Ontario, CA', 'F%26R+Garcia%27s+Landscaping+Ontario+CA', ['7:00 AM – 5:00 PM', '7:00 AM – 5:00 PM', '7:00 AM – 5:00 PM', '7:00 AM – 5:00 PM', '7:00 AM – 5:00 PM', '7:00 AM – 5:00 PM', 'Closed'], ('4.2', 5),
+   [('Yard', [('Landscaping', ''), ('Gardening', ''), ('Irrigation', '')]), ('Trees and shrubs', [('Tree care', ''), ('Pest and disease care', 'For trees and shrubs.')])],
+   (24595769, 4920293), call_label="Call Garcia's", svc_nav='Services', about_label='The crew')
+svc_area("fr-garcias-landscaping", "Serving Ontario and nearby", "Ontario, CA")
+
 
 # about_label lives in the art dict; move any given as a keyword.
 for _k, _s in SITES.items():
     if "about_label" in _s:
         _s["art"] = dict(_s["art"], about_label=_s.pop("about_label"))
+
+# The index service layout needs a title; give December sites without one a plain one that fits the trade.
+_TITLES = [("Smog", "Smog and the rest."), ("Tire", "Tires and the rest."), ("Truck", "Trucks and trailers."), ("Body", "Body and paint."),
+           ("Landscap", "Yards, done right."), ("Tree", "Trees, done right."), ("Garden", "Yards, done right."), ("Handyman", "Small jobs and big ones."),
+           ("electrical", "Electrical first."), ("Engines", "Engines and brakes.")]
+for _k, _s in list(SITES.items())[list(SITES).index("2man-moving-services"):]:
+    if not _s.get("svc_title"):
+        _s["svc_title"] = next((t for w, t in _TITLES if w.lower() in _s["kicker"].lower()), "Tell us what it's doing.")
