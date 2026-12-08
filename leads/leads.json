@@ -1,13 +1,13 @@
 {
  "_meta": {
-  "generated": "2026-11-18",
+  "generated": "2026-12-07",
   "generator": "tools/leads/sync.py",
   "do_not_edit": true,
   "counts": {
    "leads": 294,
    "with_site": 89,
    "researched": 135,
-   "open_claims": 0
+   "open_claims": 27
   }
  },
  "leads": [
@@ -1142,7 +1142,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 34,
     "name": "2Man Moving Services",
@@ -2102,7 +2106,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 48,
     "name": "Quinonez Mobile Svc",
@@ -2239,7 +2247,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 51,
     "name": "Arredondo's Auto Repair",
@@ -2795,7 +2807,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 61,
     "name": "Gil's Tire Shop",
@@ -3041,7 +3057,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 66,
     "name": "JR Truck Tire Road Service",
@@ -3252,7 +3272,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 70,
     "name": "Sal's Auto Care by Ramirez",
@@ -4346,7 +4370,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 83,
     "name": "Ontario Japan Auto",
@@ -4768,7 +4796,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 88,
     "name": "Pro Auto Service",
@@ -4833,7 +4865,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 89,
     "name": "Omar Auto Body Paint And Repair",
@@ -6453,7 +6489,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 108,
     "name": "Lanny Monroe Automotive",
@@ -8898,7 +8938,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 135,
     "name": "Ontario Auto Repair",
@@ -9635,7 +9679,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 145,
     "name": "Excellent Auto Repair",
@@ -10026,7 +10074,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 150,
     "name": "Panda Plastering and Stucco",
@@ -10116,7 +10168,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 151,
     "name": "Highland Handyman",
@@ -10309,7 +10365,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 154,
     "name": "Elizalde Auto Repair",
@@ -10452,7 +10512,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 156,
     "name": "Master Auto Repair",
@@ -10594,7 +10658,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 158,
     "name": "J & J Auto Services Center",
@@ -10808,7 +10876,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 161,
     "name": "Elite Auto Body Collision",
@@ -11133,7 +11205,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 165,
     "name": "P & E Auto Repair",
@@ -11227,7 +11303,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 166,
     "name": "M&M A/C Service & Auto Repair",
@@ -11430,7 +11510,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 169,
     "name": "The Tech Lab Auto",
@@ -11524,7 +11608,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 170,
     "name": "Bailon's Auto Repair",
@@ -11716,7 +11804,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 173,
     "name": "Cal Beaver Tree Service",
@@ -11902,7 +11994,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 175,
     "name": "Affordable Handyman",
@@ -12030,7 +12126,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 177,
     "name": "Handy Joe",
@@ -12360,7 +12460,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 181,
     "name": "Eric Ellis Yard and Handyman Services",
@@ -12449,7 +12553,11 @@
     "exists": false,
     "folder": null
    },
-   "claim": null,
+   "claim": {
+    "by": "Andrew",
+    "for": "build",
+    "date": "2026-12-07"
+   },
    "research": {
     "row": 182,
     "name": "Charlie's Handyman Service",
