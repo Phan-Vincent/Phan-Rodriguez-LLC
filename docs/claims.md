@@ -144,30 +144,30 @@ Keep the table format exactly; `tools/leads/sync.py` reads it. Date is YYYY-MM-D
 | 140 | Bazan Auto Repair | Vincent | build | 2026-11-16 | done |
 | 143 | Ruano's Auto Repair | Vincent | build | 2026-11-16 | done |
 | 149 | G&C Brothers Auto | Vincent | build | 2026-11-16 | done |
-| 34 | 2Man Moving Services | Andrew | build | 2026-12-07 | open |
-| 48 | QUINONEZ MOBILE SVC | Andrew | build | 2026-12-07 | open |
-| 51 | Arredondo's Auto Repair | Andrew | build | 2026-12-07 | open |
-| 61 | Gil's Tire Shop | Andrew | build | 2026-12-07 | open |
-| 66 | JR Truck Tire Road Service | Andrew | build | 2026-12-07 | open |
-| 70 | Sal's Auto Care by Ramirez | Andrew | build | 2026-12-07 | open |
-| 83 | Ontario Japan Auto | Andrew | build | 2026-12-07 | open |
-| 88 | Pro Auto Service | Andrew | build | 2026-12-07 | open |
-| 89 | Omar Auto Body Paint And Repair | Andrew | build | 2026-12-07 | open |
-| 108 | Lanny Monroe Automotive | Andrew | build | 2026-12-07 | open |
-| 135 | Ontario Auto Repair | Andrew | build | 2026-12-07 | open |
-| 145 | Excellent Auto Repair | Andrew | build | 2026-12-07 | open |
-| 150 | Panda Plastering and Stucco | Andrew | build | 2026-12-07 | open |
-| 151 | Highland Handyman | Andrew | build | 2026-12-07 | open |
-| 154 | Elizalde Auto Repair | Andrew | build | 2026-12-07 | open |
-| 156 | Master Auto Repair | Andrew | build | 2026-12-07 | open |
-| 158 | J & J Auto Services Center | Andrew | build | 2026-12-07 | open |
-| 161 | Elite Auto Body Collision | Andrew | build | 2026-12-07 | open |
-| 165 | P & E Auto Repair | Andrew | build | 2026-12-07 | open |
-| 166 | M&M A/C Service & Auto Repair | Andrew | build | 2026-12-07 | open |
-| 169 | The Tech Lab Auto | Andrew | build | 2026-12-07 | open |
-| 170 | Bailon's Auto Repair | Andrew | build | 2026-12-07 | open |
-| 173 | Cal Beaver Tree Service | Andrew | build | 2026-12-07 | open |
-| 175 | Affordable Handyman | Andrew | build | 2026-12-07 | open |
-| 177 | Handy Joe | Andrew | build | 2026-12-07 | open |
-| 181 | Eric Ellis Yard and Handyman Services | Andrew | build | 2026-12-07 | open |
-| 182 | Charlie's Handyman Service | Andrew | build | 2026-12-07 | open |
+| 34 | 2Man Moving Services | Andrew | build | 2026-12-07 | done |
+| 48 | QUINONEZ MOBILE SVC | Andrew | build | 2026-12-07 | done |
+| 51 | Arredondo's Auto Repair | Andrew | build | 2026-12-07 | done |
+| 61 | Gil's Tire Shop | Andrew | build | 2026-12-07 | done |
+| 66 | JR Truck Tire Road Service | Andrew | build | 2026-12-07 | done |
+| 70 | Sal's Auto Care by Ramirez | Andrew | build | 2026-12-07 | done |
+| 83 | Ontario Japan Auto | Andrew | build | 2026-12-07 | done |
+| 88 | Pro Auto Service | Andrew | build | 2026-12-07 | done |
+| 89 | Omar Auto Body Paint And Repair | Andrew | build | 2026-12-07 | done |
+| 108 | Lanny Monroe Automotive | Andrew | build | 2026-12-07 | done |
+| 135 | Ontario Auto Repair | Andrew | build | 2026-12-07 | done |
+| 145 | Excellent Auto Repair | Andrew | build | 2026-12-07 | done |
+| 150 | Panda Plastering and Stucco | Andrew | build | 2026-12-07 | done |
+| 151 | Highland Handyman | Andrew | build | 2026-12-07 | done |
+| 154 | Elizalde Auto Repair | Andrew | build | 2026-12-07 | done |
+| 156 | Master Auto Repair | Andrew | build | 2026-12-07 | done |
+| 158 | J & J Auto Services Center | Andrew | build | 2026-12-07 | done |
+| 161 | Elite Auto Body Collision | Andrew | build | 2026-12-07 | done |
+| 165 | P & E Auto Repair | Andrew | build | 2026-12-07 | done |
+| 166 | M&M A/C Service & Auto Repair | Andrew | build | 2026-12-07 | done |
+| 169 | The Tech Lab Auto | Andrew | build | 2026-12-07 | done |
+| 170 | Bailon's Auto Repair | Andrew | build | 2026-12-07 | done |
+| 173 | Cal Beaver Tree Service | Andrew | build | 2026-12-07 | done |
+| 175 | Affordable Handyman | Andrew | build | 2026-12-07 | done |
+| 177 | Handy Joe | Andrew | build | 2026-12-07 | done |
+| 181 | Eric Ellis Yard and Handyman Services | Andrew | build | 2026-12-07 | done |
+| 182 | Charlie's Handyman Service | Andrew | build | 2026-12-07 | done |

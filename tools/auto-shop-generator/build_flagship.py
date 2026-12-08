@@ -286,7 +286,7 @@ def statement(s):
     return f"""<section><div class="wrap">
 <div class="state"><p class="tag lab rv">{esc(s['art'].get('about_label', 'The shop'))}</p><div><h2 class="rv">{esc(s['lede'])}</h2>{sub}</div></div>
 <div class="facts"><div class="rv"><span class="tag lab">{'Today · call to confirm' if s.get('hours_note') else 'Today'}</span>{today}</div><div class="rv" style="--d:1"><span class="tag lab">Where</span><strong>{s['addr'].replace('<br>', ', ')}</strong></div><div class="rv" style="--d:2"><span class="tag lab">Call</span><strong><a href="tel:{t}">{s['phone']}</a></strong></div></div>
-<div class="cta rv"><a class="pill solid" href="tel:{t}">Call the shop</a><a class="pill" href="{s['maps']}" target="_blank" rel="noopener noreferrer">Get directions</a></div>
+<div class="cta rv"><a class="pill solid" href="tel:{t}">{s.get("call_label", "Call the shop")}</a><a class="pill" href="{s['maps']}" target="_blank" rel="noopener noreferrer">Get directions</a></div>
 </div></section>"""
 
 
@@ -358,8 +358,8 @@ def visit(s):
     mp = f'<iframe class="map" loading="lazy" title="Map of {esc(s["short"])}" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q={quote_plus(s["short"] + ", " + s["addr"].replace("<br>", ", "))}&z=15&output=embed"></iframe>' if s.get("hours") else ""
     return f"""<section class="{s['art'].get('visit', 'dark')}" id="visit"><div class="wrap"><p class="tag lab rv">Visit or call</p>
 <a class="phone rv" href="tel:{t}">{s['phone']}</a>
-<div class="vgrid"><div class="rv"><span class="tag lab">Address</span><address>{s['addr']}</address>{find}
-<div class="cta"><a class="pill solid" href="{s['maps']}" target="_blank" rel="noopener noreferrer">Get directions</a><a class="pill" href="tel:{t}">Call the shop</a></div>{mp}</div>
+<div class="vgrid"><div class="rv"><span class="tag lab">{s.get("addr_label", "Address")}</span><address>{s['addr']}</address>{find}
+<div class="cta"><a class="pill solid" href="{s['maps']}" target="_blank" rel="noopener noreferrer">Get directions</a><a class="pill" href="tel:{t}">{s.get("call_label", "Call the shop")}</a></div>{mp}</div>
 <div class="rv" style="--d:1">{hrs}</div></div></div></section>"""
 
 
@@ -1183,6 +1183,9 @@ _two("gc-brothers-auto", ("5.0", "Google · 12 reviews", GM + "G%26C+Brothers+Au
 # Performance Lube & Oil: linked Yelp reviews added 2026-11-12 (read from its MapQuest listing; phone and hours match the site).
 SITES["performance-lube-oil"]["track"] = _y("performance-lube-and-oil-chino-2", [("Nessa L.", "The service was quick, professional, and super convenient.", "AueOzQjbIhicZS6yZRPUmw"), ("Amy L.", "Highly recommend this place!", "FsC-ccGu6ZWTM5HtFH2Jrg"), ("Mohammed N.", "Service was good. Pretty nice car wash…", "1MykCVPqpykyhvUG-6PuqQ"), ("Carmen L.", "…she's always super cool and nice!", "ztFfRMyGAWyHTPp9XqlGVg")])
 SITES["performance-lube-oil"]["extra_js"] = V.CAROUSEL_JS
+
+# December 2026 batches live in their own file to keep this one readable.
+exec((HERE / "sites_2026_12.py").read_text())
 
 # Photo pass, 2026-11-10: every site gets its own photos, chosen to match the trade and the slot (portrait photos only
 # in the tall split hero). All are Pexels free-license photos; each id was loaded in a browser and the alt text follows

@@ -102,6 +102,33 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `mailos-auto-repair/` | Mailo's Auto Repair | Fontana |
 | `bee-z-auto-care/` | Bee Z Auto Care | Upland |
 | `quality-auto-complete-auto-repair/` | Quality Auto Complete Auto Repair | Rancho Cucamonga |
+| `2man-moving-services/` | 2Man Moving Services | Ontario |
+| `quinonez-mobile-svc/` | Quinonez Mobile Svc | Fontana |
+| `arredondos-auto-repair/` | Arredondo's Auto Repair | Fontana |
+| `gils-tire-shop/` | Gil's Tire Shop | Pomona |
+| `jr-truck-tire-road-service/` | JR Truck Tire Road Service | Fontana |
+| `sals-auto-care/` | Sal's Auto Care by Ramirez | Montclair |
+| `ontario-japan-auto/` | Ontario Japan Auto | Ontario |
+| `pro-auto-service/` | Pro Auto Service | Pomona |
+| `omar-auto-body-paint/` | Omar Auto Body Paint And Repair | Fontana |
+| `lanny-monroe-automotive/` | Lanny Monroe Automotive | Upland |
+| `ontario-auto-repair/` | Ontario Auto Repair | Ontario |
+| `excellent-auto-repair/` | Excellent Auto Repair | Montclair |
+| `panda-plastering/` | Panda Plastering and Stucco | Fontana |
+| `highland-handyman/` | Highland Handyman | Rancho Cucamonga |
+| `elizalde-auto-repair/` | Elizalde Auto Repair | Fontana |
+| `master-auto-repair/` | Master Auto Repair | Fontana |
+| `j-j-auto-service-center/` | J & J Auto Service Center | Montclair |
+| `elite-auto-body-collision/` | Elite Auto Body Collision | Fontana |
+| `p-e-auto-repair/` | P & E Auto Repair | Pomona |
+| `mm-ac-service-auto-repair/` | M&M A/C Service & Auto Repair | Pomona |
+| `the-tech-lab-auto/` | The Tech Lab Auto | Montclair |
+| `bailons-auto-repair/` | Bailon's Auto Repair | Montclair |
+| `cal-beaver-tree-service/` | Cal Beaver Tree Service | Fontana |
+| `affordable-handyman-rancho/` | Affordable Handyman | Rancho Cucamonga |
+| `handy-joe/` | Handy Joe | Fontana |
+| `eric-ellis-yard-handyman/` | Eric Ellis Yard and Handyman Services | Pomona |
+| `charlies-handyman-service/` | Charlie's Handyman Service | Rancho Cucamonga |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

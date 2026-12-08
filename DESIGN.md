@@ -418,3 +418,26 @@ Same session, generator, sources and checks as batches 11 to 16: `dannys-automot
 - **Bazan Auto Repair:** Google files it as a body shop and the Yelp reviews are about dents and paint, so the page leads with body work and lists general repair with "call to ask". Only Google's 4.8 is shown (Yelp 3.9 from 15). Two one-star Yelp reviews describe a repair that took over a year and a body job dispute; worth knowing before the call. "Insurance handling" (a Google topic) is left off. Yelp lists no hours.
 - **Ruano's Auto Repair:** Google places it in a Shell station; confirm it is run separately. Smog checks (a Google topic) are left off until it is confirmed as a licensed station; work trucks are listed because a reviewer brought one in. A reviewer says the shop speaks English and Spanish, also left off until confirmed. Yelp lists no hours.
 - **G&C Brothers Auto:** hours agree on both sites. Both ratings are 5.0, Yelp on three reviews. Whether it takes trucks (a Google topic) is not stated on the page.
+
+### 2026-12-07 — Build batch 18: the 27 rows marked Build or Build, Google only (Andrew's session)
+
+Rows 34, 48, 51, 61, 66, 70, 83, 88, 89, 108, 135, 145, 150, 151, 154, 156, 158, 161, 165, 166, 169, 170, 173, 175, 177, 181 and 182, built with the flagship generator. The entries live in `tools/auto-shop-generator/sites_2026_12.py`, which `build_flagship.py` runs after the November entries, so existing sites rebuild byte for byte.
+
+- **Sources.** Facts, hours and ratings come from each row's research handoff. Yelp quotes were read on each shop's Yelp page in a browser on 2026-12-07. A quote links to the exact review when Yelp gives its id (review highlights); otherwise it links to the shop's Yelp page with a text fragment that jumps to the quoted words. Google-only rows show the Google rating with a link to the listing.
+- **Generator.** Two optional fields, `call_label` (default "Call the shop") and `addr_label` (default "Address"), for businesses that are not shops. Service-area businesses (movers, handymen, tree and stucco crews) show their area, not a street address, until the owner confirms one.
+- **New tools.** `tools/leads/mark_built.py` marks rows as built in the workbook by editing the sheet XML directly (openpyxl rewrites strings in a form `sync.py` cannot read). `tools/leads/add_to_portfolio.py` adds new sites to `index.html` and the README table.
+- **Photos.** New Pexels photos for every site, checked against every id already used in the generator; the reuse check passes.
+
+Flags to know before the call:
+
+- **2Man Moving Services:** Google and the sheet give (818) 964-3103, Yelp (747) 340-9007. Recent Yelp reviews include several one-star reports about deposits taken through another company and a former employee booking moves on his own; ask the owner about them before pitching.
+- **Sal's Auto Care by Ramirez:** Yelp calls it Ramirez Auto Care. Saturday hours disagree (Google 8–2, Yelp closed), so Saturday shows closed with a note.
+- **Lanny Monroe Automotive:** Yelp calls it Monroe's Automotive & Off Road; the page says so. Google has no hours, so Yelp's are shown.
+- **The Tech Lab Auto:** Yelp currently shows unusual hours (Monday 9–6, Tuesday 9–12, closed the rest of the week), perhaps a holiday schedule. Google's weekday 9–5 is shown with a note. City: Google says Montclair with ZIP 91762, which is Ontario's.
+- **P & E Auto Repair:** Yelp gives (909) 620-1120; the page uses Google's (626) 863-2207. Google rating only (Yelp 3.0 from 2).
+- **Excellent Auto Repair** (714), **Elite Auto Body Collision** (951), **Bailon's Auto Repair** (626) and **Affordable Handyman** (951) have non-local area codes; confirm before sending.
+- **Panda Plastering, Cal Beaver Tree Service, Handy Joe, Highland Handyman, Affordable Handyman, Eric Ellis, Charlie's Handyman:** service area shown, no street address. Handy Joe and Eric Ellis serve Fontana and Pomona on Yelp while the sheet says Rancho Cucamonga and Claremont.
+- **Affordable Handyman (row 175)** is not the Montclair-area Yelp business of the same name or row 241.
+- **Ontario Auto Repair:** other shops with similar names sit on the same block; the page tells visitors to look for number 111.
+
+Checked: every new page at 1440 and 390 px with Playwright (no horizontal scroll, no element past the viewport, no script errors), with reduced motion for the screenshots. Photos and maps do not load in the test environment, so they were checked on the live site afterwards.

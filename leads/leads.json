@@ -5,9 +5,9 @@
   "do_not_edit": true,
   "counts": {
    "leads": 294,
-   "with_site": 89,
+   "with_site": 116,
    "researched": 135,
-   "open_claims": 27
+   "open_claims": 0
   }
  },
  "leads": [
@@ -1139,14 +1139,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "2man-moving-services"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 34,
     "name": "2Man Moving Services",
@@ -1221,8 +1217,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: movers. Maps 4.8/85, Yelp claimed 4.7/258. Phone differs on Yelp (747) 340-9007. Needs non-auto treatment. See docs/handoffs.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: movers. Maps 4.8/85, Yelp claimed 4.7/258. Phone differs on Yelp (747) 340-9007. Needs non-auto treatment. See docs/handoffs.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 35,
@@ -2103,14 +2099,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "quinonez-mobile-svc"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 48,
     "name": "Quinonez Mobile Svc",
@@ -2151,8 +2143,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: Maps 4.7/65, Mon–Fri 8–6, Sat 7–2. Truck and trailer. No Yelp page. See docs/handoffs.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.7/65, Mon–Fri 8–6, Sat 7–2. Truck and trailer. No Yelp page. See docs/handoffs.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 49,
@@ -2244,14 +2236,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "arredondos-auto-repair"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 51,
     "name": "Arredondo's Auto Repair",
@@ -2294,8 +2282,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: Maps 4.3/61, Mon–Fri 8–5. No Yelp page confirmed. See docs/handoffs.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.3/61, Mon–Fri 8–5. No Yelp page confirmed. See docs/handoffs.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 52,
@@ -2804,14 +2792,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "gils-tire-shop"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 61,
     "name": "Gil's Tire Shop",
@@ -2853,8 +2837,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: Maps 4.5/50, open 7 days 10–6. No Yelp page. Build, Google only. See docs/handoffs/2026-11-10-open-leads-3.md.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.5/50, open 7 days 10–6. No Yelp page. Build, Google only. See docs/handoffs/2026-11-10-open-leads-3.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 62,
@@ -3054,14 +3038,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "jr-truck-tire-road-service"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 66,
     "name": "JR Truck Tire Road Service",
@@ -3103,8 +3083,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: Maps 4.9/48, 24-hour truck tire road service. No Yelp page. Build, Google only. See docs/handoffs/2026-11-10-open-leads-3.md.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.9/48, 24-hour truck tire road service. No Yelp page. Build, Google only. See docs/handoffs/2026-11-10-open-leads-3.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 67,
@@ -3269,14 +3249,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "sals-auto-care"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 70,
     "name": "Sal's Auto Care by Ramirez",
@@ -3345,8 +3321,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: Maps 4.9/45, Yelp 4.9/14 as Ramirez Auto Care. Saturday hours differ. Build. See docs/handoffs/2026-11-10-open-leads-3.md.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.9/45, Yelp 4.9/14 as Ramirez Auto Care. Saturday hours differ. Build. See docs/handoffs/2026-11-10-open-leads-3.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 71,
@@ -4367,14 +4343,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "ontario-japan-auto"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 83,
     "name": "Ontario Japan Auto",
@@ -4422,8 +4394,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: Maps 4.6/36, Mon–Fri 8–6, Sat 8–12:30. No Yelp page. Build, Google only. See docs/handoffs/2026-11-10-open-leads-4.md.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.6/36, Mon–Fri 8–6, Sat 8–12:30. No Yelp page. Build, Google only. See docs/handoffs/2026-11-10-open-leads-4.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 84,
@@ -4793,14 +4765,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "pro-auto-service"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 88,
     "name": "Pro Auto Service",
@@ -4843,8 +4811,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: Maps 4.6/33; suite field on listing holds the ZIP. No Yelp page. Build, Google only. See docs/handoffs/2026-11-10-open-leads-4.md.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.6/33; suite field on listing holds the ZIP. No Yelp page. Build, Google only. See docs/handoffs/2026-11-10-open-leads-4.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 89,
@@ -4862,14 +4830,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "omar-auto-body-paint"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 89,
     "name": "Omar Auto Body Paint And Repair",
@@ -4911,8 +4875,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: Maps 4.8/33. Body shop. No Yelp page. Build, Google only. See docs/handoffs/2026-11-10-open-leads-4.md.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.8/33. Body shop. No Yelp page. Build, Google only. See docs/handoffs/2026-11-10-open-leads-4.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 90,
@@ -6486,14 +6450,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "lanny-monroe-automotive"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 108,
     "name": "Lanny Monroe Automotive",
@@ -6552,8 +6512,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.8/24, Yelp 4.9/19 as Monroe's Automotive & Off Road. No Google hours; Yelp Mon-Fri 8-5. Ask which name. Build. See docs/handoffs/2026-11-11-open-leads-6.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.8/24, Yelp 4.9/19 as Monroe's Automotive & Off Road. No Google hours; Yelp Mon-Fri 8-5. Ask which name. Build. See docs/handoffs/2026-11-11-open-leads-6.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 109,
@@ -8935,14 +8895,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "ontario-auto-repair"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 135,
     "name": "Ontario Auto Repair",
@@ -8986,8 +8942,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.9/18, no confirmed Yelp page (two same-name pages at other addresses). Build, Google only. See docs/handoffs/2026-11-11-open-leads-8.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.9/18, no confirmed Yelp page (two same-name pages at other addresses). Build, Google only. See docs/handoffs/2026-11-11-open-leads-8.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 136,
@@ -9676,14 +9632,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "excellent-auto-repair"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 145,
     "name": "Excellent Auto Repair",
@@ -9724,8 +9676,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.7/14, one topic, no Yelp page, 714 number. Build, Google only. See docs/handoffs/2026-11-11-open-leads-9.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.7/14, one topic, no Yelp page, 714 number. Build, Google only. See docs/handoffs/2026-11-11-open-leads-9.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 146,
@@ -10071,14 +10023,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "panda-plastering"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 150,
     "name": "Panda Plastering and Stucco",
@@ -10146,8 +10094,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.7/12, Yelp claimed 4.3/53 as Panda Plastering (probable match). Stucco contractor, not landscaping. Hours differ. Build. See docs/handoffs/2026-11-11-open-leads-9.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.7/12, Yelp claimed 4.3/53 as Panda Plastering (probable match). Stucco contractor, not landscaping. Hours differ. Build. See docs/handoffs/2026-11-11-open-leads-9.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 151,
@@ -10165,14 +10113,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "highland-handyman"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 151,
     "name": "Highland Handyman",
@@ -10220,8 +10164,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 5.0/12, no Yelp page. Electrical, plumbing and home repair topics; Mon-Fri 7-5, Sat 8-3. Build, Google only. See docs/handoffs/2026-11-11-open-leads-9.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 5.0/12, no Yelp page. Electrical, plumbing and home repair topics; Mon-Fri 7-5, Sat 8-3. Build, Google only. See docs/handoffs/2026-11-11-open-leads-9.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 152,
@@ -10362,14 +10306,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "elizalde-auto-repair"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 154,
     "name": "Elizalde Auto Repair",
@@ -10439,8 +10379,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.0/12, Yelp claimed 5.0/7. Inside Omar Auto Body (row 89). Google closes 7, Yelp 6. Build. See docs/handoffs/2026-11-12-open-leads-10.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.0/12, Yelp claimed 5.0/7. Inside Omar Auto Body (row 89). Google closes 7, Yelp 6. Build. See docs/handoffs/2026-11-12-open-leads-10.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 155,
@@ -10509,14 +10449,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "master-auto-repair"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 156,
     "name": "Master Auto Repair",
@@ -10558,8 +10494,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 5.0/10, pricing topics, no Yelp page. Mon-Fri 8-5. Build, Google only. See docs/handoffs/2026-11-12-open-leads-10.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 5.0/10, pricing topics, no Yelp page. Mon-Fri 8-5. Build, Google only. See docs/handoffs/2026-11-12-open-leads-10.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 157,
@@ -10655,14 +10591,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "j-j-auto-service-center"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 158,
     "name": "J & J Auto Services Center",
@@ -10731,8 +10663,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.4/10, Yelp claimed 5.0/3. Oil, brakes, transmission, A/C. Google 8-5, Yelp 8-4:30. Build. See docs/handoffs/2026-11-12-open-leads-10.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.4/10, Yelp claimed 5.0/3. Oil, brakes, transmission, A/C. Google 8-5, Yelp 8-4:30. Build. See docs/handoffs/2026-11-12-open-leads-10.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 159,
@@ -10873,14 +10805,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "elite-auto-body-collision"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 161,
     "name": "Elite Auto Body Collision",
@@ -10922,8 +10850,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 5.0/10, pricing topic, no Yelp page, 951 number. Mon-Fri 8-5:30, Sat 10-3. Build, Google only. See docs/handoffs/2026-11-12-open-leads-10.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 5.0/10, pricing topic, no Yelp page, 951 number. Mon-Fri 8-5:30, Sat 10-3. Build, Google only. See docs/handoffs/2026-11-12-open-leads-10.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 162,
@@ -11202,14 +11130,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "p-e-auto-repair"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 165,
     "name": "P & E Auto Repair",
@@ -11281,8 +11205,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.9/8; Yelp claimed 3.0/2 shows a different phone, (909) 620-1120. Same center as row 137. Build. See docs/handoffs/2026-11-12-open-leads-11.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.9/8; Yelp claimed 3.0/2 shows a different phone, (909) 620-1120. Same center as row 137. Build. See docs/handoffs/2026-11-12-open-leads-11.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 166,
@@ -11300,14 +11224,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "mm-ac-service-auto-repair"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 166,
     "name": "M&M A/C Service & Auto Repair",
@@ -11347,8 +11267,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.6/8, no Yelp page. A/C in the name. Mon-Fri 8-5, Sat 8-2. Build, Google only. See docs/handoffs/2026-11-12-open-leads-11.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.6/8, no Yelp page. A/C in the name. Mon-Fri 8-5, Sat 8-2. Build, Google only. See docs/handoffs/2026-11-12-open-leads-11.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 167,
@@ -11507,14 +11427,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "the-tech-lab-auto"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 169,
     "name": "The Tech Lab Auto",
@@ -11586,8 +11502,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.6/7, Yelp claimed 5.0/8. Google closes 5, Yelp 6. Build. See docs/handoffs/2026-11-12-open-leads-11.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.6/7, Yelp claimed 5.0/8. Google closes 5, Yelp 6. Build. See docs/handoffs/2026-11-12-open-leads-11.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 170,
@@ -11605,14 +11521,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "bailons-auto-repair"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 170,
     "name": "Bailon's Auto Repair",
@@ -11652,8 +11564,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 5.0/7 unclaimed, no Yelp page, 626 number. Mon-Fri 9-6, Sat 9-4. Build, Google only. See docs/handoffs/2026-11-12-open-leads-11.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 5.0/7 unclaimed, no Yelp page, 626 number. Mon-Fri 9-6, Sat 9-4. Build, Google only. See docs/handoffs/2026-11-12-open-leads-11.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 171,
@@ -11801,14 +11713,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "cal-beaver-tree-service"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 173,
     "name": "Cal Beaver Tree Service",
@@ -11873,8 +11781,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.9/7, Yelp claimed 4.8/24. Tree work since 1999 per owner. Sunday hours unclear. Build. See docs/handoffs/2026-11-12-open-leads-11.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.9/7, Yelp claimed 4.8/24. Tree work since 1999 per owner. Sunday hours unclear. Build. See docs/handoffs/2026-11-12-open-leads-11.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 174,
@@ -11991,14 +11899,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "affordable-handyman-rancho"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 175,
     "name": "Affordable Handyman",
@@ -12044,8 +11948,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.4/7, punctuality and work quality topics, no confirmed Yelp page. Mon-Sat 7-7. Build, Google only. See docs/handoffs/2026-11-12-open-leads-11.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.4/7, punctuality and work quality topics, no confirmed Yelp page. Mon-Sat 7-7. Build, Google only. See docs/handoffs/2026-11-12-open-leads-11.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 176,
@@ -12123,14 +12027,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "handy-joe"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 177,
     "name": "Handy Joe",
@@ -12204,8 +12104,8 @@
     "date_read": "2026-11-14"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 14: Maps 5.0/7, Yelp claimed 5.0/9, hours agree (Mon-Fri 9-5). Handyman serving the Fontana area. Build. See docs/handoffs/2026-11-14-open-leads-12.md.",
-   "last_checked": "2026-11-14"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 14: Maps 5.0/7, Yelp claimed 5.0/9, hours agree (Mon-Fri 9-5). Handyman serving the Fontana area. Build. See docs/handoffs/2026-11-14-open-leads-12.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 178,
@@ -12457,14 +12357,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "eric-ellis-yard-handyman"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 181,
     "name": "Eric Ellis Yard and Handyman Services",
@@ -12531,8 +12427,8 @@
     "date_read": "2026-11-14"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 14: Maps 5.0/6, Yelp claimed 5.0/4, Mon-Sat 7-5. Yard work and handyman, Pomona area. Build. See docs/handoffs/2026-11-14-open-leads-12.md.",
-   "last_checked": "2026-11-14"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 14: Maps 5.0/6, Yelp claimed 5.0/4, Mon-Sat 7-5. Yard work and handyman, Pomona area. Build. See docs/handoffs/2026-11-14-open-leads-12.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 182,
@@ -12550,14 +12446,10 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "charlies-handyman-service"
    },
-   "claim": {
-    "by": "Andrew",
-    "for": "build",
-    "date": "2026-12-07"
-   },
+   "claim": null,
    "research": {
     "row": 182,
     "name": "Charlie's Handyman Service",
@@ -12617,8 +12509,8 @@
     "date_read": "2026-11-14"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 14: Yelp claimed 5.0/27, Maps 4.3/6. Handyman, Mon-Fri 8-5, Sat 8-3 (Yelp). Build. See docs/handoffs/2026-11-14-open-leads-12.md.",
-   "last_checked": "2026-11-14"
+   "research_note": "Site built Dec 7 by Andrew's session. Researched Nov 14: Yelp claimed 5.0/27, Maps 4.3/6. Handyman, Mon-Fri 8-5, Sat 8-3 (Yelp). Build. See docs/handoffs/2026-11-14-open-leads-12.md.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 183,
