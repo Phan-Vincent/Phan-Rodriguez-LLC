@@ -26,6 +26,26 @@ def svc_area(folder, area, city):
     s["find"] = s.get("find") or "Works at your home or business. Call to book a visit."
 
 
+def lean(folder, place, rating, n, area=None):
+    """Sheet-only sites (batch 21): link the exact Google listing; show the rating only when it is 4.0 or better."""
+    s = SITES[folder]
+    s["maps"] = place
+    many = "s" if n != 1 else ""
+    if rating and n and float(rating) >= 4.0:
+        s["ratings"] = [(f"{float(rating):.1f}", f"Google · {n} review{many}", place)]
+        s["rev_text"] = f"Rated {float(rating):.1f} on Google. Open the listing to read what customers wrote."
+    elif n:
+        s["ratings"] = [("", "Google reviews", place)]
+        s["meta_label"], s["rev_big"] = f"Google · {n} review{many}", str(n)
+        s["rev_text"] = "Open the Google listing to read what customers wrote."
+    else:
+        s["ratings"] = [("", "On Google Maps", place)]
+        s["meta_label"], s["rev_big"] = "On Google Maps", "New"
+        s["rev_text"] = "No Google reviews yet. The listing has the map and the phone number."
+    if area:
+        svc_area(folder, *area)
+
+
 def quotes(folder, biz, rows):
     SITES[folder]["track"] = _yf(biz, rows)
     SITES[folder]["extra_js"] = V.CAROUSEL_JS
@@ -527,6 +547,591 @@ mk('don-cortez-tire-services-ontario', {'hero': 'poster', 'ink': '#1F1B16', 'bon
    '(909) 218-4924', '117 N Campus Ave<br>Ontario, CA 91764', 'Don+Cortez+Tire+Services+117+N+Campus+Ave+Ontario+CA', ['7:00 AM – 7:00 PM', '7:00 AM – 7:00 PM', '7:00 AM – 7:00 PM', '7:00 AM – 7:00 PM', '7:00 AM – 7:00 PM', '8:00 AM – 6:00 PM', '8:00 AM – 5:00 PM'], ('4.2', 377),
    [('Tires', [('Used tires', 'The top Google topic.'), ('New tires', 'All-season, summer, winter and run-flat.'), ('Mounting and balancing', ''), ('Flat repair', '')]), ('Underneath', [('Brakes', ''), ('Struts, shocks and suspension', ''), ('Alignment', ''), ('TPMS repair', '')])],
    (13746765, 37002235), svc_title='Tires, then the rest.', find="Don Cortez's Ontario shop. The Fontana shop on Sierra Ave has its own page.")
+
+# ---- Build batch 21, 2026-12-07: the unresearched rows, built from the lead sheet's own facts (name, phone, address, Google rating and listing) ----
+_ALT.update({37750145: "A gardener's hands planting seedlings in soil", 35767022: 'A curved pathway surrounded by greenery', 38190070: 'Repair technician examining an appliance indoors', 5691548: 'Fitter in an apron installing a window', 38936349: 'A person trimming a green hedge with garden shears', 8134817: 'House exterior with a wooden facade and garden', 38673906: 'A gardener watering plants with a watering can', 33162373: 'Trees and shrubs in a landscaped yard', 4489704: 'Mechanic using a light to inspect a classic car on a lift', 7019611: 'Close-up of a worn tire tread', 3999647: 'Red lawn mower cutting grass in a green garden', 37554739: 'A lawn mower on a green backyard lawn', 4162009: 'Close-up of a red lawn mower on a green lawn', 5163420: 'A man in gloves and an apron preparing to mow a lawn', 9029162: 'A worker cutting grass in a park', 12087398: 'A man operating a lawn mower in a green garden', 6870302: 'Mechanic working on car maintenance in a garage', 7541344: 'Mechanic using tools in an auto repair workshop', 7561184: 'Technician in a cap concentrating on an engine repair', 7564858: 'Mechanic fixing truck parts in a repair shop', 4488658: 'A mechanic inspecting a car in a neon-lit garage', 7564871: 'Mechanic using hand tools to fix an engine', 4489721: 'Mechanic fixing a car in a repair garage', 6720551: 'Mechanic fixing the wheel of a blue truck', 8478273: 'Mechanic in blue overalls repairing a car engine', 7006667: 'Mechanic working on a truck in a dimly lit garage', 5691550: 'Workman in an apron mounting a window', 6004890: 'Carpenter using an angle grinder on wood', 8478235: 'Mechanic working on a car engine with the hood open', 7564857: 'A truck mechanic examining an engine in a garage', 8478272: 'A mechanic in overalls working on an engine', 7541351: 'A mechanic working on a truck engine in a dim garage', 6728919: 'Close-up of a person mowing a sunlit lawn', 130154: 'A garden pathway lined with plants and flowers', 8986133: 'An air wrench on a tire in a garage', 5260115: 'A mechanic changing a tire with shop equipment', 7541350: 'Mechanic inspecting a yellow truck engine', 6720518: 'Auto mechanic in uniform with a truck behind him', 9816773: 'A gardener in a straw hat watering flowers', 33985620: 'A garden pathway with trees and shrubs', 5767926: 'Worker in uniform with a cordless drill', 4792525: 'A craftsman with a hammer working on a wall', 6720542: 'Mechanic in uniform inspecting a truck engine', 7565164: 'A worn turbocharger on a workbench', 7564860: 'Mechanic working on a truck engine at night', 6720548: 'Mechanic examining a truck wheel in a garage', 40582857: 'A gardener trimming flowers in an outdoor garden', 39589424: 'A shaped topiary tree in a landscaped garden', 14101894: 'A gardener crouching on a brick pathway in a park', 7174111: 'A garden with lawn, trees and a wooden pathway', 6231862: 'Gardening tools beside a potted flower on a walkway', 12029123: 'A garden walkway with benches', 8092: 'A worker with a hammer and tools', 31544574: 'A man painting an exterior wall from scaffolding', 31501019: 'Classic green car being restored in a garage', 10126667: 'Car being serviced in a well-lit auto repair shop', 7565160: "Mechanic's hands repairing a turbocharger", 7564855: 'Mechanic in a repair shop with a truck behind him', 7019604: 'A mechanic working on a red semi truck in a garage', 4480466: 'Automotive tools hanging on a workshop pegboard', 10126655: 'Tools and ratchets in an auto workshop', 7019392: 'Pliers and a wrench in a workshop', 35001303: 'A person watering plants in a green park', 23070382: 'A wooden staircase through a green garden', 6014518: 'Trimming grass beside a red wooden wall', 38548344: 'A stone pathway through green planting', 4612381: 'Close-up of a textured stucco wall', 5691518: 'Drilling a hinge on a window frame', 4792495: 'Repair tools and screws in a box beside a hammer', 5691701: 'Sanding a wall before painting', 28571826: 'A man polishing a car with an electric buffer', 33814732: 'Car repair garage with a vehicle on a lift', 11139239: 'A man polishing a car with a buffing machine', 14615269: 'A worker polishing a vehicle', 6014520: 'Trimming grass with a string trimmer', 17460104: 'A stone fountain in a garden with shrubs', 38936347: 'Close-up of hedges being trimmed with garden shears', 9678161: 'Hydrangeas and greenery against a brick wall', 5163432: 'A man using a lawn mower in an outdoor garden', 32907363: 'A sunny backyard garden with flowers', 9620213: 'Clearing leaves with a blower', 12440082: 'A garden with wooden stairs and potted plants', 11400229: 'A worker in protective gear trimming grass', 25972319: 'A backyard garden with flowers and patio furniture', 29288279: 'A grass trimmer cutting a lawn', 17923016: 'A backyard with a wheelbarrow and garden shed', 9620215: 'Using a leaf blower in a backyard', 28936121: 'An outdoor lamp among green plants', 8116107: 'An orange rake on a green lawn', 33768992: 'A garden with plants, flowers and logs', 32254873: 'A wheelbarrow of soil in a garden', 32230885: 'A garden in morning sunlight', 5691589: 'Installing a light switch with a screwdriver', 36884223: 'A man repairing a roof under a blue sky', 4312860: 'Construction tools laid out on a dark surface', 5691501: 'A workman beside a window frame on a workbench', 5768217: 'Attaching a hinge to a wooden window frame', 15406523: 'A man using a power drill indoors', 14953886: 'Plumbing tools and a faucet on a blueprint', 4981803: 'A worker using a power tool to fix a wall', 37178416: 'A carpenter measuring a wooden plank', 33005110: 'A carpenter sanding a wooden surface', 32357250: 'A carpenter cutting wood with a saw', 11127339: 'A carpenter using a hand plane', 36866655: 'A carpenter using a circular saw outdoors', 6790759: 'Sanding wood with an orbital sander', 6790048: 'A carpenter drilling into wood', 5691541: 'Cutting a wooden frame with a plane', 8821530: 'Two carpenters using power tools outdoors', 313776: 'A carpenter at work in a busy workshop', 5974343: 'Hammering a nail into a wooden beam', 5974413: 'Hammering a nail into a wooden plank', 35149468: 'Polishing a car with a power polisher', 37809565: 'Polishing a red car with a buffer', 8335677: 'Close-up of a stainless steel socket set', 17429095: 'Mechanic securing a vehicle on a tow platform', 31040178: 'Dismantled car brake rotor and tools on a garage floor', 8931961: 'Vintage car loaded on a tow truck', 5231138: 'A gardener with a pruner beside a plant', 33123333: 'Using a grass trimmer in a park', 7854134: 'Pruning plants with shears', 5231050: 'Cutting tree sprigs with a pole pruner', 20579991: 'Pruning shrubs with shears in autumn', 9413734: 'Gloved hands trimming a potted plant', 20579988: 'Trimming a shrub with pruning shears', 13779225: 'Pruning branches with shears', 5231041: 'Cutting tree branches with a pole pruner', 12142540: 'Trimming greenery with pruning shears', 38936334: 'Trimming hedges with shears', 6231846: 'Cutting tree branches with a pruner', 7480453: 'A carpenter shaping wood in a workshop', 4491920: 'A carpenter working on wood, seen from behind', 5059649: 'Smoothing wood with an electric sander', 8817851: 'Measuring and marking a wood plank', 3877525: 'A cordless drill in a workshop', 17419782: 'A drill bit boring into wood', 6474194: 'Using a hand drill in a workshop', 8961527: 'Using a power drill on wood outdoors', 5974053: 'Drilling a timber plank', 7285926: 'Working on a wooden piece with a power drill', 14908957: 'Polishing a car in a workshop', 37809557: 'Polishing a red car in a garage', 4294075: 'Automotive brake caliper and disc in a workshop', 28447796: 'Red tow truck on a wet street', 18566999: 'Garden tools on concrete', 32427440: 'A gardener trimming hedges', 38936348: 'Trimming a hedge with shears', 32427438: 'A gardener trimming a green hedge', 6232010: 'Cutting branches with a pruner', 7728054: 'A gardener in gloves planting seedlings', 4622067: 'A metal watering can beside shrubs', 7728869: 'Planting seedlings in gloves', 12247008: 'A bucket and gardening supplies on soil', 6728930: 'Man mowing a lawn with a push mower', 12324564: 'Pruning shears leaning against a tree', 20727438: 'Back view of a man mowing grass', 11397558: 'Gardening gloves, a saw and pruning shears on stone', 173552: 'Mowing grass on a ride-on lawn mower', 4792512: 'Preparing an electric drill on a wooden table', 7058409: 'Hands operating a power tool', 8811530: 'A cordless drill on a wooden surface', 8487757: 'A power drill and hammer on a work floor', 9778302: 'Drilling into a wooden wall', 7218101: 'Hands using a drill on a wall', 8832024: 'Using a power drill on wood in work gloves', 7480246: 'Drilling wood indoors', 8821015: 'Using a cordless drill on a wooden panel', 5768187: 'A worker with a tool near a window during a renovation', 6474200: 'Painting a room with a paint sprayer', 16734519: 'Two men repainting a large wall from a ladder', 5493662: 'Two painters renovating a home', 36153946: 'Two workers painting an interior', 6474341: 'A worker in protective gear painting indoors', 7218579: 'Painting a wall with a roller', 14613134: 'Painting a house shutter blue', 5691610: 'Painting a ceiling with a roller', 6474483: 'Applying gray paint with a roller', 5691693: 'Repairing a door under a work lamp', 5798972: 'Painting a wall with a roller', 7217987: 'Taping a wall before painting', 5691479: 'Plastering a wall in an empty room', 6474135: 'Painting interior walls white', 8488058: "A plumber's wrench on wood", 32588548: 'A plumber repairing a pipe', 6419128: 'Installing steel pipes', 29226620: 'Fitting a radiator pipe with tools', 16509869: 'Fixing pipes with tools', 39885416: 'Bending copper pipe with a pipe bender', 37809558: 'Polishing a red car by hand', 37809562: 'Polishing a red car in a workshop', 20051458: 'Detailing a car hood in a garage', 35149470: 'Polishing a car door with an electric buffer'})
+mk('diaz-landscape', {'hero': 'split', 'ink': '#201A16', 'bone': '#F6F1E9', 'acc': '#8C3B1F', 'star': '#E9B13B', 'h1': '8.8vw', 'stretch': '80%', 'svc': 'rows', 'mark': 'Diaz Landscape', 'word': 'Diaz', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'Diaz Landscape', 'Landscaping · Ontario', ('Yards kept', 'the Diaz way.'), 'Landscaping around Ontario. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 775-3108', 'Serving Ontario<br>Ontario, CA', 'Diaz+Landscape+Ontario+CA', None, ('4.4', 50),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (37750145, 35767022), svc_title='Yards, kept up.', call_label='Call Diaz Landscape', svc_nav='Services', about_label='The crew')
+lean('diaz-landscape', 'https://www.google.com/maps/place/?q=place_id:ChIJ26byZqo1w4ARE7I02pPz1lw', 4.4, 50, ('Comes to you', 'Ontario, CA'))
+mk('valencia-handyman', {'hero': 'poster', 'ink': '#111827', 'bone': '#F3F4F6', 'acc': '#B91C1C', 'star': '#F59E0B', 'h1': '10.6vw', 'stretch': '78%', 'svc': 'index', 'mark': 'Valencia', 'word': 'Valencia', 'wordsz': '38vw', 'serif': True},
+   'Valencia Handyman', 'Handyman · Fontana', ('Fix-it list?', 'Call Valencia.'), 'Handyman work around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 418-0569', 'Serving Fontana<br>Fontana, CA', 'Valencia+Handyman+Fontana+CA', None, ('4.9', 50),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (38190070, 5691548), svc_title='The fix-it list.', call_label='Call Valencia', svc_nav='Services', about_label='The crew')
+lean('valencia-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJrwH5yfxNw4ARaK45lEAoy4U', 4.9, 50, ('Comes to you', 'Fontana, CA'))
+mk('garcias-gardening-tree-service', {'hero': 'photo', 'ink': '#0F1F2E', 'bone': '#EEF3F6', 'acc': '#1D5F8C', 'star': '#F4B740', 'h1': '8.3vw', 'stretch': '82%', 'svc': 'index', 'mark': "Garcia's", 'word': "Garcia's", 'wordsz': '38vw'},
+   "Garcia's Gardening & Tree Service", 'Gardening and trees · Chino', ('Gardens and trees,', 'both handled.'), 'Gardening and tree service around Chino. Call to describe the job, ask about hours and get a price before work starts.',
+   '(818) 399-6462', 'Serving Chino<br>Chino, CA', 'Garcia+s+Gardening+Tree+Service+Chino+CA', None, ('5', 36),
+   [('', [('Tree service', 'Describe the trees on the call.'), ('Gardening', ''), ('Estimates', 'Ask for a price before work starts.')])],
+   (38936349, 8134817), svc_title='Trees and gardens.', call_label="Call Garcia's", svc_nav='Services', about_label='The crew')
+lean('garcias-gardening-tree-service', 'https://www.google.com/maps/place/?q=place_id:ChIJv4RiO1m-D4wREt2NAZSu8oc', 5, 36, ('Comes to you', 'Chino, CA'))
+mk('ready2list-clean-ups', {'hero': 'split', 'ink': '#1E1A22', 'bone': '#F4F1F5', 'acc': '#7A2E5A', 'star': '#E8B34A', 'h1': '8.8vw', 'stretch': '86%', 'svc': 'rows', 'mark': 'Ready2List', 'word': 'Ready2List', 'wordsz': '33vw', 'rowsz': '6.6vw'},
+   'Ready2List Residential Clean-Ups', 'Residential clean-ups · Rancho Cucamonga', ('Clean yard,', 'ready to list.'), 'Residential clean-ups around Rancho Cucamonga. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 243-4498', 'Serving Rancho Cucamonga<br>Rancho Cucamonga, CA', 'Ready2List+Residential+Clean+Ups+9340+Foothill+Blvd+Rancho+Cucamonga+CA', None, ('5', 32),
+   [('', [('Yard and property clean-ups', 'Ask what the job includes.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (38673906, 33162373), svc_title='Cleared and ready.', call_label='Call Ready2List', svc_nav='Services', about_label='The crew')
+lean('ready2list-clean-ups', 'https://www.google.com/maps/place/?q=place_id:ChIJo_DU8LMGQwMRkamXRkrwHac', 5, 32, ('Comes to you', 'Rancho Cucamonga, CA'))
+mk('j-v-auto-parts', {'hero': 'block', 'ink': '#0C2333', 'bone': '#EDF4F7', 'acc': '#0E6F8F', 'star': '#F2B33D', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'index', 'mark': 'J & V Auto Parts', 'word': 'J & V', 'wordsz': '38vw'},
+   'J & V Auto Parts & Accessories', 'Auto parts · E Holt Blvd, Ontario', ('Parts on Holt,', 'accessories too.'), "Auto parts and accessories at 802 E Holt Blvd in Ontario. Call to check the hours and what's in stock.",
+   '(909) 509-9231', '802 E Holt Blvd<br>Ontario, CA', 'J+V+Auto+Parts+Accessories+802+E+Holt+Blvd+Ontario+CA', None, ('2.8', 107),
+   [('', [('Auto parts', 'Call with the year, make and model.'), ('Accessories', "Ask what's in stock.")])],
+   (4489704, 7019611), svc_title='Parts and extras.')
+lean('j-v-auto-parts', 'https://www.google.com/maps/search/J+%26+V+Auto+Parts+%26+Accessories+802+E+Holt+Blvd+Ontario+CA', 2.8, 107, None)
+mk('a1-power-equipment', {'hero': 'photo', 'ink': '#13161F', 'bone': '#F1F2F6', 'acc': '#3B3F9E', 'star': '#F2B632', 'h1': '8.3vw', 'stretch': '78%', 'svc': 'rows', 'mark': 'A-1 Power', 'word': 'A-1', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'A-1 Power Equipment', 'Mower sales and repair · Foothill Blvd, Fontana', ("Mower won't start?", 'Bring it to A-1.'), 'Lawn mower sales, repair and service at 15690 Foothill Blvd in Fontana. Call to check the hours before bringing the mower in.',
+   '(909) 427-8098', '15690 Foothill Blvd<br>Fontana, CA', 'A+1+Power+Equipment+15690+Foothill+Blvd+Fontana+CA', None, ('2.9', 102),
+   [('', [('Lawn mower repair', 'Call before bringing it in.'), ('Service', 'Ask about tune-ups.'), ('Sales', "Ask what's in the shop.")])],
+   (3999647, 37554739), svc_title='Buy it, fix it, keep it running.', call_label='Call A-1 Power', svc_nav='Services')
+lean('a1-power-equipment', 'https://www.google.com/maps/place/?q=place_id:ChIJc-axOI9Lw4AR9bsoQ-Epj8I', 2.9, 102, None)
+mk('fast-lawn-mower', {'hero': 'split', 'ink': '#172119', 'bone': '#F1F4EE', 'acc': '#2F6B3F', 'star': '#D7B44A', 'h1': '8.4vw', 'stretch': '82%', 'svc': 'index', 'mark': 'Fast Lawn Mower', 'word': 'Fast', 'wordsz': '38vw', 'serif': True},
+   'Fast Lawn Mower', 'Lawn mower service · E Mission Blvd, Pomona', ('Mower trouble,', 'handled fast.'), 'Lawn mower service at 995 E Mission Blvd in Pomona. Call to check the hours before bringing the mower in.',
+   '(909) 461-3323', '995 E Mission Blvd<br>Pomona, CA', 'Fast+Lawn+Mower+995+E+Mission+Blvd+Pomona+CA', None, ('3.8', 72),
+   [('', [('Lawn mower repair', 'Call before bringing it in.'), ('Service', 'Ask about tune-ups.')])],
+   (4162009, 5163420), svc_title='Keep it cutting.', call_label='Call Fast Lawn Mower', svc_nav='Services')
+lean('fast-lawn-mower', 'https://www.google.com/maps/place/?q=place_id:ChIJE4V43wkyw4ARVeLCop0HVqY', 3.8, 72, None)
+mk('superior-lawn-mower-center', {'hero': 'block', 'ink': '#1B1E16', 'bone': '#F2F2EA', 'acc': '#4D6B1F', 'star': '#DDB13F', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'index', 'mark': 'Superior Mower', 'word': 'Superior', 'wordsz': '38vw'},
+   'Superior Lawn Mower Center', 'Lawn mower service · San Bernardino Ave, Fontana', ('Keep the mower', 'running right.'), 'Lawn mower service at 17968 San Bernardino Ave in Fontana. Call to check the hours before bringing the mower in.',
+   '(909) 829-3034', '17968 San Bernardino Ave<br>Fontana, CA', 'Superior+Lawn+Mower+Center+17968+San+Bernardino+Ave+Fontana+CA', None, ('3.8', 44),
+   [('', [('Lawn mower repair', 'Call before bringing it in.'), ('Service', 'Ask about tune-ups.')])],
+   (9029162, 12087398), svc_title='Keep it cutting.', call_label='Call Superior Mower', svc_nav='Services')
+lean('superior-lawn-mower-center', 'https://www.google.com/maps/place/?q=place_id:ChIJEVWdxWhLw4ARceUQQTgUMuE', 3.8, 44, None)
+mk('reliable-auto-care', {'hero': 'poster', 'ink': '#1A1A17', 'bone': '#F5F3EC', 'acc': '#A16207', 'star': '#1A1A17', 'h1': '8.8vw', 'stretch': '80%', 'svc': 'rows', 'mark': 'Reliable', 'word': 'Reliable', 'wordsz': '38vw', 'rowsz': '6.6vw', 'on_acc': '#1A1A17'},
+   'Reliable Auto Care', 'Auto repair · E Arrow Hwy, Pomona', ('Reliable by name,', 'on Arrow Hwy.'), 'Auto repair at 615 E Arrow Hwy in Pomona. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 625-1747', '615 E Arrow Hwy<br>Pomona, CA', 'Reliable+Auto+Care+615+E+Arrow+Hwy+Pomona+CA', None, ('3.9', 32),
+   [('', [('Repairs', 'Call with the year, make and model.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (6870302, 7541344), svc_title='Start with a call.')
+lean('reliable-auto-care', 'https://www.google.com/maps/place/?q=place_id:ChIJGX7fAyAuw4AR0gvZbnc0tnU', 3.9, 32, None)
+mk('bens-auto-care', {'hero': 'split', 'ink': '#16181D', 'bone': '#F3F1EC', 'acc': '#B4432B', 'star': '#F2B33D', 'h1': '6.6vw', 'stretch': '78%', 'svc': 'index', 'mark': "Ben's Auto Care", 'word': "Ben's", 'wordsz': '38vw', 'serif': True},
+   "Ben's Auto Care", 'Auto repair · Foothill Blvd, Rancho Cucamonga', ("Ben's on Foothill.", 'Car care, close by.'), 'Auto repair at 9795 Foothill Blvd in Rancho Cucamonga. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 945-9718', '9795 Foothill Blvd<br>Rancho Cucamonga, CA', 'Ben+s+Auto+Care+9795+Foothill+Blvd+S+Rancho+Cucamonga+CA', None, ('3.8', 27),
+   [('', [('Repairs', 'Call with the year, make and model.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (7561184, 7564858), svc_title='Start with a call.')
+lean('bens-auto-care', 'https://www.google.com/maps/place/?q=place_id:ChIJe5Z1T382w4ARqqztTb5DSv8', 3.8, 27, None)
+mk('blancas-auto-accessories', {'hero': 'block', 'ink': '#16201F', 'bone': '#EEF4F2', 'acc': '#0F766E', 'star': '#F5C04A', 'h1': '8.8vw', 'stretch': '82%', 'svc': 'rows', 'mark': "Blanca's", 'word': "Blanca's", 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   "Blanca's Auto Accessories", 'Auto accessories · Merrill Ave, Fontana', ('Dress up the ride', "at Blanca's."), "Auto accessories at 16309 Merrill Ave in Fontana. Call to check the hours and what's in stock.",
+   '(909) 574-0225', '16309 Merrill Ave<br>Fontana, CA', 'Blanca+s+Auto+Accessories+16309+Merrill+Ave+Fontana+CA', None, ('3.7', 18),
+   [('', [('Auto accessories', "Ask what's in stock."), ('Installation', 'Ask whether they install it.')])],
+   (4488658, 7564871), svc_title='Extras for the car.')
+lean('blancas-auto-accessories', 'https://www.google.com/maps/place/?q=place_id:ChIJ6UJmaYRMw4ARaQEM6iPSrCk', 3.7, 18, None)
+mk('leos-auto-repair', {'hero': 'poster', 'ink': '#1F1B16', 'bone': '#F7F3EC', 'acc': '#9A3412', 'star': '#F2C14E', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'index', 'mark': "Leo's Auto", 'word': "Leo's", 'wordsz': '38vw'},
+   "Leo's Auto Repair", 'Auto repair · Historic Rte 66, Fontana', ('Repairs on', 'Route 66.'), 'Auto repair at 16666 Historic Rte 66 in Fontana. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 384-2405', '16666 Historic Rte 66<br>Fontana, CA', 'Leo+s+Auto+Repair+16666+Historic+Rte+66+Fontana+CA', None, ('3.8', 18),
+   [('', [('Repairs', 'Call with the year, make and model.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (4489721, 6720551), svc_title='Start with a call.')
+lean('leos-auto-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJZd02Z2RMw4ARj44RiOWAGbY', 3.8, 18, None)
+mk('garcias-auto-repair-pomona', {'hero': 'photo', 'ink': '#201A16', 'bone': '#F6F1E9', 'acc': '#8C3B1F', 'star': '#E9B13B', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'index', 'mark': "Garcia's Auto", 'word': "Garcia's", 'wordsz': '38vw', 'serif': True},
+   "Garcia's Auto Repair", 'Auto repair · W Holt Ave, Pomona', ('Car trouble?', "Garcia's on Holt."), 'Auto repair at 770 W Holt Ave in Pomona. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 461-0838', '770 W Holt Ave<br>Pomona, CA', 'Garcia+s+Auto+Repair+770+W+Holt+Ave+Pomona+CA', None, ('3.5', 18),
+   [('', [('Repairs', 'Call with the year, make and model.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (8478273, 7006667), svc_title='Start with a call.')
+lean('garcias-auto-repair-pomona', 'https://www.google.com/maps/place/?q=place_id:ChIJlZozvN8tw4AR8nPSw63DaB4', 3.5, 18, None)
+mk('golden-hand-handyman', {'hero': 'block', 'ink': '#111827', 'bone': '#F3F4F6', 'acc': '#B91C1C', 'star': '#F59E0B', 'h1': '10.6vw', 'stretch': '78%', 'svc': 'rows', 'mark': 'Golden Hand', 'word': 'Golden Hand', 'wordsz': '30vw', 'rowsz': '6.6vw'},
+   'Golden Hand Handyman', 'Handyman · Fontana', ('A golden hand', 'for home repairs.'), 'Handyman work around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 236-4163', 'Serving Fontana<br>Fontana, CA', 'Golden+Hand+Handyman+Fontana+CA', None, ('2.8', 9),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (5691550, 6004890), svc_title='The fix-it list.', call_label='Call Golden Hand', svc_nav='Services', about_label='The crew')
+lean('golden-hand-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJQV6B2NLXwoARr8LXHxRhRBI', 2.8, 9, ('Comes to you', 'Fontana, CA'))
+mk('fontana-mechanics', {'hero': 'poster', 'ink': '#0F1F2E', 'bone': '#EEF3F6', 'acc': '#1D5F8C', 'star': '#F4B740', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'index', 'mark': 'Fontana Mechanics', 'word': 'Mechanics', 'wordsz': '37vw'},
+   'Fontana Mechanics', 'Auto repair · Foothill Blvd, Fontana', ('Mechanics', 'on Foothill.'), 'Auto repair at 17494 Foothill Blvd in Fontana. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 822-9328', '17494 Foothill Blvd<br>Fontana, CA', 'Fontana+Mechanics+17494+Foothill+Blvd+Fontana+CA', None, ('3.6', 7),
+   [('', [('Repairs', 'Call with the year, make and model.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (8478235, 7564857), svc_title='Start with a call.')
+lean('fontana-mechanics', 'https://www.google.com/maps/place/?q=place_id:ChIJixX7WVhMw4ARKxXoqqIwnnM', 3.6, 7, None)
+mk('diamond-auto-shop', {'hero': 'photo', 'ink': '#1E1A22', 'bone': '#F4F1F5', 'acc': '#7A2E5A', 'star': '#E8B34A', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'rows', 'mark': 'Diamond Auto Shop', 'word': 'Diamond', 'wordsz': '38vw', 'rowsz': '6.6vw', 'serif': True},
+   'Diamond Auto Shop', 'Auto repair · Rio Rancho Rd, Pomona', ('Repairs off', 'Rio Rancho Road.'), 'Auto repair at 45 Rio Rancho Rd, #4B in Pomona. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 629-8111', '45 Rio Rancho Rd, #4B<br>Pomona, CA', 'Diamond+Auto+Shop+45+Rio+Rancho+Rd+4B+Pomona+CA', None, ('3.5', 6),
+   [('', [('Repairs', 'Call with the year, make and model.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (8478272, 7541351), svc_title='Start with a call.')
+lean('diamond-auto-shop', 'https://www.google.com/maps/place/?q=place_id:ChIJhehQD5otw4AR6Jv08QBDdVY', 3.5, 6, None)
+mk('ruiz-lawn-service', {'hero': 'split', 'ink': '#0C2333', 'bone': '#EDF4F7', 'acc': '#0E6F8F', 'star': '#F2B33D', 'h1': '8.8vw', 'stretch': '80%', 'svc': 'index', 'mark': 'Ruiz Lawn', 'word': 'Ruiz', 'wordsz': '38vw'},
+   'Ruiz Lawn Service', 'Lawn service · Fontana', ('Lawns cut,', 'edges clean.'), 'Lawn service around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 586-4840', 'Serving Fontana<br>Fontana, CA', 'Ruiz+Lawn+Service+15329+Pine+Ave+Fontana+CA', None, ('3.7', 6),
+   [('', [('Lawn mowing', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (6728919, 130154), svc_title='Cut, edged, done.', call_label='Call Ruiz Lawn', svc_nav='Services', about_label='The crew')
+lean('ruiz-lawn-service', 'https://www.google.com/maps/place/?q=place_id:ChIJAQAAAHxOw4ARkeLh2hCHIpc', 3.7, 6, ('Comes to you', 'Fontana, CA'))
+mk('city2city-tire-repair', {'hero': 'poster', 'ink': '#13161F', 'bone': '#F1F2F6', 'acc': '#3B3F9E', 'star': '#F2B632', 'h1': '10.6vw', 'stretch': '78%', 'svc': 'index', 'mark': 'City2City', 'word': 'City2City', 'wordsz': '37vw'},
+   'City2City Tire Repair', 'Tire repair · Etiwanda Ave, Rancho Cucamonga', ('Flat tire?', 'Call City2City.'), 'Tire repair at 7951 Etiwanda Ave in Rancho Cucamonga. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 316-0054', '7951 Etiwanda Ave<br>Rancho Cucamonga, CA', 'City2City+Tire+Repair+7951+Etiwanda+Ave+Rancho+Cucamonga+CA', None, ('1.8', 5),
+   [('', [('Tire repair', 'Call before you come in.'), ('Tires', 'Ask what sizes are in stock.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (8986133, 5260115), svc_title='Flats to new tires.')
+lean('city2city-tire-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJ53M4KKVLw4ARymk422c2wkQ', 1.8, 5, None)
+mk('complete-auto-repair-pomona', {'hero': 'photo', 'ink': '#172119', 'bone': '#F1F4EE', 'acc': '#2F6B3F', 'star': '#D7B44A', 'h1': '8.8vw', 'stretch': '82%', 'svc': 'rows', 'mark': 'Complete Auto', 'word': 'Complete', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'Complete Auto Repair', 'Auto repair · Pomona', ('Complete repairs,', 'around Pomona.'), 'Auto repair around Pomona. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 734-5379', 'Serving Pomona<br>Pomona, CA', 'Complete+Auto+Repair+Pomona+CA', None, ('3.2', 5),
+   [('', [('Repairs', 'Call with the year, make and model.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (7541350, 6720518), svc_title='Start with a call.', call_label='Call Complete Auto', svc_nav='Services', about_label='The mechanic')
+lean('complete-auto-repair-pomona', 'https://www.google.com/maps/place/?q=place_id:ChIJyceZQu0tw4ARMX5yvcdJnP0', 3.2, 5, ('Call for the shop address', 'Pomona, CA'))
+SITES["complete-auto-repair-pomona"]["find"] = "Google does not list a street address. Call for the location."
+mk('puentes-gardening', {'hero': 'split', 'ink': '#1B1E16', 'bone': '#F2F2EA', 'acc': '#4D6B1F', 'star': '#DDB13F', 'h1': '8.8vw', 'stretch': '86%', 'svc': 'index', 'mark': 'Puentes', 'word': 'Puentes', 'wordsz': '38vw', 'serif': True},
+   'Puentes Gardening Services', 'Gardening · Pomona', ('Puentes', 'keeps it green.'), 'Gardening around Pomona. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 623-0296', 'Serving Pomona<br>Pomona, CA', 'Puentes+Gardening+Services+1682+Burma+Ct+Pomona+CA', None, ('2.6', 5),
+   [('', [('Gardening', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (9816773, 33985620), svc_title='The garden, handled.', call_label='Call Puentes', svc_nav='Services', about_label='The crew')
+lean('puentes-gardening', 'https://www.google.com/maps/place/?q=place_id:ChIJMdKTE3cyw4ARn3CM16Mn528', 2.6, 5, ('Comes to you', 'Pomona, CA'))
+mk('no-job-too-small-handyman', {'hero': 'block', 'ink': '#1A1A17', 'bone': '#F5F3EC', 'acc': '#A16207', 'star': '#1A1A17', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'rows', 'mark': 'No Job Too Small', 'word': 'Too Small', 'wordsz': '37vw', 'rowsz': '6.6vw', 'on_acc': '#1A1A17'},
+   'No Job Too Small Handyman', 'Handyman · Montclair', ('No job', 'too small.'), 'Handyman work around Montclair. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 548-9111', 'Serving Montclair<br>Montclair, CA', 'No+Job+Too+Small+Handyman+10159+Saratoga+Ave+Montclair+CA', None, ('2.2', 5),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (5767926, 4792525), svc_title='The fix-it list.', call_label='Call No Job Too Small', svc_nav='Services', about_label='The crew')
+lean('no-job-too-small-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJD2853lQxw4ARjh5AmUcCz7w', 2.2, 5, ('Comes to you', 'Montclair, CA'))
+mk('e-s-auto-repair', {'hero': 'photo', 'ink': '#16181D', 'bone': '#F3F1EC', 'acc': '#B4432B', 'star': '#F2B33D', 'h1': '8.3vw', 'stretch': '78%', 'svc': 'index', 'mark': 'E & S Auto', 'word': 'E & S', 'wordsz': '38vw'},
+   'E & S Auto Repair', 'Auto repair · Sierra Ave, Fontana', ('Repairs in Suite 9', 'on Sierra Ave.'), 'Auto repair at 9530 Sierra Ave, Ste 9 in Fontana. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 355-3399', '9530 Sierra Ave, Ste 9<br>Fontana, CA', 'E+S+Auto+Repair+9530+Sierra+Ave+Ste+9+Fontana+CA', None, ('5', 4),
+   [('', [('Repairs', 'Call with the year, make and model.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (6720542, 7565164), svc_title='Start with a call.')
+lean('e-s-auto-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJS2MGwktNw4ARuQy-mVQD15I', 5, 4, None)
+mk('frank-auto-maintenance-repair', {'hero': 'split', 'ink': '#16201F', 'bone': '#EEF4F2', 'acc': '#0F766E', 'star': '#F5C04A', 'h1': '6.6vw', 'stretch': '82%', 'svc': 'index', 'mark': 'Frank Auto', 'word': 'Frank', 'wordsz': '38vw', 'serif': True},
+   'Frank Auto Maintenance & Repair', 'Auto repair · Rio Rancho Rd, Pomona', ('Maintenance first,', 'repairs when needed.'), 'Auto repair at 45 Rio Rancho Rd, #2a in Pomona. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(951) 310-2122', '45 Rio Rancho Rd, #2a<br>Pomona, CA', 'Frank+Auto+Maintenance+Repair+45+Rio+Rancho+Rd+2a+Pomona+CA', None, ('5', 4),
+   [('', [('Repairs', 'Call with the year, make and model.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (7564860, 6720548), svc_title='Start with a call.')
+lean('frank-auto-maintenance-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJz_v3pj4tw4AR-6vdnorDlAI', 5, 4, None)
+mk('landscape-maintenance-unlimited', {'hero': 'block', 'ink': '#1F1B16', 'bone': '#F7F3EC', 'acc': '#9A3412', 'star': '#F2C14E', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'rows', 'mark': 'Maintenance Unlimited', 'word': 'Unlimited', 'wordsz': '37vw', 'rowsz': '6.6vw'},
+   'Landscape Maintenance Unlimited', 'Landscaping · Chino', ('Upkeep,', 'unlimited.'), 'Landscaping around Chino. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 988-4731', 'Serving Chino<br>Chino, CA', 'Landscape+Maintenance+Unlimited+2145+S+Benson+Ave+Chino+CA', None, ('4', 4),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (40582857, 39589424), svc_title='Yards, kept up.', call_label='Call Maintenance Unlimited', svc_nav='Services', about_label='The crew')
+lean('landscape-maintenance-unlimited', 'https://www.google.com/maps/place/?q=place_id:ChIJp45xDQUzw4ARLazrFknpolQ', 4, 4, ('Comes to you', 'Chino, CA'))
+mk('greenland-landscape', {'hero': 'poster', 'ink': '#201A16', 'bone': '#F6F1E9', 'acc': '#8C3B1F', 'star': '#E9B13B', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'index', 'mark': 'Greenland', 'word': 'Greenland', 'wordsz': '37vw', 'serif': True},
+   'Greenland Landscape Inc', 'Landscaping · Montclair', ('Green land,', 'kept that way.'), 'Landscaping around Montclair. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 984-3500', 'Serving Montclair<br>Montclair, CA', 'Greenland+Landscape+Inc+11236+S+Benson+Ave+Montclair+CA', None, ('5', 4),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (14101894, 7174111), svc_title='Yards, kept up.', call_label='Call Greenland', svc_nav='Services', about_label='The crew')
+lean('greenland-landscape', 'https://www.google.com/maps/place/?q=place_id:ChIJLYYV_64zw4ARY-CeEzyeIIo', 5, 4, ('Comes to you', 'Montclair, CA'))
+mk('ramirez-gardening-services', {'hero': 'split', 'ink': '#111827', 'bone': '#F3F4F6', 'acc': '#B91C1C', 'star': '#F59E0B', 'h1': '8.3vw', 'stretch': '78%', 'svc': 'rows', 'mark': 'Ramirez Gardening', 'word': 'Ramirez', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'Ramirez Gardening Services', 'Gardening · Ontario', ('Your garden,', "in Ramirez's care."), 'Gardening around Ontario. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 223-9529', 'Serving Ontario<br>Ontario, CA', 'Ramirez+Gardening+Services+Ontario+CA', None, ('1.3', 4),
+   [('', [('Gardening', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (6231862, 12029123), svc_title='The garden, handled.', call_label='Call Ramirez Gardening', svc_nav='Services', about_label='The crew')
+lean('ramirez-gardening-services', 'https://www.google.com/maps/place/?q=place_id:ChIJJ395ikA0w4ARTMC8I3DX1W4', 1.3, 4, ('Comes to you', 'Ontario, CA'))
+mk('bff-renovations', {'hero': 'block', 'ink': '#0F1F2E', 'bone': '#EEF3F6', 'acc': '#1D5F8C', 'star': '#F4B740', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'index', 'mark': 'BFF Renovations', 'word': 'BFF', 'wordsz': '38vw'},
+   'BFF Renovations', 'Remodeling · Fontana', ('Renovations', 'with BFF.'), 'Remodeling and home improvement around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 660-0838', 'Serving Fontana<br>Fontana, CA', 'BFF+Renovations+Fontana+CA', None, ('5', 4),
+   [('', [('Remodeling', 'Describe the project on the call.'), ('Repairs', ''), ('Estimates', 'Ask for a price before work starts.')])],
+   (8092, 31544574), svc_title='Bigger projects too.', call_label='Call BFF Renovations', svc_nav='Services', about_label='The crew')
+lean('bff-renovations', 'https://www.google.com/maps/place/?q=place_id:ChIJJU0RP-WMfYIRnqNO2TyUyzk', 5, 4, ('Comes to you', 'Fontana, CA'))
+mk('chatos-auto-body-repair', {'hero': 'poster', 'ink': '#1E1A22', 'bone': '#F4F1F5', 'acc': '#7A2E5A', 'star': '#E8B34A', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'index', 'mark': "Chato's", 'word': "Chato's", 'wordsz': '38vw', 'serif': True},
+   "Chato's Auto Body & Repair", 'Body and repair · Ceres Ave, Fontana', ('Dents out,', "at Chato's."), 'Auto body work and repair at 16624 Ceres Ave, Unit 3 in Fontana. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 252-0433', '16624 Ceres Ave, Unit 3<br>Fontana, CA', 'Chato+s+Auto+Body+Repair+16624+Ceres+Ave+Unit+3+Fontana+CA', None, ('5', 4),
+   [('', [('Body and collision repair', 'Describe the damage on the call.'), ('Mechanical repair', 'Ask on the call.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (31501019, 10126667), svc_title='Body work and repairs.')
+lean('chatos-auto-body-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJKUiZVuJNw4ARkRB-vI25Hfc', 5, 4, None)
+mk('car-care-mechanic-near-you', {'hero': 'photo', 'ink': '#0C2333', 'bone': '#EDF4F7', 'acc': '#0E6F8F', 'star': '#F2B33D', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'rows', 'mark': 'Car Care', 'word': 'Car Care', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'Car Care Mechanic Near You', 'Auto repair · Fontana', ('A mechanic', 'near you.'), 'Auto repair around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 486-6891', 'Serving Fontana<br>Fontana, CA', 'Car+Care+Mechanic+Near+You+6614+Tokay+Ave+Fontana+CA', None, ('5', 3),
+   [('', [('Repairs', 'Call with the year, make and model.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (7565160, 7564855), svc_title='Start with a call.', call_label='Call Car Care', svc_nav='Services', about_label='The mechanic')
+lean('car-care-mechanic-near-you', 'https://www.google.com/maps/place/?q=place_id:ChIJ9atyEAVTw4ARLigSRRbyD30', 5, 3, ('Call for the shop address', 'Fontana, CA'))
+_s = SITES["car-care-mechanic-near-you"]  # Google lists a Tokay Ave address, so show it like the other shops
+_s.update(addr="6614 Tokay Ave<br>Fontana, CA", kicker="Auto repair · Tokay Ave, Fontana", footer="Car Care Mechanic Near You · Fontana, CA",
+          lede="Auto repair at 6614 Tokay Ave in Fontana. Call to describe the problem, ask about hours and get a price before work starts.")
+for _k in ("addr_label", "find"):
+    _s.pop(_k, None)
+mk('lucky-truck-trailer-repair', {'hero': 'block', 'ink': '#13161F', 'bone': '#F1F2F6', 'acc': '#3B3F9E', 'star': '#F2B632', 'h1': '7.5vw', 'stretch': '78%', 'svc': 'index', 'mark': 'Lucky Truck', 'word': 'Lucky', 'wordsz': '38vw'},
+   'Lucky Truck & Trailer Repair', 'Truck and trailer repair · Live Oak Ave, Fontana', ('Trucks and trailers,', 'back on the road.'), 'Truck and trailer repair at 9935 Live Oak Ave in Fontana. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 639-4727', '9935 Live Oak Ave<br>Fontana, CA', 'Lucky+Truck+Trailer+Repair+9935+Live+Oak+Ave+Fontana+CA', None, ('4.7', 3),
+   [('', [('Truck repair', 'Call with the make and the problem.'), ('Trailer repair', ''), ('Estimates', 'Ask for a price before work starts.')])],
+   (7019604, 4480466), svc_title='Trucks and trailers.')
+lean('lucky-truck-trailer-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJ7U3ecwBLw4AR1viUqgl21nU', 4.7, 3, None)
+mk('arellanos-auto-repair', {'hero': 'poster', 'ink': '#172119', 'bone': '#F1F4EE', 'acc': '#2F6B3F', 'star': '#D7B44A', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'rows', 'mark': "Arellano's", 'word': "Arellano's", 'wordsz': '33vw', 'rowsz': '6.6vw', 'serif': True},
+   "Arellano's Auto Repair", 'Auto repair · E Arrow Hwy, Montclair', ("Arellano's,", 'Suite C on Arrow.'), 'Auto repair at 5512 E Arrow Hwy, Ste C in Montclair. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 541-4975', '5512 E Arrow Hwy, Ste C<br>Montclair, CA', 'Arellano+s+Auto+Repair+5512+E+Arrow+Hwy+Ste+C+Montclair+CA', None, ('4', 3),
+   [('', [('Repairs', 'Call with the year, make and model.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (10126655, 7019392), svc_title='Start with a call.')
+lean('arellanos-auto-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJzbXyHwAxw4ARwfE6CHvkkJ0', 4, 3, None)
+mk('commercial-garden-maintenance', {'hero': 'photo', 'ink': '#1B1E16', 'bone': '#F2F2EA', 'acc': '#4D6B1F', 'star': '#DDB13F', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'index', 'mark': 'Commercial Garden', 'word': 'Commercial', 'wordsz': '33vw'},
+   'Commercial Garden Maintenance Landscaping', 'Commercial landscaping · Fontana', ('Grounds kept', 'for business.'), 'Commercial garden maintenance and landscaping around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(626) 400-0218', 'Serving Fontana<br>Fontana, CA', 'Commercial+Garden+Maintenance+Landscaping+Fontana+CA', None, ('3.7', 3),
+   [('', [('Commercial grounds', 'Ask about regular visits.'), ('Landscaping', 'Describe the property on the call.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (35001303, 23070382), svc_title='Grounds for business.', call_label='Call Commercial Garden', svc_nav='Services', about_label='The crew')
+lean('commercial-garden-maintenance', 'https://www.google.com/maps/place/?q=place_id:ChIJ7c8pdwRLw4AROdY6zDrNWIc', 3.7, 3, ('Comes to you', 'Fontana, CA'))
+mk('spirit-landscaping', {'hero': 'split', 'ink': '#1A1A17', 'bone': '#F5F3EC', 'acc': '#A16207', 'star': '#1A1A17', 'h1': '8.8vw', 'stretch': '80%', 'svc': 'index', 'mark': 'Spirit', 'word': 'Spirit', 'wordsz': '38vw', 'on_acc': '#1A1A17'},
+   'Spirit Landscaping Inc', 'Landscaping · Rancho Cucamonga', ('Landscaping', 'with spirit.'), 'Landscaping around Rancho Cucamonga. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 987-8306', 'Serving Rancho Cucamonga<br>Rancho Cucamonga, CA', 'Spirit+Landscaping+Inc+4924+Lone+Acres+Ct+Rancho+Cucamonga+CA', None, ('2.3', 3),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (6014518, 38548344), svc_title='Yards, kept up.', call_label='Call Spirit', svc_nav='Services', about_label='The crew')
+lean('spirit-landscaping', 'https://www.google.com/maps/place/?q=place_id:ChIJWdPyuMU3w4ARtOOsg1-lS7k', 2.3, 3, ('Comes to you', 'Rancho Cucamonga, CA'))
+mk('hrpainting909z', {'hero': 'poster', 'ink': '#16181D', 'bone': '#F3F1EC', 'acc': '#B4432B', 'star': '#F2B33D', 'h1': '10.6vw', 'stretch': '78%', 'svc': 'rows', 'mark': 'HR Painting', 'word': 'HR', 'wordsz': '38vw', 'rowsz': '6.6vw', 'serif': True},
+   'HRPainting909z', 'Painting · Fontana', ('Fresh paint,', '909 style.'), 'Painting around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 255-9555', 'Serving Fontana<br>Fontana, CA', 'HRPainting909z+15049+Rosemary+Dr+Fontana+CA', None, ('5', 3),
+   [('', [('Painting', 'Describe the rooms or walls on the call.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (4612381, 5691518), svc_title='Fresh coats.', call_label='Call HR Painting', svc_nav='Services', about_label='The crew')
+lean('hrpainting909z', 'https://www.google.com/maps/place/?q=place_id:ChIJoYKS8GpLw4AR_bS_fo9Z5HA', 5, 3, ('Comes to you', 'Fontana, CA'))
+mk('resource-builders', {'hero': 'photo', 'ink': '#16201F', 'bone': '#EEF4F2', 'acc': '#0F766E', 'star': '#F5C04A', 'h1': '10.3vw', 'stretch': '82%', 'svc': 'index', 'mark': 'Resource Builders', 'word': 'Resource', 'wordsz': '38vw'},
+   'Resource Builders', 'Handyman · Ontario', ('Builders', 'for home projects.'), 'Handyman work around Ontario. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 552-2308', 'Serving Ontario<br>Ontario, CA', 'Resource+Builders+Ontario+CA', None, ('2.3', 3),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (4792495, 5691701), svc_title='The fix-it list.', call_label='Call Resource Builders', svc_nav='Services', about_label='The crew')
+lean('resource-builders', 'https://www.google.com/maps/place/?q=place_id:ChIJ6fR6SxxJw4AReRofTlIemfk', 2.3, 3, ('Comes to you', 'Ontario, CA'))
+mk('jmj-autobody', {'hero': 'split', 'ink': '#1F1B16', 'bone': '#F7F3EC', 'acc': '#9A3412', 'star': '#F2C14E', 'h1': '8.8vw', 'stretch': '86%', 'svc': 'rows', 'mark': 'JMJ Autobody', 'word': 'JMJ', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'JMJ Autobody', 'Auto body · Fremontia Ave, Fontana', ('Body work', 'by JMJ.'), 'Auto body and collision repair at 10422 Fremontia Ave in Fontana. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 441-8360', '10422 Fremontia Ave<br>Fontana, CA', 'JMJ+Autobody+10422+Fremontia+Ave+Fontana+CA', None, ('4.3', 3),
+   [('', [('Body and collision repair', 'Describe the damage on the call.'), ('Estimates', 'Ask for a price before work starts.'), ('Insurance', 'Ask how they handle claims.')])],
+   (28571826, 33814732), svc_title='Bring the damage.')
+lean('jmj-autobody', 'https://www.google.com/maps/place/?q=place_id:ChIJRdu9p0VLw4ARLFCzBZlxa4s', 4.3, 3, None)
+mk('mym-auto-body-repair', {'hero': 'block', 'ink': '#201A16', 'bone': '#F6F1E9', 'acc': '#8C3B1F', 'star': '#E9B13B', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'index', 'mark': 'MYM Auto Body', 'word': 'MYM', 'wordsz': '38vw'},
+   'MYM Auto Body Repair', 'Auto body · Arrow Route, Fontana', ('Body repair', 'on Arrow Route.'), 'Auto body and collision repair at 15130 Arrow Route in Fontana. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(626) 672-5802', '15130 Arrow Route<br>Fontana, CA', 'MYM+Auto+Body+Repair+15130+Arrow+Route+Fontana+CA', None, ('4.3', 3),
+   [('', [('Body and collision repair', 'Describe the damage on the call.'), ('Estimates', 'Ask for a price before work starts.'), ('Insurance', 'Ask how they handle claims.')])],
+   (11139239, 14615269), svc_title='Bring the damage.')
+lean('mym-auto-body-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJH0aW1DVLw4ARpzVBAr5FyHE', 4.3, 3, None)
+mk('g-a-landscaping', {'hero': 'photo', 'ink': '#111827', 'bone': '#F3F4F6', 'acc': '#B91C1C', 'star': '#F59E0B', 'h1': '10.6vw', 'stretch': '78%', 'svc': 'index', 'mark': 'G & A', 'word': 'G & A', 'wordsz': '38vw'},
+   'G & A Landscaping Services', 'Landscaping · Upland', ('Upland yards,', 'G & A.'), 'Landscaping around Upland. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 530-6277', 'Serving Upland<br>Upland, CA', 'G+A+Landscaping+Services+1140+E+Caroline+Ct+Upland+CA', None, ('5', 2),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (6014520, 17460104), svc_title='Yards, kept up.', call_label='Call G & A', svc_nav='Services', about_label='The crew')
+lean('g-a-landscaping', 'https://www.google.com/maps/place/?q=place_id:ChIJb-E_4M01w4ARtlYQMq8jzNg', 5, 2, ('Comes to you', 'Upland, CA'))
+mk('mauricio-garden-tree-service', {'hero': 'split', 'ink': '#0F1F2E', 'bone': '#EEF3F6', 'acc': '#1D5F8C', 'star': '#F4B740', 'h1': '7.9vw', 'stretch': '82%', 'svc': 'rows', 'mark': 'Mauricio', 'word': 'Mauricio', 'wordsz': '38vw', 'rowsz': '6.6vw', 'serif': True},
+   'Mauricio Garden & Tree Service', 'Gardening and trees · Fontana', ('Gardens, trees,', 'Mauricio.'), 'Gardening and tree service around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 331-0490', 'Serving Fontana<br>Fontana, CA', 'Mauricio+Garden+Tree+Service+8166+Beech+Ave+Fontana+CA', None, ('5', 2),
+   [('', [('Tree service', 'Describe the trees on the call.'), ('Gardening', ''), ('Estimates', 'Ask for a price before work starts.')])],
+   (38936347, 9678161), svc_title='Trees and gardens.', call_label='Call Mauricio', svc_nav='Services', about_label='The crew')
+lean('mauricio-garden-tree-service', 'https://www.google.com/maps/place/?q=place_id:ChIJh6BU1Z9Lw4ARlX9c-P2ts70', 5, 2, ('Comes to you', 'Fontana, CA'))
+mk('american-mowing-chino-hills', {'hero': 'block', 'ink': '#1E1A22', 'bone': '#F4F1F5', 'acc': '#7A2E5A', 'star': '#E8B34A', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'index', 'mark': 'American Mowing', 'word': 'American', 'wordsz': '38vw'},
+   'American Mowing Chino Hills', 'Lawn service · Chino Hills', ('Mowing', 'in Chino Hills.'), 'Lawn service around Chino Hills. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 536-2669', 'Serving Chino Hills<br>Chino Hills, CA', 'American+Mowing+Chino+Hills+14071+Peyton+Dr+2382+Chino+Hills+CA', None, ('3', 2),
+   [('', [('Lawn mowing', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (5163432, 32907363), svc_title='Cut, edged, done.', call_label='Call American Mowing', svc_nav='Services', about_label='The crew')
+lean('american-mowing-chino-hills', 'https://www.google.com/maps/place/?q=place_id:ChIJu6SbAaYyw4ARCebYhiErEBc', 3, 2, ('Comes to you', 'Chino Hills, CA'))
+mk('pelayo-landscaping', {'hero': 'poster', 'ink': '#0C2333', 'bone': '#EDF4F7', 'acc': '#0E6F8F', 'star': '#F2B33D', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'rows', 'mark': 'Pelayo', 'word': 'Pelayo', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'Pelayo Landscaping Services', 'Landscaping · Pomona', ('Pelayo', 'for the yard.'), 'Landscaping around Pomona. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 372-9191', 'Serving Pomona<br>Pomona, CA', 'Pelayo+Landscaping+Services+550+N+San+Antonio+Ave+f+Pomona+CA', None, ('5', 2),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (9620213, 12440082), svc_title='Yards, kept up.', call_label='Call Pelayo', svc_nav='Services', about_label='The crew')
+lean('pelayo-landscaping', 'https://www.google.com/maps/place/?q=place_id:ChIJHbgYvERGDIQRqgHnQPTjiAM', 5, 2, ('Comes to you', 'Pomona, CA'))
+mk('ortiz-gardening-service', {'hero': 'split', 'ink': '#13161F', 'bone': '#F1F2F6', 'acc': '#3B3F9E', 'star': '#F2B632', 'h1': '7.9vw', 'stretch': '78%', 'svc': 'index', 'mark': 'Ortiz', 'word': 'Ortiz', 'wordsz': '38vw', 'serif': True},
+   'Ortiz Gardening Service', 'Gardening · Pomona', ('Pomona gardens,', 'Ortiz-kept.'), 'Gardening around Pomona. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 545-5156', 'Serving Pomona<br>Pomona, CA', 'Ortiz+Gardening+Service+1933+S+Reservoir+St+Pomona+CA', None, ('5', 2),
+   [('', [('Gardening', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (11400229, 25972319), svc_title='The garden, handled.', call_label='Call Ortiz', svc_nav='Services', about_label='The crew')
+lean('ortiz-gardening-service', 'https://www.google.com/maps/place/?q=place_id:ChIJk02Hcnkyw4ARd6Ie7weIHuI', 5, 2, ('Comes to you', 'Pomona, CA'))
+mk('yard-service-claremont', {'hero': 'block', 'ink': '#172119', 'bone': '#F1F4EE', 'acc': '#2F6B3F', 'star': '#D7B44A', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'index', 'mark': 'Yard Service', 'word': 'Yard', 'wordsz': '38vw'},
+   'Yard Service', 'Landscaping · Claremont', ('Claremont', 'yard service.'), 'Landscaping around Claremont. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 621-7818', 'Serving Claremont<br>Claremont, CA', 'Yard+Service+469+Spencer+Ct+Claremont+CA', None, ('5', 2),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (29288279, 17923016), svc_title='Yards, kept up.', call_label='Call Yard Service', svc_nav='Services', about_label='The crew')
+lean('yard-service-claremont', 'https://www.google.com/maps/place/?q=place_id:ChIJ6w_tIh8uw4ARuynlE-VKiC0', 5, 2, ('Comes to you', 'Claremont, CA'))
+mk('federicos-gardening-landscaping', {'hero': 'poster', 'ink': '#1B1E16', 'bone': '#F2F2EA', 'acc': '#4D6B1F', 'star': '#DDB13F', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'rows', 'mark': "Federico's", 'word': "Federico's", 'wordsz': '33vw', 'rowsz': '6.6vw'},
+   "Federico's Gardening & Landscaping", 'Gardening · Pomona', ("Federico's", 'on the yard.'), 'Gardening around Pomona. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 964-4452', 'Serving Pomona<br>Pomona, CA', 'Federico+s+Gardening+Landscaping+538+W+10th+St+Pomona+CA', None, ('5', 2),
+   [('', [('Gardening', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (9620215, 28936121), svc_title='The garden, handled.', call_label="Call Federico's", svc_nav='Services', about_label='The crew')
+lean('federicos-gardening-landscaping', 'https://www.google.com/maps/place/?q=place_id:ChIJ_1KN_dstw4ARlzrP8BwV-e8', 5, 2, ('Comes to you', 'Pomona, CA'))
+mk('casa-verde-landscape', {'hero': 'photo', 'ink': '#1A1A17', 'bone': '#F5F3EC', 'acc': '#A16207', 'star': '#1A1A17', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'index', 'mark': 'Casa Verde', 'word': 'Casa Verde', 'wordsz': '33vw', 'on_acc': '#1A1A17', 'serif': True},
+   'Casa Verde Landscape Maintenance', 'Landscaping · Pomona', ('Casa verde:', 'the green house.'), 'Landscaping around Pomona. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 483-2494', 'Serving Pomona<br>Pomona, CA', 'Casa+Verde+Landscape+Maintenance+1580+W+2nd+St+Pomona+CA', None, ('3.5', 2),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (8116107, 33768992), svc_title='Yards, kept up.', call_label='Call Casa Verde', svc_nav='Services', about_label='The crew')
+lean('casa-verde-landscape', 'https://www.google.com/maps/place/?q=place_id:ChIJ6ZxNiAMzw4ARyIj2Z0OiPVg', 3.5, 2, ('Comes to you', 'Pomona, CA'))
+mk('dans-gardening-services', {'hero': 'block', 'ink': '#16181D', 'bone': '#F3F1EC', 'acc': '#B4432B', 'star': '#F2B33D', 'h1': '10.6vw', 'stretch': '78%', 'svc': 'rows', 'mark': "Dan's Gardening", 'word': "Dan's", 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   "Dan's Gardening Services", 'Gardening · Rancho Cucamonga', ("Dan's", 'on the garden.'), 'Gardening around Rancho Cucamonga. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 989-1515', 'Serving Rancho Cucamonga<br>Rancho Cucamonga, CA', 'Dan+s+Gardening+Services+8805+Hillside+Rd+Rancho+Cucamonga+CA', None, ('5', 2),
+   [('', [('Gardening', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (32254873, 32230885), svc_title='The garden, handled.', call_label="Call Dan's Gardening", svc_nav='Services', about_label='The crew')
+lean('dans-gardening-services', 'https://www.google.com/maps/place/?q=place_id:ChIJcakyMxE3w4ARElaVuMmUBjw', 5, 2, ('Comes to you', 'Rancho Cucamonga, CA'))
+mk('home-services-handyman', {'hero': 'poster', 'ink': '#16201F', 'bone': '#EEF4F2', 'acc': '#0F766E', 'star': '#F5C04A', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'index', 'mark': 'Home Services', 'word': 'Home', 'wordsz': '38vw'},
+   'Home Services & Handyman', 'Handyman · Rancho Cucamonga', ('Home repairs,', 'Rancho Cucamonga.'), 'Handyman work around Rancho Cucamonga. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 332-4766', 'Serving Rancho Cucamonga<br>Rancho Cucamonga, CA', 'Home+Services+Handyman+11210+Fourth+St+Rancho+Cucamonga+CA', None, ('5', 2),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (5691589, 36884223), svc_title='The fix-it list.', call_label='Call Home Services', svc_nav='Services', about_label='The crew')
+lean('home-services-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJq05hgtw1w4ARATbO9hmRwW4', 5, 2, ('Comes to you', 'Rancho Cucamonga, CA'))
+mk('devine-handyman', {'hero': 'photo', 'ink': '#1F1B16', 'bone': '#F7F3EC', 'acc': '#9A3412', 'star': '#F2C14E', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'index', 'mark': 'Devine', 'word': 'Devine', 'wordsz': '38vw', 'serif': True},
+   'Devine Handyman', 'Handyman · Ontario', ('Devine', 'fixes it.'), 'Handyman work around Ontario. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 917-4730', 'Serving Ontario<br>Ontario, CA', 'Devine+Handyman+943+W+G+St+Ontario+CA', None, ('2', 2),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (4312860, 5691501), svc_title='The fix-it list.', call_label='Call Devine', svc_nav='Services', about_label='The crew')
+lean('devine-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJJx8DC-ozw4AR7HXLsriSdII', 2, 2, ('Comes to you', 'Ontario, CA'))
+mk('handyman-pros-ontario', {'hero': 'split', 'ink': '#201A16', 'bone': '#F6F1E9', 'acc': '#8C3B1F', 'star': '#E9B13B', 'h1': '8.8vw', 'stretch': '80%', 'svc': 'rows', 'mark': 'Handyman Pros', 'word': 'Pros', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'Handyman Pros Ontario', 'Handyman · Fontana', ('Handyman', 'pros.'), 'Handyman work around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 552-7935', 'Serving Fontana<br>Fontana, CA', 'Handyman+Pros+Ontario+Fontana+CA', None, ('5', 2),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (5768217, 15406523), svc_title='The fix-it list.', call_label='Call Handyman Pros', svc_nav='Services', about_label='The crew')
+lean('handyman-pros-ontario', 'https://www.google.com/maps/place/?q=place_id:ChIJf1B5hbk0w4ARNKE9Q3oeTAM', 5, 2, ('Comes to you', 'Fontana, CA'))
+mk('larrys-home-repair', {'hero': 'poster', 'ink': '#111827', 'bone': '#F3F4F6', 'acc': '#B91C1C', 'star': '#F59E0B', 'h1': '10.6vw', 'stretch': '78%', 'svc': 'index', 'mark': "Larry's", 'word': "Larry's", 'wordsz': '38vw'},
+   "Larry's Home Repair & Handyman Service", 'Home repair · Rancho Cucamonga', ("Larry's", 'home repair.'), 'Home repair and maintenance around Rancho Cucamonga. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 206-5380', 'Serving Rancho Cucamonga<br>Rancho Cucamonga, CA', 'Larry+s+Home+Repair+Handyman+Service+7746+Beryl+St+Rancho+Cucamonga+CA', None, ('2.5', 2),
+   [('', [('Home repairs', 'Describe the job on the call.'), ('Maintenance', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (14953886, 4981803), svc_title='Repairs and upkeep.', call_label="Call Larry's", svc_nav='Services', about_label='The crew')
+lean('larrys-home-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJc6zt2o82w4ARhpJcV0cEdic', 2.5, 2, ('Comes to you', 'Rancho Cucamonga, CA'))
+mk('semper-fi-handyman', {'hero': 'photo', 'ink': '#0F1F2E', 'bone': '#EEF3F6', 'acc': '#1D5F8C', 'star': '#F4B740', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'rows', 'mark': 'Semper Fi', 'word': 'Semper Fi', 'wordsz': '37vw', 'rowsz': '6.6vw', 'serif': True},
+   'Semper Fi Handyman', 'Handyman · Pomona', ('Semper fi:', 'always faithful.'), 'Handyman work around Pomona. Call to describe the job, ask about hours and get a price before work starts.',
+   '(323) 203-8027', 'Serving Pomona<br>Pomona, CA', 'Semper+Fi+Handyman+1153+E+Columbia+Ave+Pomona+CA', None, ('2.5', 2),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (37178416, 33005110), svc_title='The fix-it list.', call_label='Call Semper Fi', svc_nav='Services', about_label='The crew')
+lean('semper-fi-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJrwCGqeszw4AR6gwOw7-6kuo', 2.5, 2, ('Comes to you', 'Pomona, CA'))
+mk('a-plus-handyman-solutions', {'hero': 'split', 'ink': '#1E1A22', 'bone': '#F4F1F5', 'acc': '#7A2E5A', 'star': '#E8B34A', 'h1': '8.8vw', 'stretch': '86%', 'svc': 'index', 'mark': 'A Plus', 'word': 'A Plus', 'wordsz': '38vw'},
+   'A Plus Handyman Solutions', 'Handyman · Fontana', ('A-plus', 'handyman work.'), 'Handyman work around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 766-6010', 'Serving Fontana<br>Fontana, CA', 'A+Plus+Handyman+Solutions+Fontana+CA', None, ('5', 2),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (32357250, 11127339), svc_title='The fix-it list.', call_label='Call A Plus', svc_nav='Services', about_label='The crew')
+lean('a-plus-handyman-solutions', 'https://www.google.com/maps/place/?q=place_id:ChIJaR_o4-9Lw4ARiXQRBuaJ-10', 5, 2, ('Comes to you', 'Fontana, CA'))
+mk('dream-handyman', {'hero': 'block', 'ink': '#0C2333', 'bone': '#EDF4F7', 'acc': '#0E6F8F', 'star': '#F2B33D', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'index', 'mark': 'Dream Handyman', 'word': 'Dream', 'wordsz': '38vw'},
+   'Dream Handyman', 'Handyman · Fontana', ('Dream home,', 'fixed up.'), 'Handyman work around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(323) 503-8847', 'Serving Fontana<br>Fontana, CA', 'Dream+Handyman+Fontana+CA', None, ('5', 2),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (36866655, 6790759), svc_title='The fix-it list.', call_label='Call Dream Handyman', svc_nav='Services', about_label='The crew')
+lean('dream-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJBW4rL8TsmgARFMg8-ngmc14', 5, 2, ('Comes to you', 'Fontana, CA'))
+mk('jbs-reglaze-repair', {'hero': 'photo', 'ink': '#13161F', 'bone': '#F1F2F6', 'acc': '#3B3F9E', 'star': '#F2B632', 'h1': '10.6vw', 'stretch': '78%', 'svc': 'rows', 'mark': "J B's", 'word': "J B's", 'wordsz': '38vw', 'rowsz': '6.6vw', 'serif': True},
+   "J B's Reglaze & Repair", 'Reglazing · Fontana', ('Reglaze it,', "don't replace it."), 'Reglazing and repair around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 731-0784', 'Serving Fontana<br>Fontana, CA', 'J+B+s+Reglaze+Repair+1229+W+Montrose+St+Fontana+CA', None, ('2.5', 2),
+   [('', [('Reglazing', 'Ask what surfaces they do.'), ('Repairs', ''), ('Estimates', 'Ask for a price before work starts.')])],
+   (6790048, 5691541), svc_title="Refinish, don't replace.", call_label="Call J B's", svc_nav='Services', about_label='The crew')
+lean('jbs-reglaze-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJbzce7DpNw4ARjZ5zpVOnLa4', 2.5, 2, ('Comes to you', 'Fontana, CA'))
+mk('a-a-handyman', {'hero': 'split', 'ink': '#172119', 'bone': '#F1F4EE', 'acc': '#2F6B3F', 'star': '#D7B44A', 'h1': '8.8vw', 'stretch': '82%', 'svc': 'index', 'mark': 'A & A', 'word': 'A & A', 'wordsz': '38vw'},
+   'A & A Handyman', 'Handyman · Fontana', ('A & A', 'handles it.'), 'Handyman work around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 419-0132', 'Serving Fontana<br>Fontana, CA', 'A+A+Handyman+723+S+Teakwood+Ave+Fontana+CA', None, ('1.5', 2),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (8821530, 313776), svc_title='The fix-it list.', call_label='Call A & A', svc_nav='Services', about_label='The crew')
+lean('a-a-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJTylcwT5Nw4ARCUTn9LEL0SE', 1.5, 2, ('Comes to you', 'Fontana, CA'))
+mk('fixtures-and-fans-handyman', {'hero': 'block', 'ink': '#1B1E16', 'bone': '#F2F2EA', 'acc': '#4D6B1F', 'star': '#DDB13F', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'rows', 'mark': 'Fixtures & Fans', 'word': 'Fixtures', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'Fixtures and Fans Handyman', 'Fixtures and fans · Fontana', ('Fixtures', 'and fans.'), 'Fixtures, fans and handyman work around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(760) 713-7801', 'Serving Fontana<br>Fontana, CA', 'Fixtures+and+Fans+Handyman+Fontana+CA', None, ('5', 2),
+   [('', [('Light fixtures', ''), ('Ceiling fans', ''), ('Handyman work', 'Describe the job on the call.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (5974343, 5974413), svc_title='Lights, fans, fixes.', call_label='Call Fixtures & Fans', svc_nav='Services', about_label='The crew')
+lean('fixtures-and-fans-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJpWDnV7fVagMRdHmk_04uTW8', 5, 2, ('Comes to you', 'Fontana, CA'))
+mk('angels-one-auto-body', {'hero': 'poster', 'ink': '#1A1A17', 'bone': '#F5F3EC', 'acc': '#A16207', 'star': '#1A1A17', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'index', 'mark': "Angel's One", 'word': "Angel's", 'wordsz': '38vw', 'on_acc': '#1A1A17', 'serif': True},
+   "Angel's One Auto Body", 'Auto body · Ceres Ave, Fontana', ("Angel's One", 'on Ceres.'), 'Auto body and collision repair at 16510 Ceres Ave, #3 in Fontana. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 332-8101', '16510 Ceres Ave, #3<br>Fontana, CA', 'Angel+s+One+Auto+Body+16510+Ceres+Ave+3+Fontana+CA', None, ('5', 2),
+   [('', [('Body and collision repair', 'Describe the damage on the call.'), ('Estimates', 'Ask for a price before work starts.'), ('Insurance', 'Ask how they handle claims.')])],
+   (35149468, 37809565), svc_title='Bring the damage.')
+lean('angels-one-auto-body', 'https://www.google.com/maps/place/?q=place_id:ChIJ-dDFS6NNw4ARDmNE14VoOY4', 5, 2, None)
+mk('arrazola-automotive', {'hero': 'split', 'ink': '#16181D', 'bone': '#F3F1EC', 'acc': '#B4432B', 'star': '#F2B33D', 'h1': '8.8vw', 'stretch': '78%', 'svc': 'index', 'mark': 'Arrazola', 'word': 'Arrazola', 'wordsz': '38vw'},
+   'Arrazola Automotive & Repair', 'Auto repair · E Arrow Hwy, Montclair', ('Arrazola,', 'Suite D on Arrow.'), 'Auto repair at 5512 E Arrow Hwy, Ste D in Montclair. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 236-3437', '5512 E Arrow Hwy, Ste D<br>Montclair, CA', 'Arrazola+Automotive+Repair+5512+E+Arrow+Hwy+Ste+D+Montclair+CA', None, ('5', 1),
+   [('', [('Repairs', 'Call with the year, make and model.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (8335677, 17429095), svc_title='Start with a call.')
+lean('arrazola-automotive', 'https://www.google.com/maps/place/?q=place_id:ChIJOdP5i1Axw4ARoPaj8DY3Ijo', 5, 1, None)
+mk('c-p-auto-repair', {'hero': 'block', 'ink': '#16201F', 'bone': '#EEF4F2', 'acc': '#0F766E', 'star': '#F5C04A', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'rows', 'mark': 'C P Auto', 'word': 'C P', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'C P Auto Repair', 'Auto repair · Holt Blvd, Montclair', ('C P Auto', 'on Holt.'), 'Auto repair at 10658 Holt Blvd,, Unit C in Montclair. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 625-8511', '10658 Holt Blvd,, Unit C<br>Montclair, CA', 'C+P+Auto+Repair+10658+Holt+Blvd+C+Montclair+CA', None, ('5', 1),
+   [('', [('Repairs', 'Call with the year, make and model.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (31040178, 8931961), svc_title='Start with a call.')
+lean('c-p-auto-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJW7plSTkyw4AR7zhNyU1qx48', 5, 1, None)
+mk('a-amezcua-landscaping', {'hero': 'poster', 'ink': '#1F1B16', 'bone': '#F7F3EC', 'acc': '#9A3412', 'star': '#F2C14E', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'index', 'mark': 'Amezcua', 'word': 'Amezcua', 'wordsz': '38vw', 'serif': True},
+   'A. Amezcua Landscaping', 'Landscaping · Fontana', ('Amezcua', 'landscaping.'), 'Landscaping around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 236-2986', 'Serving Fontana<br>Fontana, CA', 'A+Amezcua+Landscaping+Fontana+CA', None, ('5', 1),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (5231138, 33123333), svc_title='Yards, kept up.', call_label='Call Amezcua', svc_nav='Services', about_label='The crew')
+lean('a-amezcua-landscaping', 'https://www.google.com/maps/place/?q=place_id:ChIJzUAz-p2JXWARHqMJTknjqsI', 5, 1, ('Comes to you', 'Fontana, CA'))
+mk('4evergreen-landscaping', {'hero': 'photo', 'ink': '#201A16', 'bone': '#F6F1E9', 'acc': '#8C3B1F', 'star': '#E9B13B', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'rows', 'mark': '4Evergreen', 'word': 'Evergreen', 'wordsz': '37vw', 'rowsz': '6.6vw'},
+   '4Evergreen Landscaping', 'Landscaping · Ontario', ('Green,', '4ever.'), 'Landscaping around Ontario. Call to describe the job, ask about hours and get a price before work starts.',
+   '(626) 515-6649', 'Serving Ontario<br>Ontario, CA', '4Evergreen+Landscaping+Ontario+CA', None, ('5', 1),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (7854134, 5231050), svc_title='Yards, kept up.', call_label='Call 4Evergreen', svc_nav='Services', about_label='The crew')
+lean('4evergreen-landscaping', 'https://www.google.com/maps/place/?q=place_id:ChIJIxIwOr01w4ARWo5mChY88Wg', 5, 1, ('Comes to you', 'Ontario, CA'))
+mk('mirabal-landscaping', {'hero': 'block', 'ink': '#111827', 'bone': '#F3F4F6', 'acc': '#B91C1C', 'star': '#F59E0B', 'h1': '10.6vw', 'stretch': '78%', 'svc': 'index', 'mark': 'Mirabal', 'word': 'Mirabal', 'wordsz': '38vw'},
+   'Mirabal Landscaping', 'Landscaping · Chino', ('Mirabal', 'for Chino yards.'), 'Landscaping around Chino. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 614-3676', 'Serving Chino<br>Chino, CA', 'Mirabal+Landscaping+13272+Oaks+Ave+Chino+CA', None, ('5', 1),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (20579991, 9413734), svc_title='Yards, kept up.', call_label='Call Mirabal', svc_nav='Services', about_label='The crew')
+lean('mirabal-landscaping', 'https://www.google.com/maps/place/?q=place_id:ChIJMfMteDAzw4ARwIAhwP5g6b4', 5, 1, ('Comes to you', 'Chino, CA'))
+mk('the-landscaper-guys', {'hero': 'poster', 'ink': '#0F1F2E', 'bone': '#EEF3F6', 'acc': '#1D5F8C', 'star': '#F4B740', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'index', 'mark': 'Landscaper Guys', 'word': 'Guys', 'wordsz': '38vw', 'serif': True},
+   'The Landscaper Guys', 'Landscaping · Chino', ('Call', 'the guys.'), 'Landscaping around Chino. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 247-8125', 'Serving Chino<br>Chino, CA', 'The+Landscaper+Guys+7000+Merrill+Ave+Chino+CA', None, ('5', 1),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (20579988, 13779225), svc_title='Yards, kept up.', call_label='Call Landscaper Guys', svc_nav='Services', about_label='The crew')
+lean('the-landscaper-guys', 'https://www.google.com/maps/place/?q=place_id:ChIJtVW5PnHM3IARhPh4YP2Z0A0', 5, 1, ('Comes to you', 'Chino, CA'))
+mk('aleman-gardening', {'hero': 'photo', 'ink': '#1E1A22', 'bone': '#F4F1F5', 'acc': '#7A2E5A', 'star': '#E8B34A', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'rows', 'mark': 'Aleman', 'word': 'Aleman', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'Aleman Gardening', 'Gardening · Rancho Cucamonga', ('Aleman', 'gardening.'), 'Gardening around Rancho Cucamonga. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 980-2411', 'Serving Rancho Cucamonga<br>Rancho Cucamonga, CA', 'Aleman+Gardening+10135+Effen+St+Rancho+Cucamonga+CA', None, ('5', 1),
+   [('', [('Gardening', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (5231041, 12142540), svc_title='The garden, handled.', call_label='Call Aleman', svc_nav='Services', about_label='The crew')
+lean('aleman-gardening', 'https://www.google.com/maps/place/?q=place_id:ChIJpz32cHc2w4ARq5EeONRaF50', 5, 1, ('Comes to you', 'Rancho Cucamonga, CA'))
+mk('a1-advanced-sprinkler-repair', {'hero': 'split', 'ink': '#0C2333', 'bone': '#EDF4F7', 'acc': '#0E6F8F', 'star': '#F2B33D', 'h1': '7.9vw', 'stretch': '80%', 'svc': 'index', 'mark': 'A-1 Sprinkler', 'word': 'Sprinkler', 'wordsz': '37vw'},
+   'A-1 Advanced Sprinkler Repair', 'Sprinkler repair · Rancho Cucamonga', ('Dry spots?', 'Fix the sprinklers.'), 'Sprinkler repair around Rancho Cucamonga. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 980-3734', 'Serving Rancho Cucamonga<br>Rancho Cucamonga, CA', 'A+1+Advanced+Sprinkler+Repair+10384+Ironwood+St+Rancho+Cucamonga+CA', None, ('5', 1),
+   [('', [('Sprinkler repair', 'Describe the dry spots or leaks.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (38936334, 6231846), svc_title='Water where it should go.', call_label='Call A-1 Sprinkler', svc_nav='Services', about_label='The crew')
+lean('a1-advanced-sprinkler-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJPZ3MLXg2w4AR2O4DfRAy_mU', 5, 1, ('Comes to you', 'Rancho Cucamonga, CA'))
+mk('ez-handyman', {'hero': 'poster', 'ink': '#13161F', 'bone': '#F1F2F6', 'acc': '#3B3F9E', 'star': '#F2B632', 'h1': '10.6vw', 'stretch': '78%', 'svc': 'rows', 'mark': 'EZ Handyman', 'word': 'EZ', 'wordsz': '38vw', 'rowsz': '6.6vw', 'serif': True},
+   'EZ Handyman', 'Handyman · Chino', ('Repairs', 'made EZ.'), 'Handyman work around Chino. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 919-3036', 'Serving Chino<br>Chino, CA', 'EZ+Handyman+13035+Melon+Ave+Chino+CA', None, ('5', 1),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (7480453, 4491920), svc_title='The fix-it list.', call_label='Call EZ Handyman', svc_nav='Services', about_label='The crew')
+lean('ez-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJkbE0Ig7epWARAw_C7VDNMJw', 5, 1, ('Comes to you', 'Chino, CA'))
+mk('californias-handyman', {'hero': 'photo', 'ink': '#172119', 'bone': '#F1F4EE', 'acc': '#2F6B3F', 'star': '#D7B44A', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'index', 'mark': "California's", 'word': "California's", 'wordsz': '28vw'},
+   "California's Handyman", 'Handyman · Montclair', ("California's", 'handyman.'), 'Handyman work around Montclair. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 545-1531', 'Serving Montclair<br>Montclair, CA', 'California+s+Handyman+11250+Ramona+Ave+Montclair+CA', None, ('5', 1),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (5059649, 8817851), svc_title='The fix-it list.', call_label="Call California's", svc_nav='Services', about_label='The crew')
+lean('californias-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJjXUOiUMyw4ARc7q7sznOA9M', 5, 1, ('Comes to you', 'Montclair, CA'))
+mk('jon-jrs-handyman-janitorial', {'hero': 'split', 'ink': '#1B1E16', 'bone': '#F2F2EA', 'acc': '#4D6B1F', 'star': '#DDB13F', 'h1': '8.8vw', 'stretch': '86%', 'svc': 'index', 'mark': "Jon Jr's", 'word': "Jon Jr's", 'wordsz': '38vw'},
+   "Jon Jr's HandyMan & Janitorial Services", 'Handyman and janitorial · Chino', ('Fix it,', 'then clean it.'), 'Handyman and janitorial services around Chino. Call to describe the job, ask about hours and get a price before work starts.',
+   '(702) 323-9054', 'Serving Chino<br>Chino, CA', 'Jon+Jr+s+HandyMan+Janitorial+Services+6006+Notre+Dame+Ave+Chino+CA', None, ('5', 1),
+   [('', [('Handyman work', 'Describe the job on the call.'), ('Janitorial service', 'Ask about regular cleaning.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (3877525, 17419782), svc_title='Fix it, then clean it.', call_label="Call Jon Jr's", svc_nav='Services', about_label='The crew')
+lean('jon-jrs-handyman-janitorial', 'https://www.google.com/maps/place/?q=place_id:ChIJG7XrP8_M3IARPABIaJMH_Ao', 5, 1, ('Comes to you', 'Chino, CA'))
+mk('a-e-handyman-services', {'hero': 'block', 'ink': '#1A1A17', 'bone': '#F5F3EC', 'acc': '#A16207', 'star': '#1A1A17', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'rows', 'mark': 'A&E', 'word': 'A&E', 'wordsz': '38vw', 'rowsz': '6.6vw', 'on_acc': '#1A1A17'},
+   'A&E Handyman Services', 'Handyman · Fontana', ('A&E', 'on the job.'), 'Handyman work around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 543-0179', 'Serving Fontana<br>Fontana, CA', 'A+E+Handyman+Services+8282+Sierra+Ave+1811+Fontana+CA', None, ('5', 1),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (6474194, 8961527), svc_title='The fix-it list.', call_label='Call A&E', svc_nav='Services', about_label='The crew')
+lean('a-e-handyman-services', 'https://www.google.com/maps/place/?q=place_id:ChIJtYO3vWFMw4AR1lNn4RQL3zY', 5, 1, ('Comes to you', 'Fontana, CA'))
+mk('casablanca-west', {'hero': 'photo', 'ink': '#16181D', 'bone': '#F3F1EC', 'acc': '#B4432B', 'star': '#F2B33D', 'h1': '10.6vw', 'stretch': '78%', 'svc': 'index', 'mark': 'Casablanca', 'word': 'Casablanca', 'wordsz': '33vw'},
+   'Casablanca West', 'Handyman · Ontario', ('Casablanca', 'West.'), 'Handyman work around Ontario. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 946-3371', 'Serving Ontario<br>Ontario, CA', 'Casablanca+West+1510+E+Caroline+St+Ontario+CA', None, ('4', 1),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (5974053, 7285926), svc_title='The fix-it list.', call_label='Call Casablanca', svc_nav='Services', about_label='The crew')
+lean('casablanca-west', 'https://www.google.com/maps/place/?q=place_id:ChIJR0t-mhc0w4ARjy9dFAnYKx4', 4, 1, ('Comes to you', 'Ontario, CA'))
+mk('rubens-body-shop', {'hero': 'split', 'ink': '#16201F', 'bone': '#EEF4F2', 'acc': '#0F766E', 'star': '#F5C04A', 'h1': '8.8vw', 'stretch': '82%', 'svc': 'rows', 'mark': "Ruben's", 'word': "Ruben's", 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   "Ruben's Body Shop", 'Auto body · Boyle Ave, Fontana', ("Ruben's", 'body shop.'), 'Auto body and collision repair at 14548 Boyle Ave (rear) in Fontana. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 823-6226', '14548 Boyle Ave (rear)<br>Fontana, CA', 'Ruben+s+Body+Shop+14548+Boyle+Ave+Rear+Fontana+CA', None, ('5', 1),
+   [('', [('Body and collision repair', 'Describe the damage on the call.'), ('Estimates', 'Ask for a price before work starts.'), ('Insurance', 'Ask how they handle claims.')])],
+   (14908957, 37809557), svc_title='Bring the damage.')
+lean('rubens-body-shop', 'https://www.google.com/maps/place/?q=place_id:ChIJQWwtZjxLw4ARxc4FUesBBdk', 5, 1, None)
+mk('sixtos-mobile-mechanic', {'hero': 'block', 'ink': '#1F1B16', 'bone': '#F7F3EC', 'acc': '#9A3412', 'star': '#F2C14E', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'index', 'mark': 'Sixtos', 'word': 'Sixtos', 'wordsz': '38vw'},
+   'Sixtos Auto Repair', 'Mobile mechanic · Rancho Cucamonga', ('The mechanic', 'comes to you.'), 'Mobile auto repair around Rancho Cucamonga. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 329-5200', 'Serving Rancho Cucamonga<br>Rancho Cucamonga, CA', 'Sixtos+Auto+Repair+10850+Church+St+Rancho+Cucamonga+CA', None, ('', 0),
+   [('', [('Mobile repair', 'Ask whether they can come to you.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (4294075, 28447796), svc_title='The shop comes to you.', call_label='Call Sixtos', svc_nav='Services', about_label='The mechanic')
+lean('sixtos-mobile-mechanic', 'https://www.google.com/maps/place/?q=place_id:ChIJzUDnU203w4ARCQzMmxp38WI', None, 0, ('Comes to you', 'Rancho Cucamonga, CA'))
+mk('ferris-landscaping', {'hero': 'poster', 'ink': '#201A16', 'bone': '#F6F1E9', 'acc': '#8C3B1F', 'star': '#E9B13B', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'index', 'mark': 'Ferris', 'word': 'Ferris', 'wordsz': '38vw'},
+   'Ferris Landscaping LLC', 'Landscaping · Rancho Cucamonga', ('Ferris', 'landscaping.'), 'Landscaping around Rancho Cucamonga. Call to describe the job, ask about hours and get a price before work starts.',
+   '(833) 433-7900', 'Serving Rancho Cucamonga<br>Rancho Cucamonga, CA', 'Ferris+Landscaping+LLC+3281+E+Guasti+Rd+Rancho+Cucamonga+CA', None, ('', 0),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (18566999, 32427440), svc_title='Yards, kept up.', call_label='Call Ferris', svc_nav='Services', about_label='The crew')
+lean('ferris-landscaping', 'https://www.google.com/maps/place/?q=place_id:ChIJFz5Pf5knIKwRDiEEZrukR3U', None, 0, ('Comes to you', 'Rancho Cucamonga, CA'))
+mk('s-d-landscaping', {'hero': 'split', 'ink': '#111827', 'bone': '#F3F4F6', 'acc': '#B91C1C', 'star': '#F59E0B', 'h1': '8.8vw', 'stretch': '78%', 'svc': 'rows', 'mark': 'S & D', 'word': 'S & D', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'S & D Landscaping', 'Landscaping · Fontana', ('S & D', 'on the landscape.'), 'Landscaping around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 714-0134', 'Serving Fontana<br>Fontana, CA', 'S+D+Landscaping+7811+Johnson+Way+Fontana+CA', None, ('', 0),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (38936348, 32427438), svc_title='Yards, kept up.', call_label='Call S & D', svc_nav='Services', about_label='The crew')
+lean('s-d-landscaping', 'https://www.google.com/maps/place/?q=place_id:ChIJUwwPgo1Lw4ARsXPE0xxyIAM', None, 0, ('Comes to you', 'Fontana, CA'))
+mk('ruiz-gardening', {'hero': 'block', 'ink': '#0F1F2E', 'bone': '#EEF3F6', 'acc': '#1D5F8C', 'star': '#F4B740', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'index', 'mark': 'Ruiz Gardening', 'word': 'Ruiz', 'wordsz': '38vw'},
+   'Ruiz Gardening', 'Gardening · Fontana', ('Ruiz', 'in the garden.'), 'Gardening around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 559-7709', 'Serving Fontana<br>Fontana, CA', 'Ruiz+Gardening+17858+Barbee+St+Fontana+CA', None, ('', 0),
+   [('', [('Gardening', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (6232010, 7728054), svc_title='The garden, handled.', call_label='Call Ruiz Gardening', svc_nav='Services', about_label='The crew')
+lean('ruiz-gardening', 'https://www.google.com/maps/place/?q=place_id:ChIJwdPtfVZMw4ARIgsavSK4-dw', None, 0, ('Comes to you', 'Fontana, CA'))
+mk('inland-empire-landscaping', {'hero': 'poster', 'ink': '#1E1A22', 'bone': '#F4F1F5', 'acc': '#7A2E5A', 'star': '#E8B34A', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'rows', 'mark': 'Inland Empire', 'word': 'Inland', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'Inland Empire Landscaping', 'Landscaping · Fontana', ('Inland Empire', 'landscaping.'), 'Landscaping around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 757-3484', 'Serving Fontana<br>Fontana, CA', 'Inland+Empire+Landscaping+Fontana+CA', None, ('', 0),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (4622067, 7728869), svc_title='Yards, kept up.', call_label='Call Inland Empire', svc_nav='Services', about_label='The crew')
+lean('inland-empire-landscaping', 'https://www.google.com/maps/place/?q=place_id:ChIJ09QqqM9PHWgRt4NEuIAIeCI', None, 0, ('Comes to you', 'Fontana, CA'))
+mk('affordable-landscaping-material', {'hero': 'photo', 'ink': '#0C2333', 'bone': '#EDF4F7', 'acc': '#0E6F8F', 'star': '#F2B33D', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'index', 'mark': 'Affordable', 'word': 'Affordable', 'wordsz': '33vw'},
+   'Affordable Landscaping Material', 'Landscaping material · Pipeline Ave, Pomona', ('Material', 'for the yard.'), "Landscaping material at 11041 Pipeline Ave in Pomona. Call to check the hours and what's in stock.",
+   '(909) 306-6981', '11041 Pipeline Ave<br>Pomona, CA', 'Affordable+Landscaping+Material+11041+Pipeline+Ave+Pomona+CA', None, ('', 0),
+   [('', [('Landscaping material', "Call to ask what's in stock."), ('Delivery', 'Ask whether they deliver.')])],
+   (12247008, 6728930), svc_title='Material for the yard.', call_label='Call Affordable', svc_nav='Services')
+lean('affordable-landscaping-material', 'https://www.google.com/maps/place/?q=place_id:ChIJ0_WFl2oyw4AREmmVeC1BzuA', None, 0, None)
+mk('fajardos-gardening', {'hero': 'block', 'ink': '#13161F', 'bone': '#F1F2F6', 'acc': '#3B3F9E', 'star': '#F2B632', 'h1': '10.6vw', 'stretch': '78%', 'svc': 'index', 'mark': "Fajardo's", 'word': "Fajardo's", 'wordsz': '37vw'},
+   "Fajardo's Gardening", 'Gardening · Rancho Cucamonga', ("Fajardo's", 'gardening.'), 'Gardening around Rancho Cucamonga. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 260-9475', 'Serving Rancho Cucamonga<br>Rancho Cucamonga, CA', 'Fajardo+s+Gardening+8429+Spring+Desert+Pl+Unit+d+Rancho+Cucamonga+CA', None, ('', 0),
+   [('', [('Gardening', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (12324564, 20727438), svc_title='The garden, handled.', call_label="Call Fajardo's", svc_nav='Services', about_label='The crew')
+lean('fajardos-gardening', 'https://www.google.com/maps/place/?q=place_id:ChIJka_PB_01w4ARq3PU-fGy3ZE', None, 0, ('Comes to you', 'Rancho Cucamonga, CA'))
+mk('ttm-cutting', {'hero': 'poster', 'ink': '#172119', 'bone': '#F1F4EE', 'acc': '#2F6B3F', 'star': '#D7B44A', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'rows', 'mark': 'TTM Cutting', 'word': 'TTM', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'TTM Cutting', 'Landscaping · Rancho Cucamonga', ('TTM', 'Cutting.'), 'Landscaping around Rancho Cucamonga. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 948-1637', 'Serving Rancho Cucamonga<br>Rancho Cucamonga, CA', 'TTM+Cutting+8752+Industrial+Ln+Rancho+Cucamonga+CA', None, ('', 0),
+   [('', [('Landscaping', 'Describe the yard on the call.'), ('Yard upkeep', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (11397558, 173552), svc_title='Yards, kept up.', call_label='Call TTM Cutting', svc_nav='Services', about_label='The crew')
+lean('ttm-cutting', 'https://www.google.com/maps/place/?q=place_id:ChIJt9jKstI1w4ARFT17faevR3A', None, 0, ('Comes to you', 'Rancho Cucamonga, CA'))
+mk('urzuas-handyman', {'hero': 'photo', 'ink': '#1B1E16', 'bone': '#F2F2EA', 'acc': '#4D6B1F', 'star': '#DDB13F', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'index', 'mark': "Urzua's", 'word': "Urzua's", 'wordsz': '38vw'},
+   "Urzua's Handyman", 'Handyman · Ontario', ("Urzua's", 'handyman.'), 'Handyman work around Ontario. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 935-9404', 'Serving Ontario<br>Ontario, CA', 'Urzua+s+Handyman+1512+N+Amador+Ave+Ontario+CA', None, ('', 0),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (4792512, 7058409), svc_title='The fix-it list.', call_label="Call Urzua's", svc_nav='Services', about_label='The crew')
+lean('urzuas-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJXxobeak1w4AR50j_fInVltA', None, 0, ('Comes to you', 'Ontario, CA'))
+mk('handyman-lomeli', {'hero': 'split', 'ink': '#1A1A17', 'bone': '#F5F3EC', 'acc': '#A16207', 'star': '#1A1A17', 'h1': '8.8vw', 'stretch': '80%', 'svc': 'rows', 'mark': 'Lomeli', 'word': 'Lomeli', 'wordsz': '38vw', 'rowsz': '6.6vw', 'on_acc': '#1A1A17', 'serif': True},
+   'Handyman Lomeli', 'Handyman · Ontario', ('Handyman', 'Lomeli.'), 'Handyman work around Ontario. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 551-9291', 'Serving Ontario<br>Ontario, CA', 'Handyman+Lomeli+3187+E+Olympic+Dr+Ontario+CA', None, ('', 0),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (8811530, 8487757), svc_title='The fix-it list.', call_label='Call Lomeli', svc_nav='Services', about_label='The crew')
+lean('handyman-lomeli', 'https://www.google.com/maps/place/?q=place_id:ChIJL-iWgMbL3IARabtvTqZggj0', None, 0, ('Comes to you', 'Ontario, CA'))
+mk('novas-handyman-services', {'hero': 'poster', 'ink': '#16181D', 'bone': '#F3F1EC', 'acc': '#B4432B', 'star': '#F2B33D', 'h1': '10.3vw', 'stretch': '78%', 'svc': 'index', 'mark': "Nova's", 'word': "Nova's", 'wordsz': '38vw'},
+   "Nova's Handyman Services", 'Handyman · Ontario', ("Nova's", 'handyman services.'), 'Handyman work around Ontario. Call to describe the job, ask about hours and get a price before work starts.',
+   '(951) 415-2392', 'Serving Ontario<br>Ontario, CA', 'Nova+s+Handyman+Services+1330+N+Lassen+Ave+Ontario+CA', None, ('', 0),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (9778302, 7218101), svc_title='The fix-it list.', call_label="Call Nova's", svc_nav='Services', about_label='The crew')
+lean('novas-handyman-services', 'https://www.google.com/maps/place/?q=place_id:ChIJY0pQ-hU0w4ARqTLJJTJsduA', None, 0, ('Comes to you', 'Ontario, CA'))
+mk('zhangs-remodeling-home-service', {'hero': 'photo', 'ink': '#16201F', 'bone': '#EEF4F2', 'acc': '#0F766E', 'star': '#F5C04A', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'index', 'mark': "Zhang's", 'word': "Zhang's", 'wordsz': '38vw'},
+   "Zhang's Remodeling & Home Service", 'Remodeling · Ontario', ('Remodeling', 'and home service.'), 'Remodeling and home improvement around Ontario. Call to describe the job, ask about hours and get a price before work starts.',
+   '(626) 927-7715', 'Serving Ontario<br>Ontario, CA', 'Zhang+s+Remodeling+Home+Service+1539+N+Marin+Ave+Ontario+CA', None, ('', 0),
+   [('', [('Remodeling', 'Describe the project on the call.'), ('Repairs', ''), ('Estimates', 'Ask for a price before work starts.')])],
+   (8832024, 7480246), svc_title='Bigger projects too.', call_label="Call Zhang's", svc_nav='Services', about_label='The crew')
+lean('zhangs-remodeling-home-service', 'https://www.google.com/maps/place/?q=place_id:ChIJ_RQTeY01w4AR8kD-JsQ1RLE', None, 0, ('Comes to you', 'Ontario, CA'))
+mk('mendes-handyman-services', {'hero': 'split', 'ink': '#1F1B16', 'bone': '#F7F3EC', 'acc': '#9A3412', 'star': '#F2C14E', 'h1': '8.8vw', 'stretch': '86%', 'svc': 'rows', 'mark': 'Mendes', 'word': 'Mendes', 'wordsz': '38vw', 'rowsz': '6.6vw', 'serif': True},
+   'Mendes Handyman Services', 'Handyman · Ontario', ('Mendes', 'mends it.'), 'Handyman work around Ontario. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 930-1213', 'Serving Ontario<br>Ontario, CA', 'Mendes+Handyman+Services+922+E+Deerfield+St+Ontario+CA', None, ('', 0),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (8821015, 5768187), svc_title='The fix-it list.', call_label='Call Mendes', svc_nav='Services', about_label='The crew')
+lean('mendes-handyman-services', 'https://www.google.com/maps/place/?q=place_id:ChIJF2lm9aU0w4ARpck3KvEqt9k', None, 0, ('Comes to you', 'Ontario, CA'))
+mk('lemus-electric-handyman', {'hero': 'block', 'ink': '#201A16', 'bone': '#F6F1E9', 'acc': '#8C3B1F', 'star': '#E9B13B', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'index', 'mark': 'LeMus', 'word': 'LeMus', 'wordsz': '38vw'},
+   'LeMus Electric & Handyman', 'Electric and handyman · Ontario', ('Electric', 'and handyman.'), 'Electrical work and handyman service around Ontario. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 395-6933', 'Serving Ontario<br>Ontario, CA', 'LeMus+Electric+Handyman+920+N+San+Antonio+Ave+Ontario+CA', None, ('', 0),
+   [('', [('Electrical work', 'Describe the job on the call.'), ('Handyman work', ''), ('Estimates', 'Ask for a price before work starts.')])],
+   (6474200, 16734519), svc_title='Wiring to repairs.', call_label='Call LeMus', svc_nav='Services', about_label='The crew')
+lean('lemus-electric-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJRXp8xe4zw4AR9UIQPfhr24A', None, 0, ('Comes to you', 'Ontario, CA'))
+mk('a2z-home-repair', {'hero': 'photo', 'ink': '#111827', 'bone': '#F3F4F6', 'acc': '#B91C1C', 'star': '#F59E0B', 'h1': '10.6vw', 'stretch': '78%', 'svc': 'rows', 'mark': 'A 2 Z', 'word': 'A 2 Z', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'A 2 Z Home Repair-Maintenance', 'Home repair · Rancho Cucamonga', ('Home repair', 'from A to Z.'), 'Home repair and maintenance around Rancho Cucamonga. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 438-3770', 'Serving Rancho Cucamonga<br>Rancho Cucamonga, CA', 'A+2+Z+Home+Repair+Maintenance+12584+Atwood+Ct+Apt+121+Rancho+Cucamonga+CA', None, ('', 0),
+   [('', [('Home repairs', 'Describe the job on the call.'), ('Maintenance', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (5493662, 36153946), svc_title='Repairs and upkeep.', call_label='Call A 2 Z', svc_nav='Services', about_label='The crew')
+lean('a2z-home-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJ8e-AE_RJw4ARA2Z_wfZHEC4', None, 0, ('Comes to you', 'Rancho Cucamonga, CA'))
+mk('kms-homeworks', {'hero': 'split', 'ink': '#0F1F2E', 'bone': '#EEF3F6', 'acc': '#1D5F8C', 'star': '#F4B740', 'h1': '8.8vw', 'stretch': '82%', 'svc': 'index', 'mark': 'KMS Homeworks', 'word': 'KMS', 'wordsz': '38vw', 'serif': True},
+   'KMS Homeworks', 'Handyman · Ontario', ('Home work,', 'by KMS.'), 'Handyman work around Ontario. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 208-8464', 'Serving Ontario<br>Ontario, CA', 'KMS+Homeworks+2337+S+Greenwood+Pl+Ontario+CA', None, ('', 0),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (6474341, 7218579), svc_title='The fix-it list.', call_label='Call KMS Homeworks', svc_nav='Services', about_label='The crew')
+lean('kms-homeworks', 'https://www.google.com/maps/place/?q=place_id:ChIJgw4c9KI0w4AREzoxzCgZ8qc', None, 0, ('Comes to you', 'Ontario, CA'))
+mk('fenceman-handyman', {'hero': 'block', 'ink': '#1E1A22', 'bone': '#F4F1F5', 'acc': '#7A2E5A', 'star': '#E8B34A', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'index', 'mark': 'Fenceman', 'word': 'Fenceman', 'wordsz': '38vw'},
+   'Fenceman Handyman', 'Fences and handyman · Fontana', ('Fences', 'and fix-its.'), 'Fences and handyman work around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 201-2468', 'Serving Fontana<br>Fontana, CA', 'Fenceman+Handyman+Fontana+CA', None, ('', 0),
+   [('', [('Fences', 'Describe the fence on the call.'), ('Handyman work', ''), ('Estimates', 'Ask for a price before work starts.')])],
+   (14613134, 5691610), svc_title='Fences and fix-its.', call_label='Call Fenceman', svc_nav='Services', about_label='The crew')
+lean('fenceman-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJq6qqqnpLw4AROTArKSzUyOE', None, 0, ('Comes to you', 'Fontana, CA'))
+mk('home-repair-services-rc', {'hero': 'poster', 'ink': '#0C2333', 'bone': '#EDF4F7', 'acc': '#0E6F8F', 'star': '#F2B33D', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'rows', 'mark': 'Home Repair', 'word': 'Repair', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'Home Repair Services', 'Home repair · Rancho Cucamonga', ('Home repair', 'in Rancho.'), 'Home repair and maintenance around Rancho Cucamonga. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 908-3042', 'Serving Rancho Cucamonga<br>Rancho Cucamonga, CA', 'Home+Repair+Services+Rancho+Cucamonga+CA', None, ('', 0),
+   [('', [('Home repairs', 'Describe the job on the call.'), ('Maintenance', 'Ask about regular visits.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (6474483, 5691693), svc_title='Repairs and upkeep.', call_label='Call Home Repair', svc_nav='Services', about_label='The crew')
+lean('home-repair-services-rc', 'https://www.google.com/maps/place/?q=place_id:ChIJh0LHNZU1w4ARDbdSlmsHsWI', None, 0, ('Comes to you', 'Rancho Cucamonga, CA'))
+mk('meta-remodeling', {'hero': 'split', 'ink': '#13161F', 'bone': '#F1F2F6', 'acc': '#3B3F9E', 'star': '#F2B632', 'h1': '8.8vw', 'stretch': '78%', 'svc': 'index', 'mark': 'Meta Remodeling', 'word': 'Meta', 'wordsz': '38vw', 'serif': True},
+   'Meta Remodeling & Home Improvement', 'Remodeling · Montclair', ('Remodel', 'with Meta.'), 'Remodeling and home improvement around Montclair. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 961-7511', 'Serving Montclair<br>Montclair, CA', 'Meta+Remodeling+Home+Improvement+10169+Columbine+Ave+Montclair+CA', None, ('', 0),
+   [('', [('Remodeling', 'Describe the project on the call.'), ('Repairs', ''), ('Estimates', 'Ask for a price before work starts.')])],
+   (5798972, 7217987), svc_title='Bigger projects too.', call_label='Call Meta Remodeling', svc_nav='Services', about_label='The crew')
+lean('meta-remodeling', 'https://www.google.com/maps/place/?q=place_id:ChIJWa_tLo8zw4ARMq9Lq3VFdNs', None, 0, ('Comes to you', 'Montclair, CA'))
+mk('paul-white-handyman', {'hero': 'block', 'ink': '#172119', 'bone': '#F1F4EE', 'acc': '#2F6B3F', 'star': '#D7B44A', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'rows', 'mark': 'Paul White', 'word': 'Paul White', 'wordsz': '33vw', 'rowsz': '6.6vw'},
+   'Paul White Handyman', 'Handyman · Fontana', ('Call Paul.', 'Get it fixed.'), 'Handyman work around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 991-3424', 'Serving Fontana<br>Fontana, CA', 'Paul+White+Handyman+8806+Mango+Ave+Fontana+CA', None, ('', 0),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (5691479, 6474135), svc_title='The fix-it list.', call_label='Call Paul White', svc_nav='Services', about_label='The crew')
+lean('paul-white-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJffcrActNw4AROpsOioFc-Uk', None, 0, ('Comes to you', 'Fontana, CA'))
+mk('meticulous-handyman', {'hero': 'poster', 'ink': '#1B1E16', 'bone': '#F2F2EA', 'acc': '#4D6B1F', 'star': '#DDB13F', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'index', 'mark': 'Meticulous', 'word': 'Meticulous', 'wordsz': '33vw'},
+   'Meticulous Handyman', 'Handyman · Rancho Cucamonga', ('Meticulous', 'by name.'), 'Handyman work around Rancho Cucamonga. Call to describe the job, ask about hours and get a price before work starts.',
+   '(714) 381-9844', 'Serving Rancho Cucamonga<br>Rancho Cucamonga, CA', 'Meticulous+Handyman+11857+Antler+Peak+Ct+Rancho+Cucamonga+CA', None, ('', 0),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (8488058, 32588548), svc_title='The fix-it list.', call_label='Call Meticulous', svc_nav='Services', about_label='The crew')
+lean('meticulous-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJtxMx7w5Jw4ARa-sNxw0DyK8', None, 0, ('Comes to you', 'Rancho Cucamonga, CA'))
+mk('vagozz', {'hero': 'photo', 'ink': '#1A1A17', 'bone': '#F5F3EC', 'acc': '#A16207', 'star': '#1A1A17', 'h1': '10.6vw', 'stretch': '80%', 'svc': 'index', 'mark': 'VAGOZZ', 'word': 'VAGOZZ', 'wordsz': '38vw', 'on_acc': '#1A1A17', 'serif': True},
+   'VAGOZZ', 'Handyman · Fontana', ('VAGOZZ', 'home repairs.'), 'Handyman work around Fontana. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 724-0626', 'Serving Fontana<br>Fontana, CA', 'VAGOZZ+16583+Windcrest+Dr+Fontana+CA', None, ('', 0),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (6419128, 29226620), svc_title='The fix-it list.', call_label='Call VAGOZZ', svc_nav='Services', about_label='The crew')
+lean('vagozz', 'https://www.google.com/maps/place/?q=place_id:ChIJxwVYVwqz3IARn1vkdypCaFo', None, 0, ('Comes to you', 'Fontana, CA'))
+mk('the-patriot-handyman', {'hero': 'block', 'ink': '#16181D', 'bone': '#F3F1EC', 'acc': '#B4432B', 'star': '#F2B33D', 'h1': '10.6vw', 'stretch': '78%', 'svc': 'rows', 'mark': 'Patriot', 'word': 'Patriot', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'The Patriot Handyman', 'Handyman · Montclair', ('The Patriot', 'handyman.'), 'Handyman work around Montclair. Call to describe the job, ask about hours and get a price before work starts.',
+   '(909) 263-6388', 'Serving Montclair<br>Montclair, CA', 'The+Patriot+Handyman+Montclair+CA', None, ('', 0),
+   [('', [('Repairs around the house', 'Describe the job on the call.'), ('Small projects', "Ask whether it's a fit."), ('Estimates', 'Ask for a price before work starts.')])],
+   (16509869, 39885416), svc_title='The fix-it list.', call_label='Call Patriot', svc_nav='Services', about_label='The crew')
+lean('the-patriot-handyman', 'https://www.google.com/maps/place/?q=place_id:ChIJfcvQNMqmvmER-RkH1HukHqU', None, 0, ('Comes to you', 'Montclair, CA'))
+mk('daniels-auto-body-work', {'hero': 'poster', 'ink': '#16201F', 'bone': '#EEF4F2', 'acc': '#0F766E', 'star': '#F5C04A', 'h1': '10.6vw', 'stretch': '82%', 'svc': 'index', 'mark': "Daniel's", 'word': "Daniel's", 'wordsz': '38vw'},
+   "Daniel's Auto Body Work", 'Auto body · Rosemary Dr, Fontana', ('Body work', 'by Daniel.'), 'Auto body and collision repair at 14827 Rosemary Dr in Fontana. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(909) 815-1258', '14827 Rosemary Dr<br>Fontana, CA', 'Daniel+s+Auto+Body+Work+14827+Rosemary+Dr+Fontana+CA', None, ('', 0),
+   [('', [('Body and collision repair', 'Describe the damage on the call.'), ('Estimates', 'Ask for a price before work starts.'), ('Insurance', 'Ask how they handle claims.')])],
+   (37809558, 37809562), svc_title='Bring the damage.')
+lean('daniels-auto-body-work', 'https://www.google.com/maps/place/?q=place_id:ChIJfy_guUdLw4AR4N5jseaxCSg', None, 0, None)
+mk('teck-collision-repair', {'hero': 'photo', 'ink': '#1F1B16', 'bone': '#F7F3EC', 'acc': '#9A3412', 'star': '#F2C14E', 'h1': '10.6vw', 'stretch': '86%', 'svc': 'rows', 'mark': 'Teck', 'word': 'Teck', 'wordsz': '38vw', 'rowsz': '6.6vw', 'serif': True},
+   'Teck Collision Repair', 'Auto body · Hawthorne Ave, Fontana', ('After a crash,', 'call Teck.'), 'Auto body and collision repair at 14547 Hawthorne Ave in Fontana. Call to describe the problem, ask about hours and get a price before work starts.',
+   '(840) 201-0277', '14547 Hawthorne Ave<br>Fontana, CA', 'Teck+Collision+Repair+14547+Hawthorne+Ave+Fontana+CA', None, ('', 0),
+   [('', [('Body and collision repair', 'Describe the damage on the call.'), ('Estimates', 'Ask for a price before work starts.'), ('Insurance', 'Ask how they handle claims.')])],
+   (20051458, 35149470), svc_title='Bring the damage.')
+lean('teck-collision-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJF7Fgaz9Lw4ARgBB_i6EQ2uc', None, 0, None)
 
 
 # about_label lives in the art dict; move any given as a keyword.

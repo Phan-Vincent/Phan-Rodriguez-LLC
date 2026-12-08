@@ -261,6 +261,8 @@ def nav(s, cls="top"):
 
 def meta(s):
     num, label, _ = s["ratings"][0]
+    if not num:  # no rating to show (no reviews yet, or one the page leaves to the listing)
+        return f'<div class="meta"><p><span class="tag">{s.get("meta_label") or label}</span><br>{esc(s["kicker"])}</p></div>'
     return f'<div class="meta"><strong>{num}<span>★</span></strong><p><span class="tag">{label}</span><br>{esc(s["kicker"])}</p></div>'
 
 
@@ -273,7 +275,7 @@ def hero(s):
         return f'<header class="hero photo" id="top"><div class="hero-img" {img}></div><div class="wrap top">{nav(s)}</div><div class="wrap hb">{h1(s)}{meta(s)}</div></header>'
     if kind == "poster":
         num, label, _ = s["ratings"][0]
-        return f'<header class="hero poster" id="top"><div class="wrap"><div class="top">{nav(s)}</div><p class="tag kick">{esc(s["kicker"])}</p>{h1(s)}<div class="card-img"><div class="hero-img" {img}></div><span class="chip l"><b>{num} ★</b> {label}</span><a class="chip r" href="tel:{t}">Call {s["phone"]} →</a></div></div></header>'
+        return f'<header class="hero poster" id="top"><div class="wrap"><div class="top">{nav(s)}</div><p class="tag kick">{esc(s["kicker"])}</p>{h1(s)}<div class="card-img"><div class="hero-img" {img}></div><span class="chip l">{f"<b>{num} ★</b> " if num else ""}{label}</span><a class="chip r" href="tel:{t}">Call {s["phone"]} →</a></div></div></header>'
     if kind == "split":
         return f'<header class="hero split" id="top"><div class="l"><div class="top">{nav(s)}</div><div>{h1(s)}{meta(s)}</div></div><div class="r"><div class="hero-img" {img}></div></div></header>'
     return f'<header class="hero block" id="top"><div class="wrap"><div class="top">{nav(s)}</div>{h1(s)}<div class="under">{meta(s)}<div class="cta" style="margin:0;justify-content:flex-end;align-items:flex-end"><a class="pill solid" href="tel:{t}">Call {s["phone"]}</a><a class="pill" href="#visit">Hours &amp; directions</a></div></div></div></header><div class="tilt"><div class="hero-img" {img}></div></div>'
@@ -327,7 +329,8 @@ def reviews(s):
     nums = ""
     for num, label, url in s["ratings"]:
         link = f'<a href="{url}" target="_blank" rel="noopener noreferrer">Read the reviews ↗</a>' if url else ""
-        nums += f'<div class="num rv"><strong>{num}<i>★</i></strong><span>{label}</span>{link}</div>'
+        big = f"{num}<i>★</i>" if num else esc(s.get("rev_big", "New"))
+        nums += f'<div class="num rv"><strong>{big}</strong><span>{label}</span>{link}</div>'
     txt = f'<p class="revtxt rv">{esc(s["rev_text"])}</p>' if s.get("rev_text") else ""
     if s.get("track"):
         body = s["track"]

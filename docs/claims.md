@@ -217,3 +217,99 @@ Keep the table format exactly; `tools/leads/sync.py` reads it. Date is YYYY-MM-D
 | 187 | Purrfect Auto Service (Pomona) | Andrew | build | 2026-12-07 | done |
 | 188 | Purrfect Auto Service (Ontario) | Andrew | build | 2026-12-07 | done |
 | 115 | Don Cortez Tire Services (Ontario) | Andrew | build | 2026-12-07 | done |
+| 62 | Diaz Landscape | Andrew | build | 2026-12-07 | done |
+| 64 | Valencia Handyman | Andrew | build | 2026-12-07 | done |
+| 82 | Garcia’s Gardening, tree service | Andrew | build | 2026-12-07 | done |
+| 90 | Ready2List Residential Clean-Ups | Andrew | build | 2026-12-07 | done |
+| 189 | J & V Auto Parts & Accessories | Andrew | build | 2026-12-07 | done |
+| 190 | A-1 Power Equipment - Lawnmower Sales Repair and Service | Andrew | build | 2026-12-07 | done |
+| 191 | Fast Lawn Mower Llc | Andrew | build | 2026-12-07 | done |
+| 192 | Superior Lawn Mower Center | Andrew | build | 2026-12-07 | done |
+| 193 | Reliable Auto Care | Andrew | build | 2026-12-07 | done |
+| 194 | Ben's Auto Care | Andrew | build | 2026-12-07 | done |
+| 196 | Blanca's Auto Accessories | Andrew | build | 2026-12-07 | done |
+| 197 | Leo's Auto Repair | Andrew | build | 2026-12-07 | done |
+| 198 | Garcia's Auto Repair | Andrew | build | 2026-12-07 | done |
+| 200 | Golden Hand Handyman | Andrew | build | 2026-12-07 | done |
+| 201 | Fontana Mechanics | Andrew | build | 2026-12-07 | done |
+| 202 | Diamond Auto Shop | Andrew | build | 2026-12-07 | done |
+| 203 | Ruiz Lawn Service | Andrew | build | 2026-12-07 | done |
+| 204 | City2City Tire Repair San Bernardino | Andrew | build | 2026-12-07 | done |
+| 205 | Complete Auto Repair | Andrew | build | 2026-12-07 | done |
+| 206 | Puentes Gardening Services | Andrew | build | 2026-12-07 | done |
+| 207 | NO JOB TOO SMALL HANDYMAN | Andrew | build | 2026-12-07 | done |
+| 208 | E & S Auto Repair | Andrew | build | 2026-12-07 | done |
+| 209 | Frank Auto Maintenance&Repair | Andrew | build | 2026-12-07 | done |
+| 210 | Landscape Maintenance Unlimited | Andrew | build | 2026-12-07 | done |
+| 211 | Greenland Landscape Inc | Andrew | build | 2026-12-07 | done |
+| 214 | Ramirez Gardening Services | Andrew | build | 2026-12-07 | done |
+| 215 | BFF RENOVATIONS LLC | Andrew | build | 2026-12-07 | done |
+| 217 | Chato's Auto body and Repair | Andrew | build | 2026-12-07 | done |
+| 218 | Car care/Mechanic near you | Andrew | build | 2026-12-07 | done |
+| 219 | Lucky truck and trailer repair fontana | Andrew | build | 2026-12-07 | done |
+| 221 | Arellano’s Auto Repair | Andrew | build | 2026-12-07 | done |
+| 222 | Commercial Garden Maintenance Landscaping | Andrew | build | 2026-12-07 | done |
+| 223 | Spirit Landscaping Inc | Andrew | build | 2026-12-07 | done |
+| 226 | HRPainting909z | Andrew | build | 2026-12-07 | done |
+| 227 | Resource Builders | Andrew | build | 2026-12-07 | done |
+| 228 | JMJ Autobody | Andrew | build | 2026-12-07 | done |
+| 229 | MYM Auto Body Repair | Andrew | build | 2026-12-07 | done |
+| 230 | G & A Landscaping Services | Andrew | build | 2026-12-07 | done |
+| 231 | Mauricio garden and tree service | Andrew | build | 2026-12-07 | done |
+| 232 | American Mowing Chino Hills | Andrew | build | 2026-12-07 | done |
+| 233 | Pelayo Landscaping Services LLC | Andrew | build | 2026-12-07 | done |
+| 234 | Ortiz Gardening Service | Andrew | build | 2026-12-07 | done |
+| 235 | Yard Service | Andrew | build | 2026-12-07 | done |
+| 236 | Federico’s Gardening And Landscaping | Andrew | build | 2026-12-07 | done |
+| 237 | Casa Verde Landscape Maintenance Corp | Andrew | build | 2026-12-07 | done |
+| 238 | Dan's Gardening Services | Andrew | build | 2026-12-07 | done |
+| 239 | Home Services & Handyman | Andrew | build | 2026-12-07 | done |
+| 240 | Devine Handyman | Andrew | build | 2026-12-07 | done |
+| 242 | Handyman Pros Ontario CA | Andrew | build | 2026-12-07 | done |
+| 243 | Larry's Home Repair & Handyman Service | Andrew | build | 2026-12-07 | done |
+| 244 | Semper fi Handyman | Andrew | build | 2026-12-07 | done |
+| 245 | A Plus Handyman Solutions | Andrew | build | 2026-12-07 | done |
+| 246 | Dream Handyman | Andrew | build | 2026-12-07 | done |
+| 247 | J B's Reglaze & Repair | Andrew | build | 2026-12-07 | done |
+| 248 | A & A Handyman | Andrew | build | 2026-12-07 | done |
+| 249 | Fixtures and Fans Handyman | Andrew | build | 2026-12-07 | done |
+| 250 | Angel's One Auto Body | Andrew | build | 2026-12-07 | done |
+| 253 | Arrazola Automotive and Repair | Andrew | build | 2026-12-07 | done |
+| 254 | C P Auto Repair | Andrew | build | 2026-12-07 | done |
+| 256 | A. Amezcua Landscaping | Andrew | build | 2026-12-07 | done |
+| 257 | 4EVERGREEN Landscaping | Andrew | build | 2026-12-07 | done |
+| 258 | Mirabal Landscaping | Andrew | build | 2026-12-07 | done |
+| 259 | THE LANDSCAPER GUYS | Andrew | build | 2026-12-07 | done |
+| 262 | Aleman Gardening | Andrew | build | 2026-12-07 | done |
+| 263 | A-1 Advanced Sprinkler Repair | Andrew | build | 2026-12-07 | done |
+| 264 | EZ HANDYMAN | Andrew | build | 2026-12-07 | done |
+| 265 | California's Handyman | Andrew | build | 2026-12-07 | done |
+| 266 | Jon Jr’s HandyMan & Janitorial services | Andrew | build | 2026-12-07 | done |
+| 267 | A&E Handyman Services | Andrew | build | 2026-12-07 | done |
+| 268 | Casablanca West | Andrew | build | 2026-12-07 | done |
+| 269 | Ruben's Body Shop | Andrew | build | 2026-12-07 | done |
+| 270 | Sixtos Auto Repair- Mobile Mechanic | Andrew | build | 2026-12-07 | done |
+| 271 | Ferris Landscaping LLC | Andrew | build | 2026-12-07 | done |
+| 272 | S & D Landscaping | Andrew | build | 2026-12-07 | done |
+| 274 | Ruiz Gardening | Andrew | build | 2026-12-07 | done |
+| 275 | Inland impire landscaping | Andrew | build | 2026-12-07 | done |
+| 276 | Affordable landscaping material | Andrew | build | 2026-12-07 | done |
+| 277 | Fajardo's Gardening | Andrew | build | 2026-12-07 | done |
+| 278 | TTM Cutting | Andrew | build | 2026-12-07 | done |
+| 279 | Urzuas Handyman | Andrew | build | 2026-12-07 | done |
+| 280 | Handyman Lomeli llc | Andrew | build | 2026-12-07 | done |
+| 281 | Nova's Handyman Services | Andrew | build | 2026-12-07 | done |
+| 282 | Zhang's Remodeling & Home Service | Andrew | build | 2026-12-07 | done |
+| 283 | Mendes Handyman Services | Andrew | build | 2026-12-07 | done |
+| 284 | LeMus Electric & Handyman Inc. | Andrew | build | 2026-12-07 | done |
+| 285 | A 2 Z Home Repair-Maintenance | Andrew | build | 2026-12-07 | done |
+| 286 | KMS HOMEWORKS | Andrew | build | 2026-12-07 | done |
+| 287 | Fenceman Handyman | Andrew | build | 2026-12-07 | done |
+| 288 | Home Repair Services | Andrew | build | 2026-12-07 | done |
+| 289 | Meta Remodeling and Home Improvement Inc | Andrew | build | 2026-12-07 | done |
+| 290 | Paul white handyman | Andrew | build | 2026-12-07 | done |
+| 291 | Meticulous Handyman | Andrew | build | 2026-12-07 | done |
+| 292 | VAGOZZ | Andrew | build | 2026-12-07 | done |
+| 293 | The Patriot Handyman | Andrew | build | 2026-12-07 | done |
+| 294 | Daniel’s Auto Body Work | Andrew | build | 2026-12-07 | done |
+| 295 | Teck Collision Repair Inc. | Andrew | build | 2026-12-07 | done |

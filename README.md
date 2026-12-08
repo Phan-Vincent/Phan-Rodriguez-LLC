@@ -175,6 +175,102 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `purrfect-auto-service-pomona/` | Purrfect Auto Service | Pomona |
 | `purrfect-auto-service-ontario/` | Purrfect Auto Service | Ontario |
 | `don-cortez-tire-services-ontario/` | Don Cortez Tire Services | Ontario |
+| `diaz-landscape/` | Diaz Landscape | Ontario |
+| `valencia-handyman/` | Valencia Handyman | Fontana |
+| `garcias-gardening-tree-service/` | Garcia's Gardening & Tree Service | Chino |
+| `ready2list-clean-ups/` | Ready2List Residential Clean-Ups | Rancho Cucamonga |
+| `j-v-auto-parts/` | J & V Auto Parts & Accessories | Ontario |
+| `a1-power-equipment/` | A-1 Power Equipment | Fontana |
+| `fast-lawn-mower/` | Fast Lawn Mower | Pomona |
+| `superior-lawn-mower-center/` | Superior Lawn Mower Center | Fontana |
+| `reliable-auto-care/` | Reliable Auto Care | Pomona |
+| `bens-auto-care/` | Ben's Auto Care | Rancho Cucamonga |
+| `blancas-auto-accessories/` | Blanca's Auto Accessories | Fontana |
+| `leos-auto-repair/` | Leo's Auto Repair | Fontana |
+| `garcias-auto-repair-pomona/` | Garcia's Auto Repair | Pomona |
+| `golden-hand-handyman/` | Golden Hand Handyman | Fontana |
+| `fontana-mechanics/` | Fontana Mechanics | Fontana |
+| `diamond-auto-shop/` | Diamond Auto Shop | Pomona |
+| `ruiz-lawn-service/` | Ruiz Lawn Service | Fontana |
+| `city2city-tire-repair/` | City2City Tire Repair | Rancho Cucamonga |
+| `complete-auto-repair-pomona/` | Complete Auto Repair | Pomona |
+| `puentes-gardening/` | Puentes Gardening Services | Pomona |
+| `no-job-too-small-handyman/` | No Job Too Small Handyman | Montclair |
+| `e-s-auto-repair/` | E & S Auto Repair | Fontana |
+| `frank-auto-maintenance-repair/` | Frank Auto Maintenance & Repair | Pomona |
+| `landscape-maintenance-unlimited/` | Landscape Maintenance Unlimited | Chino |
+| `greenland-landscape/` | Greenland Landscape Inc | Montclair |
+| `ramirez-gardening-services/` | Ramirez Gardening Services | Ontario |
+| `bff-renovations/` | BFF Renovations | Fontana |
+| `chatos-auto-body-repair/` | Chato's Auto Body & Repair | Fontana |
+| `car-care-mechanic-near-you/` | Car Care Mechanic Near You | Fontana |
+| `lucky-truck-trailer-repair/` | Lucky Truck & Trailer Repair | Fontana |
+| `arellanos-auto-repair/` | Arellano's Auto Repair | Montclair |
+| `commercial-garden-maintenance/` | Commercial Garden Maintenance Landscaping | Fontana |
+| `spirit-landscaping/` | Spirit Landscaping Inc | Rancho Cucamonga |
+| `hrpainting909z/` | HRPainting909z | Fontana |
+| `resource-builders/` | Resource Builders | Ontario |
+| `jmj-autobody/` | JMJ Autobody | Fontana |
+| `mym-auto-body-repair/` | MYM Auto Body Repair | Fontana |
+| `g-a-landscaping/` | G & A Landscaping Services | Upland |
+| `mauricio-garden-tree-service/` | Mauricio Garden & Tree Service | Fontana |
+| `american-mowing-chino-hills/` | American Mowing Chino Hills | Chino Hills |
+| `pelayo-landscaping/` | Pelayo Landscaping Services | Pomona |
+| `ortiz-gardening-service/` | Ortiz Gardening Service | Pomona |
+| `yard-service-claremont/` | Yard Service | Claremont |
+| `federicos-gardening-landscaping/` | Federico's Gardening & Landscaping | Pomona |
+| `casa-verde-landscape/` | Casa Verde Landscape Maintenance | Pomona |
+| `dans-gardening-services/` | Dan's Gardening Services | Rancho Cucamonga |
+| `home-services-handyman/` | Home Services & Handyman | Rancho Cucamonga |
+| `devine-handyman/` | Devine Handyman | Ontario |
+| `handyman-pros-ontario/` | Handyman Pros Ontario | Fontana |
+| `larrys-home-repair/` | Larry's Home Repair & Handyman Service | Rancho Cucamonga |
+| `semper-fi-handyman/` | Semper Fi Handyman | Pomona |
+| `a-plus-handyman-solutions/` | A Plus Handyman Solutions | Fontana |
+| `dream-handyman/` | Dream Handyman | Fontana |
+| `jbs-reglaze-repair/` | J B's Reglaze & Repair | Fontana |
+| `a-a-handyman/` | A & A Handyman | Fontana |
+| `fixtures-and-fans-handyman/` | Fixtures and Fans Handyman | Fontana |
+| `angels-one-auto-body/` | Angel's One Auto Body | Fontana |
+| `arrazola-automotive/` | Arrazola Automotive & Repair | Montclair |
+| `c-p-auto-repair/` | C P Auto Repair | Montclair |
+| `a-amezcua-landscaping/` | A. Amezcua Landscaping | Fontana |
+| `4evergreen-landscaping/` | 4Evergreen Landscaping | Ontario |
+| `mirabal-landscaping/` | Mirabal Landscaping | Chino |
+| `the-landscaper-guys/` | The Landscaper Guys | Chino |
+| `aleman-gardening/` | Aleman Gardening | Rancho Cucamonga |
+| `a1-advanced-sprinkler-repair/` | A-1 Advanced Sprinkler Repair | Rancho Cucamonga |
+| `ez-handyman/` | EZ Handyman | Chino |
+| `californias-handyman/` | California's Handyman | Montclair |
+| `jon-jrs-handyman-janitorial/` | Jon Jr's HandyMan & Janitorial Services | Chino |
+| `a-e-handyman-services/` | A&E Handyman Services | Fontana |
+| `casablanca-west/` | Casablanca West | Ontario |
+| `rubens-body-shop/` | Ruben's Body Shop | Fontana |
+| `sixtos-mobile-mechanic/` | Sixtos Auto Repair | Rancho Cucamonga |
+| `ferris-landscaping/` | Ferris Landscaping LLC | Rancho Cucamonga |
+| `s-d-landscaping/` | S & D Landscaping | Fontana |
+| `ruiz-gardening/` | Ruiz Gardening | Fontana |
+| `inland-empire-landscaping/` | Inland Empire Landscaping | Fontana |
+| `affordable-landscaping-material/` | Affordable Landscaping Material | Pomona |
+| `fajardos-gardening/` | Fajardo's Gardening | Rancho Cucamonga |
+| `ttm-cutting/` | TTM Cutting | Rancho Cucamonga |
+| `urzuas-handyman/` | Urzua's Handyman | Ontario |
+| `handyman-lomeli/` | Handyman Lomeli | Ontario |
+| `novas-handyman-services/` | Nova's Handyman Services | Ontario |
+| `zhangs-remodeling-home-service/` | Zhang's Remodeling & Home Service | Ontario |
+| `mendes-handyman-services/` | Mendes Handyman Services | Ontario |
+| `lemus-electric-handyman/` | LeMus Electric & Handyman | Ontario |
+| `a2z-home-repair/` | A 2 Z Home Repair-Maintenance | Rancho Cucamonga |
+| `kms-homeworks/` | KMS Homeworks | Ontario |
+| `fenceman-handyman/` | Fenceman Handyman | Fontana |
+| `home-repair-services-rc/` | Home Repair Services | Rancho Cucamonga |
+| `meta-remodeling/` | Meta Remodeling & Home Improvement | Montclair |
+| `paul-white-handyman/` | Paul White Handyman | Fontana |
+| `meticulous-handyman/` | Meticulous Handyman | Rancho Cucamonga |
+| `vagozz/` | VAGOZZ | Fontana |
+| `the-patriot-handyman/` | The Patriot Handyman | Montclair |
+| `daniels-auto-body-work/` | Daniel's Auto Body Work | Fontana |
+| `teck-collision-repair/` | Teck Collision Repair | Fontana |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

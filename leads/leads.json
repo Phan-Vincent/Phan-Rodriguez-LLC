@@ -5,7 +5,7 @@
   "do_not_edit": true,
   "counts": {
    "leads": 294,
-   "with_site": 162,
+   "with_site": 258,
    "researched": 135,
    "open_claims": 0
   }
@@ -2856,14 +2856,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "diaz-landscape"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 63,
@@ -2963,14 +2963,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "valencia-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 65,
@@ -4318,14 +4318,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "garcias-gardening-tree-service"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 83,
@@ -4894,14 +4894,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "ready2list-clean-ups"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 91,
@@ -13052,14 +13052,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "j-v-auto-parts"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 190,
@@ -13077,14 +13077,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "a1-power-equipment"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 191,
@@ -13102,14 +13102,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "fast-lawn-mower"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 192,
@@ -13127,14 +13127,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "superior-lawn-mower-center"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 193,
@@ -13152,14 +13152,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "reliable-auto-care"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 194,
@@ -13177,14 +13177,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "bens-auto-care"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 195,
@@ -13227,14 +13227,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "blancas-auto-accessories"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 197,
@@ -13252,14 +13252,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "leos-auto-repair"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 198,
@@ -13277,14 +13277,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "garcias-auto-repair-pomona"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 199,
@@ -13327,14 +13327,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "golden-hand-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 201,
@@ -13352,14 +13352,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "fontana-mechanics"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 202,
@@ -13377,14 +13377,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "diamond-auto-shop"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 203,
@@ -13402,14 +13402,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "ruiz-lawn-service"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 204,
@@ -13427,14 +13427,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "city2city-tire-repair"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 205,
@@ -13452,14 +13452,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "complete-auto-repair-pomona"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 206,
@@ -13477,14 +13477,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "puentes-gardening"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 207,
@@ -13502,14 +13502,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "no-job-too-small-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 208,
@@ -13527,14 +13527,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "e-s-auto-repair"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 209,
@@ -13552,14 +13552,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "frank-auto-maintenance-repair"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 210,
@@ -13577,14 +13577,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "landscape-maintenance-unlimited"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 211,
@@ -13602,14 +13602,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "greenland-landscape"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 212,
@@ -13677,14 +13677,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "ramirez-gardening-services"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 215,
@@ -13702,14 +13702,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "bff-renovations"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 216,
@@ -13752,14 +13752,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "chatos-auto-body-repair"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 218,
@@ -13777,14 +13777,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "car-care-mechanic-near-you"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 219,
@@ -13802,14 +13802,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "lucky-truck-trailer-repair"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 220,
@@ -13852,14 +13852,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "arellanos-auto-repair"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 222,
@@ -13877,14 +13877,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "commercial-garden-maintenance"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 223,
@@ -13902,14 +13902,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "spirit-landscaping"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 224,
@@ -13977,14 +13977,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "hrpainting909z"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 227,
@@ -14002,14 +14002,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "resource-builders"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 228,
@@ -14027,14 +14027,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "jmj-autobody"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 229,
@@ -14052,14 +14052,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "mym-auto-body-repair"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 230,
@@ -14077,14 +14077,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "g-a-landscaping"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 231,
@@ -14102,14 +14102,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "mauricio-garden-tree-service"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 232,
@@ -14127,14 +14127,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "american-mowing-chino-hills"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 233,
@@ -14152,14 +14152,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "pelayo-landscaping"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 234,
@@ -14177,14 +14177,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "ortiz-gardening-service"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 235,
@@ -14202,14 +14202,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "yard-service-claremont"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 236,
@@ -14227,14 +14227,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "federicos-gardening-landscaping"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 237,
@@ -14252,14 +14252,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "casa-verde-landscape"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 238,
@@ -14277,14 +14277,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "dans-gardening-services"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 239,
@@ -14302,14 +14302,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "home-services-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 240,
@@ -14327,14 +14327,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "devine-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 241,
@@ -14377,14 +14377,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "handyman-pros-ontario"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 243,
@@ -14402,14 +14402,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "larrys-home-repair"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 244,
@@ -14427,14 +14427,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "semper-fi-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 245,
@@ -14452,14 +14452,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "a-plus-handyman-solutions"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 246,
@@ -14477,14 +14477,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "dream-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 247,
@@ -14502,14 +14502,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "jbs-reglaze-repair"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 248,
@@ -14527,14 +14527,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "a-a-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 249,
@@ -14552,14 +14552,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "fixtures-and-fans-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 250,
@@ -14577,14 +14577,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "angels-one-auto-body"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 251,
@@ -14652,14 +14652,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "arrazola-automotive"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 254,
@@ -14677,14 +14677,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "c-p-auto-repair"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 255,
@@ -14727,14 +14727,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "a-amezcua-landscaping"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 257,
@@ -14752,14 +14752,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "4evergreen-landscaping"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 258,
@@ -14777,14 +14777,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "mirabal-landscaping"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 259,
@@ -14802,14 +14802,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "the-landscaper-guys"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 260,
@@ -14877,14 +14877,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "aleman-gardening"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 263,
@@ -14902,14 +14902,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "a1-advanced-sprinkler-repair"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 264,
@@ -14927,14 +14927,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "ez-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 265,
@@ -14952,14 +14952,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "californias-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 266,
@@ -14977,14 +14977,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "jon-jrs-handyman-janitorial"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 267,
@@ -15002,14 +15002,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "a-e-handyman-services"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 268,
@@ -15027,14 +15027,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "casablanca-west"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 269,
@@ -15052,14 +15052,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "rubens-body-shop"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 270,
@@ -15077,14 +15077,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "sixtos-mobile-mechanic"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 271,
@@ -15102,14 +15102,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "ferris-landscaping"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 272,
@@ -15127,14 +15127,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "s-d-landscaping"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 273,
@@ -15177,14 +15177,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "ruiz-gardening"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 275,
@@ -15202,14 +15202,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "inland-empire-landscaping"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 276,
@@ -15227,14 +15227,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "affordable-landscaping-material"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 277,
@@ -15252,14 +15252,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "fajardos-gardening"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 278,
@@ -15277,14 +15277,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "ttm-cutting"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 279,
@@ -15302,14 +15302,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "urzuas-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 280,
@@ -15327,14 +15327,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "handyman-lomeli"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 281,
@@ -15352,14 +15352,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "novas-handyman-services"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 282,
@@ -15377,14 +15377,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "zhangs-remodeling-home-service"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 283,
@@ -15402,14 +15402,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "mendes-handyman-services"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 284,
@@ -15427,14 +15427,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "lemus-electric-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 285,
@@ -15452,14 +15452,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "a2z-home-repair"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 286,
@@ -15477,14 +15477,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "kms-homeworks"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 287,
@@ -15502,14 +15502,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "fenceman-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 288,
@@ -15527,14 +15527,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "home-repair-services-rc"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 289,
@@ -15552,14 +15552,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "meta-remodeling"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 290,
@@ -15577,14 +15577,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "paul-white-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 291,
@@ -15602,14 +15602,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "meticulous-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 292,
@@ -15627,14 +15627,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "vagozz"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 293,
@@ -15652,14 +15652,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "the-patriot-handyman"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 294,
@@ -15677,14 +15677,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "daniels-auto-body-work"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   },
   {
    "row": 295,
@@ -15702,14 +15702,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "teck-collision-repair"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-07"
   }
  ]
 }

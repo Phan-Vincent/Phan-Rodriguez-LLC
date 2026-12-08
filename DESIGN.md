@@ -479,3 +479,34 @@ Not built in this pass, with reasons (so nobody re-checks them):
 - 180 On The Go — no phone or address.
 - 183 — closed. 186 — car wash with low ratings.
 - 5, 7, 10, 11, 12 — marked not interested.
+
+## 2026-12-07 — Build batch 21 (96 sites, built from the sheet's own facts)
+
+These are the rows that had never been researched: rows 62, 64, 82 and 90, plus most of rows 189–295. Most are Low priority with few or no reviews. Neither browser was connected, so nothing was read from Google or Yelp beyond what the lead sheet already holds. The generator entries are at the end of `tools/auto-shop-generator/sites_2026_12.py`. The spec that wrote them lives outside the repo, but each entry is plain `mk()` + `lean()`.
+
+What each page uses, and nothing more:
+- **Name, phone and Google rating/count** from the sheet. "Get directions" and "Read the reviews" open the exact Google listing (the sheet's place_id link), not a search.
+- **Rating:** the number is shown only when it is 4.0 or better. Below that, the page shows the review count and the link. With no reviews it says "New · On Google Maps". The generator now supports a rating entry with an empty number (`meta_label`, `rev_big`); every existing site rebuilt byte-identical.
+- **Address:** shown for shops people drive to (auto, body, parts, mower shops, the landscaping-material yard). Handyman, gardening and landscaping listings mostly give a home address, so those pages say "Comes to you" plus the sheet's area instead of printing the street.
+- **Hours:** none on file, so every page says "Call for hours".
+- **Services:** only what the Google category or the business name says (Smog, Tire, Tree, Sprinkler, Reglaze, Electric, Janitorial, Fence, Remodeling, Painting, Mobile, Truck and Trailer, Lawn Mower Sales/Repair). Anything else is phrased as a question for the call ("Ask whether they deliver"). There are no review quotes, invented claims or years in business.
+- New Pexels photos were added to the pool (gardening, pruning, lawn mowing, carpentry, drills, painting, plumbing, tire change, polishing); the build's reuse check passed.
+
+QA: Playwright at 1440 and 390 for all 96, with no horizontal overflow and no page errors. Spot-checked screenshots for J & V Auto Parts (hidden rating), Valencia Handyman, The Patriot Handyman and Sixtos (mobile).
+
+Flags for the call:
+- **Reliable Auto Care (193):** the sheet says Claremont, but 615 E Arrow Hwy sits next to Purrfect's 621 E Arrow Hwy, which both listings put in Pomona. The page uses Pomona.
+- **Ben's Auto Care (194):** the sheet writes "9795 Foothill Blvd S"; the page prints 9795 Foothill Blvd. Ask whether the S is a unit.
+- **Service areas** come from the sheet's "Area (approx.)" column. Handyman Pros Ontario (242) is filed under Fontana. American Mowing (232) uses Chino Hills, its own name.
+- **Inland Empire Landscaping (275):** the Google listing spells it "Inland impire landscaping"; the page uses the normal spelling.
+- **Chato's (217)** is Unit 3 at 16624 Ceres Ave, the same building as Mailo's Auto Repair (row 14, different phone). **Arellano's (221)** and **Arrazola (253)** are Suites C and D at 5512 Arrow Hwy, next to All Gear (row 113).
+- **Car Care Mechanic Near You (218):** Google's address on Tokay Ave looks residential; the page shows it because the listing does.
+- **Complete Auto Repair (205)** has no address on Google; the page asks callers for the location. Row 220 has the same name, no phone and no address, so it was not built separately.
+- Non-local area codes: 818 (82), 951 (209, 281), 626 (222, 229, 257, 282), 323 (244, 246), 760 (249), 702 (266), 714 (291), 833 (271), 840 (295).
+
+Not built, with reasons:
+- 26 Ontario Mills Tire Pros — 1000 N Ontario Mills Dr now appears in tire-dealer listings as Big Brand Tire & Service (a chain with its own site), with another phone. Confirm before building.
+- 195 Express Smog Repair — same address as Diamond Auto Center (row 38), which has a site. Hold like row 91.
+- No phone on the sheet, so no tap-to-call: 199, 212, 213, 216, 220, 224, 225, 241, 251, 252, 255, 260, 273.
+- 261 Merchants Landscape Services — same company as row 172, which has its own site.
+- 5, 7, 10, 11, 12 — marked not interested.
