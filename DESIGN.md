@@ -555,3 +555,11 @@ Andrew asked for a new statewide list of businesses with no website, with sites 
 - **Built:** Nicks Auto Repair & Electrical, Sal & Sons Auto Service, El Caballo Auto Repair, The Pistons Auto Repair Center, Bob's Auto and Tire Service, Vilchez Auto Care, Rollings Auto Services, A A Smog & Auto Repair, Franklin Auto Repair, A&B Transmission & Automotive. QA: `tools/qa/bugscan.py` at 1440 and 390 was clean on all 10.
 - **Flags:** The Pistons and Bob's use 951 numbers. Franklin's Google hours are open Sunday and closed Saturday, so the page notes them as listed.
 - `tools/qa/bugscan.py` and `tools/qa/shot.py` now live in the repo so scheduled runs can use them.
+
+## 2026-12-14 — Build batch CA-2 (2 sites, San Bernardino barbers) and the two-hour schedule
+
+- **Search:** "barber shop in San Bernardino, CA" turned up 56 listings with no Website button on the search card. The list now has 94 leads, 67 of them High priority.
+- **Card vs. listing:** of the 5 barbers researched, Guards Down, DoubleZero and Tier One show their own websites on the full listing, so they were skipped with a note. The other two link only a Squire booking page (The Barbers Club) or a Linktree (The Essential Barber Club), so they were built. `docs/CALIFORNIA.md` now says the listing check is the one that counts, and that booking or link pages are not websites.
+- **Built:** The Barbers Club (fades, walk-ins and respectful staff are its top review topics) and The Essential Barber Club (attention to detail; reviewers name Steve, who opened it). Their photos come from a Pexels "barber fade" search. QA was clean at 1440 and 390.
+- **Flag:** The Barbers Club uses a 951 number.
+- **Schedule:** a scheduled task, "California concept sites — build run", now runs every two hours (at :38) on Andrew's computer and follows `docs/CALIFORNIA.md`. It needs the Claude desktop app open for the built-in browser.

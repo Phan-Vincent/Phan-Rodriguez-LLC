@@ -1,0 +1,56 @@
+The Barbers Club|4.9|791|Barber shop|379 N E St||ChIJDW6lO1dTw4ARfjTiV-KR0EM
+Guards Down Barbershop|4.9|345|Barber shop|4008 University Pkwy||ChIJEVjN1oxTw4AR46iLDbfoJ7g
+Invictus Barber Company|4.5|134|Barber shop|4434 University Pkwy Ste k||ChIJ0wG_89NRw4ARoG5RACx7Uss
+DoubleZero Barbershop|4.9|271|Barber shop|891 Harriman Pl b||ChIJy1pV-U6r3IARZ8iHIAyfjnE
+The Fade Factory Barbershop|4.6|176|Barber shop|433 S Waterman Ave # G||ChIJd9Pn4a2s3IARzRL6e8vyEHY
+Venados barbershop San Bernardino|5.0|57|Barber shop|1184 W 2nd St Ste 211||ChIJx7qhjBpTw4ARMIbrhcLZvxw
+Catch A Fade Barber|4.3|67|Barber shop|1760 W Highland Ave||ChIJ1U_mdlBSw4ARun527h2wt98
+Lavish Barber Lounge|4.5|80|Barber shop|1353 W Mill St Unit 116||ChIJC-tL3M1Tw4ARWTcdd_-GoQE
+A Cut Above the Rest North San Bernardino|4.2|100|Barber shop|2999 Kendall Dr Ste 215||ChIJG-5lBXZRw4ARPpE2QAv_1lk
+Tier One Barber Salon|4.5|299|Barber shop|4096 N Sierra Way||ChIJi45I0-5Tw4ARs806q55nBY4
+Majestic Cuts Barber Shop|4.1|108|Barber shop|2601 Del Rosa Ave N Unit 99||ChIJk1aQxo5Uw4ARgEq9CLXcWeg
+Prolific Barber Co|5.0|43|Barber shop|1689 Kendall Dr # J||ChIJDzDStRRNw4ARRFDgiQQHNoM
+The Peculiar Barbershop|5.0|34|Barber shop|210 E Highland Ave||ChIJu3cCaQBTw4ARZsirtinfeVc
+City Men's Studio|4.8|78|Barber shop|129 E 3rd St||ChIJM_c3X0lTw4ARNwYeDMX3_XY
+New Creation Barber Lounge|4.7|70|Barber shop|1455 W Highland Ave #116||ChIJma7CMLdTw4ARyEWpTUGBEzY
+Sam's Barber Shop & Salon|4.3|205|Barber shop|7257 Sterling Ave #3||ChIJu2KjU8dUw4AR1NwqcbtRbgk
+Barber Luis Ramos|5.0|10|Barber shop|182 W 5th St||ChIJVWfb1OFTw4ARXv4NI2uO5Oo
+The Essential Barber Club|5.0|157|Barber shop|965 S E St J||ChIJmZo3P_ut3IAR3ZwRLSnKpGY
+Cutthroat Barbers|4.9|44|Barber shop|209 E Highland Ave Ste C||ChIJG6thYj9Tw4ARRqXML__yHsI
+Pulga cutz barbershop|4.6|39|Barber shop|555 S Mt Vernon Ave Ste H||ChIJcVB-w-NTw4AR8dybReA3Sls
+Straight Taperz|4.5|90|Barber shop|1241 W Base Line St||ChIJ8w3w0gJTw4ARTfveJ1ePMbM
+Real Super Fades Barber Shop|4.1|126|Barber shop|1100 W Base Line St||ChIJz0M4VhtTw4ARqQyGlNxZ2oI
+The Barbers|4.4|13|Barber shop|2075 E Highland Ave # E||ChIJl8VDCk1Vw4ARD3G-I1vRHb8
+Lola's Barbershop and Beauty Salon|4.3|128|Barber shop|731 W Highland Ave||ChIJ9ftODKdTw4ARAWtpXoE02-8
+Flex Fades Studio|4.2|59|Barber shop|165 W Hospitality Ln Ste 23||ChIJvatmsUWt3IAR7QO1VBxMX7U
+Imperio Barber Shop|4.3|126|Barber shop|618 S Mt Vernon Ave #135th||ChIJodfFqipTw4AR6Bur7D1MZ5M
+Five Beautiz Barber & Beauty Shop|4.4|109|Barber shop|1050 Kendall Dr C||ChIJ3Savte5Tw4ARHVw44yKO5js
+Luxury Cuts|4.5|82|Barber shop|1357 Kendall Dr #17||ChIJ3ySNOitSw4ARfLZVNRq0_yA
+Edge.Wise Barber Shop & Braiding Salon - San Bernardino|4.7|430|Barber shop|650 S E St C||ChIJwedmZMms3IARGyES3h-4cEY
+El Tigre barber shop|4.5|91|Barber shop|888 E Highland Ave||ChIJueazoOZVw4ARaMdXKxW_O8k
+A’S BARBERSHOP|4.1|94|Barber shop|738 S Waterman Ave A-6||ChIJMV_Vsrqs3IARwAkd3lvfkW8
+Tapers Fades|4.4|142|Barber shop|545 W Base Line St||ChIJtdjsrGNSw4ARjEnFZllpDF4
+Starting Five Barber Shop|4.1|190|Barber shop|2348 Sterling Ave||ChIJXYpkTu1Uw4AR0b1CjXcCebo
+Holy Ground Barber & Beauty|4.9|84|Barber shop|3482 Del Rosa Ave N||ChIJ99AeXbRVw4ARh4zA6Glxekc
+Highland Barber & Beauty|4.3|105|Barber shop|1044 W Highland Ave||ChIJrRE0GqlTw4ARK7o2OlHE4jo
+Fades of Glory|4.2|77|Barber shop|1996 W Highland Ave #6504||ChIJXR7sLUNSw4ARzUv4DQBmM-g
+Elisa's Barber & Beauty Shop|4.7|243|Beauty salon|637 N Mt Vernon Ave||ChIJQQ_P70JTw4ARLXavnlM6B3I
+Gentlemen's Barbershop By Sol|4.7|91|Barber shop|7750 Palm Ave Suite.M||ChIJW-aEIrmr3IAR8YtrqVjfJNY
+Yeyas beauty & barbershop|4.7|17|Barber shop|2367 Sterling Ave||ChIJNXUUUe1Uw4ARf4SV2YdRuag
+So Many Ways Barbershop|4.7|60|Barber shop|129 E 3rd St||ChIJjQoXbD1Vw4ARtvYpcJ0m4NA
+Licha Barber & Beauty Salon|4.6|135|Barber shop|1359 E Highland Ave||ChIJ-wyGF4VUw4ARxYj4v4dFk8E
+Fresh Cuts|4.4|133|Barber shop|2724 N Waterman Ave||ChIJNQxNyIJTw4ARVCUygQexaKY
+Studio B Barbershop|4.5|33|Barber shop|3271 N E St||ChIJawSjgJFTw4ARlSpinoDasU4
+Adriana's Barber & Beauty|4.7|38|Hair salon|748 W 3rd St||ChIJtz4bVTpTw4ARZQHGMhQ6m8k
+Aleman's Beauty Salon & Barber Shop|4.8|91|Hair salon|208 E Highland Ave||ChIJTcvnAHdTw4ARpS1kU9YZTbM
+Faded throne gentlemen salon|5.0|5|Barber shop|242 W 5th St||ChIJ33O_rEdTw4ARBZEfcw2pW9c
+SBCuts|3.6|13|Barber shop|182 W 5th St||ChIJA7_gbHVTw4ARGwhchWUWSUw
+The Machinist Barbershop|4.8|40|Barber shop|486 S Rancho Ave||ChIJ2dQR4shSw4ARErvjT04B6aY
+"La Diferencia" Beauty & Barber shop|4.5|26|Barber shop|327 S Mt Vernon Ave||ChIJv-6sqO1Tw4ARu7bKQI7U90A
+D & T's Old Fashioned Barber|4.4|47|Barber shop|974 Kendall Dr #6||ChIJh6Mg4c9Tw4AR267o-cqsYnM
+Luv'd Ones Barber SHOP|4.2|94|Barber shop|131 E Highland Ave||ChIJn8bOYHZTw4ARySXGi5cjGDY
+The Experience Barber & Braids|5.0|14|Barber shop|415 W 16th St||ChIJYbkTcENTw4ARvpb1yTvwKno
+El Corte Studio|4.7|36|Barber shop|1618 E Highland Ave||ChIJOeD6CKlVw4ARnXQievvw_98
+D1 Barber Shop|5.0|16|Barber shop|420 E Hospitality Ln Ste 1 a||ChIJY3G1ayCt3IAR8rjCYHaPJok
+Porfi's Barber & Beauty|4.1|62|Beauty salon|3205 Kendall Dr||ChIJgUVdGNhRw4ARMvduKHM8NzE
+Cappas Cutz|5.0|4|Barber shop|2549 Sepulveda Ave||ChIJWcgDjhNTw4ARRpWHVy4rUfo

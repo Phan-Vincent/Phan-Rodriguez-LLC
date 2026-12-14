@@ -35,6 +35,10 @@ Andrew's hands can't do click-heavy work, so do everything yourself and keep any
    - On any google.com page, store the snippet once: `localStorage.__lr = <listing_research.js expression as a string>`.
      After that, for each lead, `navigate` to its `maps` URL and run `await eval(localStorage.__lr)`. That reads the
      category, address, phone, website, closed status, hours, review-topic chips and the first reviews.
+   - The search card can miss a website. Barbers and salons often show "Book online" instead, and 3 of the first 5
+     barbers checked had real sites, so the listing check is the one that counts. A booking or link page (Squire,
+     Booksy, Vagaro, Linktree, Instagram) is not a website: build the site, and say which page they use in the lead's `note`.
+   - The phone is often missing from the search card (barbers, salons); take it from the listing and set the lead's `phone`.
    - **Skip** a lead that shows a website, is closed, or has no phone. Write the reason in its `note`, set `status` to `"skipped"`,
      and run `--export`.
    - Batch 4–5 listings per `browser_batch`. Each `javascript_tool` call times out at 45 s.

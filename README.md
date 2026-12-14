@@ -288,6 +288,8 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `aa-smog-auto-repair/` | A A Smog & Auto Repair | San Bernardino |
 | `franklin-auto-repair-sb/` | Franklin Auto Repair | San Bernardino |
 | `ab-transmission-automotive/` | A&B Transmission & Automotive | San Bernardino |
+| `the-barbers-club-sb/` | The Barbers Club | San Bernardino |
+| `the-essential-barber-club/` | The Essential Barber Club | San Bernardino |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

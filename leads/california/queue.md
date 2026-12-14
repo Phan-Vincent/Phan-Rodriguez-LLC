@@ -16,7 +16,7 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [ ] house cleaning in San Bernardino, CA
 - [ ] taqueria in San Bernardino, CA
 - [ ] bakery in San Bernardino, CA
-- [ ] barber shop in San Bernardino, CA
+- [x] barber shop in San Bernardino, CA
 - [ ] nail salon in San Bernardino, CA
 - [ ] hair salon in San Bernardino, CA
 
