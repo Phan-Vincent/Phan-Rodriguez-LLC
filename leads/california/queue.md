@@ -5,10 +5,10 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 
 ## San Bernardino
 - [x] auto repair in San Bernardino, CA
-- [ ] auto body shop in San Bernardino, CA
-- [ ] tire shop in San Bernardino, CA
-- [ ] landscaping in San Bernardino, CA
-- [ ] handyman in San Bernardino, CA
+- [x] auto body shop in San Bernardino, CA
+- [x] tire shop in San Bernardino, CA
+- [x] landscaping in San Bernardino, CA
+- [x] handyman in San Bernardino, CA
 - [ ] plumber in San Bernardino, CA
 - [ ] electrician in San Bernardino, CA
 - [ ] roofing contractor in San Bernardino, CA

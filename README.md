@@ -290,6 +290,16 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `ab-transmission-automotive/` | A&B Transmission & Automotive | San Bernardino |
 | `the-barbers-club-sb/` | The Barbers Club | San Bernardino |
 | `the-essential-barber-club/` | The Essential Barber Club | San Bernardino |
+| `jaimes-body-shop/` | Jaimes Body Shop | San Bernardino |
+| `oem-garage/` | O.E.M. Garage | San Bernardino |
+| `bates-auto-body/` | Bates Auto Body | San Bernardino |
+| `arys-tires-shop-auto-repair/` | Ary's Tires & Auto Repair | San Bernardino |
+| `blessings-tire-shop/` | Blessings Tire Shop | San Bernardino |
+| `joses-tire-shop/` | Jose's Tire Shop | San Bernardino |
+| `mannys-tire-shop/` | Manny's Tire Shop | San Bernardino |
+| `victors-tire-shop/` | Victor's Tire Shop | San Bernardino |
+| `an-landscaping/` | A&N Landscaping | San Bernardino |
+| `brians-handyman-services/` | Brian's Handyman Services | San Bernardino |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

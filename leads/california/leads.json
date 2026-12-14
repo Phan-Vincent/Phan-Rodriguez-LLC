@@ -2141,6 +2141,1663 @@
    "priority": "Low",
    "status": "new",
    "added": "2026-12-14"
+  },
+  {
+   "id": 95,
+   "name": "Jaimes Body Shop",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "San Bernardino",
+   "address": "275 S Muscott St",
+   "phone": "(909) 884-1780",
+   "rating": 4.8,
+   "reviews": 24,
+   "place_id": "ChIJrT6faNpSw4ARxY5QvxzBLpc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJrT6faNpSw4ARxY5QvxzBLpc",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "jaimes-body-shop",
+    "short": "Jaimes Body Shop",
+    "mark": "Jaimes",
+    "word": "Jaimes",
+    "kicker": "Auto body shop · S Muscott St, San Bernardino",
+    "h1": [
+     "Family body shop,",
+     "honest work."
+    ],
+    "lede": "A family-owned body shop on South Muscott Street in San Bernardino, open six days. Google reviewers mention honesty and fast turnaround, and one says he has brought cars here for more than 30 years.",
+    "street": "275 S Muscott St",
+    "zip": "92410",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 2:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Straight talk, solid work.",
+    "services": [
+     [
+      "Body repair",
+      "The shop's category on Google."
+     ],
+     [
+      "Quick turnaround",
+      "Speed comes up in Google reviews."
+     ],
+     [
+      "Estimates",
+      "Call and describe the damage."
+     ]
+    ],
+    "photos": [
+     [
+      37809552,
+      "A mechanic using hand tools to repair a car body"
+     ],
+     [
+      41358035,
+      "A worker polishing a red sedan"
+     ]
+    ],
+    "rev_text": "Honesty is the top Google review topic, followed by speed and the quality of the job."
+   },
+   "note": "Researched Dec 14: no website on the listing."
+  },
+  {
+   "id": 96,
+   "name": "O.E.M. Garage",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "San Bernardino",
+   "address": "760 E Central Ave Ste 2",
+   "phone": "(951) 220-3034",
+   "rating": 5.0,
+   "reviews": 26,
+   "place_id": "ChIJXcKmX8ut3IARoxfRJ2dxpzM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXcKmX8ut3IARoxfRJ2dxpzM",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "oem-garage",
+    "short": "O.E.M. Garage",
+    "mark": "O.E.M.",
+    "word": "OEM",
+    "kicker": "Auto body and paint · E Central Ave, San Bernardino",
+    "h1": [
+     "Paint that matches,",
+     "claims handled."
+    ],
+    "lede": "A collision and paint shop in Suite 2 on East Central Avenue in San Bernardino, open weekdays. Google reviewers mention a professional, trustworthy team, careful paint matching and help with insurance claims.",
+    "street": "760 E Central Ave, Suite 2",
+    "zip": "92408",
+    "hours": [
+     "7:00 AM – 3:30 PM",
+     "7:00 AM – 3:30 PM",
+     "7:00 AM – 3:30 PM",
+     "7:00 AM – 3:30 PM",
+     "7:00 AM – 3:30 PM",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Body, paint, paperwork.",
+    "services": [
+     [
+      "Collision repair",
+      ""
+     ],
+     [
+      "Paint matching",
+      "Paint match and paint jobs come up in reviews."
+     ],
+     [
+      "Insurance claims",
+      "Reviewers say the shop worked with their insurer."
+     ],
+     [
+      "Truck repair",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      41253512,
+      "A blue automotive spray gun in a paint shop"
+     ],
+     [
+      41253508,
+      "An HVLP spray gun with body shop tools"
+     ]
+    ],
+    "rev_text": "'Professional team' and 'trustworthy' lead the Google review topics, each in 5 reviews, with attention to detail close behind."
+   },
+   "note": "Researched Dec 14: no website on the listing. 951 number."
+  },
+  {
+   "id": 97,
+   "name": "Bates Auto Body",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "San Bernardino",
+   "address": "161 W Mill St",
+   "phone": "(909) 884-6468",
+   "rating": 4.3,
+   "reviews": 51,
+   "place_id": "ChIJKfSgHrSs3IARs2LVXC5Sf2Q",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJKfSgHrSs3IARs2LVXC5Sf2Q",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "bates-auto-body",
+    "short": "Bates Auto Body",
+    "mark": "Bates",
+    "word": "Bates",
+    "kicker": "Auto body shop · W Mill St, San Bernardino",
+    "h1": [
+     "The Bates family,",
+     "on your bodywork."
+    ],
+    "lede": "A family-run body shop on West Mill Street in San Bernardino, open weekdays. Google reviewers mention the quality of the work most, and one names Brian Jr. when describing a big repair.",
+    "street": "161 W Mill St",
+    "zip": "92408",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Fixed right, family run.",
+    "services": [
+     [
+      "Body repair",
+      "'Work' is mentioned in 10 Google reviews."
+     ],
+     [
+      "Larger repairs",
+      "Call to ask about timing for a big job."
+     ],
+     [
+      "Estimates",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      12114680,
+      "A mechanic in safety gear welding a car body"
+     ],
+     [
+      37809577,
+      "A technician repairing a vehicle in a shop"
+     ]
+    ],
+    "rev_text": "The work itself is the top Google review topic (10 reviews), followed by car care and body work."
+   },
+   "note": "Researched Dec 14: no website on the listing. Same street address as Guates Tires (161 W Mill St)."
+  },
+  {
+   "id": 98,
+   "name": "sos auto repair shop",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "San Bernardino",
+   "address": "1180 E 9th St A-3",
+   "phone": "(909) 332-9918",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJx5mjHLBVw4ARNoRYZLemXqc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJx5mjHLBVw4ARNoRYZLemXqc",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 99,
+   "name": "H & L Auto Body",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "San Bernardino",
+   "address": "2250 Cabrera Ave",
+   "phone": "(909) 880-0213",
+   "rating": 4.9,
+   "reviews": 12,
+   "place_id": "ChIJJ-Vtf1FSw4ARBg5v450gtmk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJ-Vtf1FSw4ARBg5v450gtmk",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 100,
+   "name": "Jose's Tire Shop",
+   "category": "Used tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "687 W Highland Ave",
+   "phone": "(909) 881-0119",
+   "rating": 4.5,
+   "reviews": 508,
+   "place_id": "ChIJy0KzQ6dTw4AR2PphU-MZJMI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJy0KzQ6dTw4AR2PphU-MZJMI",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "joses-tire-shop",
+    "short": "Jose's Tire Shop",
+    "mark": "Jose's",
+    "word": "Jose's",
+    "kicker": "Used tire shop · W Highland Ave, San Bernardino",
+    "h1": [
+     "Hard-to-find sizes,",
+     "family owned."
+    ],
+    "lede": "A family-owned used tire shop on West Highland Avenue in San Bernardino, open every day. Google reviewers mention caring staff and a wide tire selection, including hard-to-find sizes, and one names Alex.",
+    "street": "687 W Highland Ave",
+    "zip": "92405",
+    "hours": [
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "9:00 AM – 2:00 PM"
+    ],
+    "svc_title": "Selection and service.",
+    "services": [
+     [
+      "Used tires",
+      "Tire selection comes up in 9 reviews."
+     ],
+     [
+      "Flat repair",
+      ""
+     ],
+     [
+      "Tire balancing",
+      ""
+     ],
+     [
+      "Rim repair",
+      "One reviewer had an alloy rim fixed."
+     ]
+    ],
+    "photos": [
+     [
+      3283430,
+      "Piles of used tires in a warehouse"
+     ],
+     [
+      8985925,
+      "A car wheel in an auto repair shop"
+     ]
+    ],
+    "rev_text": "'Caring staff' comes up in 12 Google reviews, and tire selection in 9."
+   },
+   "note": "Researched Dec 14: no website on the listing."
+  },
+  {
+   "id": 101,
+   "name": "Alicia’s Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "1219 N Lugo Ave",
+   "phone": "(909) 513-9273",
+   "rating": 4.5,
+   "reviews": 75,
+   "place_id": "ChIJ6wzVGfxTw4AR8i2JNeF1Rh4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ6wzVGfxTw4AR8i2JNeF1Rh4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 102,
+   "name": "Ary’s Tires Shop & Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "1292 N H St",
+   "phone": "(909) 379-9250",
+   "rating": 4.8,
+   "reviews": 354,
+   "place_id": "ChIJZU3UNQBTw4AR65G29kuhFRU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJZU3UNQBTw4AR65G29kuhFRU",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "arys-tires-shop-auto-repair",
+    "short": "Ary's Tires & Auto Repair",
+    "mark": "Ary's",
+    "word": "Ary's",
+    "kicker": "Tires and auto repair · N H St, San Bernardino",
+    "h1": [
+     "Used tires,",
+     "seven days a week."
+    ],
+    "lede": "A tire and repair shop on North H Street in San Bernardino, open every day. Google reviewers mention polite staff most often, along with used tires, oil changes, alignments and no upselling.",
+    "street": "1292 N H St",
+    "zip": "92405",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM"
+    ],
+    "svc_title": "Tires, oil, brakes.",
+    "services": [
+     [
+      "Used tires",
+      "Mentioned in 10 Google reviews."
+     ],
+     [
+      "Oil changes",
+      ""
+     ],
+     [
+      "Alignments",
+      ""
+     ],
+     [
+      "Brakes",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      29274554,
+      "Rows of stacked used tires"
+     ],
+     [
+      3806288,
+      "A mechanic performing a wheel alignment"
+     ]
+    ],
+    "rev_text": "'Polite staff' comes up in 17 Google reviews, more than any other topic."
+   },
+   "note": "Researched Dec 14: no website on the listing. Google lists it as Tire service."
+  },
+  {
+   "id": 103,
+   "name": "Discount Tire & Service Centers San Bernardino",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "101 W Base Line St",
+   "phone": "(909) 884-6844",
+   "rating": 4.4,
+   "reviews": 1057,
+   "place_id": "ChIJbTU832tTw4ARMl2zUowLA2E",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbTU832tTw4ARMl2zUowLA2E",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 104,
+   "name": "California Tires & Wheels",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "568 S Waterman Ave",
+   "phone": "(909) 890-0047",
+   "rating": 4.4,
+   "reviews": 361,
+   "place_id": "ChIJnQxCKa6s3IAR1nnkb_HBx30",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJnQxCKa6s3IAR1nnkb_HBx30",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 105,
+   "name": "Top Tier Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "3552 Cajon Blvd",
+   "phone": "(909) 880-1636",
+   "rating": 4.5,
+   "reviews": 187,
+   "place_id": "ChIJmcfw8iJSw4ARJ_8d8wmNJaw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJmcfw8iJSw4ARJ_8d8wmNJaw",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 106,
+   "name": "Koritas Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "2137 W Highland Ave",
+   "phone": "(909) 880-3948",
+   "rating": 3.8,
+   "reviews": 207,
+   "place_id": "ChIJq6qqqjVTw4AR3FHmgETTiG8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJq6qqqjVTw4AR3FHmgETTiG8",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 107,
+   "name": "El Venado Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "3512 Cajon Blvd",
+   "phone": "(909) 474-9238",
+   "rating": 4.3,
+   "reviews": 318,
+   "place_id": "ChIJHbpRziJSw4ARrkIb2rjlWtc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJHbpRziJSw4ARrkIb2rjlWtc",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 108,
+   "name": "Chabelo's New & Used Tires",
+   "category": "Used tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "1632 W 5th St",
+   "phone": "(909) 888-0250",
+   "rating": 4.4,
+   "reviews": 121,
+   "place_id": "ChIJxSWhZOdSw4ARqiS91NJpML4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJxSWhZOdSw4ARqiS91NJpML4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 109,
+   "name": "Los Dos Amigos Tire Shop",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "1962 W Rialto Ave",
+   "phone": "(909) 379-3550",
+   "rating": 4.5,
+   "reviews": 84,
+   "place_id": "ChIJNx5WPcRSw4AR3dWhijzavbA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJNx5WPcRSw4AR3dWhijzavbA",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 110,
+   "name": "Manny's Tire Shop",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "1248 N Mt Vernon Ave",
+   "phone": "(909) 835-0986",
+   "rating": 4.7,
+   "reviews": 123,
+   "place_id": "ChIJRbk2mQJTw4ARqw-FQso3luM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJRbk2mQJTw4ARqw-FQso3luM",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "mannys-tire-shop",
+    "short": "Manny's Tire Shop",
+    "mark": "Manny's",
+    "word": "Manny's",
+    "kicker": "Tire shop · N Mt Vernon Ave, San Bernardino",
+    "h1": [
+     "New tires,",
+     "and Manny picks up."
+    ],
+    "lede": "A tire shop on North Mount Vernon Avenue in San Bernardino, open Monday to Saturday. Google reviewers mention new tires and warranties most, and say Manny answers the phone.",
+    "street": "1248 N Mt Vernon Ave",
+    "zip": "92411",
+    "hours": [
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 4:00 PM",
+     "Closed"
+    ],
+    "svc_title": "New, used, patched.",
+    "services": [
+     [
+      "New tires",
+      "Mentioned in 8 Google reviews."
+     ],
+     [
+      "Used tires",
+      ""
+     ],
+     [
+      "Tire patching",
+      ""
+     ],
+     [
+      "Rims",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      36202185,
+      "Alloy wheels on display"
+     ],
+     [
+      8985666,
+      "A mechanic checking a tire under a lifted car"
+     ]
+    ],
+    "rev_text": "New tires lead the Google review topics, followed by warranty questions and used tires."
+   },
+   "note": "Researched Dec 14: no website on the listing."
+  },
+  {
+   "id": 111,
+   "name": "Victor's Tire Shop",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "635 W Highland Ave",
+   "phone": "(909) 883-3826",
+   "rating": 4.6,
+   "reviews": 176,
+   "place_id": "ChIJJYUMUqdTw4ARTsVPNFKK4J4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJYUMUqdTw4ARTsVPNFKK4J4",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "note": "Researched Dec 14: no website on the listing.",
+   "site": {
+    "folder": "victors-tire-shop",
+    "short": "Victor's Tire Shop",
+    "mark": "Victor's",
+    "word": "Victor's",
+    "kicker": "Tire shop · W Highland Ave, San Bernardino",
+    "h1": [
+     "Used tires,",
+     "straight alignments."
+    ],
+    "lede": "A tire shop on West Highland Avenue in San Bernardino, open Monday to Saturday. Google reviewers mention used tires, wheel alignments and rotations, and describe the team as honest and kind.",
+    "street": "635 W Highland Ave",
+    "zip": "92405",
+    "hours": [
+     "8:30 AM – 5:00 PM",
+     "8:30 AM – 5:00 PM",
+     "8:30 AM – 5:00 PM",
+     "8:30 AM – 5:00 PM",
+     "8:30 AM – 5:00 PM",
+     "8:30 AM – 3:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Tires and alignments.",
+    "services": [
+     [
+      "Used tires",
+      "The top Google review topic."
+     ],
+     [
+      "Wheel alignment",
+      ""
+     ],
+     [
+      "Tire rotation",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      38448742,
+      "A close-up of piled used tires"
+     ],
+     [
+      6720498,
+      "A mechanic aligning truck wheels in a workshop"
+     ]
+    ],
+    "rev_text": "Used tires and wheel alignments lead the Google review topics, with honest, kind staff close behind."
+   }
+  },
+  {
+   "id": 112,
+   "name": "Blessings Tire Shop",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "455 S D St Unit 2",
+   "phone": "(909) 269-3272",
+   "rating": 4.9,
+   "reviews": 44,
+   "place_id": "ChIJd8e-4Net3IAR1GcZUK3UqVc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJd8e-4Net3IAR1GcZUK3UqVc",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "blessings-tire-shop",
+    "short": "Blessings Tire Shop",
+    "mark": "Blessings",
+    "word": "Blessings",
+    "kicker": "Tire shop · S D St, San Bernardino",
+    "h1": [
+     "Leaking tire?",
+     "Head up D Street."
+    ],
+    "lede": "A tire shop in Unit 2 on South D Street in San Bernardino, open Monday to Saturday. Google reviewers mention tire fixes most, along with flat repairs, brakes, used tires and kind owners.",
+    "street": "455 S D St, Unit 2",
+    "zip": "92401",
+    "hours": [
+     "9:30 AM – 5:30 PM",
+     "9:30 AM – 5:30 PM",
+     "9:30 AM – 5:30 PM",
+     "9:30 AM – 5:30 PM",
+     "9:30 AM – 5:30 PM",
+     "9:30 AM – 5:30 PM",
+     "Closed"
+    ],
+    "svc_title": "Fixes, flats, brakes.",
+    "services": [
+     [
+      "Tire fixes",
+      "The top Google review topic."
+     ],
+     [
+      "Flat repair",
+      ""
+     ],
+     [
+      "Used tires",
+      ""
+     ],
+     [
+      "Brakes and oil changes",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      13746768,
+      "A mechanic fixing tires at an outdoor garage"
+     ],
+     [
+      3807386,
+      "A mechanic checking a tire's air pressure"
+     ]
+    ],
+    "rev_text": "Tire fixes lead the Google review topics, with brakes, flat repair and kind owners also mentioned."
+   },
+   "note": "Researched Dec 14: no website on the listing."
+  },
+  {
+   "id": 113,
+   "name": "El Caballo Tire Shop & Auto Repair",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "1107 5th St",
+   "phone": "(909) 885-1395",
+   "rating": 4.3,
+   "reviews": 259,
+   "place_id": "ChIJPy09ZCFTw4ARgooincC2akU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPy09ZCFTw4ARgooincC2akU",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 114,
+   "name": "Quick Stop Lifts, Tires & Wheels",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "196 N Mt Vernon Ave",
+   "phone": "(909) 388-7407",
+   "rating": 4.1,
+   "reviews": 280,
+   "place_id": "ChIJqYDHgydTw4ARaJPJLtZsQDI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJqYDHgydTw4ARaJPJLtZsQDI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 115,
+   "name": "IWC Motorsports Tire Pros & Automotive",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "640 W Mill St",
+   "phone": "(909) 885-9000",
+   "rating": 4.8,
+   "reviews": 537,
+   "place_id": "ChIJfUTxYcus3IAR97az75-BMKg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJfUTxYcus3IAR97az75-BMKg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 116,
+   "name": "Big Brand Tire & Service",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "1267 N Waterman Ave",
+   "phone": "(909) 487-2747",
+   "rating": 4.5,
+   "reviews": 1239,
+   "place_id": "ChIJQ1APBWZTw4ARs1V3wxKHodw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJQ1APBWZTw4ARs1V3wxKHodw",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 117,
+   "name": "Revona Tires & Wheels",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "1075 W 5th St",
+   "phone": "(909) 332-7322",
+   "rating": 5.0,
+   "reviews": 15,
+   "place_id": "ChIJDeRvEwBTw4ARM8nF03gjGZg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJDeRvEwBTw4ARM8nF03gjGZg",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 118,
+   "name": "Bob & Al's Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "106 N Mt Vernon Ave",
+   "phone": "(909) 885-3759",
+   "rating": 4.7,
+   "reviews": 426,
+   "place_id": "ChIJIarl8ydTw4ARUoIgicJH-7s",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJIarl8ydTw4ARUoIgicJH-7s",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-14",
+   "note": "Checked Dec 14: the listing shows its own website (bobandaltires.com)."
+  },
+  {
+   "id": 119,
+   "name": "Guates Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "161 W Mill St",
+   "phone": "(909) 486-6968",
+   "rating": 4.9,
+   "reviews": 83,
+   "place_id": "ChIJMaG3G7Ss3IARnxs3kGYtpXg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJMaG3G7Ss3IARnxs3kGYtpXg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14",
+   "note": "Researched Dec 14: no website on the listing. Same street address as Bates Auto Body. Not built yet."
+  },
+  {
+   "id": 120,
+   "name": "Jiffy Lube Oil Change",
+   "category": "Oil change service",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "567 West Highland Avenue",
+   "phone": "(909) 886-0551",
+   "rating": 4.1,
+   "reviews": 231,
+   "place_id": "ChIJ6zVIoqBTw4ARI6RBY2R_BHI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ6zVIoqBTw4ARI6RBY2R_BHI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 121,
+   "name": "Riverside Chevrolet",
+   "category": "Chevrolet dealer",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "8200 Auto Center Drive",
+   "phone": "(951) 329-9150",
+   "rating": 4.6,
+   "reviews": 4598,
+   "place_id": "ChIJkbAu1_Ow3IARfF_33flyblc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJkbAu1_Ow3IARfF_33flyblc",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 122,
+   "name": "Central #10 Tire Service",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "4161 N Sierra Way",
+   "phone": "(909) 804-2182",
+   "rating": 4.7,
+   "reviews": 103,
+   "place_id": "ChIJ2Xv0Y7hTw4ARuntmp7KJB2E",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ2Xv0Y7hTw4ARuntmp7KJB2E",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 123,
+   "name": "Coahuila Tire Shop brakes & auto repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "24914 E 5th St",
+   "phone": "(909) 283-2446",
+   "rating": 4.4,
+   "reviews": 134,
+   "place_id": "ChIJiXeOu65Uw4AR940A3rQbtSU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJiXeOu65Uw4AR940A3rQbtSU",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 124,
+   "name": "Highland tires Inc",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "1954 W Highland Ave",
+   "phone": "(909) 473-1713",
+   "rating": 4.3,
+   "reviews": 207,
+   "place_id": "ChIJ2dPQSkNSw4ARJMN-6bJ6_Lg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ2dPQSkNSw4ARJMN-6bJ6_Lg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 125,
+   "name": "Tire Kings",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "1984 N E St",
+   "phone": "(909) 713-2027",
+   "rating": 3.9,
+   "reviews": 173,
+   "place_id": "ChIJJ8evJqJUw4ARdyE8TJaecmo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJ8evJqJUw4ARdyE8TJaecmo",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 126,
+   "name": "San Roberto Tire Shop",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "1088 W Base Line St",
+   "phone": "(909) 884-5118",
+   "rating": 4.3,
+   "reviews": 57,
+   "place_id": "ChIJecHIURtTw4ARjfm4R8cF0ho",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJecHIURtTw4ARjfm4R8cF0ho",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 127,
+   "name": "Jhonny's Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "2785 N State St",
+   "phone": "(909) 601-8189",
+   "rating": 4.2,
+   "reviews": 33,
+   "place_id": "ChIJMxNXb05Tw4ARKyN3Cckk1Q8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJMxNXb05Tw4ARKyN3Cckk1Q8",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 128,
+   "name": "MG Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "647 N Mt Vernon Ave",
+   "phone": "(909) 677-5542",
+   "rating": 4.4,
+   "reviews": 61,
+   "place_id": "ChIJSzMM7x9Tw4ARuppx67EltkU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSzMM7x9Tw4ARuppx67EltkU",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 129,
+   "name": "Milo's Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "601 N Waterman Ave",
+   "phone": "(909) 567-2067",
+   "rating": 4.6,
+   "reviews": 48,
+   "place_id": "ChIJX2D2xFpTw4ARTvZdtOuwYo4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJX2D2xFpTw4ARTvZdtOuwYo4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 130,
+   "name": "Precision Tire & Automotive",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "219 E Highland Ave",
+   "phone": "(909) 883-8989",
+   "rating": 4.5,
+   "reviews": 33,
+   "place_id": "ChIJmcy1dcJTw4ARAedjjf938BE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJmcy1dcJTw4ARAedjjf938BE",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 131,
+   "name": "Tires 2U",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "752 W 40th St",
+   "phone": "(909) 883-8009",
+   "rating": 4.3,
+   "reviews": 161,
+   "place_id": "ChIJEcpr2sRTw4AR7bPCsaKPsoc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJEcpr2sRTw4AR7bPCsaKPsoc",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 132,
+   "name": "Lion King Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "416 S Mt Vernon Ave",
+   "phone": "(909) 567-2063",
+   "rating": 4.1,
+   "reviews": 23,
+   "place_id": "ChIJN6FyVgBTw4ARk8ksRzEUS7w",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJN6FyVgBTw4ARk8ksRzEUS7w",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 133,
+   "name": "Morales Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "1549 Carpenter St",
+   "phone": "(909) 881-1220",
+   "rating": 3.9,
+   "reviews": 81,
+   "place_id": "ChIJd1V_M4hUw4ARKfUsxe26kEg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJd1V_M4hUw4ARKfUsxe26kEg",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 134,
+   "name": "Mr Tire Inc",
+   "category": "Used tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "145 Hillcrest Ave",
+   "phone": "(909) 915-5923",
+   "rating": 4.4,
+   "reviews": 221,
+   "place_id": "ChIJG23BYy9Tw4ARq_eDGV-Hhio",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJG23BYy9Tw4ARq_eDGV-Hhio",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 135,
+   "name": "JP Tires",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "1164 E Baseline St",
+   "phone": "(909) 648-2041",
+   "rating": 4.9,
+   "reviews": 37,
+   "place_id": "ChIJ0fF30ThVw4ARC9s2J2YakEs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ0fF30ThVw4ARC9s2J2YakEs",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 136,
+   "name": "Lord of the Rims and Tire shop",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "115 E Baseline St",
+   "phone": "(909) 888-9775",
+   "rating": 4.6,
+   "reviews": 14,
+   "place_id": "ChIJ-_j2LUZTw4AR86Q1pm0Qy38",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ-_j2LUZTw4AR86Q1pm0Qy38",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 137,
+   "name": "Pete's Discount Tires & Wheels",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "1610 W Base Line St",
+   "phone": "(909) 885-3275",
+   "rating": 4.3,
+   "reviews": 59,
+   "place_id": "ChIJcWxPrvtSw4ARghh20wOx87Y",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJcWxPrvtSw4ARghh20wOx87Y",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 138,
+   "name": "In-&-Out tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "423 S E St",
+   "phone": "(909) 763-2700",
+   "rating": 4.6,
+   "reviews": 126,
+   "place_id": "ChIJV88-OpKt3IARdjKiD7OG5YU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJV88-OpKt3IARdjKiD7OG5YU",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 139,
+   "name": "Firestone Complete Auto Care",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "271 E Highland Ave",
+   "phone": "(909) 475-0242",
+   "rating": 4.4,
+   "reviews": 848,
+   "place_id": "ChIJnZN3ZXdTw4AR8JQXR5R6paA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJnZN3ZXdTw4AR8JQXR5R6paA",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 140,
+   "name": "Nayarit Tire Shop and Auto Repair",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "2305 Cabrera Ave",
+   "phone": "(909) 653-8928",
+   "rating": 4.6,
+   "reviews": 11,
+   "place_id": "ChIJseLXBzBTw4ARpeOzQ4iZZhc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJseLXBzBTw4ARpeOzQ4iZZhc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 141,
+   "name": "International Tire Center",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "707 W Base Line St",
+   "phone": "(909) 384-1928",
+   "rating": 4.5,
+   "reviews": 130,
+   "place_id": "ChIJx5jYDhFTw4ARrSYAqZ9nmmY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJx5jYDhFTw4ARrSYAqZ9nmmY",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 142,
+   "name": "Fast Mobile Tire shop and Roadside services",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "214 E Baseline St",
+   "phone": "(951) 259-8582",
+   "rating": 4.7,
+   "reviews": 71,
+   "place_id": "ChIJ7xPxv5Wgg0cRVoYci__KcJA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ7xPxv5Wgg0cRVoYci__KcJA",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 143,
+   "name": "PETES LEGACY TIRES",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "824 Kendall Dr",
+   "phone": "(909) 804-2128",
+   "rating": 4.6,
+   "reviews": 73,
+   "place_id": "ChIJ_87cWvFTw4ARnhlWKeNAKWg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_87cWvFTw4ARnhlWKeNAKWg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 144,
+   "name": "Abe's Landscaping",
+   "category": "Landscaper",
+   "family": "land",
+   "city": "San Bernardino",
+   "address": "27253 Cypress St",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 18,
+   "place_id": "ChIJg1mSGvGr3IAR5eYl2VqVgB4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJg1mSGvGr3IAR5eYl2VqVgB4",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 145,
+   "name": "A&M landscaping",
+   "category": "Landscaper",
+   "family": "land",
+   "city": "San Bernardino",
+   "address": "2562 Sepulveda Ave",
+   "phone": "(951) 388-4084",
+   "rating": 4.3,
+   "reviews": 18,
+   "place_id": "ChIJVasRAYBSw4ARaafR2A4G2zs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJVasRAYBSw4ARaafR2A4G2zs",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 146,
+   "name": "Interscapes Landscaping",
+   "category": "Lawn care service",
+   "family": "land",
+   "city": "San Bernardino",
+   "address": "3648 N F St",
+   "phone": "(909) 273-3930",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJbfXBATFTw4AR0WEJSIJFE1E",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbfXBATFTw4AR0WEJSIJFE1E",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 147,
+   "name": "A&N Landscaping Inc.",
+   "category": "Landscaper",
+   "family": "land",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(909) 658-4255",
+   "rating": 4.9,
+   "reviews": 29,
+   "place_id": "ChIJy7tkavNVw4ARHaqLN5MANLs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJy7tkavNVw4ARHaqLN5MANLs",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "an-landscaping",
+    "short": "A&N Landscaping",
+    "mark": "A&N",
+    "word": "A&N",
+    "kicker": "Landscaper · San Bernardino area",
+    "h1": [
+     "Turf, concrete,",
+     "front to back."
+    ],
+    "lede": "A landscaping company that works across the San Bernardino area, six days a week. Google reviewers mention front and backyard projects, concrete, turf, irrigation and drainage, and several name Noe.",
+    "area": "Comes to you",
+    "hours": [
+     "7:30 AM – 4:30 PM",
+     "7:30 AM – 4:30 PM",
+     "7:30 AM – 4:30 PM",
+     "7:30 AM – 4:30 PM",
+     "7:30 AM – 4:30 PM",
+     "7:30 AM – 4:30 PM",
+     "Closed"
+    ],
+    "svc_title": "Yards, start to finish.",
+    "services": [
+     [
+      "Front and backyard landscaping",
+      ""
+     ],
+     [
+      "Artificial turf",
+      ""
+     ],
+     [
+      "Concrete work",
+      ""
+     ],
+     [
+      "Irrigation and drainage repair",
+      ""
+     ],
+     [
+      "Xeriscaping, gravel and river rock",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      7546775,
+      "A modern house with a large backyard"
+     ],
+     [
+      34716920,
+      "A roll of artificial turf"
+     ]
+    ],
+    "rev_text": "Front yard landscaping is the top Google review topic, followed by concrete work and turf."
+   },
+   "note": "Researched Dec 14: no website and no street address on the listing (service-area business)."
+  },
+  {
+   "id": 148,
+   "name": "Camo landscaping",
+   "category": "Lawn care service",
+   "family": "land",
+   "city": "San Bernardino",
+   "address": "538 W 34th St",
+   "phone": "(909) 756-1282",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJKcEp36hTw4ARwFxJqxtZFu4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJKcEp36hTw4ARwFxJqxtZFu4",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 149,
+   "name": "Edward home repair",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "Modesto Dr",
+   "phone": "(909) 658-9716",
+   "rating": 4.8,
+   "reviews": 24,
+   "place_id": "ChIJCx-vuj1Vw4ARvwPjUpgJfCk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJCx-vuj1Vw4ARvwPjUpgJfCk",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14",
+   "note": "Researched Dec 14: no website on the listing. Not built yet."
+  },
+  {
+   "id": 150,
+   "name": "PREMIERE HOME IMPROVEMENT",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(951) 556-0266",
+   "rating": 4.9,
+   "reviews": 13,
+   "place_id": "ChIJMajTxfp6GQoRDwrMiJ2BQuk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJMajTxfp6GQoRDwrMiJ2BQuk",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 151,
+   "name": "All around dependable handyman services",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "5855 Ironwood St",
+   "phone": "(909) 881-3969",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJu4VMN9pVw4ARDRcBqtzp5GE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJu4VMN9pVw4ARDRcBqtzp5GE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 152,
+   "name": "Brian's handyman services",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(909) 705-0786",
+   "rating": 4.7,
+   "reviews": 80,
+   "place_id": "ChIJdQxv-bmr3IAR0Lb338_Ku-s",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJdQxv-bmr3IAR0Lb338_Ku-s",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "brians-handyman-services",
+    "short": "Brian's Handyman Services",
+    "mark": "Brian's",
+    "word": "Brian's",
+    "kicker": "Handyman · San Bernardino area",
+    "h1": [
+     "Fans, doors,",
+     "drywall patches."
+    ],
+    "lede": "A handyman serving San Bernardino, open every day from 8 AM to 9 PM. Google reviewers call Brian friendly and on time, and mention ceiling fans, drywall patches, security doors and light fixtures.",
+    "area": "Comes to you",
+    "hours": [
+     "8:00 AM – 9:00 PM",
+     "8:00 AM – 9:00 PM",
+     "8:00 AM – 9:00 PM",
+     "8:00 AM – 9:00 PM",
+     "8:00 AM – 9:00 PM",
+     "8:00 AM – 9:00 PM",
+     "8:00 AM – 9:00 PM"
+    ],
+    "svc_title": "Small jobs, done right.",
+    "services": [
+     [
+      "Ceiling fan installation",
+      "Mentioned in 5 Google reviews."
+     ],
+     [
+      "Drywall hole patching",
+      ""
+     ],
+     [
+      "Security door installation",
+      ""
+     ],
+     [
+      "Chandeliers and light fixtures",
+      ""
+     ],
+     [
+      "Leak repair",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      6474308,
+      "A worker applying drywall compound"
+     ],
+     [
+      38697833,
+      "A wooden ceiling fan"
+     ]
+    ],
+    "rev_text": "'Friendly staff' comes up in 20 Google reviews and punctuality in 9."
+   },
+   "note": "Researched Dec 14: no website and no street address on the listing (service-area business)."
+  },
+  {
+   "id": 153,
+   "name": "Bncn Handyman",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "725 N D St Unit 1",
+   "phone": "(626) 274-4892",
+   "rating": 3.7,
+   "reviews": 6,
+   "place_id": "ChIJxa6TALA1w4ARY5o9RJgYJuc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJxa6TALA1w4ARY5o9RJgYJuc",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 154,
+   "name": "Carson Painting and Handy Man Services",
+   "category": "Contractor",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "2673 W Fairview Dr",
+   "phone": "(909) 809-4480",
+   "rating": 5.0,
+   "reviews": 8,
+   "place_id": "ChIJPbEGhRlPw4ARAalpJkgWaZs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPbEGhRlPw4ARAalpJkgWaZs",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 155,
+   "name": "Mendez Handy Man",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "2329 Sepulveda Ave Unit 6",
+   "phone": "(909) 709-7106",
+   "rating": 2.5,
+   "reviews": 4,
+   "place_id": "ChIJbaq2y3dTw4AREm1c_nRUBaE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbaq2y3dTw4AREm1c_nRUBaE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 156,
+   "name": "Handyman Carlos Quiem",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "699 Sonora St E",
+   "phone": "(562) 284-7876",
+   "rating": 4.3,
+   "reviews": 3,
+   "place_id": "ChIJ9zh3BlVTw4ARwq807aZvTu4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ9zh3BlVTw4ARwq807aZvTu4",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 157,
+   "name": "Blanco's Hauling and Handyman Service",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "1759 Conejo Dr",
+   "phone": "(909) 927-3122",
+   "rating": 4.3,
+   "reviews": 7,
+   "place_id": "ChIJ4QWT_jtVw4ARyW_BmKtTf8A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ4QWT_jtVw4ARyW_BmKtTf8A",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 158,
+   "name": "Moonstar Handyman service's and repair",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "24969 E 5th St",
+   "phone": "(951) 475-0606",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJt4GAoytVw4ARwyYxbPxTAAE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJt4GAoytVw4ARwyYxbPxTAAE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 159,
+   "name": "Level-Up Home Maintenance LLC",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "2445 Crater Ave",
+   "phone": "(818) 920-8133",
+   "rating": 5.0,
+   "reviews": 14,
+   "place_id": "ChIJH2dyZGLh944RsAUVajFZrJs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJH2dyZGLh944RsAUVajFZrJs",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 160,
+   "name": "Discount Handyman Services",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "3600 Mountain Ave N Unit 18D",
+   "phone": "(951) 675-4655",
+   "rating": 3.0,
+   "reviews": 2,
+   "place_id": "ChIJQ25CSnBUw4ARkw5w2v9aJfI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJQ25CSnBUw4ARkw5w2v9aJfI",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 161,
+   "name": "A-Z Handyman Services",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(909) 321-0196",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJAbvptNYzw4ARmbO0Icz40Sg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJAbvptNYzw4ARmbO0Icz40Sg",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 162,
+   "name": "Handyman Vaztor Restoration",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(657) 571-6183",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJQ3aXyWl1j6URm25gLvDP-gI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJQ3aXyWl1j6URm25gLvDP-gI",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 163,
+   "name": "DHAL SERVICES LLC",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(714) 710-6800",
+   "rating": 5.0,
+   "reviews": 26,
+   "place_id": "ChIJ11IEVVufxqoRIp3lSbCmEJg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ11IEVVufxqoRIp3lSbCmEJg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 164,
+   "name": "Nick's handyman service & custom carpentry",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(909) 910-7813",
+   "rating": 5.0,
+   "reviews": 4,
+   "place_id": "ChIJxbgQitNTw4ARoUdb9M2Ezpg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJxbgQitNTw4ARoUdb9M2Ezpg",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
   }
  ]
 }
