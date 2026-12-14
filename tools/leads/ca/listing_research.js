@@ -4,19 +4,22 @@
 (async () => {
   const sleep = ms => new Promise(r => setTimeout(r, ms));
   const q = s => [...document.querySelectorAll(s)];
-  for (let i = 0; i < 30 && !q('h1').length; i++) await sleep(500);
+  // Dec 14 (late): listings stopped using an <h1>; wait for the Overview tab or the category button instead.
+  const ready = () => q('h1').length || q('button[role=tab][aria-label^="Overview of "]').length || q('button.DkEaL').length;
+  for (let i = 0; i < 30 && !ready(); i++) await sleep(500);
   await sleep(800);
   const main = document.querySelector('[role=main]');
   const item = id => q(`[data-item-id^="${id}"]`).map(e => (e.getAttribute('aria-label') || '').replace(/^[A-Za-z ]+: /, '').trim())[0] || '';
   const out = {
-    name: q('h1').map(h => h.textContent.trim()).join(' / '),
+    name: q('h1').map(h => h.textContent.trim()).join(' / ') ||
+      q('button[role=tab][aria-label^="Overview of "]').map(b => b.getAttribute('aria-label').slice(12))[0] || '',
     category: q('button.DkEaL').map(e => e.innerText)[0] || '',
     rating: q('div.F7nice').map(e => e.innerText.replace(/\s+/g, ' '))[0] || '',
     address: item('address'),
     phone: (q('[data-item-id^="phone:tel:"]').map(e => e.getAttribute('data-item-id').slice(10))[0]) || '',
     website: q('a[data-item-id="authority"]').map(e => e.href)[0] || '',
-    closed: (/Permanently closed|Temporarily closed/.exec(main?.innerText || '') || [])[0] || '',
-    hours: q('[role=main] table tr').map(r => r.innerText.replace(/\s+/g, ' ').trim()).filter(t => /day/.test(t)).slice(0, 7),
+    closed: (/Permanently closed|Temporarily closed/.exec(main?.innerText || document.body.innerText) || [])[0] || '',
+    hours: q('table tr').map(r => r.innerText.replace(/\s+/g, ' ').trim()).filter(t => /day/.test(t)).slice(0, 7),
     about: q('[role=main] [aria-label^="Has "], [role=main] [aria-label^="Offers "], [role=main] [aria-label^="Serves "]').map(e => e.getAttribute('aria-label')).slice(0, 8),
   };
   const tab = q('button[role=tab]').find(b => /reviews/i.test(b.getAttribute('aria-label') || b.innerText));

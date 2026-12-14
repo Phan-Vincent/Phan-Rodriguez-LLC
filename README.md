@@ -300,6 +300,17 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `victors-tire-shop/` | Victor's Tire Shop | San Bernardino |
 | `an-landscaping/` | A&N Landscaping | San Bernardino |
 | `brians-handyman-services/` | Brian's Handyman Services | San Bernardino |
+| `marcelas-house-cleaning/` | Marcela's House Cleaning | Fontana |
+| `sabrina-j-housekeeping/` | Sabrina and J Housekeeping | San Bernardino |
+| `maid-in-heaven-home-cleaning/` | Maid In Heaven Home Cleaning | San Bernardino |
+| `natalies-house-keeping/` | Natalie's House Keeping | San Bernardino |
+| `esc-electrical/` | ESC Electrical | San Bernardino |
+| `rivas-electric/` | Rivas Electric | San Bernardino |
+| `guates-tires/` | Guates Tires | San Bernardino |
+| `edward-home-repair/` | Edward Home Repair | San Bernardino |
+| `dhal-services/` | DHAL Services | San Bernardino |
+| `am-auto-service-sb/` | A & M Auto Service | San Bernardino |
+| `vp-auto-repair/` | V & P Auto Repair | San Bernardino |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

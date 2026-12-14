@@ -1,0 +1,6 @@
+George & Sons Roof Architecture|5.0|6|Roofing contractor|945 Kendall Dr #7000|(909) 245-6585|ChIJUyeCx5tTw4ARpbbbodTInsg
+BRS Roofing Inc|3.6|34|Roofing contractor|777 S Lugo Ave|(909) 884-8505|ChIJWVKRmrCs3IARvVAZezzKR_o
+American Roofing Repair|5.0|6|Roofing contractor|1540 W 8th St|(310) 362-9936|ChIJfZtHVSlTw4ARx1asr1z_HJg
+MJ ROOFING & CONSTRUCTION|3.7|3|Roofing contractor|727 E Norman Rd|(909) 425-0960|ChIJ_____ytTw4ARcttV2NBeEuc
+TM Roofing|4.2|10|Roofing contractor|27263 CA-189|(909) 963-9232|ChIJ7XPEJ7BXw4ARjk8G5DB7CcU
+Bradshaw Roofing Co|5.0|1|Roofing contractor|106 W 33rd St||ChIJm2YMzZZTw4ARKw7ThH6u4xU

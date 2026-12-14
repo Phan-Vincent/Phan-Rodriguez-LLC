@@ -82,7 +82,8 @@
       "Close-up of a car's air vents"
      ]
     ],
-    "rev_text": "Electrical repair and A/C work are the topics Google reviewers bring up most, along with honest staff."
+    "rev_text": "Electrical repair and A/C work are the topics Google reviewers bring up most, along with honest staff.",
+    "look": 0
    },
    "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
   },
@@ -152,7 +153,8 @@
       "A car engine with a can of motor oil"
      ]
     ],
-    "rev_text": "Google reviewers bring up smog checks, pricing and polite staff, and several say there's no upselling."
+    "rev_text": "Google reviewers bring up smog checks, pricing and polite staff, and several say there's no upselling.",
+    "look": 1
    },
    "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
   },
@@ -169,8 +171,63 @@
    "place_id": "ChIJoQdrqThTw4ARXIkOD9PoawA",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJoQdrqThTw4ARXIkOD9PoawA",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-14"
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "vp-auto-repair",
+    "short": "V & P Auto Repair",
+    "mark": "V&P",
+    "word": "V&P",
+    "kicker": "Auto repair · N Waterman Ave, San Bernardino",
+    "h1": [
+     "Head gaskets,",
+     "A/C and leaks."
+    ],
+    "lede": "Auto repair on North Waterman Avenue in San Bernardino, open seven days. Google reviewers name Dennis (Denny), call him honest, and mention A/C repair, leaks and a head gasket job.",
+    "street": "450 N Waterman Ave, Garage A",
+    "zip": "92410",
+    "hours": [
+     "9:00 AM – 6:30 PM",
+     "9:00 AM – 6:30 PM",
+     "9:00 AM – 6:30 PM",
+     "9:00 AM – 6:30 PM",
+     "9:00 AM – 6:30 PM",
+     "9:00 AM – 6:30 PM",
+     "9:00 AM – 1:00 PM"
+    ],
+    "svc_title": "The hard ones too.",
+    "services": [
+     [
+      "A/C repair",
+      ""
+     ],
+     [
+      "Leak repair",
+      "Mentioned in 4 Google reviews."
+     ],
+     [
+      "Head gaskets and engine work",
+      ""
+     ],
+     [
+      "Diagnostics",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      11091205,
+      "A car dashboard's A/C controls"
+     ],
+     [
+      8985917,
+      "A mechanic inspecting an engine"
+     ]
+    ],
+    "rev_text": "'Honest mechanic' comes up in 5 Google reviews and quality work in 4.",
+    "look": 32
+   },
+   "note": "Researched Dec 14 (CA-4): no website on the listing."
   },
   {
    "id": 5,
@@ -238,7 +295,8 @@
       "A mechanic repairing an engine up close"
      ]
     ],
-    "rev_text": "Pricing and honesty lead the Google review topics, with customer loyalty close behind."
+    "rev_text": "Pricing and honesty lead the Google review topics, with customer loyalty close behind.",
+    "look": 2
    },
    "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
   },
@@ -308,7 +366,8 @@
       "A mechanic working on a car engine"
      ]
     ],
-    "rev_text": "'Fair pricing' comes up in 29 Google reviews and 'honest mechanic' in 10."
+    "rev_text": "'Fair pricing' comes up in 29 Google reviews and 'honest mechanic' in 10.",
+    "look": 3
    },
    "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
   },
@@ -410,7 +469,8 @@
       "A man repairing a car outdoors"
      ]
     ],
-    "rev_text": "'Honest mechanic' is the phrase Google reviewers use most, ahead of oil changes."
+    "rev_text": "'Honest mechanic' is the phrase Google reviewers use most, ahead of oil changes.",
+    "look": 4
    },
    "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
   },
@@ -496,7 +556,8 @@
       "A mechanic working on an engine in a dim shop"
      ]
     ],
-    "rev_text": "Polite staff and general car repair lead the Google review topics, followed by oil changes."
+    "rev_text": "Polite staff and general car repair lead the Google review topics, followed by oil changes.",
+    "look": 5
    },
    "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
   },
@@ -598,7 +659,8 @@
       "Exhaust pipes and a rear taillight"
      ]
     ],
-    "rev_text": "Exhaust piping, mufflers and catalytic converters come up most in Google reviews, along with reliability."
+    "rev_text": "Exhaust piping, mufflers and catalytic converters come up most in Google reviews, along with reliability.",
+    "look": 6
    },
    "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
   },
@@ -680,7 +742,8 @@
       "A manual transmission shifter"
      ]
     ],
-    "rev_text": "Honesty and quality work come up most in Google reviews, along with transmission repair."
+    "rev_text": "Honesty and quality work come up most in Google reviews, along with transmission repair.",
+    "look": 7
    },
    "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
   },
@@ -745,8 +808,59 @@
    "place_id": "ChIJ9aCfxhat3IARZS8lL7Qac5A",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ9aCfxhat3IARZS8lL7Qac5A",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-14"
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "am-auto-service-sb",
+    "short": "A & M Auto Service",
+    "mark": "A&M",
+    "word": "A&M",
+    "kicker": "Mechanic · S Gifford Ave, San Bernardino",
+    "h1": [
+     "Rodrigo explains",
+     "before he fixes."
+    ],
+    "lede": "A mechanic on South Gifford Avenue in San Bernardino, open six days. Google reviewers call it trustworthy, with accurate diagnoses and no upsells, and one has brought her car to Rodrigo for three years.",
+    "street": "765 S Gifford Ave Unit 4",
+    "zip": "92408",
+    "hours": [
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 2:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Diagnosed honestly.",
+    "services": [
+     [
+      "Diagnostics",
+      "'Accurate diagnosis' is a Google review topic."
+     ],
+     [
+      "General repair",
+      "Call with the year, make and model."
+     ],
+     [
+      "Maintenance",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      4116191,
+      "A diagnostic tool on a car engine"
+     ],
+     [
+      9626877,
+      "A mechanic examining an engine"
+     ]
+    ],
+    "rev_text": "'Trustworthy' comes up in 9 Google reviews, and 'honest mechanic' in 3.",
+    "look": 31
+   },
+   "note": "Researched Dec 14 (CA-4): no website on the listing. Google category is 'Mechanic'."
   },
   {
    "id": 21,
@@ -826,7 +940,8 @@
       "Automotive engine parts up close"
      ]
     ],
-    "rev_text": "Smog checks and fair pricing lead the Google review topics, and reviewers mention a clean shop."
+    "rev_text": "Smog checks and fair pricing lead the Google review topics, and reviewers mention a clean shop.",
+    "look": 8
    },
    "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
   },
@@ -909,7 +1024,8 @@
       "A car's disc brake"
      ]
     ],
-    "rev_text": "Friendly staff and value tie as the top Google review topics, each mentioned in 12 reviews."
+    "rev_text": "Friendly staff and value tie as the top Google review topics, each mentioned in 12 reviews.",
+    "look": 9
    },
    "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
   },
@@ -1205,7 +1321,8 @@
       "A barber using a razor on a fade"
      ]
     ],
-    "rev_text": "'Fade' and 'walk-in' each come up in 21 Google reviews, and 'respectful staff' in 18."
+    "rev_text": "'Fade' and 'walk-in' each come up in 21 Google reviews, and 'respectful staff' in 18.",
+    "look": 10
    }
   },
   {
@@ -1531,7 +1648,8 @@
       "A man getting a haircut with clippers, seen from behind"
      ]
     ],
-    "rev_text": "Attention to detail leads the Google review topics, followed by fades, a clean shop and a welcoming crew."
+    "rev_text": "Attention to detail leads the Google review topics, followed by fades, a clean shop and a welcoming crew.",
+    "look": 11
    }
   },
   {
@@ -2204,7 +2322,8 @@
       "A worker polishing a red sedan"
      ]
     ],
-    "rev_text": "Honesty is the top Google review topic, followed by speed and the quality of the job."
+    "rev_text": "Honesty is the top Google review topic, followed by speed and the quality of the job.",
+    "look": 12
    },
    "note": "Researched Dec 14: no website on the listing."
   },
@@ -2274,7 +2393,8 @@
       "An HVLP spray gun with body shop tools"
      ]
     ],
-    "rev_text": "'Professional team' and 'trustworthy' lead the Google review topics, each in 5 reviews, with attention to detail close behind."
+    "rev_text": "'Professional team' and 'trustworthy' lead the Google review topics, each in 5 reviews, with attention to detail close behind.",
+    "look": 13
    },
    "note": "Researched Dec 14: no website on the listing. 951 number."
   },
@@ -2340,7 +2460,8 @@
       "A technician repairing a vehicle in a shop"
      ]
     ],
-    "rev_text": "The work itself is the top Google review topic (10 reviews), followed by car care and body work."
+    "rev_text": "The work itself is the top Google review topic (10 reviews), followed by car care and body work.",
+    "look": 14
    },
    "note": "Researched Dec 14: no website on the listing. Same street address as Guates Tires (161 W Mill St)."
   },
@@ -2442,7 +2563,8 @@
       "A car wheel in an auto repair shop"
      ]
     ],
-    "rev_text": "'Caring staff' comes up in 12 Google reviews, and tire selection in 9."
+    "rev_text": "'Caring staff' comes up in 12 Google reviews, and tire selection in 9.",
+    "look": 15
    },
    "note": "Researched Dec 14: no website on the listing."
   },
@@ -2528,7 +2650,8 @@
       "A mechanic performing a wheel alignment"
      ]
     ],
-    "rev_text": "'Polite staff' comes up in 17 Google reviews, more than any other topic."
+    "rev_text": "'Polite staff' comes up in 17 Google reviews, more than any other topic.",
+    "look": 16
    },
    "note": "Researched Dec 14: no website on the listing. Google lists it as Tire service."
   },
@@ -2710,7 +2833,8 @@
       "A mechanic checking a tire under a lifted car"
      ]
     ],
-    "rev_text": "New tires lead the Google review topics, followed by warranty questions and used tires."
+    "rev_text": "New tires lead the Google review topics, followed by warranty questions and used tires.",
+    "look": 17
    },
    "note": "Researched Dec 14: no website on the listing."
   },
@@ -2777,7 +2901,8 @@
       "A mechanic aligning truck wheels in a workshop"
      ]
     ],
-    "rev_text": "Used tires and wheel alignments lead the Google review topics, with honest, kind staff close behind."
+    "rev_text": "Used tires and wheel alignments lead the Google review topics, with honest, kind staff close behind.",
+    "look": 18
    }
   },
   {
@@ -2846,7 +2971,8 @@
       "A mechanic checking a tire's air pressure"
      ]
     ],
-    "rev_text": "Tire fixes lead the Google review topics, with brakes, flat repair and kind owners also mentioned."
+    "rev_text": "Tire fixes lead the Google review topics, with brakes, flat repair and kind owners also mentioned.",
+    "look": 19
    },
    "note": "Researched Dec 14: no website on the listing."
   },
@@ -2960,9 +3086,63 @@
    "place_id": "ChIJMaG3G7Ss3IARnxs3kGYtpXg",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJMaG3G7Ss3IARnxs3kGYtpXg",
    "priority": "High",
-   "status": "new",
+   "status": "built",
    "added": "2026-12-14",
-   "note": "Researched Dec 14: no website on the listing. Same street address as Bates Auto Body. Not built yet."
+   "note": "Researched Dec 14: no website on the listing. Same street address as Bates Auto Body. Built in CA-4.",
+   "site": {
+    "folder": "guates-tires",
+    "short": "Guates Tires",
+    "mark": "Guates",
+    "word": "Guates",
+    "kicker": "Tire shop · W Mill St, San Bernardino",
+    "h1": [
+     "Patches, plugs,",
+     "used tires and rims."
+    ],
+    "lede": "A tire shop on West Mill Street in San Bernardino, open six days. Google reviewers mention patches, tire replacement, good deals and an owner who explains things; one had TPMS sensors moved to new rims.",
+    "street": "161 W Mill St",
+    "zip": "92408",
+    "hours": [
+     "9:30 AM – 6:30 PM",
+     "9:30 AM – 6:30 PM",
+     "9:30 AM – 6:30 PM",
+     "9:30 AM – 6:30 PM",
+     "9:30 AM – 6:30 PM",
+     "9:00 AM – 4:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Tires and wheels.",
+    "services": [
+     [
+      "Tire patches and plugs",
+      ""
+     ],
+     [
+      "New and used tires",
+      "Ask what's in stock."
+     ],
+     [
+      "Rims and TPMS sensors",
+      ""
+     ],
+     [
+      "Tire replacement",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      8986147,
+      "A mechanic examining a car tire"
+     ],
+     [
+      3807449,
+      "Adjusting a tire's pressure"
+     ]
+    ],
+    "rev_text": "'Informative' comes up in 5 Google reviews, and reviewers mention the owner in 4.",
+    "look": 28
+   }
   },
   {
    "id": 120,
@@ -3465,7 +3645,8 @@
       "A roll of artificial turf"
      ]
     ],
-    "rev_text": "Front yard landscaping is the top Google review topic, followed by concrete work and turf."
+    "rev_text": "Front yard landscaping is the top Google review topic, followed by concrete work and turf.",
+    "look": 20
    },
    "note": "Researched Dec 14: no website and no street address on the listing (service-area business)."
   },
@@ -3498,9 +3679,62 @@
    "place_id": "ChIJCx-vuj1Vw4ARvwPjUpgJfCk",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJCx-vuj1Vw4ARvwPjUpgJfCk",
    "priority": "High",
-   "status": "new",
+   "status": "built",
    "added": "2026-12-14",
-   "note": "Researched Dec 14: no website on the listing. Not built yet."
+   "note": "Researched Dec 14: no website on the listing. The address is a street name only (Modesto Dr), so the page says 'Comes to you'. Built in CA-4.",
+   "site": {
+    "folder": "edward-home-repair",
+    "short": "Edward Home Repair",
+    "mark": "Edward",
+    "word": "Edward",
+    "kicker": "Handyman · San Bernardino",
+    "h1": [
+     "Fences, floors,",
+     "drywall and gutters."
+    ],
+    "lede": "A handyman in San Bernardino, open six days from 7 AM. Google reviewers mention quick replies and friendly staff most, with fence repair, gutter cleaning, drywall and flooring jobs and an itemized quote.",
+    "area": "Comes to you",
+    "hours": [
+     "7:00 AM – 10:00 PM",
+     "7:00 AM – 10:00 PM",
+     "7:00 AM – 10:00 PM",
+     "7:00 AM – 10:00 PM",
+     "7:00 AM – 10:30 PM",
+     "7:00 AM – 10:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Around the house.",
+    "services": [
+     [
+      "Fence repair",
+      ""
+     ],
+     [
+      "Gutter cleaning",
+      ""
+     ],
+     [
+      "Drywall repair",
+      ""
+     ],
+     [
+      "Flooring installation",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      4263067,
+      "Laying a laminate floor"
+     ],
+     [
+      1249610,
+      "A handyman drilling wood"
+     ]
+    ],
+    "rev_text": "'Friendly staff' comes up in 7 Google reviews and a quick response in 6.",
+    "look": 29
+   }
   },
   {
    "id": 150,
@@ -3603,7 +3837,8 @@
       "A wooden ceiling fan"
      ]
     ],
-    "rev_text": "'Friendly staff' comes up in 20 Google reviews and punctuality in 9."
+    "rev_text": "'Friendly staff' comes up in 20 Google reviews and punctuality in 9.",
+    "look": 21
    },
    "note": "Researched Dec 14: no website and no street address on the listing (service-area business)."
   },
@@ -3780,8 +4015,62 @@
    "place_id": "ChIJ11IEVVufxqoRIp3lSbCmEJg",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ11IEVVufxqoRIp3lSbCmEJg",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-14"
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "dhal-services",
+    "short": "DHAL Services",
+    "mark": "DHAL",
+    "word": "DHAL",
+    "kicker": "Handyman · San Bernardino area",
+    "h1": [
+     "Lights, cameras,",
+     "curtains, TV stands."
+    ],
+    "lede": "A handyman service that comes to you, open 6 AM to 11 PM every day. Google reviewers mention light fixtures, security cameras, curtains and TV stands, a fast text estimate, and Devon by name.",
+    "area": "Comes to you",
+    "hours": [
+     "6:00 AM – 11:00 PM",
+     "6:00 AM – 11:00 PM",
+     "6:00 AM – 11:00 PM",
+     "6:00 AM – 11:00 PM",
+     "6:00 AM – 11:00 PM",
+     "6:00 AM – 11:00 PM",
+     "6:00 AM – 11:00 PM"
+    ],
+    "svc_title": "Hung, mounted, wired.",
+    "services": [
+     [
+      "Light fixtures",
+      ""
+     ],
+     [
+      "Security camera mounting",
+      ""
+     ],
+     [
+      "Curtains and TV stands",
+      ""
+     ],
+     [
+      "Wall work",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      4792522,
+      "A repairman fitting a light bulb"
+     ],
+     [
+      18124167,
+      "A security camera under a roof's eaves"
+     ]
+    ],
+    "rev_text": "Google reviewers mention lighting, wall work, a smooth process and fair prices.",
+    "look": 30
+   },
+   "note": "Researched Dec 14 (CA-4): no website and no street address on the listing (service-area business). 714 number."
   },
   {
    "id": 164,
@@ -3798,6 +4087,1001 @@
    "priority": "Low",
    "status": "new",
    "added": "2026-12-14"
+  },
+  {
+   "id": 165,
+   "name": "Powerpro Electric",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "1304 N Colorado Ave",
+   "phone": "(909) 699-2238",
+   "rating": 4.6,
+   "reviews": 9,
+   "place_id": "ChIJQ1_j2nlr2k4Re6nFgnbYbf8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJQ1_j2nlr2k4Re6nFgnbYbf8",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 166,
+   "name": "HL electric & Hvac LLC,",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "1455 W 10th St",
+   "phone": "(909) 580-0617",
+   "rating": 4.7,
+   "reviews": 12,
+   "place_id": "ChIJi_T4eljfsUERApdnF6Z3Q4U",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJi_T4eljfsUERApdnF6Z3Q4U",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 167,
+   "name": "GGP ELECTRIC",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(626) 315-2174",
+   "rating": 5.0,
+   "reviews": 5,
+   "place_id": "ChIJ8dY-or5sqSwR7s-RbJH6GJw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ8dY-or5sqSwR7s-RbJH6GJw",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 168,
+   "name": "Myers Electric Company",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "5815 Cynthia St",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 12,
+   "place_id": "ChIJ___jSMJRw4ARIj3-6l14waw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ___jSMJRw4ARIj3-6l14waw",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 169,
+   "name": "Irvin Electrical Service",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "2696 Serrano Rd N",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 1,
+   "place_id": "ChIJqxCS2q1Tw4AR_cW8mfW4YIk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJqxCS2q1Tw4AR_cW8mfW4YIk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 170,
+   "name": "Electric Patrol",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "4227 W Meyers Rd",
+   "phone": "(323) 491-4077",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJewQS561Pw4ARaGVx6JvAe-A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJewQS561Pw4ARaGVx6JvAe-A",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 171,
+   "name": "Gregg Electric Inc",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "608 W Emporia St",
+   "phone": "(909) 983-1794",
+   "rating": 3.8,
+   "reviews": 10,
+   "place_id": "ChIJazp0C5Ezw4ARZRdkefwY-HE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJazp0C5Ezw4ARZRdkefwY-HE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 172,
+   "name": "ESC Electrical",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(951) 751-8033",
+   "rating": 4.9,
+   "reviews": 30,
+   "place_id": "ChIJsxhjbjZXw4ARs7snp3eMp48",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJsxhjbjZXw4ARs7snp3eMp48",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "esc-electrical",
+    "short": "ESC Electrical",
+    "mark": "ESC",
+    "word": "ESC",
+    "kicker": "Electrician · San Bernardino area",
+    "h1": [
+     "EV chargers,",
+     "GFCIs, generators."
+    ],
+    "lede": "A licensed electrician that comes to you, weekdays 7 to 5. Google reviewers mention punctuality and fair pricing most, plus EV charger installs, GFCI outlets and generator servicing; several name Eric.",
+    "area": "Comes to you",
+    "hours": [
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Big job or small.",
+    "services": [
+     [
+      "EV charger installation",
+      ""
+     ],
+     [
+      "Outlet and GFCI repair",
+      ""
+     ],
+     [
+      "Generator servicing",
+      ""
+     ],
+     [
+      "Electrical troubleshooting",
+      "'Electrical issues' is in 7 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      27355833,
+      "A home EV charger on a brick wall"
+     ],
+     [
+      28950842,
+      "An organized circuit breaker panel"
+     ]
+    ],
+    "rev_text": "Punctuality comes up in 8 Google reviews and fair pricing in 5.",
+    "look": 26
+   },
+   "note": "Researched Dec 14 (CA-4): no website and no street address on the listing (service-area business). 951 number."
+  },
+  {
+   "id": 173,
+   "name": "RC Electric",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "27210 E 3rd St",
+   "phone": "(909) 425-2212",
+   "rating": 5.0,
+   "reviews": 14,
+   "place_id": "ChIJEckkO9Cq3IARTHbPvbmDYEc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJEckkO9Cq3IARTHbPvbmDYEc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 174,
+   "name": "Moore Electric, Inc.",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "9449 E 9th St",
+   "phone": "(909) 941-9983",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJVVUVBC00w4ARXCFs6UMIUIE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJVVUVBC00w4ARXCFs6UMIUIE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 175,
+   "name": "Mr Pro Service electrician",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "624 N Vine Ave",
+   "phone": "(626) 485-8444",
+   "rating": 4.7,
+   "reviews": 13,
+   "place_id": "ChIJhdikMkZNOYcREQ5ibOcWtGU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhdikMkZNOYcREQ5ibOcWtGU",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 176,
+   "name": "Rancho Electrical & Lighting",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(909) 231-1498",
+   "rating": 3.4,
+   "reviews": 5,
+   "place_id": "ChIJo_VDk3I2w4ARvdV0SRx7b7Q",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJo_VDk3I2w4ARvdV0SRx7b7Q",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 177,
+   "name": "Shawn's Electric",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "27005 Stratford St",
+   "phone": "(909) 499-0010",
+   "rating": 4.5,
+   "reviews": 17,
+   "place_id": "ChIJL6LmcyZVw4ARkwZjLwgKHJ8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJL6LmcyZVw4ARkwZjLwgKHJ8",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 178,
+   "name": "All City Electric",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "2621 S Erin Way",
+   "phone": "(951) 352-0345",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJSw4OMGOs3IARPxixiqlOZbQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSw4OMGOs3IARPxixiqlOZbQ",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 179,
+   "name": "Pratt Electric",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "5141 Lakewood Dr N",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJ8wU--YVRw4AR7RYs0PYQTHM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ8wU--YVRw4AR7RYs0PYQTHM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 180,
+   "name": "Rivas Electric",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(951) 295-0078",
+   "rating": 5.0,
+   "reviews": 21,
+   "place_id": "ChIJD4lStTWy3IARirH5bDPzVqw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJD4lStTWy3IARirH5bDPzVqw",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "rivas-electric",
+    "short": "Rivas Electric",
+    "mark": "Rivas",
+    "word": "Rivas",
+    "kicker": "Electrician · San Bernardino area",
+    "h1": [
+     "Father and son,",
+     "fans to EV chargers."
+    ],
+    "lede": "An electrician that comes to you, open every day. Google reviewers say a father and son came out together, and mention ceiling fans, home electrical work and an EV charging station install.",
+    "area": "Comes to you",
+    "hours": [
+     "7:00 AM – 11:00 PM",
+     "7:00 AM – 11:00 PM",
+     "7:00 AM – 11:00 PM",
+     "7:00 AM – 11:00 PM",
+     "7:00 AM – 11:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM"
+    ],
+    "svc_title": "Home electrical work.",
+    "services": [
+     [
+      "Ceiling fan installation",
+      ""
+     ],
+     [
+      "EV charging stations",
+      ""
+     ],
+     [
+      "Home electrical work",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      8827008,
+      "A car charging station"
+     ],
+     [
+      7647233,
+      "An electrician adjusting an outlet"
+     ]
+    ],
+    "rev_text": "Google reviewers mention a quick response, punctuality, easy scheduling and pricing.",
+    "look": 27
+   },
+   "note": "Researched Dec 14 (CA-4): no website and no street address on the listing (service-area business). 951 number."
+  },
+  {
+   "id": 181,
+   "name": "George & Sons Roof Architecture",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "San Bernardino",
+   "address": "945 Kendall Dr #7000",
+   "phone": "(909) 245-6585",
+   "rating": 5.0,
+   "reviews": 6,
+   "place_id": "ChIJUyeCx5tTw4ARpbbbodTInsg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJUyeCx5tTw4ARpbbbodTInsg",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 182,
+   "name": "BRS Roofing Inc",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "San Bernardino",
+   "address": "777 S Lugo Ave",
+   "phone": "(909) 884-8505",
+   "rating": 3.6,
+   "reviews": 34,
+   "place_id": "ChIJWVKRmrCs3IARvVAZezzKR_o",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJWVKRmrCs3IARvVAZezzKR_o",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 183,
+   "name": "American Roofing Repair",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "San Bernardino",
+   "address": "1540 W 8th St",
+   "phone": "(310) 362-9936",
+   "rating": 5.0,
+   "reviews": 6,
+   "place_id": "ChIJfZtHVSlTw4ARx1asr1z_HJg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJfZtHVSlTw4ARx1asr1z_HJg",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 184,
+   "name": "MJ ROOFING & CONSTRUCTION",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "San Bernardino",
+   "address": "727 E Norman Rd",
+   "phone": "(909) 425-0960",
+   "rating": 3.7,
+   "reviews": 3,
+   "place_id": "ChIJ_____ytTw4ARcttV2NBeEuc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_____ytTw4ARcttV2NBeEuc",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 185,
+   "name": "TM Roofing",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "San Bernardino",
+   "address": "27263 CA-189",
+   "phone": "(909) 963-9232",
+   "rating": 4.2,
+   "reviews": 10,
+   "place_id": "ChIJ7XPEJ7BXw4ARjk8G5DB7CcU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ7XPEJ7BXw4ARjk8G5DB7CcU",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 186,
+   "name": "Bradshaw Roofing Co",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "San Bernardino",
+   "address": "106 W 33rd St",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJm2YMzZZTw4ARKw7ThH6u4xU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJm2YMzZZTw4ARKw7ThH6u4xU",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 187,
+   "name": "Diaz Painting",
+   "category": "Painter",
+   "family": "paint",
+   "city": "San Bernardino",
+   "address": "2935 N Glenview Ave",
+   "phone": "(909) 665-0235",
+   "rating": 5.0,
+   "reviews": 17,
+   "place_id": "ChIJibc4rutTw4AR3RMp_wF0xNs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJibc4rutTw4AR3RMp_wF0xNs",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 188,
+   "name": "Paint Your Home Professional",
+   "category": "Painter",
+   "family": "paint",
+   "city": "San Bernardino",
+   "address": "2742 Conejo Dr",
+   "phone": "(909) 771-7947",
+   "rating": 4.9,
+   "reviews": 16,
+   "place_id": "ChIJ5ZKnPhVVw4ARFSXO3abwjoo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ5ZKnPhVVw4ARFSXO3abwjoo",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 189,
+   "name": "San Bernardino Painting & stucco",
+   "category": "Painting",
+   "family": "paint",
+   "city": "San Bernardino",
+   "address": "2329 Hyacinth St",
+   "phone": "(209) 593-7066",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJZX1XBMZRw4ARSJJQgOQR40o",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJZX1XBMZRw4ARSJJQgOQR40o",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 190,
+   "name": "Quality Painters of San Bernardino",
+   "category": "Painter",
+   "family": "paint",
+   "city": "San Bernardino",
+   "address": "505 N Arrowhead Ave Ste 106",
+   "phone": "(909) 327-2548",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJU3qbj9JTw4AR9uuihf9EGmA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJU3qbj9JTw4AR9uuihf9EGmA",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 191,
+   "name": "Premium Painter Services",
+   "category": "Construction company",
+   "family": "paint",
+   "city": "San Bernardino",
+   "address": "579 S Lassen Ave",
+   "phone": "(909) 280-1796",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJh6ey0i5Tw4AR3BLfvPKBrw8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJh6ey0i5Tw4AR3BLfvPKBrw8",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 192,
+   "name": "Skyline Painting",
+   "category": "Painter",
+   "family": "paint",
+   "city": "San Bernardino",
+   "address": "7813 Boxwood Ct",
+   "phone": "(951) 203-6018",
+   "rating": 5.0,
+   "reviews": 11,
+   "place_id": "ChIJk_BNJKaq3IARMtwl_dlGm4I",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJk_BNJKaq3IARMtwl_dlGm4I",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 193,
+   "name": "Clean House Inland Empire",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "San Bernardino",
+   "address": "24747 6th St",
+   "phone": "(909) 648-4572",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJeWWv-6hUw4ARgPeWbReYkKk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJeWWv-6hUw4ARgPeWbReYkKk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 194,
+   "name": "Adriana's Cleaning Service",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "San Bernardino",
+   "address": "1117 Magnolia Ave W",
+   "phone": "(909) 520-0687",
+   "rating": 3.7,
+   "reviews": 3,
+   "place_id": "ChIJ2dR4wzVTw4ARbEF90Gu9mdk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ2dR4wzVTw4ARbEF90Gu9mdk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 195,
+   "name": "Sabrina and J Housekeeping Services Inc.",
+   "category": "Janitorial service",
+   "family": "clean",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(951) 727-5644",
+   "rating": 5.0,
+   "reviews": 49,
+   "place_id": "ChIJbWebAZLgpQUR6yq8VPxWO4c",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbWebAZLgpQUR6yq8VPxWO4c",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "sabrina-j-housekeeping",
+    "short": "Sabrina and J Housekeeping",
+    "mark": "Sabrina & J",
+    "word": "S&J",
+    "kicker": "Housekeeping · San Bernardino area",
+    "h1": [
+     "Rugs, stains,",
+     "whole-house deep cleans."
+    ],
+    "lede": "A housekeeping company that comes to you, open 8 AM to 8 PM every day. Google reviewers mention deep cleaning most, plus rug and carpet stains, a professional team and short-notice visits; one names Alejandra.",
+    "area": "Comes to you",
+    "hours": [
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM"
+    ],
+    "svc_title": "Homes and rugs.",
+    "services": [
+     [
+      "Deep cleaning",
+      "Mentioned in 14 Google reviews."
+     ],
+     [
+      "Rug and carpet cleaning",
+      ""
+     ],
+     [
+      "Stain removal",
+      ""
+     ],
+     [
+      "Whole-house cleaning",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      4107275,
+      "Vacuuming a carpet at home"
+     ],
+     [
+      4239036,
+      "A gloved hand cleaning a bathroom"
+     ]
+    ],
+    "rev_text": "'Deep cleaning' comes up in 14 Google reviews and 'professional team' in 6.",
+    "look": 23
+   },
+   "note": "Researched Dec 14 (CA-4): no website and no street address on the listing (service-area business). 951 number."
+  },
+  {
+   "id": 196,
+   "name": "Marcela's House Cleaning",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Fontana",
+   "address": "16119 Anthem Ct",
+   "phone": "(909) 531-0032",
+   "rating": 5.0,
+   "reviews": 122,
+   "place_id": "ChIJ7SILe0PbOkgRIQEO4Jgg_2M",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ7SILe0PbOkgRIQEO4Jgg_2M",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "marcelas-house-cleaning",
+    "short": "Marcela's House Cleaning",
+    "mark": "Marcela's",
+    "word": "Marcela's",
+    "kicker": "House cleaning · Fontana and nearby",
+    "h1": [
+     "Deep cleans,",
+     "baseboards to fans."
+    ],
+    "lede": "A house cleaning service based in Fontana. Deep cleaning is the top Google review topic by far, and reviewers also mention spotless homes, kitchens, baseboards, doors and fan blades, and a trustworthy team.",
+    "area": "Comes to you",
+    "hours": [
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours"
+    ],
+    "hours_note": "As listed on Google. Call to book a time.",
+    "svc_title": "Top to bottom.",
+    "services": [
+     [
+      "Deep cleaning",
+      "Mentioned in 28 Google reviews."
+     ],
+     [
+      "Kitchen cleaning",
+      ""
+     ],
+     [
+      "Baseboards and doors",
+      ""
+     ],
+     [
+      "Fan blades",
+      ""
+     ],
+     [
+      "Pet-friendly cleaning",
+      "Ask when you call."
+     ]
+    ],
+    "photos": [
+     [
+      9462304,
+      "A gloved hand cleaning a kitchen"
+     ],
+     [
+      9462323,
+      "Cleaning the inside of an oven"
+     ]
+    ],
+    "rev_text": "'Deep cleaning' comes up in 28 Google reviews and 'spotless home' in 8.",
+    "look": 22
+   },
+   "note": "Researched Dec 14 (CA-4): no website on the listing. Listed at a home address in Fontana, so the page says 'Comes to you'."
+  },
+  {
+   "id": 197,
+   "name": "Mari's Cleaning Service",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "San Bernardino",
+   "address": "130 E 34th St",
+   "phone": "(909) 994-8492",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJj9U3WZFTw4ARJFHkYDoH14g",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJj9U3WZFTw4ARJFHkYDoH14g",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 198,
+   "name": "Maid In Heaven Home Cleaning",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(909) 330-9353",
+   "rating": 4.8,
+   "reviews": 62,
+   "place_id": "ChIJN4MT6KRJw4ARwBdryeztc6s",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJN4MT6KRJw4ARwBdryeztc6s",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "maid-in-heaven-home-cleaning",
+    "short": "Maid In Heaven Home Cleaning",
+    "mark": "Maid In Heaven",
+    "word": "Heaven",
+    "kicker": "House cleaning · San Bernardino area",
+    "h1": [
+     "Thorough, on time,",
+     "owner follows up."
+    ],
+    "lede": "A home cleaning service that comes to you, seven days a week. Google reviewers mention thorough cleaning, punctuality, apartment cleans, a friendly owner who follows up, and Emma by name.",
+    "area": "Comes to you",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "12:00 AM – 6:00 PM"
+    ],
+    "hours_note": "As listed on Google. Call to confirm.",
+    "svc_title": "Houses and apartments.",
+    "services": [
+     [
+      "House cleaning",
+      "'Thorough cleaning' is in 8 Google reviews."
+     ],
+     [
+      "Apartment cleaning",
+      ""
+     ],
+     [
+      "Deep cleaning",
+      "Ask for a set price when you call."
+     ]
+    ],
+    "photos": [
+     [
+      4239141,
+      "A housekeeper in yellow gloves wiping a sink"
+     ],
+     [
+      5591464,
+      "Wiping a bathroom mirror"
+     ]
+    ],
+    "rev_text": "'Thorough cleaning' comes up in 8 Google reviews, a 'professional company' in 5 and punctuality in 4.",
+    "look": 24
+   },
+   "note": "Researched Dec 14 (CA-4): no website and no street address on the listing (service-area business). Google lists Sunday as 12 AM–6 PM."
+  },
+  {
+   "id": 199,
+   "name": "victoria cleaning services",
+   "category": "Cleaning service",
+   "family": "clean",
+   "city": "San Bernardino",
+   "address": "799 S Bunker Hill Dr",
+   "phone": "(909) 246-5295",
+   "rating": 4.8,
+   "reviews": 5,
+   "place_id": "ChIJ6SZkRd_SBaoR-m_91NQ6Wgo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ6SZkRd_SBaoR-m_91NQ6Wgo",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 200,
+   "name": "Forever Spring Housecleaning",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "San Bernardino",
+   "address": "888 E Rialto Ave",
+   "phone": "(909) 889-4801",
+   "rating": 4.0,
+   "reviews": 1,
+   "place_id": "ChIJ2ZrvyKpUw4AR065EQNCPns0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ2ZrvyKpUw4AR065EQNCPns0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 201,
+   "name": "Freshtouch Cleaning Services",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(909) 450-8243",
+   "rating": 4.8,
+   "reviews": 14,
+   "place_id": "ChIJpXtWweObqwkREvw2JLN0pog",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJpXtWweObqwkREvw2JLN0pog",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 202,
+   "name": "Carolina house cleaning",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(909) 276-2492",
+   "rating": 5.0,
+   "reviews": 13,
+   "place_id": "ChIJLyZkik5Tw4ARXuhkoEle43s",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJLyZkik5Tw4ARXuhkoEle43s",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 203,
+   "name": "Natalie's House Keeping",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(909) 566-5967",
+   "rating": 4.9,
+   "reviews": 38,
+   "place_id": "ChIJ7yX6Iz349GYRWVIIYCTvyDs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ7yX6Iz349GYRWVIIYCTvyDs",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "natalies-house-keeping",
+    "short": "Natalie's House Keeping",
+    "mark": "Natalie's",
+    "word": "Natalie's",
+    "kicker": "House cleaning · San Bernardino area",
+    "h1": [
+     "Move-outs, cabins,",
+     "after-renovation cleans."
+    ],
+    "lede": "Natalie and her team clean homes across the area, seven days a week. Google reviewers mention punctuality, quick replies, polite staff and attention to detail, with move-out, cabin and after-renovation cleans.",
+    "area": "Comes to you",
+    "hours": [
+     "6:00 AM – 7:00 PM",
+     "6:00 AM – 7:00 PM",
+     "6:00 AM – 7:00 PM",
+     "6:00 AM – 7:00 PM",
+     "6:00 AM – 7:00 PM",
+     "8:30 AM – 5:30 PM",
+     "7:00 AM – 7:00 PM"
+    ],
+    "svc_title": "Ready for the next move.",
+    "services": [
+     [
+      "Move-out cleaning",
+      ""
+     ],
+     [
+      "Cabin cleaning",
+      ""
+     ],
+     [
+      "After-renovation cleaning",
+      ""
+     ],
+     [
+      "Deep cleaning",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      4440568,
+      "Mopping a wooden floor in a living room"
+     ],
+     [
+      7641484,
+      "Cleaning a floor with a mop"
+     ]
+    ],
+    "rev_text": "Punctuality comes up in 5 Google reviews and a quick response in 4.",
+    "look": 25
+   },
+   "note": "Researched Dec 14 (CA-4): no website and no street address on the listing (service-area business)."
+  },
+  {
+   "id": 204,
+   "name": "imeldas cleaning services",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "San Bernardino",
+   "address": "3116 N F St",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJPccMyuxTw4AR-nXzyyG4g-g",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPccMyuxTw4AR-nXzyyG4g-g",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 205,
+   "name": "Clean Up Today",
+   "category": "Cleaning service",
+   "family": "clean",
+   "city": "San Bernardino",
+   "address": "2367 Walnut St",
+   "phone": "(909) 963-8741",
+   "rating": 3.0,
+   "reviews": 2,
+   "place_id": "ChIJTVnAB7lSw4ARtbqGRQJ2mrs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJTVnAB7lSw4ARtbqGRQJ2mrs",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 206,
+   "name": "Riverside Disinfecting Services",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "San Bernardino",
+   "address": "",
+   "phone": "(951) 231-8831",
+   "rating": 5.0,
+   "reviews": 20,
+   "place_id": "ChIJkSd3TOOl3IARSb6xj0vkSu8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJkSd3TOOl3IARSb6xj0vkSu8",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14",
+   "note": "Researched Dec 14 (CA-4): no website on the listing; service-area business with a 951 number. Reviews are mostly commercial disinfecting and the listing shows only two topic chips. Not built yet."
   }
  ]
 }

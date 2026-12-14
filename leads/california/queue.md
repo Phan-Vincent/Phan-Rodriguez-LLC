@@ -9,11 +9,11 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] tire shop in San Bernardino, CA
 - [x] landscaping in San Bernardino, CA
 - [x] handyman in San Bernardino, CA
-- [ ] plumber in San Bernardino, CA
-- [ ] electrician in San Bernardino, CA
-- [ ] roofing contractor in San Bernardino, CA
-- [ ] house painter in San Bernardino, CA
-- [ ] house cleaning in San Bernardino, CA
+- [x] plumber in San Bernardino, CA
+- [x] electrician in San Bernardino, CA
+- [x] roofing contractor in San Bernardino, CA
+- [x] house painter in San Bernardino, CA
+- [x] house cleaning in San Bernardino, CA
 - [ ] taqueria in San Bernardino, CA
 - [ ] bakery in San Bernardino, CA
 - [x] barber shop in San Bernardino, CA

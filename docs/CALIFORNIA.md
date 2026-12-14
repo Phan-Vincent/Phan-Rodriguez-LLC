@@ -27,6 +27,9 @@ Andrew's hands can't do click-heavy work, so do everything yourself and keep any
    - Navigate to `https://www.google.com/maps/search/<search words joined by +>+in+<City>,+CA`.
    - Run `javascript_tool` with `await ` + the whole `maps_extract.js` expression. It returns one line per result that has
      **no Website button**: `name|rating|reviews|category|address|phone|place_id`.
+   - When the browser pane is hidden, the results list stops loading after 10–22 cards however the script scrolls it. Real
+     wheel scrolls load more: `computer` `scroll` at (180, 400), down, 10 ticks, then `wait` 2 s, about 8 times per
+     `browser_batch` (a batch stops at 50 s), then run the extractor. Three batches reach 40–65 cards.
    - Write those lines to `leads/california/raw/<YYYY-MM-DD>_<city-slug>_<search-slug>.txt`, run `add_leads.py "<City>" <file>`,
      and tick the queue line.
    - `add_leads.py` removes duplicates by place id, by phone, and against the West IE sheet. It also sets priority:
@@ -41,7 +44,10 @@ Andrew's hands can't do click-heavy work, so do everything yourself and keep any
    - The phone is often missing from the search card (barbers, salons); take it from the listing and set the lead's `phone`.
    - **Skip** a lead that shows a website, is closed, or has no phone. Write the reason in its `note`, set `status` to `"skipped"`,
      and run `--export`.
-   - Batch 4–5 listings per `browser_batch`. Each `javascript_tool` call times out at 45 s.
+   - Per listing: `navigate`, `computer` `wait` 3 s, a tiny `computer` `screenshot` (scale 0.1), then the snippet. Without the
+     screenshot a hidden pane never draws the listing and the snippet returns empty fields. Two or three listings fit in one
+     `browser_batch` (a batch stops at 50 s). The same goes for Pexels searches.
+   - Listings no longer have an `<h1>`; `listing_research.js` now waits for the Overview tab and reads the name from it.
 4. **Photos that match the business.** Use real stock photos from Pexels, chosen for what this business actually does: its
    top review topics and its specialty (exhaust, A/C, transmissions, smog, brakes, tires, hedges, pipes, fades, nails, pan dulce…).
    - Store `tools/leads/ca/pexels_extract.js` on pexels.com once as `localStorage.__px`. It scrolls the results and returns
@@ -58,7 +64,8 @@ Andrew's hands can't do click-heavy work, so do everything yourself and keep any
    - The `h1` is two short lines (line 1 ≤ 20 characters, line 2 ≤ 24) that are specific to this business, not a template.
    - Use `area: "Comes to you"` (no street) for handyman, landscaping, cleaning and mobile businesses whose listed address is a home.
    - For a non-local area code, an odd category, or a shared address, put the flag in the DESIGN.md note. Never "fix" the facts.
-   - Set `status` to `"built"`.
+   - Set `status` to `"built"`, and give the site the next unused `look` number (one more than the highest in `leads.json`).
+     `build_ca.py` picks the palette and layout from `look`, so a new lead never changes the look of an older page.
 6. **Build and check.**
    - Run `add_leads.py --export`, then `build_ca.py`, then `tools/qa/bugscan.py mockups/<new>/index.html ...`. Fix anything it reports.
    - Look at one or two screenshots from `tools/qa/shot.py`.
