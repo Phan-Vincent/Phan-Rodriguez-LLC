@@ -178,6 +178,9 @@ def main():
             "research_note": r["research_note"], "last_checked": r["last_checked"],
         })
     marked = {l["mockup"]["folder"] for l in leads if l["mockup"]["exists"]}
+    ca = ROOT / "leads" / "california" / "leads.json"  # California list sites are tracked there, not in this workbook
+    if ca.exists():
+        marked |= {l["site"]["folder"] for l in json.loads(ca.read_text())["leads"] if l.get("site")}
     for f in sorted(folders - marked - SECOND_CONCEPTS):
         problems.append(f"site folder mockups/{f} is not linked from any sheet row")
     for row in sorted(set(claims) - {l["row"] for l in leads}):

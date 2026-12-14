@@ -278,6 +278,16 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `sierra-car-wash-detail/` | Sierra Car Wash & Detail Shop | Fontana |
 | `express-smog-repair-ontario/` | Express Smog Repair | Ontario |
 | `ramos-mobile-auto-care/` | Ramos Mobile Auto Care | Pomona |
+| `nicks-auto-repair-electrical/` | Nicks Auto Repair & Electrical | San Bernardino |
+| `sal-sons-auto-service/` | Sal & Sons Auto Service | San Bernardino |
+| `el-caballo-auto-repair/` | El Caballo Auto Repair | San Bernardino |
+| `the-pistons-auto-repair/` | The Pistons Auto Repair Center | San Bernardino |
+| `bobs-auto-and-tire-service/` | Bob's Auto and Tire Service | San Bernardino |
+| `vilchez-auto-care/` | Vilchez Auto Care | San Bernardino |
+| `rollings-auto-services/` | Rollings Auto Services | San Bernardino |
+| `aa-smog-auto-repair/` | A A Smog & Auto Repair | San Bernardino |
+| `franklin-auto-repair-sb/` | Franklin Auto Repair | San Bernardino |
+| `ab-transmission-automotive/` | A&B Transmission & Automotive | San Bernardino |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

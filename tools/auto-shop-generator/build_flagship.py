@@ -1190,6 +1190,8 @@ SITES["performance-lube-oil"]["extra_js"] = V.CAROUSEL_JS
 
 # December 2026 batches live in their own file to keep this one readable.
 exec((HERE / "sites_2026_12.py").read_text())
+if (HERE / "sites_ca.py").exists():  # California list sites, rendered by tools/leads/ca/build_ca.py
+    exec((HERE / "sites_ca.py").read_text())
 
 # Photo pass, 2026-11-10: every site gets its own photos, chosen to match the trade and the slot (portrait photos only
 # in the tall split hero). All are Pexels free-license photos; each id was loaded in a browser and the alt text follows

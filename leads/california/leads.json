@@ -1,0 +1,1141 @@
+{
+ "leads": [
+  {
+   "id": 1,
+   "name": "High Tech Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "257 S Mt Vernon Ave",
+   "phone": "(909) 888-5151",
+   "rating": 4.7,
+   "reviews": 57,
+   "place_id": "ChIJe1rUNChTw4ARD5fyE4MlM0s",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJe1rUNChTw4ARD5fyE4MlM0s",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 2,
+   "name": "Nicks Auto Repair & Electrical",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "496 Cabrera Ave",
+   "phone": "(909) 567-2011",
+   "rating": 4.5,
+   "reviews": 278,
+   "place_id": "ChIJpST7Dt5Sw4ARAVUlNRiO6-0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJpST7Dt5Sw4ARAVUlNRiO6-0",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "nicks-auto-repair-electrical",
+    "short": "Nicks Auto Repair & Electrical",
+    "mark": "Nicks Auto",
+    "word": "Nicks",
+    "kicker": "Auto repair and electrical · Cabrera Ave, San Bernardino",
+    "h1": [
+     "Lights out?",
+     "Nick finds the fault."
+    ],
+    "lede": "Electrical and general repair on Cabrera Avenue in San Bernardino, open six days. Google reviewers mention electrical work and A/C repair most, and say Nick shows you what went wrong before he fixes it.",
+    "street": "496 Cabrera Ave",
+    "zip": "92411",
+    "hours": [
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Wiring to A/C.",
+    "services": [
+     [
+      "Electrical repair",
+      "The most-mentioned job in Google reviews."
+     ],
+     [
+      "A/C repair",
+      ""
+     ],
+     [
+      "Engine and transmission work",
+      "Call with the year, make and model."
+     ],
+     [
+      "Estimates",
+      "Reviewers say the quote is upfront."
+     ]
+    ],
+    "photos": [
+     [
+      8556051,
+      "Checking a car battery with pliers"
+     ],
+     [
+      7540410,
+      "Close-up of a car's air vents"
+     ]
+    ],
+    "rev_text": "Electrical repair and A/C work are the topics Google reviewers bring up most, along with honest staff."
+   },
+   "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
+  },
+  {
+   "id": 3,
+   "name": "Sal & Sons Auto Service",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "795 W 40th St",
+   "phone": "(909) 804-2353",
+   "rating": 4.9,
+   "reviews": 154,
+   "place_id": "ChIJ3xajRrZTw4AR-5PmnCTRsiI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ3xajRrZTw4AR-5PmnCTRsiI",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "sal-sons-auto-service",
+    "short": "Sal & Sons Auto Service",
+    "mark": "Sal & Sons",
+    "word": "Sal",
+    "kicker": "Smog and auto service · W 40th St, San Bernardino",
+    "h1": [
+     "Smog checks,",
+     "family style."
+    ],
+    "lede": "A family-run shop on West 40th Street in San Bernardino, open weekdays from 7:30 AM. Smog checks are the top topic in its Google reviews, followed by fair pricing and polite staff.",
+    "street": "795 W 40th St",
+    "zip": "92407",
+    "hours": [
+     "7:30 AM – 5:00 PM",
+     "7:30 AM – 5:00 PM",
+     "7:30 AM – 5:00 PM",
+     "7:30 AM – 5:00 PM",
+     "7:30 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Smog first, then the rest.",
+    "services": [
+     [
+      "Smog checks",
+      "The most-mentioned service in Google reviews."
+     ],
+     [
+      "Oil changes",
+      ""
+     ],
+     [
+      "Brakes",
+      ""
+     ],
+     [
+      "Propane refills",
+      "Reviewers mention propane tank refills."
+     ]
+    ],
+    "photos": [
+     [
+      41253516,
+      "Checking engine oil with a dipstick"
+     ],
+     [
+      37509621,
+      "A car engine with a can of motor oil"
+     ]
+    ],
+    "rev_text": "Google reviewers bring up smog checks, pricing and polite staff, and several say there's no upselling."
+   },
+   "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
+  },
+  {
+   "id": 4,
+   "name": "V & P Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "450 N Waterman Ave garage a",
+   "phone": "(909) 644-3725",
+   "rating": 4.9,
+   "reviews": 55,
+   "place_id": "ChIJoQdrqThTw4ARXIkOD9PoawA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJoQdrqThTw4ARXIkOD9PoawA",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 5,
+   "name": "Rollings Auto Services",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "1139 N E St",
+   "phone": "(909) 889-5889",
+   "rating": 4.7,
+   "reviews": 103,
+   "place_id": "ChIJw8SYgBRTw4ARAg4sAQaofmw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJw8SYgBRTw4ARAg4sAQaofmw",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "rollings-auto-services",
+    "short": "Rollings Auto Services",
+    "mark": "Rollings",
+    "word": "Rollings",
+    "kicker": "Auto repair · N E St, San Bernardino",
+    "h1": [
+     "Honest mechanics,",
+     "loyal customers."
+    ],
+    "lede": "Auto repair on North E Street in San Bernardino, open weekdays. Google reviewers keep coming back to honesty and pricing, and one says Ken's team diagnosed an engine problem the dealer wanted to tear apart.",
+    "street": "1139 N E St",
+    "zip": "92410",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Ask Ken's team.",
+    "services": [
+     [
+      "Engine diagnosis",
+      "Describe the noise or warning light."
+     ],
+     [
+      "A/C work",
+      ""
+     ],
+     [
+      "Inspections",
+      ""
+     ],
+     [
+      "Oil changes",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      8478216,
+      "A mechanic in overalls fixing an engine"
+     ],
+     [
+      4489765,
+      "A mechanic repairing an engine up close"
+     ]
+    ],
+    "rev_text": "Pricing and honesty lead the Google review topics, with customer loyalty close behind."
+   },
+   "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
+  },
+  {
+   "id": 6,
+   "name": "Vilchez Auto Care",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "2225 Club Way",
+   "phone": "(909) 264-4570",
+   "rating": 4.9,
+   "reviews": 177,
+   "place_id": "ChIJXaQKdZJMw4ARPgnyJjgzBNY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXaQKdZJMw4ARPgnyJjgzBNY",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "vilchez-auto-care",
+    "short": "Vilchez Auto Care",
+    "mark": "Vilchez",
+    "word": "Vilchez",
+    "kicker": "Auto repair · Club Way, San Bernardino",
+    "h1": [
+     "Fair prices",
+     "are the headline."
+    ],
+    "lede": "Auto repair on Club Way in San Bernardino, open six days. Fair pricing is the top topic in its Google reviews by far, followed by honest work, A/C repair and oil changes.",
+    "street": "2225 Club Way",
+    "zip": "92408",
+    "hours": [
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 2:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Cold air, smooth ride.",
+    "services": [
+     [
+      "A/C repair",
+      "Recharges and compressor replacement come up in reviews."
+     ],
+     [
+      "Oil changes",
+      ""
+     ],
+     [
+      "CV axles",
+      ""
+     ],
+     [
+      "Check engine light",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      28490734,
+      "A car's climate control panel"
+     ],
+     [
+      8478225,
+      "A mechanic working on a car engine"
+     ]
+    ],
+    "rev_text": "'Fair pricing' comes up in 29 Google reviews and 'honest mechanic' in 10."
+   },
+   "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
+  },
+  {
+   "id": 7,
+   "name": "Jorge's Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "2379 Cabrera Ave",
+   "phone": "(909) 880-0770",
+   "rating": 4.7,
+   "reviews": 43,
+   "place_id": "ChIJu5K7IFJSw4AR1KZmsCkI1WM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJu5K7IFJSw4AR1KZmsCkI1WM",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 8,
+   "name": "Baseline auto repair, LLC",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "115 E Baseline St",
+   "phone": "(909) 885-7220",
+   "rating": 4.1,
+   "reviews": 46,
+   "place_id": "ChIJ6UjYeyFTw4ARX2zsjPqpTwo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ6UjYeyFTw4ARX2zsjPqpTwo",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 9,
+   "name": "Bob's Auto and Tire Service",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "1180 E 9th St # A27",
+   "phone": "(951) 204-4658",
+   "rating": 4.6,
+   "reviews": 130,
+   "place_id": "ChIJWQUKoqZUw4ARS3LT5rNpmaE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJWQUKoqZUw4ARS3LT5rNpmaE",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "bobs-auto-and-tire-service",
+    "short": "Bob's Auto and Tire Service",
+    "mark": "Bob's Auto",
+    "word": "Bob's",
+    "kicker": "Auto and tire service · E 9th St, San Bernardino",
+    "h1": [
+     "Honest work,",
+     "fair prices."
+    ],
+    "lede": "Auto and tire service in Unit A27 on East 9th Street in San Bernardino, open six days. 'Honest mechanic' is the top Google review topic, and one reviewer says they have trusted Bob for over 15 years.",
+    "street": "1180 E 9th St, Unit A27",
+    "zip": "92410",
+    "hours": [
+     "8:30 AM – 5:30 PM",
+     "8:30 AM – 5:30 PM",
+     "8:30 AM – 5:30 PM",
+     "8:30 AM – 5:30 PM",
+     "8:30 AM – 5:30 PM",
+     "8:30 AM – 1:30 PM",
+     "Closed"
+    ],
+    "svc_title": "Cars, trucks, classics.",
+    "services": [
+     [
+      "Repairs",
+      "Reviewers bring in trucks and classics too."
+     ],
+     [
+      "Oil changes and tune-ups",
+      ""
+     ],
+     [
+      "Brakes",
+      ""
+     ],
+     [
+      "Tires",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      6870318,
+      "A mechanic using a power tool on a tire"
+     ],
+     [
+      15742737,
+      "A man repairing a car outdoors"
+     ]
+    ],
+    "rev_text": "'Honest mechanic' is the phrase Google reviewers use most, ahead of oil changes."
+   },
+   "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
+  },
+  {
+   "id": 10,
+   "name": "Inland empire auto repair and tires",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "24927 E 5th St",
+   "phone": "(909) 806-4304",
+   "rating": 5.0,
+   "reviews": 7,
+   "place_id": "ChIJy-c16-xVw4ARImQq3tqE1lY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJy-c16-xVw4ARImQq3tqE1lY",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 11,
+   "name": "The pistons auto repair center",
+   "category": "Mechanic",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "1666 E Highland Ave",
+   "phone": "(951) 675-2972",
+   "rating": 4.5,
+   "reviews": 114,
+   "place_id": "ChIJzxHJoNJVw4ARPKC35KgcGfs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJzxHJoNJVw4ARPKC35KgcGfs",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "the-pistons-auto-repair",
+    "short": "The Pistons Auto Repair Center",
+    "mark": "The Pistons",
+    "word": "Pistons",
+    "kicker": "Auto repair · E Highland Ave, San Bernardino",
+    "h1": [
+     "Check engine light?",
+     "Call The Pistons."
+    ],
+    "lede": "Auto repair on East Highland Avenue in San Bernardino, open six days. Google reviewers bring up check-engine-light repairs, spark plugs, oil changes and polite staff.",
+    "street": "1666 E Highland Ave",
+    "zip": "92404",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 3:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Firing on all cylinders.",
+    "services": [
+     [
+      "Check engine light",
+      "Describe what the dash shows."
+     ],
+     [
+      "Spark plugs and tune-ups",
+      ""
+     ],
+     [
+      "Oil changes",
+      ""
+     ],
+     [
+      "Tire checks",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      36086528,
+      "Worn spark plugs"
+     ],
+     [
+      8470688,
+      "A mechanic working on an engine in a dim shop"
+     ]
+    ],
+    "rev_text": "Polite staff and general car repair lead the Google review topics, followed by oil changes."
+   },
+   "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
+  },
+  {
+   "id": 12,
+   "name": "Cesars Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "145 S Mt Vernon Ave",
+   "phone": "(909) 889-5644",
+   "rating": 4.7,
+   "reviews": 49,
+   "place_id": "ChIJieVIDChTw4ARsuuVGdbjwOY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJieVIDChTw4ARsuuVGdbjwOY",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 13,
+   "name": "J&J Auto Repairs",
+   "category": "Car repair and maintenance service",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "677 E 9th St",
+   "phone": "(909) 499-8594",
+   "rating": 4.0,
+   "reviews": 51,
+   "place_id": "ChIJ2fl5tF5Tw4ARxx2Y3cYscaw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ2fl5tF5Tw4ARxx2Y3cYscaw",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 14,
+   "name": "El Caballo Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "1093 W 5th St",
+   "phone": "(909) 332-7361",
+   "rating": 4.6,
+   "reviews": 121,
+   "place_id": "ChIJfxAuYCFTw4ARpIO1Qx4G3Gk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJfxAuYCFTw4ARpIO1Qx4G3Gk",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "el-caballo-auto-repair",
+    "short": "El Caballo Auto Repair",
+    "mark": "El Caballo",
+    "word": "Caballo",
+    "kicker": "Exhaust and repair · W 5th St, San Bernardino",
+    "h1": [
+     "Exhaust, mufflers,",
+     "converters."
+    ],
+    "lede": "Exhaust and general repair on West 5th Street in San Bernardino, open six days. Google reviewers mention exhaust piping, mufflers and catalytic converters, and call the shop reliable.",
+    "street": "1093 W 5th St",
+    "zip": "92411",
+    "hours": [
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 2:30 PM",
+     "Closed"
+    ],
+    "svc_title": "Built to breathe.",
+    "services": [
+     [
+      "Exhaust and mufflers",
+      "The top topic in Google reviews."
+     ],
+     [
+      "Catalytic converters",
+      ""
+     ],
+     [
+      "Struts and suspension",
+      "Call with the year, make and model."
+     ],
+     [
+      "Estimates",
+      "Ask for a price before work starts."
+     ]
+    ],
+    "photos": [
+     [
+      5233284,
+      "A car's exhaust pipes"
+     ],
+     [
+      3798037,
+      "Exhaust pipes and a rear taillight"
+     ]
+    ],
+    "rev_text": "Exhaust piping, mufflers and catalytic converters come up most in Google reviews, along with reliability."
+   },
+   "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
+  },
+  {
+   "id": 15,
+   "name": "Tino's Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "2342 Cabrera Ave",
+   "phone": "(909) 473-0184",
+   "rating": 4.1,
+   "reviews": 43,
+   "place_id": "ChIJk6UciVFSw4ARO2QVeyCs8eA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJk6UciVFSw4ARO2QVeyCs8eA",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 16,
+   "name": "A&B Transmission & Automotive Service",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "261 E 5th St",
+   "phone": "(909) 885-0675",
+   "rating": 4.4,
+   "reviews": 69,
+   "place_id": "ChIJzXpMWEVTw4AR65LiXFBNbVI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJzXpMWEVTw4AR65LiXFBNbVI",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "ab-transmission-automotive",
+    "short": "A&B Transmission & Automotive",
+    "mark": "A&B",
+    "word": "A&B",
+    "kicker": "Transmissions · E 5th St, San Bernardino",
+    "h1": [
+     "Transmission",
+     "trouble?"
+    ],
+    "lede": "Transmission repair and auto service on East 5th Street in San Bernardino, open weekdays from 7 AM. Google reviewers mention transmission repair, remanufactured units and honest help.",
+    "street": "261 E 5th St",
+    "zip": "92410",
+    "hours": [
+     "7:00 AM – 4:00 PM",
+     "7:00 AM – 4:00 PM",
+     "7:00 AM – 4:00 PM",
+     "7:00 AM – 4:00 PM",
+     "7:00 AM – 4:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Shift right again.",
+    "services": [
+     [
+      "Transmission repair",
+      "The top topic in Google reviews."
+     ],
+     [
+      "Remanufactured transmissions",
+      "Ask about options on the call."
+     ],
+     [
+      "Auto service",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      28721763,
+      "A cutaway of a car transmission"
+     ],
+     [
+      38056721,
+      "A manual transmission shifter"
+     ]
+    ],
+    "rev_text": "Honesty and quality work come up most in Google reviews, along with transmission repair."
+   },
+   "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
+  },
+  {
+   "id": 17,
+   "name": "D & T Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "26035 E Baseline St Ste 3",
+   "phone": "(909) 425-8601",
+   "rating": 4.6,
+   "reviews": 59,
+   "place_id": "ChIJTYz5B2BTw4ARvHY_wMksagA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJTYz5B2BTw4ARvHY_wMksagA",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 18,
+   "name": "Mele's Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "861 Medical Center Dr",
+   "phone": "(909) 658-4609",
+   "rating": 4.6,
+   "reviews": 55,
+   "place_id": "ChIJmxPCQ-RSw4ARIuwpiQQH6jk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJmxPCQ-RSw4ARIuwpiQQH6jk",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 19,
+   "name": "Mendez Auto Repair",
+   "category": "Mechanic",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "1219 N Lugo Ave",
+   "phone": "(909) 252-9897",
+   "rating": 4.4,
+   "reviews": 36,
+   "place_id": "ChIJl5BA8JxTw4ARnU96hKQUKCU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJl5BA8JxTw4ARnU96hKQUKCU",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 20,
+   "name": "A & M Auto Service",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "765 S Gifford Ave Unit 4",
+   "phone": "(909) 437-0926",
+   "rating": 5.0,
+   "reviews": 53,
+   "place_id": "ChIJ9aCfxhat3IARZS8lL7Qac5A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ9aCfxhat3IARZS8lL7Qac5A",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 21,
+   "name": "Almazan Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "450 N Waterman Ave Ste f&g",
+   "phone": "(909) 888-3617",
+   "rating": 4.4,
+   "reviews": 57,
+   "place_id": "ChIJZY9mHVBTw4ARlYMri5NfQH4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJZY9mHVBTw4ARlYMri5NfQH4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 22,
+   "name": "A A Smog & Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "453 E 9th St",
+   "phone": "(909) 889-2211",
+   "rating": 4.7,
+   "reviews": 83,
+   "place_id": "ChIJVzPYaVxTw4ARyinxggi2lq8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJVzPYaVxTw4ARyinxggi2lq8",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "aa-smog-auto-repair",
+    "short": "A A Smog & Auto Repair",
+    "mark": "A A Smog",
+    "word": "Smog",
+    "kicker": "Smog and auto repair · E 9th St, San Bernardino",
+    "h1": [
+     "In and out",
+     "on smog day."
+    ],
+    "lede": "Smog checks and repair on East 9th Street in San Bernardino, open six days. Google reviewers mention quick smog checks, fair prices and a clean shop.",
+    "street": "453 E 9th St",
+    "zip": "92410",
+    "hours": [
+     "8:00 AM – 4:00 PM",
+     "8:00 AM – 4:00 PM",
+     "8:00 AM – 4:00 PM",
+     "8:00 AM – 4:00 PM",
+     "8:00 AM – 4:00 PM",
+     "8:00 AM – 12:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Pass and go.",
+    "services": [
+     [
+      "Smog checks",
+      "Bring the DMV notice."
+     ],
+     [
+      "Oil changes",
+      ""
+     ],
+     [
+      "Repairs",
+      "Call with the year, make and model."
+     ]
+    ],
+    "photos": [
+     [
+      14240039,
+      "A car's engine compartment"
+     ],
+     [
+      18617941,
+      "Automotive engine parts up close"
+     ]
+    ],
+    "rev_text": "Smog checks and fair pricing lead the Google review topics, and reviewers mention a clean shop."
+   },
+   "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
+  },
+  {
+   "id": 23,
+   "name": "Pride Automotive Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "25050 E 3rd St",
+   "phone": "(909) 885-5222",
+   "rating": 3.9,
+   "reviews": 57,
+   "place_id": "ChIJ5y-yXzOr3IARnnR640c6IVY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ5y-yXzOr3IARnnR640c6IVY",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 24,
+   "name": "Franklin Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "2373 S Gardena St",
+   "phone": "(909) 894-4175",
+   "rating": 4.4,
+   "reviews": 77,
+   "place_id": "ChIJU6OvMIes3IARX_Fjv-7VoVE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJU6OvMIes3IARX_Fjv-7VoVE",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "franklin-auto-repair-sb",
+    "short": "Franklin Auto Repair",
+    "mark": "Franklin",
+    "word": "Franklin",
+    "kicker": "Auto repair · S Gardena St, San Bernardino",
+    "h1": [
+     "Ask for Panda.",
+     "Get it explained."
+    ],
+    "lede": "Auto repair on South Gardena Street in San Bernardino. Google reviewers name Panda, who explains the repair first, and mention friendly staff and good value; one family has come for over 8 years.",
+    "street": "2373 S Gardena St",
+    "zip": "92408",
+    "hours": [
+     "9:00 AM – 4:00 PM",
+     "9:00 AM – 4:00 PM",
+     "9:00 AM – 4:00 PM",
+     "9:00 AM – 4:00 PM",
+     "9:00 AM – 4:00 PM",
+     "Closed",
+     "9:00 AM – 4:00 PM"
+    ],
+    "hours_note": "As listed on Google. Call to confirm.",
+    "svc_title": "Explained before it's fixed.",
+    "services": [
+     [
+      "Brakes",
+      "Ask for a brake pad estimate."
+     ],
+     [
+      "Maintenance",
+      ""
+     ],
+     [
+      "Repairs",
+      "Call with the year, make and model."
+     ]
+    ],
+    "photos": [
+     [
+      39839865,
+      "Brake pads being polished"
+     ],
+     [
+      13245044,
+      "A car's disc brake"
+     ]
+    ],
+    "rev_text": "Friendly staff and value tie as the top Google review topics, each mentioned in 12 reviews."
+   },
+   "note": "Researched Dec 14 on Google Maps: hours, review topics; no website on the listing."
+  },
+  {
+   "id": 25,
+   "name": "Tony Auto Services",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "591 E 9th St",
+   "phone": "(909) 381-7434",
+   "rating": 4.6,
+   "reviews": 51,
+   "place_id": "ChIJEQN4BVxTw4ARoi0KlnygUps",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJEQN4BVxTw4ARoi0KlnygUps",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 26,
+   "name": "Andy's Auto Repair Shop",
+   "category": "Transmission shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "1196 5th St",
+   "phone": "(909) 332-7084",
+   "rating": 4.0,
+   "reviews": 29,
+   "place_id": "ChIJC_kO4E5Tw4ARfSHzQsOsOJo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJC_kO4E5Tw4ARfSHzQsOsOJo",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 27,
+   "name": "Supreme Automotive",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "211 S Mt Vernon Ave",
+   "phone": "(909) 495-5684",
+   "rating": 4.7,
+   "reviews": 29,
+   "place_id": "ChIJ8z7eNihTw4ARh11IjC2BEtA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ8z7eNihTw4ARh11IjC2BEtA",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 28,
+   "name": "QuickStop Automotive Center",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "1055 W 21st St",
+   "phone": "(909) 883-0001",
+   "rating": 4.2,
+   "reviews": 116,
+   "place_id": "ChIJE7xr3KlTw4ARBRW844aof8M",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJE7xr3KlTw4ARBRW844aof8M",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 29,
+   "name": "MEMO'S AUTO REPAIR",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "2310 E 3rd St",
+   "phone": "(909) 295-5593",
+   "rating": 4.7,
+   "reviews": 30,
+   "place_id": "ChIJexanQTOr3IARykHkPbewc24",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJexanQTOr3IARykHkPbewc24",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 30,
+   "name": "909 Auto repair",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "San Bernardino",
+   "address": "393 W Athol St",
+   "phone": "(909) 213-8725",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJ0-Xk71lTw4ARde3BmcZs5Aw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ0-Xk71lTw4ARde3BmcZs5Aw",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 31,
+   "name": "IAT Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "770 E Baseline St",
+   "phone": "(909) 386-1850",
+   "rating": 4.4,
+   "reviews": 63,
+   "place_id": "ChIJu8GMiWBTw4ARjaIoJYUK2Sw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJu8GMiWBTw4ARjaIoJYUK2Sw",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 32,
+   "name": "A-1 Lift Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "4342 N Sierra Way",
+   "phone": "(909) 883-3600",
+   "rating": 4.7,
+   "reviews": 44,
+   "place_id": "ChIJ9z4Us-hTw4ARsyDKsYfHrII",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ9z4Us-hTw4ARsyDKsYfHrII",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 33,
+   "name": "caesarboost garage auto repair",
+   "category": "Mechanic",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "1180 E 9th St Unit A2",
+   "phone": "(909) 919-4970",
+   "rating": 4.9,
+   "reviews": 49,
+   "place_id": "ChIJDX1xGKJVw4AR_lrCr5agnDE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJDX1xGKJVw4AR_lrCr5agnDE",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 34,
+   "name": "California Auto & Suspension",
+   "category": "Tire repair shop",
+   "family": "tire",
+   "city": "San Bernardino",
+   "address": "291 E 5th St",
+   "phone": "(909) 332-7696",
+   "rating": 4.7,
+   "reviews": 29,
+   "place_id": "ChIJ8aC6ANNTw4AR5oV9rHT3HZs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ8aC6ANNTw4AR5oV9rHT3HZs",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 35,
+   "name": "A-1 Complete Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "25485 E Baseline St",
+   "phone": "(909) 601-7100",
+   "rating": 4.1,
+   "reviews": 13,
+   "place_id": "ChIJhfhMt0FVw4ARMUuUiFXqI1I",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhfhMt0FVw4ARMUuUiFXqI1I",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 36,
+   "name": "AA Affordable Auto",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "3998 N Mountain View Ave",
+   "phone": "(909) 883-9328",
+   "rating": 4.0,
+   "reviews": 81,
+   "place_id": "ChIJr8-hDulTw4ARahxljHjQs8Y",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJr8-hDulTw4ARahxljHjQs8Y",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 37,
+   "name": "Spikes Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "25784 E Baseline St",
+   "phone": "(951) 481-6464",
+   "rating": 4.7,
+   "reviews": 37,
+   "place_id": "ChIJIQOtJ0xVw4ARHZ9q1cAel-M",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJIQOtJ0xVw4ARHZ9q1cAel-M",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  },
+  {
+   "id": 38,
+   "name": "Ramirez Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "San Bernardino",
+   "address": "598 N H St A",
+   "phone": "(909) 888-9070",
+   "rating": 4.3,
+   "reviews": 50,
+   "place_id": "ChIJk2I9wjxTw4ARlTlIvlOtS1A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJk2I9wjxTw4ARlTlIvlOtS1A",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-14"
+  }
+ ]
+}

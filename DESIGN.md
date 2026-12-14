@@ -544,3 +544,14 @@ Still not built, each with a dated note in column P of the workbook (`tools/lead
 - No phone on the Google listing: 180, 212, 213, 216, 220, 224, 225, 241, 251, 252, 255, 260, 273.
 - Possible duplicates of rows that have sites: 144, 153, 164, 167, 178.
 - Has its own website: 103, 162, 174, 172, 261. Closed: 183. Not interested: 5, 7, 10, 11, 12.
+
+## 2026-12-14 — California list started; build batch CA-1 (10 sites, San Bernardino)
+
+Andrew asked for a new statewide list of businesses with no website, with sites built from real research and kept going through the day.
+- **New list:** `leads/california/leads.json` is the source. `California_No_Website_Leads.xlsx`/`.csv` are its spreadsheet copies, and `queue.md` holds 115 cities × 15 searches. The search list covers the original five trades plus plumbers, electricians, roofers, painters, cleaners, taquerias, bakeries, barbers, nail and hair salons. The process is in `docs/CALIFORNIA.md`, and the tools are in `tools/leads/ca/`. The new sites are rendered into `tools/auto-shop-generator/sites_ca.py`, which `build_flagship.py` execs after the December file.
+- **First search:** "auto repair in San Bernardino, CA" turned up 38 listings with no website button, 28 of them High priority.
+- **Research per site:** each Google Maps listing was read in the built-in browser for phone, address, hours, whether it has a website or is closed, review-topic chips and the first reviews. The services, headlines and review text come from those topics, e.g. Vilchez's "fair pricing" (29 reviews) and Sal & Sons' smog checks (24). Staff are named only where reviewers name them: Nick, Ken, Panda. There are no quote rows yet, because the listing showed fewer than four reviews.
+- **Photos matched to each shop:** Pexels searches by specialty: battery/electrical for Nicks, oil for Sal & Sons, exhaust for El Caballo, spark plugs for The Pistons, A/C for Vilchez, brake pads for Franklin, a transmission cutaway for A&B. The reuse check passed.
+- **Built:** Nicks Auto Repair & Electrical, Sal & Sons Auto Service, El Caballo Auto Repair, The Pistons Auto Repair Center, Bob's Auto and Tire Service, Vilchez Auto Care, Rollings Auto Services, A A Smog & Auto Repair, Franklin Auto Repair, A&B Transmission & Automotive. QA: `tools/qa/bugscan.py` at 1440 and 390 was clean on all 10.
+- **Flags:** The Pistons and Bob's use 951 numbers. Franklin's Google hours are open Sunday and closed Saturday, so the page notes them as listed.
+- `tools/qa/bugscan.py` and `tools/qa/shot.py` now live in the repo so scheduled runs can use them.
