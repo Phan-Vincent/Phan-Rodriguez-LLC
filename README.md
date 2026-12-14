@@ -271,6 +271,13 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `the-patriot-handyman/` | The Patriot Handyman | Montclair |
 | `daniels-auto-body-work/` | Daniel's Auto Body Work | Fontana |
 | `teck-collision-repair/` | Teck Collision Repair | Fontana |
+| `ontario-mills-tire-pros/` | Ontario Mills Tire Pros | Ontario |
+| `hvac-assistance-fontana/` | HVAC Assistance | Fontana |
+| `chino-valley-auto-repair/` | Chino Valley Auto Repair | Chino |
+| `express-brake-montclair/` | Express Brake | Montclair |
+| `sierra-car-wash-detail/` | Sierra Car Wash & Detail Shop | Fontana |
+| `express-smog-repair-ontario/` | Express Smog Repair | Ontario |
+| `ramos-mobile-auto-care/` | Ramos Mobile Auto Care | Pomona |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

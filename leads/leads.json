@@ -1,11 +1,11 @@
 {
  "_meta": {
-  "generated": "2026-12-07",
+  "generated": "2026-12-14",
   "generator": "tools/leads/sync.py",
   "do_not_edit": true,
   "counts": {
    "leads": 294,
-   "with_site": 258,
+   "with_site": 265,
    "researched": 135,
    "open_claims": 0
   }
@@ -627,14 +627,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "ontario-mills-tire-pros"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 14 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 27,
@@ -2630,8 +2630,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "hvac-assistance-fontana"
    },
    "claim": null,
    "research": {
@@ -2675,8 +2675,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: name says HVAC, reviews are about cars. Open 24 hours. Hold until identity is clear. See docs/handoffs.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 14 by Andrew's session. Researched Nov 10: name says HVAC, reviews are about cars. Open 24 hours. Hold until identity is clear. See docs/handoffs.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 59,
@@ -4919,8 +4919,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "chino-valley-auto-repair"
    },
    "claim": null,
    "research": {
@@ -4959,8 +4959,8 @@
     "date_read": "2026-11-10"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 10: unclaimed, no hours, same address as Auto Technik Carcare. May be a former business. Hold. See docs/handoffs/2026-11-10-open-leads-4.md.",
-   "last_checked": "2026-11-10"
+   "research_note": "Site built Dec 14 by Andrew's session. Researched Nov 10: unclaimed, no hours, same address as Auto Technik Carcare. May be a former business. Hold. See docs/handoffs/2026-11-10-open-leads-4.md.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 92,
@@ -6082,8 +6082,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: has a live website, fastlaneautoandfleetrepair.com, with the same phone. Not a no-website lead. Skip. See docs/handoffs/2026-11-11-open-leads-5.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Not built Dec 14: Already has its own website. Researched Nov 11: has a live website, fastlaneautoandfleetrepair.com, with the same phone. Not a no-website lead. Skip. See docs/handoffs/2026-11-11-open-leads-5.md.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 104,
@@ -8816,8 +8816,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "express-brake-montclair"
    },
    "claim": null,
    "research": {
@@ -8876,8 +8876,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.5/18 as an auto parts store, Yelp 3.0/2. Yelp lists expressbrake.com, which redirects to extremehdparts.com. Check website first. See docs/handoffs/2026-11-11-open-leads-8.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Site built Dec 14 by Andrew's session. Researched Nov 11: Maps 4.5/18 as an auto parts store, Yelp 3.0/2. Yelp lists expressbrake.com, which redirects to extremehdparts.com. Check website first. See docs/handoffs/2026-11-11-open-leads-8.md.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 135,
@@ -9613,8 +9613,8 @@
     "date_read": "2026-11-11"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 11: Maps 4.7/14. Same phone and building as row 114 (European Transmission Rebuild); Google hours garbled. Hold until row 114 is settled. See docs/handoffs/2026-11-11-open-leads-9.md.",
-   "last_checked": "2026-11-11"
+   "research_note": "Not built Dec 14: Same phone and building as row 114 European Transmission Rebuild, which has a site; ask if it is the same business. Researched Nov 11: Maps 4.7/14. Same phone and building as row 114 (European Transmission Rebuild); Google hours garbled. Hold until row 114 is settled. See docs/handoffs/2026-11-11-open-leads-9.md.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 145,
@@ -10287,8 +10287,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.7/12, no Yelp. Same phone and street address as row 84 (SG Mechanics). Hold until one call settles which name answers. See docs/handoffs/2026-11-12-open-leads-10.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Not built Dec 14: Same phone and street number as row 84 SG Mechanics, which has a site; ask if it is the same business. Researched Nov 12: Maps 4.7/12, no Yelp. Same phone and street address as row 84 (SG Mechanics). Hold until one call settles which name answers. See docs/handoffs/2026-11-12-open-leads-10.md.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 154,
@@ -10946,8 +10946,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: has a live website, arevalotreeservice.com, with the same phone. Not a no-website lead. Skip. See docs/handoffs/2026-11-12-open-leads-10.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Not built Dec 14: Already has its own website. Researched Nov 12: has a live website, arevalotreeservice.com, with the same phone. Not a no-website lead. Skip. See docs/handoffs/2026-11-12-open-leads-10.md.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 163,
@@ -11111,8 +11111,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Moved to Hold Nov 14: shares its phone and unit with row 178 (Mailos auto and towing), next door to row 14 (Mailo's Auto Repair, has a site). Settle on the row 14 call. See docs/handoffs/2026-11-14-open-leads-12.md.",
-   "last_checked": "2026-11-14"
+   "research_note": "Not built Dec 14: Shares a phone or unit at 16622 Ceres Ave #4 with other rows; Mailo's (row 14) has a site. Moved to Hold Nov 14: shares its phone and unit with row 178 (Mailos auto and towing), next door to row 14 (Mailo's Auto Repair, has a site). Settle on the row 14 call. See docs/handoffs/2026-11-14-open-leads-12.md.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 165,
@@ -11329,8 +11329,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.1/7. Same address and unit as row 164 (Anthony's), different phone. Hold until unit 4 is settled. See docs/handoffs/2026-11-12-open-leads-11.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Not built Dec 14: Shares a phone or unit at 16622 Ceres Ave #4 with other rows; Mailo's (row 14) has a site. Researched Nov 12: Maps 4.1/7. Same address and unit as row 164 (Anthony's), different phone. Hold until unit 4 is settled. See docs/handoffs/2026-11-12-open-leads-11.md.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 168,
@@ -11694,8 +11694,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: Maps 4.4/7 unclaimed, no hours, no topics, no Yelp page. May be a branch of a larger company (see row 261). Low priority. See docs/handoffs/2026-11-12-open-leads-11.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Not built Dec 14: Name matches a multi-office landscaping company with its own website. Researched Nov 12: Maps 4.4/7 unclaimed, no hours, no topics, no Yelp page. May be a branch of a larger company (see row 261). Low priority. See docs/handoffs/2026-11-12-open-leads-11.md.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 173,
@@ -11880,8 +11880,8 @@
     "date_read": "2026-11-12"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 12: has a live website, fontanapaving.co, with the same phone. Not a no-website lead. Skip. See docs/handoffs/2026-11-12-open-leads-11.md.",
-   "last_checked": "2026-11-12"
+   "research_note": "Not built Dec 14: Already has its own website. Researched Nov 12: has a live website, fontanapaving.co, with the same phone. Not a no-website lead. Skip. See docs/handoffs/2026-11-12-open-leads-11.md.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 175,
@@ -12189,8 +12189,8 @@
     "date_read": "2026-11-14"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 14: same phone and unit as row 164 (Anthony's); next door to row 14 (Mailo's, has a site). Hold until the row 14 call. See docs/handoffs/2026-11-14-open-leads-12.md.",
-   "last_checked": "2026-11-14"
+   "research_note": "Not built Dec 14: Shares a phone or unit at 16622 Ceres Ave #4 with other rows; Mailo's (row 14) has a site. Researched Nov 14: same phone and unit as row 164 (Anthony's); next door to row 14 (Mailo's, has a site). Hold until the row 14 call. See docs/handoffs/2026-11-14-open-leads-12.md.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 179,
@@ -12338,8 +12338,8 @@
     "date_read": "2026-11-14"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 14: Maps 5.0/6 but no phone or address anywhere. Low priority. See docs/handoffs/2026-11-14-open-leads-12.md.",
-   "last_checked": "2026-11-14"
+   "research_note": "Not built Dec 14: No phone or address on the Google listing; only a booking link. Researched Nov 14: Maps 5.0/6 but no phone or address anywhere. Low priority. See docs/handoffs/2026-11-14-open-leads-12.md.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 181,
@@ -12560,8 +12560,8 @@
     "date_read": "2026-11-14"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 14: Google marks it permanently closed. Skip. See docs/handoffs/2026-11-14-open-leads-12.md.",
-   "last_checked": "2026-11-14"
+   "research_note": "Not built Dec 14: Google marks the listing permanently closed. Researched Nov 14: Google marks it permanently closed. Skip. See docs/handoffs/2026-11-14-open-leads-12.md.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 184,
@@ -12749,8 +12749,8 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "sierra-car-wash-detail"
    },
    "claim": null,
    "research": {
@@ -12827,8 +12827,8 @@
     "date_read": "2026-11-14"
    },
    "fact_check": null,
-   "research_note": "Researched Nov 14: car wash with Maps 3.0/349 and Yelp 1.5/160. Skip. See docs/handoffs/2026-11-14-open-leads-12.md.",
-   "last_checked": "2026-11-14"
+   "research_note": "Site built Dec 14 by Andrew's session. Researched Nov 14: car wash with Maps 3.0/349 and Yelp 1.5/160. Skip. See docs/handoffs/2026-11-14-open-leads-12.md.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 187,
@@ -13202,14 +13202,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "express-smog-repair-ontario"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 14 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 196,
@@ -13302,14 +13302,14 @@
     "notes": null
    },
    "mockup": {
-    "exists": false,
-    "folder": null
+    "exists": true,
+    "folder": "ramos-mobile-auto-care"
    },
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Site built Dec 14 by Andrew's session. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 200,
@@ -13633,8 +13633,8 @@
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 213,
@@ -13658,8 +13658,8 @@
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 214,
@@ -13733,8 +13733,8 @@
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 217,
@@ -13833,8 +13833,8 @@
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 221,
@@ -13933,8 +13933,8 @@
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 225,
@@ -13958,8 +13958,8 @@
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 226,
@@ -14358,8 +14358,8 @@
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 242,
@@ -14608,8 +14608,8 @@
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 252,
@@ -14633,8 +14633,8 @@
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 253,
@@ -14708,8 +14708,8 @@
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 256,
@@ -14833,8 +14833,8 @@
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 261,
@@ -14858,8 +14858,8 @@
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Not built Dec 14: Name matches a multi-office landscaping company with its own website. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 262,
@@ -15158,8 +15158,8 @@
    "claim": null,
    "research": null,
    "fact_check": null,
-   "research_note": "No local mockup; business listing not rechecked.",
-   "last_checked": "2026-11-09"
+   "research_note": "Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.",
+   "last_checked": "2026-12-14"
   },
   {
    "row": 274,

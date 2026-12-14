@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.pexels.com https://images.unsplash.com; font-src 'self'; frame-src https://maps.google.com https://www.google.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#16181D">
@@ -122,7 +123,7 @@ section{padding:clamp(44px,5.4vw,84px) 0}
 .revhead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px clamp(30px,6vw,110px);margin-top:20px}.revhead .revtxt{flex:1 1 380px;margin:0 0 10px;max-width:640px}
 .nums{display:flex;flex-wrap:wrap;gap:clamp(24px,5vw,90px)}
 .num strong{display:block;font-weight:800;font-stretch:var(--stretch,108%);font-size:clamp(64px,11vw,190px);line-height:.86;letter-spacing:-.05em}.num strong i{font-style:normal;color:var(--acc);font-size:.5em;vertical-align:.5em;margin-left:.06em}
-.num span{display:block;margin-top:10px;color:var(--mut)}.num a{display:inline-block;margin-top:6px;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:5px}
+.num span{display:block;margin-top:10px;color:var(--mut)}.num a{display:inline-flex;align-items:center;min-height:44px;margin-top:0;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:5px}
 .qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:clamp(30px,4vw,56px)}
 .q{display:block;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px;transition:background .3s,color .3s}.q:hover{background:var(--ink);color:var(--bone)}
 .q p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:30px;line-height:1.08}.q cite{display:block;font-style:normal;font-size:13px;opacity:.7;margin-top:22px}

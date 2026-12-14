@@ -113,10 +113,11 @@ TEMPLATE = r"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Call List</title>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<script src="qrcode.js"></script>
 <style>
 :root{--bg:#f6f5f2;--card:#fff;--ink:#1b1b1a;--muted:#6b6a66;--line:#e4e2dc;--accent:#1f5f4a;--accent-ink:#fff;
 --due:#a3471b;--due-bg:#fbeee6;--open:#1f6e3a;--open-bg:#e5f3e8;--shut:#7a7a76;--chip:#efede8}
@@ -241,7 +242,8 @@ function statusText(o){
     callback:`call back (see note) ${NOW.md}`, sent:`sent link ${NOW.md}, call ${addDays(2)}`, interested:`interested ${NOW.md}`, no:"not interested"}[o] || `note ${NOW.md}`;
 }
 
-function esc(s){ return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function esc(s){ return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function safeUrl(u){ u=String(u??""); return /^(https?:|tel:|sms:|mailto:)/i.test(u.trim()) ? u : "#"; }
 function tel(p){ return "tel:"+String(p||"").replace(/[^0-9+]/g,""); }
 function qrSvg(url){ try{ const q=qrcode(0,"M"); q.addData(url); q.make(); return q.createSvgTag({cellSize:4,margin:2,scalable:true}); }catch(e){ return ""; } }
 
@@ -293,8 +295,8 @@ function card(l){
     ${l.notes?`<h3>Sheet note</h3><div>${esc(l.notes)}</div>`:""}
     <h3>Their sample site</h3>
     <div class="row2"><div class="qr">${qrSvg(l.url)}</div>
-      <div class="links"><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.url)}</a><br>
-      <span class="sub">${esc(l.address||"")} · <a href="${esc(l.maps)}" target="_blank" rel="noopener">Maps</a> · ${esc(l.phone||"")}</span>
+      <div class="links"><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.url)}</a><br>
+      <span class="sub">${esc(l.address||"")} · <a href="${esc(safeUrl(l.maps))}" target="_blank" rel="noopener">Maps</a> · ${esc(l.phone||"")}</span>
       <div class="copy">
         <a class="btn" href="sms:${tel(l.phone).slice(4)}?&body=${encodeURIComponent(textMsg(l))}">Text the link</a>
         <button class="btn" data-copy="text" data-row="${l.row}">Copy text</button>

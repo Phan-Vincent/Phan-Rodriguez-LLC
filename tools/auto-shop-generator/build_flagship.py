@@ -132,7 +132,7 @@ section{padding:clamp(44px,5.4vw,84px) 0}
 .revhead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px clamp(30px,6vw,110px);margin-top:20px}.revhead .revtxt{flex:1 1 380px;margin:0 0 10px;max-width:640px}
 .nums{display:flex;flex-wrap:wrap;gap:clamp(24px,5vw,90px)}
 .num strong{display:block;font-weight:800;font-stretch:var(--stretch,108%);font-size:clamp(64px,11vw,190px);line-height:.86;letter-spacing:-.05em}.num strong i{font-style:normal;color:var(--acc);font-size:.5em;vertical-align:.5em;margin-left:.06em}
-.num span{display:block;margin-top:10px;color:var(--mut)}.num a{display:inline-block;margin-top:6px;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:5px}
+.num span{display:block;margin-top:10px;color:var(--mut)}.num a{display:inline-flex;align-items:center;min-height:44px;margin-top:0;font-weight:600;font-size:14px;text-decoration:underline;text-underline-offset:5px}
 .qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:clamp(30px,4vw,56px)}
 .q{display:block;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px;transition:background .3s,color .3s}.q:hover{background:var(--ink);color:var(--bone)}
 .q p{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:30px;line-height:1.08}.q cite{display:block;font-style:normal;font-size:13px;opacity:.7;margin-top:22px}
@@ -275,7 +275,7 @@ def hero(s):
         return f'<header class="hero photo" id="top"><div class="hero-img" {img}></div><div class="wrap top">{nav(s)}</div><div class="wrap hb">{h1(s)}{meta(s)}</div></header>'
     if kind == "poster":
         num, label, _ = s["ratings"][0]
-        return f'<header class="hero poster" id="top"><div class="wrap"><div class="top">{nav(s)}</div><p class="tag kick">{esc(s["kicker"])}</p>{h1(s)}<div class="card-img"><div class="hero-img" {img}></div><span class="chip l">{f"<b>{num} ★</b> " if num else ""}{label}</span><a class="chip r" href="tel:{t}">Call {s["phone"]} →</a></div></div></header>'
+        return f'<header class="hero poster" id="top"><div class="wrap"><div class="top">{nav(s)}</div><p class="tag kick">{esc(s["kicker"])}</p>{h1(s)}<div class="card-img"><div class="hero-img" {img}></div><span class="chip l">{f"<b>{num} ★</b> {label}" if num else s.get("meta_label") or label}</span><a class="chip r" href="tel:{t}">Call {s["phone"]} →</a></div></div></header>'
     if kind == "split":
         return f'<header class="hero split" id="top"><div class="l"><div class="top">{nav(s)}</div><div>{h1(s)}{meta(s)}</div></div><div class="r"><div class="hero-img" {img}></div></div></header>'
     return f'<header class="hero block" id="top"><div class="wrap"><div class="top">{nav(s)}</div>{h1(s)}<div class="under">{meta(s)}<div class="cta" style="margin:0;justify-content:flex-end;align-items:flex-end"><a class="pill solid" href="tel:{t}">Call {s["phone"]}</a><a class="pill" href="#visit">Hours &amp; directions</a></div></div></div></header><div class="tilt"><div class="hero-img" {img}></div></div>'
@@ -351,14 +351,14 @@ def visit(s):
     t = tel(s["phone"])
     if s.get("hours"):
         rows = "".join(f'<tr data-day="{(i + 1) % 7}"><th scope="row">{d}</th><td>{s["hours"][i]}</td></tr>' for i, d in enumerate(DAYS))
-        hrs = f'<span class="tag lab">{"Listed hours · call to confirm" if s.get("hours_note") else "Hours"}</span><table>{rows}</table><p class="hol"><strong>Holiday hours.</strong> Hours can change on holidays, including Veterans Day, Thanksgiving, Christmas and New Year\'s Day. Call <a href="tel:{t}">{s["phone"]}</a> before you come in.</p>'
+        hrs = f'<span class="tag lab">{"Listed hours · call to confirm" if s.get("hours_note") else "Hours"}</span><table>{rows}</table><p class="hol"><strong>Holiday hours.</strong> Hours can change on holidays. Call <a href="tel:{t}">{s["phone"]}</a> before you come in.</p>'
     else:
         hrs = f'<span class="tag lab">Hours</span><p class="revtxt" style="margin-top:12px">Call <a href="tel:{t}" style="text-decoration:underline;text-underline-offset:5px">{s["phone"]}</a> for current availability and hours.</p>'
     if s.get("hours_note"):
         hrs += f'<p class="hol"><strong>Confirm regular hours.</strong> {esc(s["hours_note"])} Call <a href="tel:{t}">{s["phone"]}</a> before travelling.</p>'
     find = f'<p class="find">{esc(s["find"])}</p>' if s.get("find") else ""
     from urllib.parse import quote_plus
-    mp = f'<iframe class="map" loading="lazy" title="Map of {esc(s["short"])}" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q={quote_plus(s["short"] + ", " + s["addr"].replace("<br>", ", "))}&z=15&output=embed"></iframe>' if s.get("hours") else ""
+    mp = f'<iframe class="map" loading="lazy" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox" title="Map of {esc(s["short"])}" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q={quote_plus(s["short"] + ", " + s["addr"].replace("<br>", ", "))}&z=15&output=embed"></iframe>' if s.get("hours") else ""
     return f"""<section class="{s['art'].get('visit', 'dark')}" id="visit"><div class="wrap"><p class="tag lab rv">Visit or call</p>
 <a class="phone rv" href="tel:{t}">{s['phone']}</a>
 <div class="vgrid"><div class="rv"><span class="tag lab">{s.get("addr_label", "Address")}</span><address>{s['addr']}</address>{find}
@@ -386,6 +386,7 @@ def build(folder, s):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.pexels.com https://images.unsplash.com; font-src 'self'; frame-src https://maps.google.com https://www.google.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="{art['ink']}">

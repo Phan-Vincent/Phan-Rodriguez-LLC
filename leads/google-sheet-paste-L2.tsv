@@ -22,7 +22,7 @@ Yes	mockups/prime-truck-trailer-repair/index.html	24	Low–medium	Maps 4.4/102, 
 Yes	mockups/county-brake-alignment/index.html	16	Low	Maps 4.7/101 unclaimed, Mon–Fri 8–5, Sat 8–4; Yelp unclaimed 4.1/28, no hours. Brakes, alignment, exhaust. House-style generator page.	2026-11-10
 Yes	mockups/jc-bumper-repair/index.html	15	Low–medium	Yelp claimed 4.9/32, Ste 6, Mon–Fri 9–5, Sat 10:30–2; Maps 4.7/98 unclaimed shows 9–5:30, Sat 10–2. A few 1-star reviews. Local only.	2026-11-10
 Yes	mockups/with-pride-auto-air/index.html	10	Low–medium	Maps 4.7/97; Yelp claimed, hours match. 40+ vs 45+ years to confirm. Local only.	2026-11-10
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
+Yes	mockups/ontario-mills-tire-pros/index.html		Not assessed	Site built Dec 14 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-14
 Yes	mockups/auto-repair-foreign-domestic-vw/index.html		Not assessed	Researched Nov 10: Maps 4.3/94, Yelp claimed 4.1/91 (name adds VW). Mon–Fri 8–5, Sat 8–1:30. Build. See docs/handoffs/2026-11-10-open-leads.md.	2026-11-10
 Yes	mockups/johns-auto-repair/index.html		Not assessed	Built by Andrew's session (batch 7, flagship generator).	2026-11-09
 Yes	mockups/a-1-auto-expert/index.html		Not assessed	Site built Nov 12 by Andrew's session. Researched in handoff 1; website checked Nov 13: the MapQuest Website button goes to a different business (Auto Expert Online, Riverside), and no site of A-1's own was found. OK to pitch.	2026-11-13
@@ -54,7 +54,7 @@ Yes	mockups/kikas-tires/index.html		Not assessed	Site built Nov 13 by Vincent's 
 Yes	mockups/molinas-tire-towing/index.html		Not assessed	No local mockup; business listing not rechecked.	2026-11-09
 Yes	mockups/the-auto-clinic/index.html		Not assessed	No local mockup; business listing not rechecked.	2026-11-09
 Yes	mockups/williams-independent-auto/index.html		Not assessed	No local mockup; business listing not rechecked.	2026-11-09
-No			Not assessed	Researched Nov 10: name says HVAC, reviews are about cars. Open 24 hours. Hold until identity is clear. See docs/handoffs.	2026-11-10
+Yes	mockups/hvac-assistance-fontana/index.html		Not assessed	Site built Dec 14 by Andrew's session. Researched Nov 10: name says HVAC, reviews are about cars. Open 24 hours. Hold until identity is clear. See docs/handoffs.	2026-12-14
 Yes	mockups/rudys-auto-works-paint/index.html		Not assessed	No local mockup; business listing not rechecked.	2026-11-09
 Yes	mockups/v-tech-auto-care/index.html		Not assessed	No local mockup; business listing not rechecked.	2026-11-09
 Yes	mockups/gils-tire-shop/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.5/50, open 7 days 10–6. No Yelp page. Build, Google only. See docs/handoffs/2026-11-10-open-leads-3.md.	2026-12-07
@@ -87,7 +87,7 @@ Yes	mockups/m-m-car-pros/index.html		Not assessed	Site built Nov 14 by Vincent's
 Yes	mockups/pro-auto-service/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.6/33; suite field on listing holds the ZIP. No Yelp page. Build, Google only. See docs/handoffs/2026-11-10-open-leads-4.md.	2026-12-07
 Yes	mockups/omar-auto-body-paint/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 10: Maps 4.8/33. Body shop. No Yelp page. Build, Google only. See docs/handoffs/2026-11-10-open-leads-4.md.	2026-12-07
 Yes	mockups/ready2list-clean-ups/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
-No			Not assessed	Researched Nov 10: unclaimed, no hours, same address as Auto Technik Carcare. May be a former business. Hold. See docs/handoffs/2026-11-10-open-leads-4.md.	2026-11-10
+Yes	mockups/chino-valley-auto-repair/index.html		Not assessed	Site built Dec 14 by Andrew's session. Researched Nov 10: unclaimed, no hours, same address as Auto Technik Carcare. May be a former business. Hold. See docs/handoffs/2026-11-10-open-leads-4.md.	2026-12-14
 Yes	mockups/auto-tech-center-pomona/index.html		Not assessed	Site built Nov 14 by Vincent's session from the research handoff. Researched Nov 10: Maps 4.7/31, Yelp claimed 4.7/18 as Auto Tech Center CC. Closed Mon and Sun. Collision work. Build. See docs/handoffs/2026-11-10-open-leads-4.md.	2026-11-14
 Yes	mockups/willys-trailer-repair/index.html		Not assessed	Site built Nov 14 by Vincent's session from the research handoff. Researched Nov 11: Maps 4.7/31, Yelp claimed but no reviews. Trailer repair, not auto body. Google 7-6 daily, Yelp says 24 hours. Build. See docs/handoffs/2026-11-11-open-leads-5.md.	2026-11-14
 Yes	mockups/andys-auto-repair-paint-body/index.html		Not assessed	Site built Nov 14 by Vincent's session from the research handoff. Researched Nov 11: Maps 4.4/30, Yelp 4.7/39 as Andy's Auto Repair, unclaimed on both. Hours disagree (Sat closed on Google, 9-4 on Yelp). Build. See docs/handoffs/2026-11-11-open-leads-5.md.	2026-11-14
@@ -99,7 +99,7 @@ Yes	mockups/foothill-automotive/index.html		Not assessed	Site built Dec 7 by And
 Yes	mockups/sunrise-concrete/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.3/27, Yelp 4.1/27 with a different phone (909) 463-2593, so the match is probable only. Concrete contractor. Low priority. See docs/handoffs/2026-11-11-open-leads-5.md.	2026-12-07
 Yes	mockups/j-and-c-auto-repair/index.html		Not assessed	Site built Nov 14 by Vincent's session from the research handoff. Researched Nov 11: Maps 4.9/27, Yelp 4.2/5 as J C Auto Repair. Alignment machine, Spanish spoken. Close times differ by 30-60 min. Build. See docs/handoffs/2026-11-11-open-leads-5.md.	2026-11-14
 Yes	mockups/ts-auto-repair/index.html		Not assessed	Site built Nov 14 by Vincent's session from the research handoff. Researched Nov 11: Maps 4.4/25, Yelp 4.6/10, hours agree. Honesty is the top Google topic. Build. See docs/handoffs/2026-11-11-open-leads-5.md.	2026-11-14
-No			Not assessed	Researched Nov 11: has a live website, fastlaneautoandfleetrepair.com, with the same phone. Not a no-website lead. Skip. See docs/handoffs/2026-11-11-open-leads-5.md.	2026-11-11
+No			Not assessed	Not built Dec 14: Already has its own website. Researched Nov 11: has a live website, fastlaneautoandfleetrepair.com, with the same phone. Not a no-website lead. Skip. See docs/handoffs/2026-11-11-open-leads-5.md.	2026-12-14
 Yes	mockups/auto-pros-repair/index.html		Not assessed	Site built Nov 14 by Vincent's session from the research handoff. Researched Nov 11: Maps 4.8/25, Yelp 4.4/14, unclaimed on both, no Yelp hours. Build. See docs/handoffs/2026-11-11-open-leads-5.md.	2026-11-14
 Yes	mockups/a-a-auto-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.4/25, Yelp 5.0/3, unclaimed on both, no hours on either site. Low priority. See docs/handoffs/2026-11-11-open-leads-6.md.	2026-12-07
 Yes	mockups/fontana-custom-auto-body/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.5/24, unclaimed. The Yelp page of this name has a different address and phone and no reviews, so it is not confirmed. Low priority. See docs/handoffs/2026-11-11-open-leads-6.md.	2026-12-07
@@ -130,7 +130,7 @@ Yes	mockups/japanese-auto-care-specialist/index.html		Not assessed	Site built No
 Yes	mockups/sergios-used-engines-auto-repair/index.html		Not assessed	Site built Nov 15 by Vincent's session from the research handoff. Researched Nov 11: Maps 5.0/18. Yelp page (5.0/1, claimed) shows a different phone, (909) 994-7262; confirm the number. Build. See docs/handoffs/2026-11-11-open-leads-8.md.	2026-11-15
 Yes	mockups/don-veverka-auto-services/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.9/18, Yelp 5.0/7 as Don Veverka Automotive. No hours on either site, no topics, unclaimed on both. Low priority until called. See docs/handoffs/2026-11-11-open-leads-8.md.	2026-12-07
 Yes	mockups/dannys-automotive-repair/index.html		Not assessed	Site built Nov 16 by Vincent's session from the research handoff. Researched Nov 11: Maps 4.7/18, Yelp claimed 5.0/6. Hours disagree widely (Google closed Monday; Yelp open Mon-Sat). Build. See docs/handoffs/2026-11-11-open-leads-8.md.	2026-11-16
-No			Not assessed	Researched Nov 11: Maps 4.5/18 as an auto parts store, Yelp 3.0/2. Yelp lists expressbrake.com, which redirects to extremehdparts.com. Check website first. See docs/handoffs/2026-11-11-open-leads-8.md.	2026-11-11
+Yes	mockups/express-brake-montclair/index.html		Not assessed	Site built Dec 14 by Andrew's session. Researched Nov 11: Maps 4.5/18 as an auto parts store, Yelp 3.0/2. Yelp lists expressbrake.com, which redirects to extremehdparts.com. Check website first. See docs/handoffs/2026-11-11-open-leads-8.md.	2026-12-14
 Yes	mockups/ontario-auto-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.9/18, no confirmed Yelp page (two same-name pages at other addresses). Build, Google only. See docs/handoffs/2026-11-11-open-leads-8.md.	2026-12-07
 Yes	mockups/sas-star-smog-check/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.4/18, no topics, no Yelp page. Smog inspection station, Mon-Sat 9-6. Low priority. See docs/handoffs/2026-11-11-open-leads-8.md.	2026-12-07
 Yes	mockups/dexter-auto-care/index.html		Not assessed	Site built Nov 16 by Vincent's session from the research handoff. Researched Nov 11: Maps 5.0/17, Yelp 4.5/17, unclaimed on both, no Yelp hours (Google Mon-Sat 8-5). Build. See docs/handoffs/2026-11-11-open-leads-8.md.	2026-11-16
@@ -140,7 +140,7 @@ Yes	mockups/bazan-auto-repair/index.html		Not assessed	Site built Nov 16 by Vinc
 Yes	mockups/jesus-tree-service/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.3/16, one generic topic, no street address, no Yelp page. Low priority. See docs/handoffs/2026-11-11-open-leads-9.md.	2026-12-07
 Yes	mockups/socal-automotive-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.6/15 unclaimed, no hours, generic topics, no Yelp page. Low priority. See docs/handoffs/2026-11-11-open-leads-9.md.	2026-12-07
 Yes	mockups/ruanos-auto-repair/index.html		Not assessed	Site built Nov 16 by Vincent's session from the research handoff. Researched Nov 11: Maps 4.7/14, Yelp claimed 5.0/6. Inside a Shell station; smog is a topic. Google hours Mon-Fri 8-6, Sat 8-2:30. Build. See docs/handoffs/2026-11-11-open-leads-9.md.	2026-11-16
-No			Not assessed	Researched Nov 11: Maps 4.7/14. Same phone and building as row 114 (European Transmission Rebuild); Google hours garbled. Hold until row 114 is settled. See docs/handoffs/2026-11-11-open-leads-9.md.	2026-11-11
+No			Not assessed	Not built Dec 14: Same phone and building as row 114 European Transmission Rebuild, which has a site; ask if it is the same business. Researched Nov 11: Maps 4.7/14. Same phone and building as row 114 (European Transmission Rebuild); Google hours garbled. Hold until row 114 is settled. See docs/handoffs/2026-11-11-open-leads-9.md.	2026-12-14
 Yes	mockups/excellent-auto-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.7/14, one topic, no Yelp page, 714 number. Build, Google only. See docs/handoffs/2026-11-11-open-leads-9.md.	2026-12-07
 Yes	mockups/dl-long-landscaping/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.4/14 unclaimed, no hours. Yelp lists dllong.com, which looks parked. Check website first. See docs/handoffs/2026-11-11-open-leads-9.md.	2026-12-07
 Yes	mockups/torres-truck-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.2/14, no topics. Truck repair, not auto body. Yelp page at same address has a different phone. Low priority. See docs/handoffs/2026-11-11-open-leads-9.md.	2026-12-07
@@ -149,7 +149,7 @@ Yes	mockups/gc-brothers-auto/index.html		Not assessed	Site built Nov 16 by Vince
 Yes	mockups/panda-plastering/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.7/12, Yelp claimed 4.3/53 as Panda Plastering (probable match). Stucco contractor, not landscaping. Hours differ. Build. See docs/handoffs/2026-11-11-open-leads-9.md.	2026-12-07
 Yes	mockups/highland-handyman/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 5.0/12, no Yelp page. Electrical, plumbing and home repair topics; Mon-Fri 7-5, Sat 8-3. Build, Google only. See docs/handoffs/2026-11-11-open-leads-9.md.	2026-12-07
 Yes	mockups/dxm12-chimney-inspection/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 11: Maps 4.2/12 unclaimed, no topics, listed 24 hours, no Yelp page. Chimney sweep, not handyman. Low priority. See docs/handoffs/2026-11-11-open-leads-9.md.	2026-12-07
-No			Not assessed	Researched Nov 12: Maps 4.7/12, no Yelp. Same phone and street address as row 84 (SG Mechanics). Hold until one call settles which name answers. See docs/handoffs/2026-11-12-open-leads-10.md.	2026-11-12
+No			Not assessed	Not built Dec 14: Same phone and street number as row 84 SG Mechanics, which has a site; ask if it is the same business. Researched Nov 12: Maps 4.7/12, no Yelp. Same phone and street address as row 84 (SG Mechanics). Hold until one call settles which name answers. See docs/handoffs/2026-11-12-open-leads-10.md.	2026-12-14
 Yes	mockups/elizalde-auto-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.0/12, Yelp claimed 5.0/7. Inside Omar Auto Body (row 89). Google closes 7, Yelp 6. Build. See docs/handoffs/2026-11-12-open-leads-10.md.	2026-12-07
 Yes	mockups/a-v-auto-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.5/12 unclaimed, no hours, no topics, no Yelp page. Low priority. See docs/handoffs/2026-11-12-open-leads-10.md.	2026-12-07
 Yes	mockups/master-auto-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 5.0/10, pricing topics, no Yelp page. Mon-Fri 8-5. Build, Google only. See docs/handoffs/2026-11-12-open-leads-10.md.	2026-12-07
@@ -158,31 +158,31 @@ Yes	mockups/j-j-auto-service-center/index.html		Not assessed	Site built Dec 7 by
 Yes	mockups/calderon-landscaping/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.4/10, grass painting topic, no Yelp page. Low priority. See docs/handoffs/2026-11-12-open-leads-10.md.	2026-12-07
 Yes	mockups/central-truck-body/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.3/10 as a truck parts supplier, not a body shop. No topics, no Yelp page. Low priority. See docs/handoffs/2026-11-12-open-leads-10.md.	2026-12-07
 Yes	mockups/elite-auto-body-collision/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 5.0/10, pricing topic, no Yelp page, 951 number. Mon-Fri 8-5:30, Sat 10-3. Build, Google only. See docs/handoffs/2026-11-12-open-leads-10.md.	2026-12-07
-No			Not assessed	Researched Nov 12: has a live website, arevalotreeservice.com, with the same phone. Not a no-website lead. Skip. See docs/handoffs/2026-11-12-open-leads-10.md.	2026-11-12
+No			Not assessed	Not built Dec 14: Already has its own website. Researched Nov 12: has a live website, arevalotreeservice.com, with the same phone. Not a no-website lead. Skip. See docs/handoffs/2026-11-12-open-leads-10.md.	2026-12-14
 Yes	mockups/almazans-landscape/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.6/9, no address. Yelp 3.4/7 is a probable match only (different phone, Pomona area). Low priority. See docs/handoffs/2026-11-12-open-leads-10.md.	2026-12-07
-No			Not assessed	Moved to Hold Nov 14: shares its phone and unit with row 178 (Mailos auto and towing), next door to row 14 (Mailo's Auto Repair, has a site). Settle on the row 14 call. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-11-14
+No			Not assessed	Not built Dec 14: Shares a phone or unit at 16622 Ceres Ave #4 with other rows; Mailo's (row 14) has a site. Moved to Hold Nov 14: shares its phone and unit with row 178 (Mailos auto and towing), next door to row 14 (Mailo's Auto Repair, has a site). Settle on the row 14 call. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-12-14
 Yes	mockups/p-e-auto-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.9/8; Yelp claimed 3.0/2 shows a different phone, (909) 620-1120. Same center as row 137. Build. See docs/handoffs/2026-11-12-open-leads-11.md.	2026-12-07
 Yes	mockups/mm-ac-service-auto-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.6/8, no Yelp page. A/C in the name. Mon-Fri 8-5, Sat 8-2. Build, Google only. See docs/handoffs/2026-11-12-open-leads-11.md.	2026-12-07
-No			Not assessed	Researched Nov 12: Maps 4.1/7. Same address and unit as row 164 (Anthony's), different phone. Hold until unit 4 is settled. See docs/handoffs/2026-11-12-open-leads-11.md.	2026-11-12
+No			Not assessed	Not built Dec 14: Shares a phone or unit at 16622 Ceres Ave #4 with other rows; Mailo's (row 14) has a site. Researched Nov 12: Maps 4.1/7. Same address and unit as row 164 (Anthony's), different phone. Hold until unit 4 is settled. See docs/handoffs/2026-11-12-open-leads-11.md.	2026-12-14
 Yes	mockups/garys-automotive/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.4/7 unclaimed, no hours; Yelp 1.0/1. Engine rebuilding. Low priority. See docs/handoffs/2026-11-12-open-leads-11.md.	2026-12-07
 Yes	mockups/the-tech-lab-auto/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.6/7, Yelp claimed 5.0/8. Google closes 5, Yelp 6. Build. See docs/handoffs/2026-11-12-open-leads-11.md.	2026-12-07
 Yes	mockups/bailons-auto-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 5.0/7 unclaimed, no Yelp page, 626 number. Mon-Fri 9-6, Sat 9-4. Build, Google only. See docs/handoffs/2026-11-12-open-leads-11.md.	2026-12-07
 Yes	mockups/p-r-auto-electric/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.1/7 unclaimed, no hours; Yelp 1.0/1. Auto electrical. Low priority. See docs/handoffs/2026-11-12-open-leads-11.md.	2026-12-07
-No			Not assessed	Researched Nov 12: Maps 4.4/7 unclaimed, no hours, no topics, no Yelp page. May be a branch of a larger company (see row 261). Low priority. See docs/handoffs/2026-11-12-open-leads-11.md.	2026-11-12
+No			Not assessed	Not built Dec 14: Name matches a multi-office landscaping company with its own website. Researched Nov 12: Maps 4.4/7 unclaimed, no hours, no topics, no Yelp page. May be a branch of a larger company (see row 261). Low priority. See docs/handoffs/2026-11-12-open-leads-11.md.	2026-12-14
 Yes	mockups/cal-beaver-tree-service/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.9/7, Yelp claimed 4.8/24. Tree work since 1999 per owner. Sunday hours unclear. Build. See docs/handoffs/2026-11-12-open-leads-11.md.	2026-12-07
-No			Not assessed	Researched Nov 12: has a live website, fontanapaving.co, with the same phone. Not a no-website lead. Skip. See docs/handoffs/2026-11-12-open-leads-11.md.	2026-11-12
+No			Not assessed	Not built Dec 14: Already has its own website. Researched Nov 12: has a live website, fontanapaving.co, with the same phone. Not a no-website lead. Skip. See docs/handoffs/2026-11-12-open-leads-11.md.	2026-12-14
 Yes	mockups/affordable-handyman-rancho/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 4.4/7, punctuality and work quality topics, no confirmed Yelp page. Mon-Sat 7-7. Build, Google only. See docs/handoffs/2026-11-12-open-leads-11.md.	2026-12-07
 Yes	mockups/aa-handyman-services/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 12: Maps 5.0/7, no address, no topics, 424 number, no Yelp page. Low priority. See docs/handoffs/2026-11-12-open-leads-11.md.	2026-12-07
 Yes	mockups/handy-joe/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 14: Maps 5.0/7, Yelp claimed 5.0/9, hours agree (Mon-Fri 9-5). Handyman serving the Fontana area. Build. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-12-07
-No			Not assessed	Researched Nov 14: same phone and unit as row 164 (Anthony's); next door to row 14 (Mailo's, has a site). Hold until the row 14 call. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-11-14
+No			Not assessed	Not built Dec 14: Shares a phone or unit at 16622 Ceres Ave #4 with other rows; Mailo's (row 14) has a site. Researched Nov 14: same phone and unit as row 164 (Anthony's); next door to row 14 (Mailo's, has a site). Hold until the row 14 call. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-12-14
 Yes	mockups/marios-garden-service/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 14: Maps 4.7/6, Yelp 5.0/1 unclaimed. 9-4 daily. Low priority. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-12-07
-No			Not assessed	Researched Nov 14: Maps 5.0/6 but no phone or address anywhere. Low priority. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-11-14
+No			Not assessed	Not built Dec 14: No phone or address on the Google listing; only a booking link. Researched Nov 14: Maps 5.0/6 but no phone or address anywhere. Low priority. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-12-14
 Yes	mockups/eric-ellis-yard-handyman/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 14: Maps 5.0/6, Yelp claimed 5.0/4, Mon-Sat 7-5. Yard work and handyman, Pomona area. Build. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-12-07
 Yes	mockups/charlies-handyman-service/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 14: Yelp claimed 5.0/27, Maps 4.3/6. Handyman, Mon-Fri 8-5, Sat 8-3 (Yelp). Build. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-12-07
-No			Not assessed	Researched Nov 14: Google marks it permanently closed. Skip. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-11-14
+No			Not assessed	Not built Dec 14: Google marks the listing permanently closed. Researched Nov 14: Google marks it permanently closed. Skip. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-12-14
 Yes	mockups/claremont-tire-auto-center/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 14: Maps 4.8/5 unclaimed, Yelp 4.0/4. Tire shop next to row 128. Low priority. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-12-07
 Yes	mockups/fr-garcias-landscaping/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 14: Maps 4.2/5 unclaimed; Yelp claimed, no rating. Mon-Sat 7-5. Low priority. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-12-07
-No			Not assessed	Researched Nov 14: car wash with Maps 3.0/349 and Yelp 1.5/160. Skip. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-11-14
+Yes	mockups/sierra-car-wash-detail/index.html		Not assessed	Site built Dec 14 by Andrew's session. Researched Nov 14: car wash with Maps 3.0/349 and Yelp 1.5/160. Skip. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-12-14
 Yes	mockups/purrfect-auto-service-pomona/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 14: Maps 3.8/263, Yelp 4.0/374. Purrfect is a ~100-location franchise with a corporate site; check for a location page. Check website first. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-12-07
 Yes	mockups/purrfect-auto-service-ontario/index.html		Not assessed	Site built Dec 7 by Andrew's session. Researched Nov 14: Maps 3.8/165, Yelp 4.0/126. Same franchise website question as row 187. Check website first. See docs/handoffs/2026-11-14-open-leads-12.md.	2026-12-07
 Yes	mockups/j-v-auto-parts/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
@@ -191,11 +191,11 @@ Yes	mockups/fast-lawn-mower/index.html		Not assessed	Site built Dec 7 by Andrew'
 Yes	mockups/superior-lawn-mower-center/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/reliable-auto-care/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/bens-auto-care/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
+Yes	mockups/express-smog-repair-ontario/index.html		Not assessed	Site built Dec 14 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-14
 Yes	mockups/blancas-auto-accessories/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/leos-auto-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/garcias-auto-repair-pomona/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
+Yes	mockups/ramos-mobile-auto-care/index.html		Not assessed	Site built Dec 14 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-14
 Yes	mockups/golden-hand-handyman/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/fontana-mechanics/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/diamond-auto-shop/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
@@ -208,20 +208,20 @@ Yes	mockups/e-s-auto-repair/index.html		Not assessed	Site built Dec 7 by Andrew'
 Yes	mockups/frank-auto-maintenance-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/landscape-maintenance-unlimited/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/greenland-landscape/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
+No			Not assessed	Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.	2026-12-14
+No			Not assessed	Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.	2026-12-14
 Yes	mockups/ramirez-gardening-services/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/bff-renovations/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
+No			Not assessed	Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.	2026-12-14
 Yes	mockups/chatos-auto-body-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/car-care-mechanic-near-you/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/lucky-truck-trailer-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
+No			Not assessed	Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.	2026-12-14
 Yes	mockups/arellanos-auto-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/commercial-garden-maintenance/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/spirit-landscaping/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
+No			Not assessed	Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.	2026-12-14
+No			Not assessed	Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.	2026-12-14
 Yes	mockups/hrpainting909z/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/resource-builders/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/jmj-autobody/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
@@ -237,7 +237,7 @@ Yes	mockups/casa-verde-landscape/index.html		Not assessed	Site built Dec 7 by An
 Yes	mockups/dans-gardening-services/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/home-services-handyman/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/devine-handyman/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
+No			Not assessed	Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.	2026-12-14
 Yes	mockups/handyman-pros-ontario/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/larrys-home-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/semper-fi-handyman/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
@@ -247,17 +247,17 @@ Yes	mockups/jbs-reglaze-repair/index.html		Not assessed	Site built Dec 7 by Andr
 Yes	mockups/a-a-handyman/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/fixtures-and-fans-handyman/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/angels-one-auto-body/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
+No			Not assessed	Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.	2026-12-14
+No			Not assessed	Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.	2026-12-14
 Yes	mockups/arrazola-automotive/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/c-p-auto-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
+No			Not assessed	Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.	2026-12-14
 Yes	mockups/a-amezcua-landscaping/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/4evergreen-landscaping/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/mirabal-landscaping/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/the-landscaper-guys/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
+No			Not assessed	Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.	2026-12-14
+No			Not assessed	Not built Dec 14: Name matches a multi-office landscaping company with its own website. No local mockup; business listing not rechecked.	2026-12-14
 Yes	mockups/aleman-gardening/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/a1-advanced-sprinkler-repair/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/ez-handyman/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
@@ -269,7 +269,7 @@ Yes	mockups/rubens-body-shop/index.html		Not assessed	Site built Dec 7 by Andrew
 Yes	mockups/sixtos-mobile-mechanic/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/ferris-landscaping/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/s-d-landscaping/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
-No			Not assessed	No local mockup; business listing not rechecked.	2026-11-09
+No			Not assessed	Not built Dec 14: No phone on the Google listing (checked Dec 14), so no tap-to-call. No local mockup; business listing not rechecked.	2026-12-14
 Yes	mockups/ruiz-gardening/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/inland-empire-landscaping/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07
 Yes	mockups/affordable-landscaping-material/index.html		Not assessed	Site built Dec 7 by Andrew's session. No local mockup; business listing not rechecked.	2026-12-07

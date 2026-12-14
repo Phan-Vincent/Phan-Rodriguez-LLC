@@ -140,7 +140,7 @@ DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sun
 
 
 def holiday(phone, tel):
-    return f'<div class="holiday"><strong>Holiday hours</strong><p>Hours can change on holidays, including Veterans Day, Thanksgiving, Christmas and New Year\'s Day. Call <a href="tel:{tel}">{phone}</a> before you come in.</p></div>'
+    return f'<div class="holiday"><strong>Holiday hours</strong><p>Hours can change on holidays. Call <a href="tel:{tel}">{phone}</a> before you come in.</p></div>'
 
 
 def hours_table(hours, phone, tel):
@@ -172,6 +172,7 @@ def page(title, desc, css, body, extra_js=""):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://images.pexels.com https://images.unsplash.com; font-src 'self'; frame-src https://maps.google.com https://www.google.com; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title>

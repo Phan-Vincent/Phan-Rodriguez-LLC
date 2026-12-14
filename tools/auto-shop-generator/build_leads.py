@@ -186,7 +186,7 @@ section{padding:38px 0}
 def layout_a(s):
     t = tel(s["phone"])
     body = f"""
-<header><div class="wrap"><a href="#" class="name">{esc(s['short'])}</a>
+<header><div class="wrap"><a href="#main" class="name">{esc(s['short'])}</a>
 <nav aria-label="Main"><a href="#services">{s.get('svc_nav', 'Services')}</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
 <a class="btn" href="tel:{t}">{s['phone']}</a></div></header>
 <main id="main">
@@ -248,7 +248,7 @@ def layout_b(s):
         short = [h.replace(":00", "") for h in s["hours"]]
         week = '<div class="week">' + "".join(f'<div class="card day" data-day="{(i + 1) % 7}"><span class="dname">{d[:3]}</span><span class="h">{short[i]}</span></div>' for i, d in enumerate(DAYS)) + "</div>"
     body = f"""
-<header><div class="wrap"><a href="#" class="name">{esc(s['short'])}</a>
+<header><div class="wrap"><a href="#main" class="name">{esc(s['short'])}</a>
 <nav aria-label="Main"><a href="#services">{s.get('svc_nav', 'Services')}</a><a href="#reviews">Reviews</a><a href="#visit">Hours &amp; location</a></nav>
 <a class="btn" href="tel:{t}">{s['phone']}</a></div></header>
 <main id="main">
@@ -370,7 +370,7 @@ def layout_d(s):
     today = f"<strong data-today='{json.dumps(s['hours'])}'>See below</strong>" if s.get("hours") else "<strong>Call for hours</strong>"
     num, label, _ = s["ratings"][0]
     body = f"""
-<header><div class="wrap"><a href="#" class="name">{esc(s['short'])}</a>
+<header><div class="wrap"><a href="#main" class="name">{esc(s['short'])}</a>
 <nav aria-label="Main"><a href="#services">{s.get('svc_nav', 'Services')}</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a><a class="btn" style="background:#fff;color:var(--dark)" href="tel:{t}">{s['phone']}</a></nav></div></header>
 <main id="main">
 <div class="poster"><div class="wrap"><span class="label">{esc(s['kicker'])}</span>
@@ -427,7 +427,7 @@ def layout_e(s):
     num, label, _ = s["ratings"][0]
     body = f"""
 <main id="main">
-<div class="frame" style="--img:url({s['photos'][0]})"><div class="ftop"><a href="#" class="name">{esc(s['short'])}</a>
+<div class="frame" style="--img:url({s['photos'][0]})"><div class="ftop"><a href="#main" class="name">{esc(s['short'])}</a>
 <nav aria-label="Main"><a href="#services">{s.get('svc_nav', 'Services')}</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a><a href="tel:{t}">{s['phone']}</a></nav></div>
 <div class="fbot"><div><span class="label">{esc(s['kicker'])}</span><h1>{esc(s['h1'][0])} <span class="hl">{esc(s['h1'][1])}</span></h1><p class="lede">{esc(s['lede'])}</p></div>
 <div class="glass"><span>Today</span>{today}<span style="display:block;margin-top:10px"><span data-count="{num}">{num}</span> ★ {label}</span><a class="btn primary" href="tel:{t}">Call {s['phone']}</a></div></div></div>
@@ -468,7 +468,7 @@ main>section{padding:36px 0 0}
 def layout_f(s):
     t = tel(s["phone"])
     body = f"""
-<header><div class="wrap"><a href="#" class="name">{esc(s['short'])}</a>
+<header><div class="wrap"><a href="#main" class="name">{esc(s['short'])}</a>
 <nav aria-label="Main"><a href="#services">{s.get('svc_nav', 'Services')}</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></nav>
 <a class="btn" href="tel:{t}">{s['phone']}</a></div></header>
 <main id="main">

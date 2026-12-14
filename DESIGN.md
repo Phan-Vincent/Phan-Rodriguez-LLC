@@ -510,3 +510,37 @@ Not built, with reasons:
 - No phone on the sheet, so no tap-to-call: 199, 212, 213, 216, 220, 224, 225, 241, 251, 252, 255, 260, 273.
 - 261 Merchants Landscape Services — same company as row 172, which has its own site.
 - 5, 7, 10, 11, 12 — marked not interested.
+
+## 2026-12-14 — Security and bug pass on every site, and build batch 22 (7 sites)
+
+### Security
+Scanned all 266 mockups, the portfolio page, the outreach page and the repo history.
+- **No secrets:** git history has no API keys, tokens, private keys or passwords (pattern search for AWS, Google, GitHub and private-key formats).
+- **Content-Security-Policy on every page.** The sites set a `<meta http-equiv="Content-Security-Policy">` tag in `build_flagship.py` and `build_v2.py`, so every rebuild keeps it. The policy allows only the site's own files, Pexels/Unsplash images and the Google Maps embed. It blocks plugins, `<base>` tags, form posts and outside connections, and upgrades any http request to https. Inline scripts and styles are still allowed, so hand edits to a page keep working. The portfolio page and the outreach page have their own tighter policy.
+- **Map embeds sandboxed:** the Google Maps iframes now carry `sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"`, so the frame can't navigate the page it sits in.
+- **Outreach page:** the QR-code library was loaded from cdnjs with no integrity check. It is now a vendored copy, `leads/outreach/qrcode.js` (qrcode-generator 1.4.4, MIT, from npm). `esc()` now escapes single quotes too, and links built from sheet data only accept http(s), tel, sms or mailto URLs (`safeUrl`). These changes live in `tools/leads/outreach.py`.
+- Checked and fine: there are no `target="_blank"` links without `rel="noopener"`, no http:// resources, no `eval`/`document.write`, no forms, and no URL-parameter reads on the sites.
+- **Not fixable from the repo:** GitHub Pages sets the response headers, so `frame-ancestors`/clickjacking headers and HSTS are up to GitHub. **The lead data is public:** `leads/` (workbook, `leads.json`, the outreach page with call notes and business emails) and `docs/` are served by GitHub Pages and readable by anyone with the URL. `noindex` keeps search engines out, but it doesn't make the data private. Moving that data to a private repo or to Drive is a decision for Andrew and Vincent.
+
+### Bugs
+Ran Playwright at 1440 and 390 on all 268 pages. It checked page and console errors, missing local files, horizontal overflow, duplicate ids, broken in-page anchors, unnamed links or buttons, tel-link format, noindex, today's hours highlight, the reduced-motion rule and small tap targets. Fixed:
+- "Read the reviews" was 21px tall on phones on 258 sites. It is now 44px (`.num a`).
+- The holiday-hours note listed "Veterans Day, Thanksgiving, Christmas and New Year's Day", which goes stale after November. It now just says hours can change on holidays.
+- The El Rey retro page's wordmark linked to `#`; it now links to `#main` (`build_leads.py`).
+- On poster heroes, the chip for a hidden rating said only "Google reviews"; it now shows the count.
+After the fixes the scan is clean on every page. Photos and the map embed are blocked in the test environment, so they were checked on the live site instead (see below).
+
+### Build batch 22
+Re-checked the remaining rows on their Google Maps listings in the built-in browser and built the seven that have a phone:
+- Ontario Mills Tire Pros (26): the Google listing is live with the sheet's phone and hours (Mon–Fri 8–6, Sat 8–5, Sun 9–4). Web directories also list that address as a Big Brand Tire store, so ask on the call.
+- HVAC Assistance (58): Google category "Air conditioning store", open 24 hours. The sheet files it under Auto Repair; the page treats it as heating and air.
+- Chino Valley Auto Repair (91): live listing, not closed. It shares 5260 Las Flores Dr with Auto Technik Carcare, so ask on the call.
+- Express Brake (134): Google category "Auto parts store"; Mon–Fri 8–5, Sat 8–3.
+- Sierra Car Wash & Detail Shop (186): car wash with Google hours; its 3.0 rating is left to the listing.
+- Express Smog Repair (195): Google says it is located in Diamond Auto Center / Propane. Its listed hours look wrong (8 PM–midnight on weekdays), so the page says to call.
+- Ramos Mobile Auto Care (199): the sheet had no phone; Google lists (909) 329-6530 and "Open 24 hours", noted on the page as listed.
+
+Still not built, each with a dated note in column P of the workbook (`tools/leads/note_rows.py`):
+- No phone on the Google listing: 180, 212, 213, 216, 220, 224, 225, 241, 251, 252, 255, 260, 273.
+- Possible duplicates of rows that have sites: 144, 153, 164, 167, 178.
+- Has its own website: 103, 162, 174, 172, 261. Closed: 183. Not interested: 5, 7, 10, 11, 12.

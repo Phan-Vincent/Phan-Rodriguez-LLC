@@ -313,3 +313,10 @@ Keep the table format exactly; `tools/leads/sync.py` reads it. Date is YYYY-MM-D
 | 293 | The Patriot Handyman | Andrew | build | 2026-12-07 | done |
 | 294 | Daniel’s Auto Body Work | Andrew | build | 2026-12-07 | done |
 | 295 | Teck Collision Repair Inc. | Andrew | build | 2026-12-07 | done |
+| 26 | Ontario Mills Tire Pros | Andrew | build | 2026-12-14 | done |
+| 58 | HVAC Assistance - 24/7 On Call | Andrew | build | 2026-12-14 | done |
+| 91 | Chino Valley Auto Repair | Andrew | build | 2026-12-14 | done |
+| 134 | Express Brake | Andrew | build | 2026-12-14 | done |
+| 186 | Sierra Car Wash & Detail Shop | Andrew | build | 2026-12-14 | done |
+| 195 | Express Smog Repair | Andrew | build | 2026-12-14 | done |
+| 199 | Ramos Mobile Auto Care | Andrew | build | 2026-12-14 | done |

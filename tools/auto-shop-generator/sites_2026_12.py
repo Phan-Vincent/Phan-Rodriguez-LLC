@@ -1134,6 +1134,51 @@ mk('teck-collision-repair', {'hero': 'photo', 'ink': '#1F1B16', 'bone': '#F7F3EC
 lean('teck-collision-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJF7Fgaz9Lw4ARgBB_i6EQ2uc', None, 0, None)
 
 
+# ---- Build batch 22, 2026-12-14: rows re-checked on Google Maps in the built-in browser (phone, hours and status read from each listing) ----
+_ALT.update({17600886: 'A mechanic changing a tire in a repair shop', 6870322: 'A mechanic in blue overalls adjusting a tire', 5463580: 'A technician repairing an air conditioner unit with tools', 32497161: 'A technician inspecting an outdoor HVAC unit', 8478222: 'A mechanic in blue coveralls working on an engine outdoors', 33262773: 'A mechanic repairing a tire in an outdoor garage', 10508828: 'A black wheel and a red brake caliper', 3642618: 'A disc brake and caliper behind a wheel', 29504462: 'A car being washed in a car wash', 6873122: 'A car being cleaned with a pressure washer', 31646382: "A car's exhaust pipes in a garage", 28641472: 'Automotive tools and equipment in a workshop', 41253544: 'Changing a tire with a socket wrench', 8815801: 'A mechanic using a lug wrench on a tire outdoors'})
+mk('ontario-mills-tire-pros', {'hero': 'split', 'ink': '#15171C', 'bone': '#F4F2ED', 'acc': '#E0531F', 'star': '#E0531F', 'h1': '8.8vw', 'stretch': '82%', 'svc': 'index', 'mark': 'Tire Pros', 'word': 'Tire Pros', 'wordsz': '24vw'},
+   'Ontario Mills Tire Pros', 'Tires and auto repair · Ontario Mills Dr, Ontario', ('Tires by the Mills,', 'seven days a week.'), 'Tires and auto repair at 1000 N Ontario Mills Dr in Ontario, open every day of the week.',
+   '(909) 944-5757', '1000 N Ontario Mills Dr<br>Ontario, CA 91764', 'Ontario+Mills+Tire+Pros+1000+North+Ontario+Mills+Dr+Ontario+CA', ['8:00 AM – 6:00 PM'] * 5 + ['8:00 AM – 5:00 PM', '9:00 AM – 4:00 PM'], ('4.6', 96),
+   [('', [('Tires', 'Call with the tire size, or the year, make and model.'), ('Auto repair', 'Describe the problem on the call.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (17600886, 6870322), svc_title='Tires first, then the rest.')
+lean('ontario-mills-tire-pros', 'https://www.google.com/maps/search/Ontario+Mills+Tire+Pros+1000+North+Ontario+Mills+Dr+Ontario+CA', 4.6, 96, None)
+mk('hvac-assistance-fontana', {'hero': 'block', 'ink': '#0E1B2C', 'bone': '#EEF3F7', 'acc': '#1D7FD8', 'star': '#F2B33D', 'h1': '9vw', 'stretch': '84%', 'svc': 'rows', 'mark': 'HVAC Assistance', 'word': 'HVAC', 'wordsz': '34vw', 'rowsz': '6.2vw'},
+   'HVAC Assistance', 'Heating and air · Sierra Ave, Fontana', ('Heat or A/C out?', 'Call any hour.'), 'Heating and air conditioning help from Sierra Avenue in Fontana. Google lists the line as open 24 hours, every day.',
+   '(909) 326-0391', '9757 Sierra Ave<br>Fontana, CA 92335', 'HVAC+Assistance+9757+Sierra+Ave+Fontana+CA', ['Open 24 hours'] * 7, ('4.7', 53),
+   [('', [('A/C repair', 'Describe what the unit is doing.'), ('Heating', 'Ask on the call.'), ('Around the clock', 'The listing says on call 24/7.')])],
+   (5463580, 32497161), svc_title='Hot house, cold house.', call_label='Call HVAC Assistance', hours_note='As listed on Google. Call to confirm.')
+lean('hvac-assistance-fontana', 'https://www.google.com/maps/place/?q=place_id:ChIJ00P9IL5Mw4ARnrKT0ayPpCA', 4.7, 53, None)
+mk('chino-valley-auto-repair', {'hero': 'poster', 'ink': '#1C1917', 'bone': '#F6F1E7', 'acc': '#7C2D12', 'star': '#1C1917', 'h1': '8.6vw', 'stretch': '80%', 'svc': 'index', 'mark': 'Chino Valley', 'word': 'Valley', 'wordsz': '30vw'},
+   'Chino Valley Auto Repair', 'Auto repair · Las Flores Dr, Chino', ('Fair prices,', 'straight answers.'), 'Auto repair on Las Flores Drive in Chino. Google reviewers bring up pricing, honesty and quick turnaround.',
+   '(909) 597-1131', '5260 Las Flores Dr<br>Chino, CA 91710', 'Chino+Valley+Auto+Repair+5260+Las+Flores+Dr+Chino+CA', None, ('4.7', 31),
+   [('', [('Repairs', 'Call with the year, make and model.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (8478222, 33262773), svc_title='Start with a call.')
+lean('chino-valley-auto-repair', 'https://www.google.com/maps/place/?q=place_id:ChIJhd0paN_M3IARETLmskJfgwQ', 4.7, 31, None)
+mk('express-brake-montclair', {'hero': 'photo', 'ink': '#191414', 'bone': '#F5F0EE', 'acc': '#C81E1E', 'star': '#F5B70A', 'h1': '10vw', 'stretch': '84%', 'svc': 'rows', 'mark': 'Express Brake', 'word': 'Brake', 'wordsz': '34vw', 'rowsz': '6.4vw'},
+   'Express Brake', 'Brakes and parts · E Arrow Hwy, Montclair', ('Brakes,', 'express.'), 'Brake and auto parts on East Arrow Highway in Montclair, open six days a week.',
+   '(909) 982-8744', '5640 E Arrow Hwy<br>Montclair, CA 91763', 'Express+Brake+5640+E+Arrow+Hwy+Montclair+CA', wkh('8:00 AM – 5:00 PM', '8:00 AM – 3:00 PM'), ('4.5', 18),
+   [('', [('Brakes', 'Call with the year, make and model.'), ('Auto parts', "Ask what's in stock.")])],
+   (10508828, 3642618), svc_title='Stop well.')
+lean('express-brake-montclair', 'https://www.google.com/maps/place/?q=place_id:ChIJ07W5ZXoxw4ARNYg5_bpb6Aw', 4.5, 18, None)
+mk('sierra-car-wash-detail', {'hero': 'split', 'ink': '#0B2530', 'bone': '#EEF6F7', 'acc': '#0E9AA7', 'star': '#F2C14E', 'h1': '9.6vw', 'stretch': '84%', 'svc': 'index', 'mark': 'Sierra Car Wash', 'word': 'Wash', 'wordsz': '34vw'},
+   'Sierra Car Wash & Detail Shop', 'Car wash and detailing · Sierra Ave, Fontana', ('Wash it.', 'Detail it.'), 'Car washes and detailing on Sierra Avenue in Fontana, open seven days a week.',
+   '(909) 350-1800', '9146 Sierra Ave<br>Fontana, CA 92335', 'Sierra+Car+Wash+Detail+Shop+9146+Sierra+Ave+Fontana+CA', ['8:30 AM – 5:00 PM'] * 5 + ['8:00 AM – 5:00 PM', '8:00 AM – 4:00 PM'], ('3.0', 349),
+   [('', [('Car wash', 'Pull in during open hours.'), ('Detailing', 'Ask what each package includes.')])],
+   (29504462, 6873122), svc_title='Clean, inside and out.')
+lean('sierra-car-wash-detail', 'https://www.google.com/maps/place/?q=place_id:ChIJa11UvpNMw4ARCI6o1MP_yuY', 3.0, 349, None)
+mk('express-smog-repair-ontario', {'hero': 'block', 'ink': '#1E1E24', 'bone': '#F3F3EF', 'acc': '#4D7C0F', 'star': '#F2C14E', 'h1': '9.2vw', 'stretch': '82%', 'svc': 'rows', 'mark': 'Express Smog', 'word': 'Smog', 'wordsz': '38vw', 'rowsz': '6.6vw'},
+   'Express Smog Repair', 'Smog checks · W California St, Ontario', ('Smog check due?', 'Downtown Ontario.'), 'A smog inspection station inside Diamond Auto Center at 105 W California St in Ontario. Call for hours before you come in.',
+   '(909) 843-4446', '105 W California St<br>Ontario, CA 91762', 'Express+Smog+Repair+105+W+California+St+Ontario+CA', None, ('2.9', 22),
+   [('', [('Smog checks', 'Bring the DMV notice.'), ('Repairs', 'Ask on the call.')])],
+   (31646382, 28641472), svc_title='Pass the check.', find='Inside Diamond Auto Center / Propane, on the corner of California St.')
+lean('express-smog-repair-ontario', 'https://www.google.com/maps/search/Express+Smog+Repair+105+W+California+St+Ontario+CA', 2.9, 22, None)
+mk('ramos-mobile-auto-care', {'hero': 'poster', 'ink': '#231A12', 'bone': '#FBF5EC', 'acc': '#B45309', 'star': '#231A12', 'h1': '8.4vw', 'stretch': '80%', 'svc': 'rows', 'mark': 'Ramos', 'word': 'Ramos', 'wordsz': '40vw', 'rowsz': '6.6vw', 'about_label': 'The mechanic'},
+   'Ramos Mobile Auto Care', 'Mobile mechanic · Pomona', ("Car won't start?", 'Ramos comes to you.'), 'Mobile auto care around Pomona. Call to describe the problem and get a price before work starts.',
+   '(909) 329-6530', 'Comes to you<br>Pomona, CA', 'Ramos+Mobile+Auto+Care+Pomona+CA', ['Open 24 hours'] * 7, ('3.4', 11),
+   [('', [('Mobile repair', 'Ask whether they can come to you.'), ('Diagnosis', 'Describe the noise, leak or warning light.'), ('Estimates', 'Ask for a price before work starts.')])],
+   (41253544, 8815801), svc_title='The shop comes to you.', call_label='Call Ramos', svc_nav='Services', hours_note='As listed on Google. Call to confirm.')
+lean('ramos-mobile-auto-care', 'https://www.google.com/maps/place/?q=place_id:ChIJ_3RX5BUtw4AR9W79sKE2Qbg', 3.4, 11, ('Comes to you', 'Pomona, CA'))
+
 # about_label lives in the art dict; move any given as a keyword.
 for _k, _s in SITES.items():
     if "about_label" in _s:
