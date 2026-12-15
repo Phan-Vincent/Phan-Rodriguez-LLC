@@ -14,10 +14,10 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] roofing contractor in San Bernardino, CA
 - [x] house painter in San Bernardino, CA
 - [x] house cleaning in San Bernardino, CA
-- [ ] taqueria in San Bernardino, CA
+- [x] taqueria in San Bernardino, CA
 - [ ] bakery in San Bernardino, CA
 - [x] barber shop in San Bernardino, CA
-- [ ] nail salon in San Bernardino, CA
+- [x] nail salon in San Bernardino, CA
 - [ ] hair salon in San Bernardino, CA
 
 ## Rialto

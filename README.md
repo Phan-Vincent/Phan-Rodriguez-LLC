@@ -311,6 +311,14 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `dhal-services/` | DHAL Services | San Bernardino |
 | `am-auto-service-sb/` | A & M Auto Service | San Bernardino |
 | `vp-auto-repair/` | V & P Auto Repair | San Bernardino |
+| `ricos-tacos-latortillera/` | Ricos Tacos Latortillera | San Bernardino |
+| `gorditas-estilo-aguascalientes/` | Gorditas Estilo Aguascalientes | San Bernardino |
+| `tacos-el-lagunero/` | Tacos El Lagunero | Muscoy |
+| `tacos-el-calentano/` | Tacos El Calentano | San Bernardino |
+| `tacos-arandas/` | Tacos Arandas | San Bernardino |
+| `smiley-nails/` | Smiley Nails | San Bernardino |
+| `arden-nails/` | Arden Nails | San Bernardino |
+| `hermosa-nails-spa/` | Hermosa Nails & Spa | San Bernardino |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 
