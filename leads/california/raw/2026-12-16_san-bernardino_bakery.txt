@@ -1,0 +1,42 @@
+Lupe's Bakery|4.6|1003|Bakery|1460 W 5th St||ChIJn9s_y99Sw4ARcyb7z9iStqI
+Lesley Bakery 2|4.6|1451|Bakery|2296 N Arrowhead Ave||ChIJ2Wx34J9Tw4AROdHVOunj2Kc
+Josie's Bakery|4.3|290|Bakery|1332 5th St #107||ChIJrxjldyBTw4ARWe3YCh-KZMA
+Spike's Bakery|4.5|335|Bakery|1708 W Highland Ave||ChIJ2xKKe1BSw4ARO57YoQIZXZI
+La Luna Bakery|4.1|226|Bakery|331 E 9th St #15||ChIJDUw2wFxTw4ARvUQkSHrWQEo
+Old Town Baking Company|4.8|318|Bakery|999 S E St||ChIJf-K_YHKt3IAR6GbNzSEDrh4
+The Original Mommie Helen's Bakery|4.6|718|Bakery|1440 S E St||ChIJOcoWeOqs3IARQaeOpLqYDao
+Panaderia Genesis 2000|4.6|95|Bakery|4276 N Sierra Way Unit C||ChIJ2bUkNe9Tw4ARck5d4pNwP_8
+La Fuente Mexican Bakery|4.3|272|Bakery|3990 N Sierra Way||ChIJZ_g4s-5Tw4ARh7CObduoXds
+La Princesa Bakery|4.7|37|Bakery|303 E Foothill Blvd Ste e||ChIJ8SU3EWNNw4AReTGdSeJjWEc
+Noyes Bakery|4.0|237|Bakery|341 W Highland Ave||ChIJWSg2TnVTw4ARSbZ1Wv373MQ
+La Estrella Bakery|4.0|673|Bakery|510 N Mt Vernon Ave||ChIJVbkxDeCs3IARf_vEv6jyTwY
+Tan Rico Kitchen and Bakery LLC|5.0|2|Dessert shop|3096 N Mountain View Ave||ChIJT6ZESoVTw4ARNK1TGJME-to
+La Sabrosona Bakery Inc.|4.1|141|Bakery|584 W Foothill Blvd||ChIJeVhF2GRNw4ARkdpnKxma99c
+La Estrella Bakery|4.1|348|Bakery|1734 E Highland Ave||ChIJQRiu-I1Uw4ARRcYWMkaww8k
+Sweet Tooth 909|4.7|208|Bakery|203 S Riverside Ave Unit 200||ChIJsX9aAWNNw4ARS1hXDvwozh8
+Sugar Bloom Cakery & Coffee|4.4|400|Bakery|405 W Redlands Blvd||ChIJIxLRRSKr3IARE2zkjhRtSqQ
+Vazquez Bakery|4.7|105|Bakery|2715 E Foothill Blvd #5||ChIJIaYyTpdSw4ARYjZiHoDx4rs
+Mimi's Sweet Company|5.0|15|Bakery|||ChIJed6q3UtPw4ARwP2Ojs6nWzg
+rigSe Cookies|5.0|16|Cookies|||ChIJLzhxQlJLw4ARGqISRD1gcDQ
+Manna Donuts|4.8|640|Donuts|156 W 40th St||ChIJ0-JROelTw4AR-EZ1a-7XkGY
+La Panaderia Bakery|4.4|49|Bakery|1616 E Washington St||ChIJB3j-G9Ct3IARzglO8ixlppw
+Keilani’s Sweet Shack|5.0|2|Bakery|1875 N Sierra Way||ChIJj7GVxztTw4ARi41iBbwFX04
+Aaron's Donut Shop|4.6|401|Donuts|1568 E Highland Ave||ChIJI0aqLY5Uw4ARXbLxf8PdQr4
+Donut Makers|4.2|129|Donuts|393 W Highland Ave||ChIJJYztsQpTw4ARLzj_vA6cEGQ
+Howard's Donuts & Deli|4.7|312|Donuts|2666 E Foothill Blvd||ChIJwTUNMJdSw4ARvQ2vPlISaQw
+Royal Kitchen Catering & Sweets|5.0|3|Bakery|15798 Rock Point Ln||ChIJ3dEZ7lBJw4AROyAWya4PxdQ
+Baked with Luvv|||Bakery|1335 Parkside Dr||ChIJX1YgihtTw4ARJZeg-8hAh0k
+Donut Star & Teppanyaki|4.5|563|Donuts|2140 S Waterman Ave||ChIJS0dU_IWs3IAROQJuWqwrNW0
+Rylans Famous Bakery|||Bakery|1200 N E St||ChIJH7EnOQBTw4AR0OfDFSyTAUk
+Bueno Rico Sabroso|4.7|13|Bakery|1075 W 11th St||ChIJVWVTrrVTw4AR3HlmPM8RpB8
+Kamille's Home Bakery|||Bakery|160 E Parkdale Dr||ChIJ_6g9IRdRw4ARNBp8C5YNfkw
+The Cake Factory and more|5.0|2|Wholesale bakery|||ChIJbUL2AChNw4ARrd95sRZ_hJk
+Donut Maker|4.7|12|Bakery|306 E Baseline St||ChIJr5OGaQBTw4ARuUMMaYtI-HI
+Ybarras Latin Market (Productos Colombianos)|4.6|85|Bakery|914 Spruce St W||ChIJ5YR4MCNTw4ARScHFqTKGYLI
+Smiley's Baking Service|||Bakery|5901 Fillmore Way||ChIJNfSy3jFJw4ARUcNU3enFPZM
+The Mary Baker|||Bakery|488 18th St||ChIJi3zHkStTw4ARpo_H9z0J1Ps
+Pam's Donut & Ice Cream|4.3|100|Donuts|1588 W Base Line St Ste 102||ChIJDXsup_tSw4ARovydmSeOiA8
+Christy's Donuts|4.5|86|Donuts|1292 W Mill St #108||ChIJQ3UEiipTw4AR_8IoLDxj1Ao
+Super Star Donuts|4.8|229|Donuts|1050 Kendall Dr # B||ChIJF_LMt9FTw4ARPkHLWo6V63M
+Manna Donuts|4.6|223|Donuts|2990 Del Rosa Ave N I||ChIJB_7d1IlUw4ARdlh58_0R6Bg
+Yummy #3 Donuts & Subs|4.5|247|Donuts|2525 Del Rosa Ave N||ChIJZ0fH6I5Uw4AR2N8_T6xzyQk

@@ -15,14 +15,14 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] house painter in San Bernardino, CA
 - [x] house cleaning in San Bernardino, CA
 - [x] taqueria in San Bernardino, CA
-- [ ] bakery in San Bernardino, CA
+- [x] bakery in San Bernardino, CA
 - [x] barber shop in San Bernardino, CA
 - [x] nail salon in San Bernardino, CA
-- [ ] hair salon in San Bernardino, CA
+- [x] hair salon in San Bernardino, CA
 
 ## Rialto
-- [ ] auto repair in Rialto, CA
-- [ ] auto body shop in Rialto, CA
+- [x] auto repair in Rialto, CA
+- [x] auto body shop in Rialto, CA
 - [ ] tire shop in Rialto, CA
 - [ ] landscaping in Rialto, CA
 - [ ] handyman in Rialto, CA

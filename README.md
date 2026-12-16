@@ -319,6 +319,18 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `smiley-nails/` | Smiley Nails | San Bernardino |
 | `arden-nails/` | Arden Nails | San Bernardino |
 | `hermosa-nails-spa/` | Hermosa Nails & Spa | San Bernardino |
+| `daves-auto-body-rialto/` | Daves Auto Body | Rialto |
+| `dpa-transmissions-rialto/` | DPA Transmissions | Rialto |
+| `eddies-auto-repair-rialto/` | Eddies Auto Repair | Rialto |
+| `gd-cylinder-head-rialto/` | GD Cylinder Head & Auto Repair | Rialto |
+| `gst-auto-service-rialto/` | GST Auto Service Technicians | Rialto |
+| `headlight-restoration-plus/` | Headlight Restoration Plus | Rialto |
+| `hectors-smog-check-rialto/` | Hector's Smog Check | Rialto |
+| `landas-automotive-rialto/` | Landa's Automotive Repair | Rialto |
+| `lopez-auto-electrical-rialto/` | Lopez Auto Electrical Repair | Rialto |
+| `manuels-tires-wheel-auto/` | Manuel's Tires Wheel & Auto | Rialto |
+| `martinez-lube-tune-rialto/` | Martinez Lube & Tune | Rialto |
+| `vargas-tires-wheels-rialto/` | Vargas Tires & Wheels | Rialto |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 
