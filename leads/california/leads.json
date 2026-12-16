@@ -10095,9 +10095,59 @@
    "place_id": "ChIJt7f0VJxSw4ARoP_FbQzAFVE",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJt7f0VJxSw4ARoP_FbQzAFVE",
    "priority": "High",
-   "status": "new",
+   "status": "built",
    "added": "2026-12-16",
-   "note": "Researched Dec 16 (CA-6): no website on the listing. Not built this run (batch cap of 12). Hours Mon–Thu 9–4:30, Fri 9–3, closed weekends; topics: honesty (3), auto maintenance (3), smog check, vehicle safety inspection, Toyota, owner."
+   "note": "Researched Dec 16 (CA-6): no website on the listing. Hours Mon–Thu 9–4:30, Fri 9–3, closed weekends; topics: honesty (3), auto maintenance (3), smog check, vehicle safety inspection, Toyota, owner. Built in CA-7.",
+   "site": {
+    "folder": "smog-tune-technicians-rialto",
+    "short": "Smog & Tune Technicians",
+    "mark": "Smog & Tune",
+    "word": "Smog",
+    "kicker": "Auto repair shop · E Foothill Blvd, Rialto",
+    "h1": [
+     "Smog checks",
+     "and honest tune-ups."
+    ],
+    "lede": "A smog and tune-up shop on East Foothill Boulevard in Rialto, open weekdays. Google reviewers mention smog checks, safety inspections, maintenance, Toyotas and honesty.",
+    "street": "644 E Foothill Blvd",
+    "hours": [
+     "9:00 AM – 4:30 PM",
+     "9:00 AM – 4:30 PM",
+     "9:00 AM – 4:30 PM",
+     "9:00 AM – 4:30 PM",
+     "9:00 AM – 3:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Smog, tune, inspect.",
+    "services": [
+     [
+      "Smog checks",
+      "In the shop's name, and a Google review topic."
+     ],
+     [
+      "Tune-ups and maintenance",
+      "'Auto maintenance' comes up in 3 Google reviews."
+     ],
+     [
+      "Safety inspections",
+      "'Vehicle safety inspection' is a Google review topic."
+     ]
+    ],
+    "photos": [
+     [
+      31558500,
+      "Dual chrome exhaust pipes"
+     ],
+     [
+      7600944,
+      "A mechanic working on a car engine"
+     ]
+    ],
+    "rev_text": "'Honesty' and 'auto maintenance' each come up in 3 Google reviews.",
+    "zip": "92376",
+    "look": 62
+   }
   },
   {
    "id": 462,
@@ -10441,8 +10491,59 @@
    "place_id": "ChIJ_R_TbWxNw4ARVgRT7VOL-qg",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_R_TbWxNw4ARVgRT7VOL-qg",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-16"
+   "status": "built",
+   "added": "2026-12-16",
+   "site": {
+    "folder": "first-street-collision-rialto",
+    "short": "1st Street Collision",
+    "mark": "1st St",
+    "word": "1st St",
+    "kicker": "Auto body shop · W 1st St, Rialto",
+    "h1": [
+     "Insurance claims,",
+     "handled by family."
+    ],
+    "lede": "A family-run collision shop on West 1st Street in Rialto, open weekdays. Google reviewers mention insurance claims, quality work and attention to detail.",
+    "street": "555 W 1st St",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Collisions, claims, detail.",
+    "services": [
+     [
+      "Collision repair",
+      "In the shop's name."
+     ],
+     [
+      "Insurance claims",
+      "Mentioned in 12 Google reviews."
+     ],
+     [
+      "Detail work",
+      "'Attention to detail' comes up in 4 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      6442699,
+      "A white sedan with front-end damage"
+     ],
+     [
+      14542677,
+      "Hands using a buffer on a car's paint"
+     ]
+    ],
+    "rev_text": "'Insurance claims' comes up in 12 Google reviews, 'family business' in 8 and 'work quality' in 7.",
+    "zip": "92376",
+    "look": 54
+   },
+   "note": "Researched Dec 16 (CA-7): no website on the listing. Topics: insurance claims (12), family business (8), work quality (7)."
   },
   {
    "id": 474,
@@ -10667,6 +10768,1240 @@
    "reviews": 2,
    "place_id": "ChIJy1nxb8VNw4AR-p2G2LPWY2c",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJy1nxb8VNw4AR-p2G2LPWY2c",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 485,
+   "name": "Rialto Tire Center",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Rialto",
+   "address": "392 E Foothill Blvd #2",
+   "phone": "(909) 258-2078",
+   "rating": 4.6,
+   "reviews": 261,
+   "place_id": "ChIJjTep7mJNw4ARWTaCBoFWork",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJjTep7mJNw4ARWTaCBoFWork",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-16",
+   "note": "Checked Dec 16 (CA-7): the listing shows its own website (trail66offroad.com)."
+  },
+  {
+   "id": 486,
+   "name": "Latino's Best Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "2793 E Foothill Blvd",
+   "phone": "(909) 875-7933",
+   "rating": 4.8,
+   "reviews": 332,
+   "place_id": "ChIJC56V-plSw4ARoXFBxICTMLM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJC56V-plSw4ARoXFBxICTMLM",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-16",
+   "site": {
+    "folder": "latinos-best-tires-rialto",
+    "short": "Latino's Best Tires",
+    "mark": "Latino's",
+    "word": "Latino's",
+    "kicker": "Tire shop · E Foothill Blvd, Rialto",
+    "h1": [
+     "Used tires,",
+     "set by a family shop."
+    ],
+    "lede": "A family-owned tire shop on East Foothill Boulevard in Rialto, open six days. Google reviewers mention used tires, alignments and quick tire repairs, and call the staff honest.",
+    "street": "2793 E Foothill Blvd",
+    "hours": [
+     "8:30 AM – 5:30 PM",
+     "8:30 AM – 5:30 PM",
+     "8:30 AM – 5:30 PM",
+     "8:30 AM – 5:30 PM",
+     "8:30 AM – 5:30 PM",
+     "8:30 AM – 3:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Tires, alignments, repairs.",
+    "services": [
+     [
+      "Used tires",
+      "Mentioned in 9 Google reviews."
+     ],
+     [
+      "Alignments",
+      "Mentioned in 4 Google reviews."
+     ],
+     [
+      "Tire repair and truck work",
+      "Fast tire repair and truck repair are Google review topics."
+     ]
+    ],
+    "photos": [
+     [
+      29274556,
+      "Rows of used tires arranged outdoors"
+     ],
+     [
+      11790285,
+      "Stacks of used tires in a warehouse"
+     ]
+    ],
+    "rev_text": "'Family owned' comes up in 8 Google reviews and 'honest staff' in 5.",
+    "zip": "92376",
+    "look": 53
+   },
+   "note": "Researched Dec 16 (CA-7): no website on the listing. Topics: used tires (9), family owned (8), honest staff (5), alignments (4)."
+  },
+  {
+   "id": 487,
+   "name": "Rialto Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "650 E Foothill Blvd",
+   "phone": "(909) 874-5853",
+   "rating": 4.1,
+   "reviews": 225,
+   "place_id": "ChIJ_ZIa7GJNw4ARizoH093BQOQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_ZIa7GJNw4ARizoH093BQOQ",
+   "priority": "Medium",
+   "status": "built",
+   "added": "2026-12-16",
+   "site": {
+    "folder": "rialto-tires",
+    "short": "Rialto Tires",
+    "mark": "Rialto",
+    "word": "Rialto",
+    "kicker": "Tire shop · E Foothill Blvd, Rialto",
+    "h1": [
+     "New or used,",
+     "open on Sundays."
+    ],
+    "lede": "A tire shop on East Foothill Boulevard in Rialto, open seven days. Google reviewers mention new and used tires, tire inspections, flat fixes and Sunday hours.",
+    "street": "650 E Foothill Blvd",
+    "hours": [
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:30 AM – 4:00 PM"
+    ],
+    "svc_title": "New, used, fixed.",
+    "services": [
+     [
+      "New and used tires",
+      "Mentioned in 9 and 7 Google reviews."
+     ],
+     [
+      "Inspections and flat fixes",
+      "Both are Google review topics."
+     ],
+     [
+      "Tire disposal",
+      "'Tire disposal' comes up in 2 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      34357283,
+      "A Bridgestone tire mounted on a wheel"
+     ],
+     [
+      1301410,
+      "A pile of black rubber tires outdoors"
+     ]
+    ],
+    "rev_text": "'New tires' comes up in 9 Google reviews, 'used tires' in 7 and 'kind staff' in 3.",
+    "zip": "92376",
+    "look": 61
+   },
+   "note": "Researched Dec 16 (CA-7): the listing's website is Instagram only (instagram.com/rialtotires). Topics: new tires (9), used tires (7), tire inspection (3), kind staff (3); some reviews complain about price changes."
+  },
+  {
+   "id": 488,
+   "name": "Original Tires & Wheels",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "260 E Foothill Blvd",
+   "phone": "(909) 258-3363",
+   "rating": 4.5,
+   "reviews": 36,
+   "place_id": "ChIJwzytC7pNw4ARSPc3KG07CVo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJwzytC7pNw4ARSPc3KG07CVo",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-16",
+   "site": {
+    "folder": "original-tires-wheels-rialto",
+    "short": "Original Tires & Wheels",
+    "mark": "Original",
+    "word": "Original",
+    "kicker": "Tire shop · E Foothill Blvd, Rialto",
+    "h1": [
+     "Open Sundays,",
+     "mounting and balancing."
+    ],
+    "lede": "A tire and wheel shop on East Foothill Boulevard in Rialto, open seven days. Google reviewers mention tire installation, balancing, patches and rims, and name Alex.",
+    "street": "260 E Foothill Blvd",
+    "hours": [
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "8:30 AM – 6:00 PM",
+     "9:00 AM – 4:00 PM"
+    ],
+    "svc_title": "Mount, balance, patch.",
+    "services": [
+     [
+      "Tire installation",
+      "Mentioned in 6 Google reviews."
+     ],
+     [
+      "Balancing and patches",
+      "Both are Google review topics."
+     ],
+     [
+      "Rims",
+      "'Rims' comes up in 2 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      12173187,
+      "A car tire on an alloy rim"
+     ],
+     [
+      5640678,
+      "A mechanic checking tire pressure"
+     ]
+    ],
+    "rev_text": "'Tire installation' comes up in 6 Google reviews.",
+    "zip": "92376",
+    "look": 56
+   },
+   "note": "Researched Dec 16 (CA-7): no website on the listing. Topics: tire installation (6), rims, balancing, patch. A reviewer names Alex."
+  },
+  {
+   "id": 489,
+   "name": "Stateside Tire & Wheel",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "1240 N Fitzgerald Ave Ste 120",
+   "phone": "(909) 546-2620",
+   "rating": 4.7,
+   "reviews": 12,
+   "place_id": "ChIJEY3BS6pNw4ARltiaFGhOFnI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJEY3BS6pNw4ARltiaFGhOFnI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 490,
+   "name": "Vallarta Tires Service",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "654 W Rialto Ave",
+   "phone": "(909) 990-0021",
+   "rating": 4.4,
+   "reviews": 46,
+   "place_id": "ChIJMYBFPFBNw4AREae2vCmy_4o",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJMYBFPFBNw4AREae2vCmy_4o",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-16",
+   "site": {
+    "folder": "vallarta-tires-rialto",
+    "short": "Vallarta Tires Service",
+    "mark": "Vallarta",
+    "word": "Vallarta",
+    "kicker": "Tire shop · W Rialto Ave, Rialto",
+    "h1": [
+     "Flat tire?",
+     "Vallarta patches it."
+    ],
+    "lede": "A tire shop on West Rialto Avenue, open six days. Google reviewers mention tire repairs, nails pulled from tires, used tires and kind staff.",
+    "street": "654 W Rialto Ave",
+    "hours": [
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 3:30 PM",
+     "Closed"
+    ],
+    "svc_title": "Repairs, used tires, trucks.",
+    "services": [
+     [
+      "Tire repair",
+      "Mentioned in 6 Google reviews."
+     ],
+     [
+      "Used tires",
+      "Used tires and tire sizes in stock are Google review topics."
+     ],
+     [
+      "Truck tires",
+      "'Truck' comes up in 2 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      20270814,
+      "A mechanic vulcanizing a tire"
+     ],
+     [
+      38510742,
+      "A man repairing a tire outdoors"
+     ]
+    ],
+    "rev_text": "'Tire repair' comes up in 6 Google reviews and 'tire quality' in 3.",
+    "zip": "92376",
+    "look": 55
+   },
+   "note": "Researched Dec 16 (CA-7): no website on the listing. Topics: tire repair (6), tire quality (3), used tires, nail, truck."
+  },
+  {
+   "id": 491,
+   "name": "A1 Tire & Wheels",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "629 E Foothill Blvd",
+   "phone": "(909) 874-2247",
+   "rating": 4.6,
+   "reviews": 186,
+   "place_id": "ChIJXUmcrZ1Sw4AREQUh19LnlSg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXUmcrZ1Sw4AREQUh19LnlSg",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-16",
+   "note": "Checked Dec 16 (CA-7): the listing shows its own website (a1tiresandwheels.net)."
+  },
+  {
+   "id": 492,
+   "name": "California Tires & Wheels#2",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "510 E Foothill Blvd",
+   "phone": "(909) 640-7009",
+   "rating": 4.5,
+   "reviews": 32,
+   "place_id": "ChIJR09viXlTw4AR8ro8hsmfvqc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJR09viXlTw4AR8ro8hsmfvqc",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-16",
+   "site": {
+    "folder": "california-tires-wheels-rialto",
+    "short": "California Tires & Wheels #2",
+    "mark": "California",
+    "word": "California",
+    "kicker": "Tire shop · E Foothill Blvd, Rialto",
+    "h1": [
+     "No appointment,",
+     "no wait for tires."
+    ],
+    "lede": "A tire and wheel shop on East Foothill Boulevard in Rialto, open seven days. Google reviewers mention no wait time, tires, wheels and welds, and name Paco.",
+    "street": "510 E Foothill Blvd",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 2:00 PM"
+    ],
+    "svc_title": "Tires, wheels, welds.",
+    "services": [
+     [
+      "Tires and wheels",
+      "In the shop's name, and in its reviews."
+     ],
+     [
+      "Welding",
+      "A Google reviewer mentions welds."
+     ],
+     [
+      "Walk-in service",
+      "'No wait time' is a Google review topic."
+     ]
+    ],
+    "photos": [
+     [
+      18882812,
+      "A custom car wheel and rim"
+     ],
+     [
+      39432408,
+      "Wheels of two modified sports cars"
+     ]
+    ],
+    "rev_text": "'No wait time' and 'efficiency' each come up in 2 Google reviews.",
+    "zip": "92376",
+    "look": 57
+   },
+   "note": "Researched Dec 16 (CA-7): no website on the listing. Only two topic chips (no wait time, efficiency); reviewers mention wheels, welds and Paco. A second listing named 'Hello' shares this address and phone."
+  },
+  {
+   "id": 493,
+   "name": "Alcazars tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "522 W 1st St",
+   "phone": "(909) 843-8984",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJ10TPy_RNw4ARTcCiIi8dWSw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ10TPy_RNw4ARTcCiIi8dWSw",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 494,
+   "name": "Quality Tire Auto Service",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "476 W Valley Blvd",
+   "phone": "(909) 421-1889",
+   "rating": 4.3,
+   "reviews": 125,
+   "place_id": "ChIJHzJQ67Oy3IARI4lJy5ihvSY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJHzJQ67Oy3IARI4lJy5ihvSY",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 495,
+   "name": "Edward's Tires & Wheels",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "2706 E Foothill Blvd",
+   "phone": "(909) 874-1545",
+   "rating": 3.5,
+   "reviews": 30,
+   "place_id": "ChIJXdaZTJdSw4ARjiIaT_iSFAw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXdaZTJdSw4ARjiIaT_iSFAw",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 496,
+   "name": "JJ Road Service",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "195 E Valley Blvd",
+   "phone": "(909) 900-2067",
+   "rating": 5.0,
+   "reviews": 8,
+   "place_id": "ChIJzaVRrN6z3IARtrys5KZajck",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJzaVRrN6z3IARtrys5KZajck",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 497,
+   "name": "Rialto Auto & Muffler",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Rialto",
+   "address": "646 W Rialto Ave",
+   "phone": "(909) 820-5037",
+   "rating": 4.5,
+   "reviews": 301,
+   "place_id": "ChIJX5k7hWxNw4AR9tCggA2rBZo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJX5k7hWxNw4AR9tCggA2rBZo",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-16",
+   "note": "Checked Dec 16 (CA-7): the listing shows its own website (rialtoautoandmuffler.com)."
+  },
+  {
+   "id": 498,
+   "name": "Omars truck, tire repair and roadside service",
+   "category": "Mechanic",
+   "family": "auto",
+   "city": "Rialto",
+   "address": "N Lilac Ave",
+   "phone": "(909) 969-7271",
+   "rating": 5.0,
+   "reviews": 7,
+   "place_id": "ChIJu40V1A5Nw4ARBLJmcsp_gZ8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJu40V1A5Nw4ARBLJmcsp_gZ8",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 499,
+   "name": "SPACE25 Automotive Care",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Rialto",
+   "address": "725 W Rialto Ave b",
+   "phone": "(909) 874-1754",
+   "rating": 4.6,
+   "reviews": 128,
+   "place_id": "ChIJ0fKgpGxNw4ARPzXRUHV026s",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ0fKgpGxNw4ARPzXRUHV026s",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-16",
+   "note": "Checked Dec 16 (CA-7): the listing shows its own website (space25auto.com)."
+  },
+  {
+   "id": 500,
+   "name": "Full Throttle Performance",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Rialto",
+   "address": "170 N Arrowhead Ave Ste A",
+   "phone": "(951) 632-9621",
+   "rating": 4.9,
+   "reviews": 41,
+   "place_id": "ChIJvbodHqdNw4ARyzWCZhRUDaQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJvbodHqdNw4ARyzWCZhRUDaQ",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-16",
+   "note": "Checked Dec 16 (CA-7): the listing shows its own website (fullthrottleperformanceshop.com)."
+  },
+  {
+   "id": 501,
+   "name": "All Terrain Garage",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Rialto",
+   "address": "170 N Arrowhead Ave Ste H",
+   "phone": "(909) 478-4173",
+   "rating": 5.0,
+   "reviews": 57,
+   "place_id": "ChIJvRTTWJlNw4AROsQenf6hVZE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJvRTTWJlNw4AROsQenf6hVZE",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-16",
+   "note": "Checked Dec 16 (CA-7): the listing shows its own website (allterraingarage.com)."
+  },
+  {
+   "id": 502,
+   "name": "Sebastian's Custom Wheels & Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "1345 N Fitzgerald Ave Unit A",
+   "phone": "(909) 371-8685",
+   "rating": 4.8,
+   "reviews": 24,
+   "place_id": "ChIJhyl2o4dNw4ARdxXthhyTwsU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhyl2o4dNw4ARdxXthhyTwsU",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-16",
+   "site": {
+    "folder": "sebastians-wheels-tires-rialto",
+    "short": "Sebastian's Custom Wheels & Tires",
+    "mark": "Sebastian's",
+    "word": "Sebastian's",
+    "kicker": "Tire shop · N Fitzgerald Ave, Rialto",
+    "h1": [
+     "Custom wheels,",
+     "and a humble owner."
+    ],
+    "lede": "A custom wheel and tire shop on North Fitzgerald Avenue in Rialto, open six days. Google reviewers mention new tires, truck upgrades, oil changes and an honest, humble owner.",
+    "street": "1345 N Fitzgerald Ave Unit A",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 12:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Wheels, tires, oil.",
+    "services": [
+     [
+      "New tires",
+      "Mentioned in 4 Google reviews."
+     ],
+     [
+      "Custom wheels",
+      "In the shop's name."
+     ],
+     [
+      "Oil changes",
+      "'Oil change' comes up in 2 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      30547331,
+      "A lifted truck with oversized tires"
+     ],
+     [
+      37091329,
+      "Black alloy wheels on concrete"
+     ]
+    ],
+    "rev_text": "'New tires' comes up in 4 Google reviews, and 'humble owner' and 'honesty' in 2 each.",
+    "zip": "92376",
+    "look": 58
+   },
+   "note": "Researched Dec 16 (CA-7): no website on the listing. Topics: new tires (4), humble owner, oil change, honesty."
+  },
+  {
+   "id": 503,
+   "name": "RUIZ RUIZ DIESEL REPAIR",
+   "category": "Truck repair shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "213 W Valley Blvd",
+   "phone": "(909) 559-8476",
+   "rating": 4.3,
+   "reviews": 13,
+   "place_id": "ChIJr3KvnVWz3IARapA8rF8e8bc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJr3KvnVWz3IARapA8rF8e8bc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 504,
+   "name": "Greasy Auto Parts & Tire Shop",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Rialto",
+   "address": "725 W Rialto Ave #735-D",
+   "phone": "(877) 784-1032",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJ1_TkOglNw4ARvhowXLgtGgE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ1_TkOglNw4ARvhowXLgtGgE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 505,
+   "name": "Tire Guy",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "121 N Cactus Ave",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJFVWl5WxNw4ARI7WPl-Y0E6U",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJFVWl5WxNw4ARI7WPl-Y0E6U",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 506,
+   "name": "CC Motorsports",
+   "category": "Motorcycle repair shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "685 W Rialto Ave",
+   "phone": "(909) 566-7870",
+   "rating": 5.0,
+   "reviews": 48,
+   "place_id": "ChIJqYmELiNNw4AR9CppZ3UCVkI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJqYmELiNNw4AR9CppZ3UCVkI",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 507,
+   "name": "2Blea Auto Mechanic",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Rialto",
+   "address": "391 N Clifford Ave",
+   "phone": "(909) 346-8577",
+   "rating": 3.7,
+   "reviews": 3,
+   "place_id": "ChIJYSpxXKxNw4ARtYkqO5rhvMk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJYSpxXKxNw4ARtYkqO5rhvMk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 508,
+   "name": "P & S Truck Center",
+   "category": "Truck parts supplier",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "161 E Valley Blvd",
+   "phone": "(909) 874-2000",
+   "rating": 4.6,
+   "reviews": 65,
+   "place_id": "ChIJ5Vo4IKKz3IARzbNwgzNeujQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ5Vo4IKKz3IARzbNwgzNeujQ",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 509,
+   "name": "Commercial Tire Wholesale LLC",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "631 W Valley Blvd",
+   "phone": "(909) 875-9403",
+   "rating": 4.6,
+   "reviews": 124,
+   "place_id": "ChIJ_zUBUbSy3IARJj49lnTffxY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_zUBUbSy3IARJj49lnTffxY",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-16",
+   "note": "Checked Dec 16 (CA-7): the listing shows its own website (commercialtirectcws.com (listed in Bloomington))."
+  },
+  {
+   "id": 510,
+   "name": "Route 66 Window Tint, Audio & Auto Glass",
+   "category": "Window tinting service",
+   "family": "auto",
+   "city": "Rialto",
+   "address": "319 W Foothill Blvd",
+   "phone": "(909) 419-3387",
+   "rating": 4.0,
+   "reviews": 214,
+   "place_id": "ChIJkdfSjZRNw4ARhCQQW_ZUC0E",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJkdfSjZRNw4ARhCQQW_ZUC0E",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 511,
+   "name": "Jr's Garage, LLC",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Rialto",
+   "address": "170 N Arrowhead Ave Ste B",
+   "phone": "(909) 938-0650",
+   "rating": 5.0,
+   "reviews": 18,
+   "place_id": "ChIJm3JtpBKz3IARFq31scy_40E",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJm3JtpBKz3IARFq31scy_40E",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 512,
+   "name": "Sula Auto Body Shop",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "Rialto",
+   "address": "323 W Valley Blvd Unit d",
+   "phone": "(909) 877-9398",
+   "rating": 4.3,
+   "reviews": 63,
+   "place_id": "ChIJF5R2u2xNw4ARJxf8mQC2nRU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJF5R2u2xNw4ARJxf8mQC2nRU",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-16",
+   "note": "Checked Dec 16 (CA-7): the listing shows its own website (sulaautobody.com)."
+  },
+  {
+   "id": 513,
+   "name": "Marquez Truck Repair Inc",
+   "category": "Truck repair shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "415 W Rialto Ave",
+   "phone": "(909) 277-7905",
+   "rating": 4.8,
+   "reviews": 38,
+   "place_id": "ChIJTasxPGlNw4ARSulhtqHGqHs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJTasxPGlNw4ARSulhtqHGqHs",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 514,
+   "name": "Jack Diesel Repair",
+   "category": "Diesel engine repair service",
+   "family": "handy",
+   "city": "Rialto",
+   "address": "450 W Valley Blvd",
+   "phone": "(909) 875-5225",
+   "rating": 4.6,
+   "reviews": 88,
+   "place_id": "ChIJhR43wbOy3IART-CREkgvfKM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhR43wbOy3IART-CREkgvfKM",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-16",
+   "note": "Checked Dec 16 (CA-7): the listing shows its own website (jackdieselrepair.com)."
+  },
+  {
+   "id": 515,
+   "name": "Everyday Tires Gerneral Service",
+   "category": "Truck repair shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "2005 W Stonehurst Dr",
+   "phone": "(909) 936-7263",
+   "rating": 5.0,
+   "reviews": 5,
+   "place_id": "ChIJvZwv1UZNw4ARpPDMBjv74R0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJvZwv1UZNw4ARpPDMBjv74R0",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 516,
+   "name": "EZ Diesel Repair",
+   "category": "Truck repair shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "546 W Rialto Ave",
+   "phone": "(909) 255-6373",
+   "rating": 4.5,
+   "reviews": 16,
+   "place_id": "ChIJ_Sf-MABNw4ARlVuo-vv2YkI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_Sf-MABNw4ARlVuo-vv2YkI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 517,
+   "name": "Hernandez Tire & Wheels",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 877-6414",
+   "rating": 4.3,
+   "reviews": 20,
+   "place_id": "ChIJGxVTKbKy3IARYOOMSIm9BjU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJGxVTKbKy3IARYOOMSIm9BjU",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-16",
+   "site": {
+    "folder": "hernandez-tire-wheels-rialto",
+    "short": "Hernandez Tire & Wheels",
+    "mark": "Hernandez",
+    "word": "Hernandez",
+    "kicker": "Tire shop · Rialto",
+    "h1": [
+     "Four new tires,",
+     "under 30 minutes."
+    ],
+    "lede": "A family tire shop in Rialto, open seven days with early and late weekday hours. Google reviewers mention quick work, new tires and kind, patient help.",
+    "area": "Call for directions",
+    "hours": [
+     "7:30 AM – 7:30 PM",
+     "7:30 AM – 7:30 PM",
+     "7:30 AM – 7:30 PM",
+     "7:30 AM – 7:30 PM",
+     "7:30 AM – 7:30 PM",
+     "8:00 AM – 4:00 PM",
+     "9:00 AM – 3:00 PM"
+    ],
+    "svc_title": "Tires, fast.",
+    "services": [
+     [
+      "New tires",
+      "A reviewer got four new tires in under 30 minutes."
+     ],
+     [
+      "Tires and wheels",
+      "In the shop's name."
+     ],
+     [
+      "Quick work",
+      "Mentioned in 3 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      8470260,
+      "A man changing a car tire in a garage"
+     ],
+     [
+      41253545,
+      "Hands using a socket wrench on a wheel"
+     ]
+    ],
+    "rev_text": "'Quick work' comes up in 3 Google reviews.",
+    "zip": "92376",
+    "look": 60
+   },
+   "note": "Researched Dec 16 (CA-7): no website on the listing, which shows only 'Rialto, CA 92376' (no street). One topic chip (quick work)."
+  },
+  {
+   "id": 518,
+   "name": "GND Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Rialto",
+   "address": "775 W Rialto Ave",
+   "phone": "(909) 990-5134",
+   "rating": 4.0,
+   "reviews": 1,
+   "place_id": "ChIJMcv9rWxNw4ARtWb7K0DCH7A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJMcv9rWxNw4ARtWb7K0DCH7A",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 519,
+   "name": "The Tire Factory",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Rialto",
+   "address": "220 S Date Ave",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJEydxUGdNw4ARCq06LlMF-zI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJEydxUGdNw4ARCq06LlMF-zI",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 520,
+   "name": "Environmental Landscape",
+   "category": "Landscape designer",
+   "family": "land",
+   "city": "Rialto",
+   "address": "1231 W Lewis St",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 10,
+   "place_id": "ChIJadfsg2BNw4ARtVb3AdNkmBg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJadfsg2BNw4ARtVb3AdNkmBg",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 521,
+   "name": "All Around Landscape",
+   "category": "Landscaper",
+   "family": "land",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 455-3421",
+   "rating": 5.0,
+   "reviews": 14,
+   "place_id": "ChIJK7qTj2Qtw4ARlHuYFcmxxm0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJK7qTj2Qtw4ARlHuYFcmxxm0",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 522,
+   "name": "State Green Landscaping",
+   "category": "Lawn care service",
+   "family": "land",
+   "city": "Rialto",
+   "address": "934 S Geronimo Ave",
+   "phone": "(909) 565-6042",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJjbOG07tNw4AREZeFdrBP3XU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJjbOG07tNw4AREZeFdrBP3XU",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 523,
+   "name": "Barragan Landscaping",
+   "category": "Landscaper",
+   "family": "land",
+   "city": "Rialto",
+   "address": "150 E Rialto Ave",
+   "phone": "(909) 349-5721",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJMWL8PkxTw4ARleWU6UoDLvg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJMWL8PkxTw4ARleWU6UoDLvg",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 524,
+   "name": "bellas landscaping",
+   "category": "Contractor",
+   "family": "handy",
+   "city": "Rialto",
+   "address": "1014 N Lilac Ave",
+   "phone": "(951) 892-2347",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJ6aQwro9Nw4AR9bvHXN5d2io",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ6aQwro9Nw4AR9bvHXN5d2io",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 525,
+   "name": "Armando's Tree Service",
+   "category": "Tree service",
+   "family": "tree",
+   "city": "Rialto",
+   "address": "1055 N Belden Ave",
+   "phone": "(909) 574-6063",
+   "rating": 4.7,
+   "reviews": 6,
+   "place_id": "ChIJ39MbmIhSw4ARFGIlbE0eQ_A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ39MbmIhSw4ARFGIlbE0eQ_A",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 526,
+   "name": "Lili’s Landscaping",
+   "category": "Lawn care service",
+   "family": "land",
+   "city": "Rialto",
+   "address": "1327 N Pennsylvania Ave",
+   "phone": "(909) 645-4356",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJAQCkpTut3IARvQwWgqY-2NU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJAQCkpTut3IARvQwWgqY-2NU",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 527,
+   "name": "All Green Maintenance",
+   "category": "Landscaper",
+   "family": "land",
+   "city": "Rialto",
+   "address": "2026 N Riverside Ave Suite C164",
+   "phone": "(909) 239-3039",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJV_a2RjNNw4AR8Ztk_SCERVY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJV_a2RjNNw4AR8Ztk_SCERVY",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 528,
+   "name": "Rick’s handyman Services licensed & insured",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 509-6044",
+   "rating": 4.1,
+   "reviews": 12,
+   "place_id": "ChIJsa4Pfl2z3IARZObYyW-prfM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJsa4Pfl2z3IARZObYyW-prfM",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 529,
+   "name": "Everett's Handyman Services",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Rialto",
+   "address": "210 W Wilson St",
+   "phone": "(909) 820-1237",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJZ2cSOF1Nw4ARfOF3hNjcqRY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJZ2cSOF1Nw4ARfOF3hNjcqRY",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 530,
+   "name": "Henry’s Home Service",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(840) 888-1333",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJvR92ZqZNw4ARVdMeYX2viR0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJvR92ZqZNw4ARVdMeYX2viR0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 531,
+   "name": "Vegas Handyman",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 534-4899",
+   "rating": 5.0,
+   "reviews": 4,
+   "place_id": "ChIJbdRUM9tNw4ARLR5VSh7l_6g",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbdRUM9tNw4ARLR5VSh7l_6g",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 532,
+   "name": "Handypro Home Service",
+   "category": "Plumber",
+   "family": "plumb",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 363-7687",
+   "rating": 5.0,
+   "reviews": 22,
+   "place_id": "ChIJ99HrUgpTw4ARWZfAvkbL5KI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ99HrUgpTw4ARWZfAvkbL5KI",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-16",
+   "site": {
+    "folder": "handypro-home-service-rialto",
+    "short": "Handypro Home Service",
+    "mark": "Handypro",
+    "word": "Handypro",
+    "kicker": "Plumber · Rialto and nearby",
+    "h1": [
+     "Drain backed up?",
+     "Edgar comes out."
+    ],
+    "lede": "A plumber serving Rialto, listed as open 24 hours. Google reviewers mention drain problems, camera inspections, hot water pipes and quick responses, and name Edgar.",
+    "area": "Comes to you",
+    "hours": [
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Drains, cameras, pipes.",
+    "services": [
+     [
+      "Drains",
+      "Google reviewers mention drain backups."
+     ],
+     [
+      "Camera inspection",
+      "Mentioned in 2 Google reviews."
+     ],
+     [
+      "Pipe replacement",
+      "A reviewer mentions replacing hot water pipes."
+     ]
+    ],
+    "photos": [
+     [
+      220612,
+      "A chrome sink drain"
+     ],
+     [
+      28169591,
+      "Copper plumbing fittings in a row"
+     ]
+    ],
+    "rev_text": "'Reasonable rates' comes up in 4 Google reviews, and 'reliable plumber', 'quick response' and 'honesty' in 3 each.",
+    "zip": "92376",
+    "look": 59
+   },
+   "note": "Researched Dec 16 (CA-7): no website and no street address on the listing; Google category Plumber, listed open 24 hours. Reviewers name Edgar."
+  },
+  {
+   "id": 533,
+   "name": "Spunky's Handyman",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 320-7283",
+   "rating": 3.2,
+   "reviews": 5,
+   "place_id": "ChIJ9e5cb0ZNw4ARH3Izs5YVI1M",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ9e5cb0ZNw4ARH3Izs5YVI1M",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 534,
+   "name": "Antonio Handyman Services (Inland Empire)",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(213) 370-7170",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJtRxDHf965KYRh04m0nA0Rm0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJtRxDHf965KYRh04m0nA0Rm0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-16"
+  },
+  {
+   "id": 535,
+   "name": "CisnerosHandymanServices",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 749-7617",
+   "rating": 5.0,
+   "reviews": 4,
+   "place_id": "ChIJQ7HQmv_eQGMRpQeBSE_BqdE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJQ7HQmv_eQGMRpQeBSE_BqdE",
    "priority": "Low",
    "status": "new",
    "added": "2026-12-16"

@@ -331,6 +331,16 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `manuels-tires-wheel-auto/` | Manuel's Tires Wheel & Auto | Rialto |
 | `martinez-lube-tune-rialto/` | Martinez Lube & Tune | Rialto |
 | `vargas-tires-wheels-rialto/` | Vargas Tires & Wheels | Rialto |
+| `latinos-best-tires-rialto/` | Latino's Best Tires | Rialto |
+| `first-street-collision-rialto/` | 1st Street Collision | Rialto |
+| `vallarta-tires-rialto/` | Vallarta Tires Service | Rialto |
+| `original-tires-wheels-rialto/` | Original Tires & Wheels | Rialto |
+| `california-tires-wheels-rialto/` | California Tires & Wheels #2 | Rialto |
+| `sebastians-wheels-tires-rialto/` | Sebastian's Custom Wheels & Tires | Rialto |
+| `handypro-home-service-rialto/` | Handypro Home Service | Rialto |
+| `hernandez-tire-wheels-rialto/` | Hernandez Tire & Wheels | Rialto |
+| `rialto-tires/` | Rialto Tires | Rialto |
+| `smog-tune-technicians-rialto/` | Smog & Tune Technicians | Rialto |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

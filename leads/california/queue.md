@@ -23,9 +23,9 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 ## Rialto
 - [x] auto repair in Rialto, CA
 - [x] auto body shop in Rialto, CA
-- [ ] tire shop in Rialto, CA
-- [ ] landscaping in Rialto, CA
-- [ ] handyman in Rialto, CA
+- [x] tire shop in Rialto, CA
+- [x] landscaping in Rialto, CA
+- [x] handyman in Rialto, CA
 - [ ] plumber in Rialto, CA
 - [ ] electrician in Rialto, CA
 - [ ] roofing contractor in Rialto, CA
