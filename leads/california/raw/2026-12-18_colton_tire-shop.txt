@@ -1,0 +1,12 @@
+Garcia's Tire Shop|4.7|643|Tire shop|285 S La Cadena Dr|(909) 824-7110|ChIJe-zi6xmt3IARXL_e8buxt7U
+Elite Tires and Auto Repair|5.0|6|Tire shop|455 S La Cadena Dr|(909) 264-3100|ChIJpUG3tp-t3IAR92ZHXFeiKjs
+Colton Tires|4.3|115|Tire shop|399 W Valley Blvd|(909) 219-5175|ChIJ5eaSDU6t3IARNEgb6f41xZg
+Maldonado Tires|4.8|103|Tire shop|370 S La Cadena Dr|(909) 550-3289|ChIJF04X9hmt3IARA_1Gg_Mfhic
+Inland Empire Tire Services|4.9|36|Tire shop|498a S La Cadena Dr||ChIJKXNQpJit3IAR91uVQnWgbN0
+CJ Tire Shop|4.6|38|Tire shop|695 E Valley Blvd|(951) 205-9893|ChIJw3rcKB6t3IARX82fG6Z3Oa8
+TWL #2 Tire Center|4.2|131|Tire shop|1315 N Mt Vernon Ave B|(909) 824-2207|ChIJSYW0-9es3IARNeWshxyz31U
+Prostop Auto & OFF-ROAD|4.5|76|Auto repair shop|1703 E Washington St|(909) 825-2900|ChIJqXlxB1ms3IAREyU6xVSwubw
+Cruz Tire & Truck Repair|3.2|41|Tire shop|2300 E Steel Rd Unit E|(951) 634-9144|ChIJl-j6_oys3IARZB6V_upkDcY
+Blessings Tire Shop|4.9|44|Tire shop|455 S D St Unit 2|(909) 269-3272|ChIJd8e-4Net3IAR1GcZUK3UqVc
+La Cadena Smog Check|4.9|199|Smog inspection station|494 S La Cadena Dr|(909) 639-7002|ChIJAeUYEAyt3IARwgPxw9cJWDQ
+Proshop Automotive Inc|4.6|132|Auto repair shop|1441 N La Cadena Dr|(909) 777-9000|ChIJlagp9ymt3IARo3TFXvgmSks

@@ -373,6 +373,16 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `hair-by-renys/` | Hair By Reny's | Rialto |
 | `maldonado-tires/` | Maldonado Tires | Colton |
 | `a-fresh-start-beauty-salon/` | A Fresh Start Beauty Salon | Rialto |
+| `amcal-automotive/` | Amcal Automotive | Colton |
+| `arias-handyman-services/` | Arias Handyman Services | Colton |
+| `colton-auto-electric-repair/` | Colton Auto Electric & Repair | Colton |
+| `colton-tires/` | Colton Tires | Colton |
+| `fofos-off-road/` | Fofos Off-Road | Colton |
+| `mingos-transmissions/` | Mingo's Transmissions | Colton |
+| `philly-smog-check/` | Philly Smog Check | Colton |
+| `solis-auto-repair-colton/` | Solis Auto Repair | Colton |
+| `trevago-auto/` | Trevago Auto | Colton |
+| `twl-2-tire-center/` | TWL #2 Tire Center | Colton |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

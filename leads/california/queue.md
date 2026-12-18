@@ -39,10 +39,10 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 
 ## Colton
 - [x] auto repair in Colton, CA
-- [ ] auto body shop in Colton, CA
-- [ ] tire shop in Colton, CA
-- [ ] landscaping in Colton, CA
-- [ ] handyman in Colton, CA
+- [x] auto body shop in Colton, CA
+- [x] tire shop in Colton, CA
+- [x] landscaping in Colton, CA
+- [x] handyman in Colton, CA
 - [ ] plumber in Colton, CA
 - [ ] electrician in Colton, CA
 - [ ] roofing contractor in Colton, CA

@@ -11808,8 +11808,9 @@
    "place_id": "ChIJm3JtpBKz3IARFq31scy_40E",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJm3JtpBKz3IARFq31scy_40E",
    "priority": "Medium",
-   "status": "new",
-   "added": "2026-12-16"
+   "status": "skipped",
+   "added": "2026-12-16",
+   "note": "Checked Dec 18 (CA-12): the listing shows a website (jrsgarage.net). Skipped."
   },
   {
    "id": 512,
@@ -17182,8 +17183,85 @@
    "place_id": "ChIJLxMyvHGt3IARt7R82y6onrY",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJLxMyvHGt3IARt7R82y6onrY",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-12): no website on the listing. Reviewers name Héctor and his sons (family Meza). Topics mechanic (5), honest (3), warranties (2), quality work (2), owner (2), repairs (2), cost (2). One 1-star review about warranty work and an 11-day wait.",
+   "site": {
+    "folder": "colton-auto-electric-repair",
+    "short": "Colton Auto Electric & Repair",
+    "mark": "Colton Electric",
+    "word": "Electric",
+    "kicker": "Auto electric & repair · Fogg St, Colton",
+    "h1": [
+     "Alternators, wiring,",
+     "Héctor and his sons."
+    ],
+    "lede": "A family auto repair shop on Fogg Street in Colton, open weekdays and Saturday mornings. Google reviewers name Héctor and his sons, and mention electrical problems, alternators and honest work.",
+    "street": "464 Fogg St",
+    "zip": "92324",
+    "hours": [
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 12:30 PM",
+     "Closed"
+    ],
+    "svc_title": "Electrical first.",
+    "services": [
+     [
+      "Electrical diagnosis",
+      "Reviewers mention electrical issues and a battery drain tracked down."
+     ],
+     [
+      "Alternators",
+      "A reviewer's alternator was diagnosed right away and fixed the next business day."
+     ],
+     [
+      "General repairs",
+      "'Mechanic' comes up in 5 Google reviews and 'repairs' in 2."
+     ],
+     [
+      "Warranties",
+      "A reviewer mentions warranties on the work."
+     ]
+    ],
+    "photos": [
+     [
+      16048266,
+      "A mechanic repairing an alternator"
+     ],
+     [
+      11569037,
+      "A mechanic's hands working on a car engine"
+     ]
+    ],
+    "quotes": [
+     [
+      "Sarah",
+      "Héctor and his sons are great mechanics."
+     ],
+     [
+      "Zachary",
+      "Hector is undoubtably the best mechanic I’ve ever dealt with."
+     ],
+     [
+      "Edgar",
+      "Go here instead of the dealer"
+     ],
+     [
+      "Albert",
+      "Honest and great customer service."
+     ],
+     [
+      "Jose",
+      "Awesome family shop"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 95
+   }
   },
   {
    "id": 725,
@@ -17198,8 +17276,74 @@
    "place_id": "ChIJA48cSiit3IAR3XyNPu01ybg",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJA48cSiit3IAR3XyNPu01ybg",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-12): no website and no hours on the listing. Reviewers call the owner Pancho (also spelled Poncho; Mr Solis). Topics mechanic (6), fair pricing (3), honesty (3), honest staff (2), friendly staff (2), car repair (2). One 1-star review says the price doubled at pickup.",
+   "site": {
+    "folder": "solis-auto-repair-colton",
+    "short": "Solis Auto Repair",
+    "mark": "Solis",
+    "word": "Solis",
+    "kicker": "Auto repair · E Laurel St, Colton",
+    "h1": [
+     "Ask for Pancho.",
+     "Honest, every time."
+    ],
+    "lede": "An auto repair shop on East Laurel Street in Colton. Google reviewers call the owner Pancho, 'honesty' and 'fair pricing' come up again and again, and one reviewer has brought his cars for over 20 years.",
+    "street": "499 E Laurel St",
+    "zip": "92324",
+    "hours": null,
+    "hours_note": "No hours are listed on Google. Call to ask.",
+    "svc_title": "One mechanic you trust.",
+    "services": [
+     [
+      "Car repair",
+      "'Mechanic' comes up in 6 Google reviews."
+     ],
+     [
+      "Straight answers",
+      "A reviewer says he explained exactly what was wrong."
+     ],
+     [
+      "The whole family's cars",
+      "Reviewers say their families bring all their vehicles."
+     ]
+    ],
+    "photos": [
+     [
+      2244746,
+      "A mechanic repairing a car's undercarriage"
+     ],
+     [
+      8985665,
+      "A mechanic in coveralls working on a car"
+     ]
+    ],
+    "quotes": [
+     [
+      "Anna",
+      "Best mechanic I have found. Very honest."
+     ],
+     [
+      "Tyree",
+      "Very friendly and honest. They do great work everytime."
+     ],
+     [
+      "Victor",
+      "Great work, honest, reliable and competitive pricing."
+     ],
+     [
+      "Mark",
+      "The guy is the most honest mechanic in the IE"
+     ],
+     [
+      "Jay",
+      "Great job Mr solis"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 96
+   }
   },
   {
    "id": 726,
@@ -17214,8 +17358,81 @@
    "place_id": "ChIJ1bh6sDut3IARrgWEQGroPeE",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ1bh6sDut3IARrgWEQGroPeE",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-12): no website on the listing. Listed as 'Mechanic'. Reviewers name Marvin. Topics cost (6), honest mechanic (3), troubleshooting (3), mechanics (3), truck (3), oil change (2), customer care (2), brakes (2).",
+   "site": {
+    "folder": "trevago-auto",
+    "short": "Trevago Auto",
+    "mark": "Trevago",
+    "word": "Trevago",
+    "kicker": "Mechanic · N Mt Vernon Ave, Colton",
+    "h1": [
+     "Marvin finds it,",
+     "fixes it, fairly."
+    ],
+    "lede": "A mechanic on North Mount Vernon Avenue in Colton, open weekdays and Saturday mornings and rated 5.0 on Google. Reviewers name Marvin and mention troubleshooting, trucks, brakes, oil changes and fair prices.",
+    "street": "1321 N Mt Vernon Ave Ste b",
+    "zip": "92324",
+    "hours": [
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 1:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Found, then fixed.",
+    "services": [
+     [
+      "Troubleshooting",
+      "Mentioned in 3 Google reviews; a reviewer's Jeep problem was found."
+     ],
+     [
+      "Trucks",
+      "Reviewers had transmission service and a top-end motor rebuild done."
+     ],
+     [
+      "Brakes and oil changes",
+      "Each comes up in 2 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      12555013,
+      "Two mechanics checking an engine"
+     ],
+     [
+      6870317,
+      "A mechanic using a diagnostic tablet in a car"
+     ]
+    ],
+    "quotes": [
+     [
+      "Paul",
+      "Fair Pricing Great Customer Service, Reliable Service Highly Recommended"
+     ],
+     [
+      "Ariana",
+      "The price was reasonable."
+     ],
+     [
+      "Oso",
+      "Great customer service get work done in a timely manner"
+     ],
+     [
+      "Michael",
+      "Marvin and his team are awesome!"
+     ],
+     [
+      "Brandon",
+      "Marvin's prices are way better than the dealership"
+     ]
+    ],
+    "call_label": "Call Trevago",
+    "look": 97
+   }
   },
   {
    "id": 727,
@@ -17456,8 +17673,81 @@
    "place_id": "ChIJXbQfCYat3IAR6tQQDVw6J0M",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXbQfCYat3IAR6tQQDVw6J0M",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-12): no website on the listing. Listed as 'Smog inspection station'. Topics smog check (15), clear explanations (3), friendly owner (3), smog shop (3), nice people (3), attention to detail (2), friendly environment (2), quickness (2).",
+   "site": {
+    "folder": "philly-smog-check",
+    "short": "Philly Smog Check",
+    "mark": "Philly Smog",
+    "word": "Philly",
+    "kicker": "Smog check · N Mt Vernon Ave, Colton",
+    "h1": [
+     "Smog check,",
+     "done in ten minutes."
+    ],
+    "lede": "A smog check station on North Mount Vernon Avenue in Colton, open six days. 'Smog check' comes up in 15 Google reviews, and reviewers mention a friendly owner, a clean waiting room and quick service.",
+    "street": "602 N Mt Vernon Ave",
+    "zip": "92324",
+    "hours": [
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 5:00 PM",
+     "Closed"
+    ],
+    "svc_title": "In, tested, out.",
+    "services": [
+     [
+      "Smog checks",
+      "Mentioned in 15 Google reviews."
+     ],
+     [
+      "Quick turnaround",
+      "A reviewer was done within 10 minutes."
+     ],
+     [
+      "Clear explanations",
+      "'Clear explanations' comes up in 3 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      10508827,
+      "A close-up of a car's exhaust pipe"
+     ],
+     [
+      12271954,
+      "A diagnostic tool plugged into a car"
+     ]
+    ],
+    "quotes": [
+     [
+      "Chris",
+      "Super fast, friendly, and professional service."
+     ],
+     [
+      "Jessica",
+      "Affordable smog check and 10/10 recommend this place"
+     ],
+     [
+      "Raul",
+      "Clean waiting room staff was very nice"
+     ],
+     [
+      "Brandon",
+      "everything was quick and easy."
+     ],
+     [
+      "Eddie",
+      "Very professional and friendly, from the moment I called in."
+     ]
+    ],
+    "call_label": "Call ahead",
+    "look": 98
+   }
   },
   {
    "id": 733,
@@ -17597,8 +17887,85 @@
    "place_id": "ChIJ5eaSDU6t3IARNEgb6f41xZg",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ5eaSDU6t3IARNEgb6f41xZg",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-12): no website on the listing. Open seven days. Reviewers name Judy and Ghael. Topics friendly staff (45), tire replacement (13), alignment (10), kind staff (7), used tires (6), tire patch (4), tire and rims (3), open on Sundays (2), balancing (2). 1-star reviews about an alignment price and a wrong-size tire; a 3-star says some used sizes run low.",
+   "site": {
+    "folder": "colton-tires",
+    "short": "Colton Tires",
+    "mark": "Colton Tires",
+    "word": "Colton",
+    "kicker": "Tire shop · W Valley Blvd, Colton",
+    "h1": [
+     "Tires, alignments,",
+     "open Sundays too."
+    ],
+    "lede": "A tire shop on West Valley Boulevard in Colton, open seven days. 'Friendly staff' comes up in 45 Google reviews, and reviewers also mention tire replacement, alignments, used tires and patches.",
+    "street": "399 W Valley Blvd",
+    "zip": "92324",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 4:00 PM"
+    ],
+    "svc_title": "Tires and more.",
+    "services": [
+     [
+      "Tire replacement",
+      "Mentioned in 13 Google reviews."
+     ],
+     [
+      "Alignments",
+      "Mentioned in 10."
+     ],
+     [
+      "Used tires",
+      "Mentioned in 6; a reviewer says some sizes run low."
+     ],
+     [
+      "Patches and balancing",
+      "Patches come up in 4 and balancing in 2."
+     ]
+    ],
+    "photos": [
+     [
+      6720505,
+      "A mechanic aligning a truck's wheels"
+     ],
+     [
+      41253541,
+      "A mechanic changing a tire"
+     ]
+    ],
+    "quotes": [
+     [
+      "Alexis",
+      "They do tires, brakes, oil changes and alignments"
+     ],
+     [
+      "Margie",
+      "Flexible hours and Excellent customer service!"
+     ],
+     [
+      "Chrystal",
+      "Got my tires there that day. Quick and easy service"
+     ],
+     [
+      "Adrianna",
+      "they have never disappointed."
+     ],
+     [
+      "Rick",
+      "Staff was super helpful and friendly"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 99
+   }
   },
   {
    "id": 737,
@@ -17725,8 +18092,85 @@
    "place_id": "ChIJSYW0-9es3IARNeWshxyz31U",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSYW0-9es3IARNeWshxyz31U",
    "priority": "Medium",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-12): no website on the listing. Shares 1315 N Mt Vernon Ave with Oscar's Auto Care & Smog. Reviewers name Alex (owner). Topics used tires (5), work (4), patch (3), rim (2), new tires (2), nail (2), honesty (2). Three 1-star reviews say rims were chipped during patches and the owner was dismissive.",
+   "site": {
+    "folder": "twl-2-tire-center",
+    "short": "TWL #2 Tire Center",
+    "mark": "TWL #2",
+    "word": "TWL",
+    "kicker": "Tire shop · N Mt Vernon Ave, Colton",
+    "h1": [
+     "Used tires,",
+     "just ask for Alex."
+    ],
+    "lede": "A tire shop on North Mount Vernon Avenue in Colton, open Monday to Saturday. Google reviewers name Alex and mention used tires, new tires, patches and brakes; one has followed the family since the original TWL in Bloomington.",
+    "street": "1315 N Mt Vernon Ave B",
+    "zip": "92324",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Used, new, patched.",
+    "services": [
+     [
+      "Used tires",
+      "Mentioned in 5 Google reviews; a reviewer says the price includes balancing and tax."
+     ],
+     [
+      "New tires",
+      "Mentioned in 2."
+     ],
+     [
+      "Patches",
+      "Patches come up in 3 and nails in 2."
+     ],
+     [
+      "Brakes",
+      "A reviewer had front brakes explained and repaired."
+     ]
+    ],
+    "photos": [
+     [
+      16945365,
+      "A pile of used tires"
+     ],
+     [
+      9518248,
+      "A man changing a car tire"
+     ]
+    ],
+    "quotes": [
+     [
+      "Christina",
+      "They have great service & reasonable prices"
+     ],
+     [
+      "Edward",
+      "Best used tire place I've found."
+     ],
+     [
+      "Edgar",
+      "Great and fast service here just ask for Alex"
+     ],
+     [
+      "Latisha",
+      "The owner is very nice and works fast."
+     ],
+     [
+      "Rudy",
+      "Alex is very friendly and professional"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 103
+   }
   },
   {
    "id": 745,
@@ -17773,8 +18217,81 @@
    "place_id": "ChIJk5dFwQ2t3IARgwt8YRm7tUI",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJk5dFwQ2t3IARgwt8YRm7tUI",
    "priority": "Medium",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-12): no website on the listing. Weekdays only; next door to Colton auto electric & repair (464 Fogg St). Topic transmission rebuild (4). Mixed reviews: three 1-star reviews about delays, a rebuild that failed and clutch/engine work.",
+   "site": {
+    "folder": "mingos-transmissions",
+    "short": "Mingo's Transmissions",
+    "mark": "Mingo's",
+    "word": "Mingo's",
+    "kicker": "Transmission shop · Fogg St, Colton",
+    "h1": [
+     "Rebuilt by Mingo,",
+     "manual or automatic."
+    ],
+    "lede": "A transmission shop on Fogg Street in Colton, open weekdays. One Google reviewer's family has used Mingo for over 20 years; others mention rebuilds on a 5-speed 4Runner, an Accord and Ford trucks.",
+    "street": "462 Fogg St",
+    "zip": "92324",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Transmissions only.",
+    "services": [
+     [
+      "Transmission rebuilds",
+      "Mentioned in 4 Google reviews."
+     ],
+     [
+      "Manual and automatic",
+      "Reviewers had a 5-speed manual and automatics rebuilt."
+     ],
+     [
+      "Hard-to-find problems",
+      "A reviewer says they found an SUV problem others couldn't."
+     ]
+    ],
+    "photos": [
+     [
+      4069389,
+      "Interlocking metal gears"
+     ],
+     [
+      5215655,
+      "A manual gear shifter"
+     ]
+    ],
+    "quotes": [
+     [
+      "Thomas",
+      "Way cheaper than a new transmission too."
+     ],
+     [
+      "Michael",
+      "this man DOES a EXCELLENT job"
+     ],
+     [
+      "Christopher",
+      "They work really fast. GREAT JOB GUYS."
+     ],
+     [
+      "Daniel",
+      "I personally have never been let down."
+     ],
+     [
+      "Brittany",
+      "Thanks Mingo's Transmission."
+     ]
+    ],
+    "call_label": "Call Mingo's",
+    "look": 104
+   }
   },
   {
    "id": 748,
@@ -17805,8 +18322,85 @@
    "place_id": "ChIJp4eJKVGt3IARRqXEeCE4u-o",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJp4eJKVGt3IARRqXEeCE4u-o",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-12): no website on the listing. Listed as 'Auto machine shop'; weekdays only. Reviewers name Edgar. Topics engine (9), warranty (4), motor rebuild (2), turnaround time (2). One 1-star review disputes the 90-day/3,000-mile guarantee.",
+   "site": {
+    "folder": "amcal-automotive",
+    "short": "Amcal Automotive",
+    "mark": "Amcal",
+    "word": "Amcal",
+    "kicker": "Auto machine shop · N Rexford St, Colton",
+    "h1": [
+     "Engines rebuilt,",
+     "bored and resurfaced."
+    ],
+    "lede": "An auto machine shop on North Rexford Street in Colton, open weekdays. 'Engine' comes up in 9 Google reviews; reviewers mention motor rebuilds, block boring, flywheel resurfacing and quick turnaround, and name Edgar.",
+    "street": "320 N Rexford St #1805",
+    "zip": "92324",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Engine work, start to finish.",
+    "services": [
+     [
+      "Motor rebuilds",
+      "Reviewers had a Focus motor and a 5.7 HEMI rebuilt."
+     ],
+     [
+      "Machine work",
+      "A reviewer mentions block boring, pistons and a resurfaced flywheel."
+     ],
+     [
+      "Timing chains",
+      "A reviewer had timing chains done and the motor gone through."
+     ],
+     [
+      "Warranty",
+      "'Warranty' comes up in 4 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      33559644,
+      "Gloved hands working on a piston rod"
+     ],
+     [
+      33559376,
+      "A mechanic installing a crankshaft"
+     ]
+    ],
+    "quotes": [
+     [
+      "Marcial",
+      "Great shop and quick with the turnAround."
+     ],
+     [
+      "Aaron",
+      "Very honest and upfront."
+     ],
+     [
+      "Laura",
+      "Edgar was my mechanic friendly, knowledgeable, extremely reasonable."
+     ],
+     [
+      "Gary",
+      "Price was fair"
+     ],
+     [
+      "Six",
+      "they did great work on my engine."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 100
+   }
   },
   {
    "id": 750,
@@ -17901,8 +18495,85 @@
    "place_id": "ChIJrR5eEwCt3IARsYwBpWeQw98",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJrR5eEwCt3IARsYwBpWeQw98",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-12): no website on the listing. Uses a 714 number. Reviewers name Adolfo (JR) and his dad. Topics friendly staff (8), truck (5), alignment (4), quality work (3), rims (2), suspension (2), caring staff (2), honest staff (2), attention to detail (2).",
+   "site": {
+    "folder": "fofos-off-road",
+    "short": "Fofos Off-Road",
+    "mark": "Fofos",
+    "word": "Fofos",
+    "kicker": "Tire & suspension · W H St, Colton",
+    "h1": [
+     "Lifts, 35s,",
+     "no more death wobble."
+    ],
+    "lede": "A family tire and suspension shop on West H Street in Colton, rated 5.0 on Google. Reviewers name Adolfo and his dad, and mention lifts, tire installs, alignments, brakes and patches.",
+    "street": "291 W H St",
+    "zip": "92324",
+    "hours": [
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 2:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Built for trucks.",
+    "services": [
+     [
+      "Lifts and suspension",
+      "Reviewers mention lift kits, shocks and suspension upgrades."
+     ],
+     [
+      "Tires and rims",
+      "A reviewer had 35s installed; another got new rims and tires."
+     ],
+     [
+      "Alignments",
+      "Mentioned in 4 Google reviews."
+     ],
+     [
+      "Brakes and patches",
+      "Reviewers had a brake job, a tire patch and CV boots done."
+     ]
+    ],
+    "photos": [
+     [
+      34386337,
+      "A lifted blue pickup truck"
+     ],
+     [
+      34386154,
+      "An off-road truck tire"
+     ]
+    ],
+    "quotes": [
+     [
+      "Jose",
+      "Great work! Got 35’s installed along with an alignment."
+     ],
+     [
+      "Matt",
+      "Great local family business."
+     ],
+     [
+      "Jill",
+      "Adolfo is very professional and the whole staff is friendly."
+     ],
+     [
+      "Michael",
+      "Really firmed up the steering which I love!"
+     ],
+     [
+      "Dialar",
+      "they make you feel like family."
+     ]
+    ],
+    "call_label": "Call Fofos",
+    "look": 101
+   }
   },
   {
    "id": 756,
@@ -17933,6 +18604,278 @@
    "place_id": "ChIJPV3l6nKt3IARdPl6bBRzxa8",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPV3l6nKt3IARdPl6bBRzxa8",
    "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 758,
+   "name": "Garcia's Tire Shop",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Colton",
+   "address": "285 S La Cadena Dr",
+   "phone": "(909) 824-7110",
+   "rating": 4.7,
+   "reviews": 643,
+   "place_id": "ChIJe-zi6xmt3IARXL_e8buxt7U",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJe-zi6xmt3IARXL_e8buxt7U",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Checked Dec 18 (CA-12): the listing shows a website (garciastires.com). Skipped."
+  },
+  {
+   "id": 759,
+   "name": "Elite Tires and Auto Repair",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Colton",
+   "address": "455 S La Cadena Dr",
+   "phone": "(909) 264-3100",
+   "rating": 5.0,
+   "reviews": 6,
+   "place_id": "ChIJpUG3tp-t3IAR92ZHXFeiKjs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJpUG3tp-t3IAR92ZHXFeiKjs",
+   "priority": "Medium",
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Checked Dec 18 (CA-12): the listing shows a website (elitetires1.com). Skipped."
+  },
+  {
+   "id": 760,
+   "name": "CJ Tire Shop",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Colton",
+   "address": "695 E Valley Blvd",
+   "phone": "(951) 205-9893",
+   "rating": 4.6,
+   "reviews": 38,
+   "place_id": "ChIJw3rcKB6t3IARX82fG6Z3Oa8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJw3rcKB6t3IARX82fG6Z3Oa8",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Checked Dec 18 (CA-12): the listing shows a website (cjtireshop.net). Skipped."
+  },
+  {
+   "id": 761,
+   "name": "Prostop Auto & OFF-ROAD",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "1703 E Washington St",
+   "phone": "(909) 825-2900",
+   "rating": 4.5,
+   "reviews": 76,
+   "place_id": "ChIJqXlxB1ms3IAREyU6xVSwubw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJqXlxB1ms3IAREyU6xVSwubw",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Checked Dec 18 (CA-12): the listing shows a website (prostopautooffroad.com). Skipped."
+  },
+  {
+   "id": 762,
+   "name": "Cruz Tire & Truck Repair",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Colton",
+   "address": "2300 E Steel Rd Unit E",
+   "phone": "(951) 634-9144",
+   "rating": 3.2,
+   "reviews": 41,
+   "place_id": "ChIJl-j6_oys3IARZB6V_upkDcY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJl-j6_oys3IARZB6V_upkDcY",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 763,
+   "name": "BG&R Tree Service",
+   "category": "Tree service",
+   "family": "tree",
+   "city": "Colton",
+   "address": "964 Virginia Ave",
+   "phone": "(951) 556-2546",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJw5dqYSat3IARbCUcqjSGXzo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJw5dqYSat3IARbCUcqjSGXzo",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 764,
+   "name": "Underestimated Landscaping & Junk Removal",
+   "category": "Landscaper",
+   "family": "land",
+   "city": "Colton",
+   "address": "",
+   "phone": "(909) 362-6185",
+   "rating": 5.0,
+   "reviews": 14,
+   "place_id": "ChIJ80zdm78O2IgR4ijWj94QZE8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ80zdm78O2IgR4ijWj94QZE8",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 765,
+   "name": "DMN LANDSCAPING INC",
+   "category": "Landscaper",
+   "family": "land",
+   "city": "Colton",
+   "address": "",
+   "phone": "(951) 544-4260",
+   "rating": 5.0,
+   "reviews": 3,
+   "place_id": "ChIJ4Z0Y6oKv3IAR3zE-Cmkgpr4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ4Z0Y6oKv3IAR3zE-Cmkgpr4",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 766,
+   "name": "AReal Maintenance and Repair",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Colton",
+   "address": "1271 Redlands Ave",
+   "phone": "(909) 810-7563",
+   "rating": 4.3,
+   "reviews": 3,
+   "place_id": "ChIJndCm02at3IARIR-XcWSojQE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJndCm02at3IARIR-XcWSojQE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 767,
+   "name": "Jay's Custom Paint & Handyman",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Colton",
+   "address": "",
+   "phone": "(909) 954-0192",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJt2saT9-s3IARrPO103mRrUE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJt2saT9-s3IARrPO103mRrUE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 768,
+   "name": "ARIAS HANDYMAN SERVICES",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Colton",
+   "address": "",
+   "phone": "(951) 570-9821",
+   "rating": 4.5,
+   "reviews": 62,
+   "place_id": "ChIJXRKVQyWl3IARhYhGKrN8kA8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXRKVQyWl3IARhYhGKrN8kA8",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-12): no website and no street on the listing (service area). Uses a 951 number, and the listing's map position is in the Perris/Menifee area, not Colton. Reviewers name Hector. Topics pricing (17), punctuality (14), small jobs (6), ceiling fan installation (4), courteous staff (4), water leak repair (3), sliding glass door repair (2), sink installation (2), flexible scheduling (2), enclosed patio repair (2).",
+   "site": {
+    "folder": "arias-handyman-services",
+    "short": "Arias Handyman Services",
+    "mark": "Arias",
+    "word": "Arias",
+    "kicker": "Handyman · Comes to you",
+    "h1": [
+     "Small jobs, on time.",
+     "Hector shows up."
+    ],
+    "lede": "A handyman who comes to you, open weekdays from 7 AM. 'Pricing' comes up in 17 Google reviews and 'punctuality' in 14; reviewers name Hector and mention ceiling fans, leaks, sinks, patios and sliding doors.",
+    "area": "Comes to you",
+    "hours": [
+     "7:00 AM – 4:00 PM",
+     "7:00 AM – 4:00 PM",
+     "7:00 AM – 4:00 PM",
+     "7:00 AM – 4:00 PM",
+     "7:00 AM – 4:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Around the house.",
+    "services": [
+     [
+      "Small jobs",
+      "Mentioned in 6 Google reviews."
+     ],
+     [
+      "Ceiling fans",
+      "Ceiling fan installation comes up in 4."
+     ],
+     [
+      "Leaks and sinks",
+      "Water leak repair comes up in 3 and sink installation in 2."
+     ],
+     [
+      "Patios and doors",
+      "Patio repair and sliding glass doors come up in 2 each."
+     ]
+    ],
+    "photos": [
+     [
+      7640978,
+      "A man installing a light fixture"
+     ],
+     [
+      7285919,
+      "A craftsman using a power drill"
+     ]
+    ],
+    "quotes": [
+     [
+      "Felix",
+      "Arrived Punctual, and Begin Work Immediately."
+     ],
+     [
+      "Lupe",
+      "he’s on time honest and professional."
+     ],
+     [
+      "Dorothy",
+      "Very prompt and we received exceptional service."
+     ],
+     [
+      "James",
+      "very good work and honest and very fair prices"
+     ],
+     [
+      "Gilbert",
+      "completed in a professional and timely manner."
+     ]
+    ],
+    "call_label": "Call Hector",
+    "look": 102
+   }
+  },
+  {
+   "id": 769,
+   "name": "Jerry's Handyman Service",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Colton",
+   "address": "",
+   "phone": "(720) 546-7419",
+   "rating": 4.0,
+   "reviews": 6,
+   "place_id": "ChIJXzbnCrGt3IAR8h1fgw2H3SY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXzbnCrGt3IAR8h1fgw2H3SY",
+   "priority": "Medium",
    "status": "new",
    "added": "2026-12-18"
   }
