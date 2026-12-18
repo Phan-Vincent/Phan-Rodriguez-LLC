@@ -1,0 +1,13 @@
+Sandoval Roofing|5.0|1|Roofing contractor|630 W Ramona Dr|(909) 441-1336|ChIJq6p2dHNNw4ARHM6gBIMmDtA
+Carson Painting and Handy Man Services|5.0|8|Contractor|2673 W Fairview Dr|(909) 809-4480|ChIJPbEGhRlPw4ARAalpJkgWaZs
+Valencia Handyman|4.9|54|Roofing contractor||(909) 418-0569|ChIJrwH5yfxNw4ARaK45lEAoy4U
+Instaroof inc|5.0|18|Roofing contractor||(909) 648-9711|ChIJqWW0Lc8uREkRdGl6HpK0Zmc
+SRC Roofing Corp|4.2|5|Roofing contractor||(323) 356-6706|ChIJcfmkG6wjq6gRRm3-oQh7fEU
+SRC Roofing and Electric|||Roofing contractor||(909) 246-0711|ChIJbc-MYoumZgkRofsLayVWF-g
+Romer's Roofing|5.0|7|Roofing contractor||(909) 648-9066|ChIJP-p03jZTw4ARQtHh1ntgnEg
+Inland Empire Roofing Co LLC|4.4|15|Roofing contractor||(909) 883-7663|ChIJiSN8eO-t3IAR-QHbWPf0rz4
+Betanco Construction and Remodeling|5.0|2|Roofing contractor||(909) 212-1142|ChIJyUXgKZoPyAkRPI9EkBGcGJ4
+Klaus Hofmann Roofing|5.0|1|Roofing contractor||(909) 355-1880|ChIJeYHaF3JMw4AR5yZP8YOaj6Y
+Rodriguez Roofing|3.7|3|Roofing contractor||(909) 678-1422|ChIJU8vleW8LRiYRNXGOpAFuOGQ
+Lopez Roofing|5.0|2|Roofing contractor||(951) 313-5478|ChIJVxeMKZlNw4ARskGWb9_3jVI
+Anguiano Roofing Inc|5.0|1|Roofing contractor||(909) 910-3129|ChIJQXM7OrlTw4ARR4GETuib0kw

@@ -48,6 +48,8 @@ Andrew's hands can't do click-heavy work, so do everything yourself and keep any
      screenshot a hidden pane never draws the listing and the snippet returns empty fields. Two or three listings fit in one
      `browser_batch` (a batch stops at 50 s). The same goes for Pexels searches.
    - Listings no longer have an `<h1>`; `listing_research.js` now waits for the Overview tab and reads the name from it.
+   - Review text often loads after the review cards. If `reviews` comes back empty, take another tiny screenshot and run the snippet again; it now waits for the text and expands "More".
+   - A service-area listing (no street) has no real pin; its map position is just the search view. Don't use it to place the business. Reviewers' own place names are the better clue.
 4. **Photos that match the business.** Use real stock photos from Pexels, chosen for what this business actually does: its
    top review topics and its specialty (exhaust, A/C, transmissions, smog, brakes, tires, hedges, pipes, fades, nails, pan dulce…).
    - Store `tools/leads/ca/pexels_extract.js` on pexels.com once as `localStorage.__px`. It scrolls the results and returns

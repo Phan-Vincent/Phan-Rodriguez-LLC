@@ -9813,8 +9813,76 @@
    "place_id": "ChIJHwKmi2xNw4AR_ENUiNuqffY",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJHwKmi2xNw4AR_ENUiNuqffY",
    "priority": "Medium",
-   "status": "new",
-   "added": "2026-12-16"
+   "status": "built",
+   "added": "2026-12-16",
+   "site": {
+    "folder": "huertas-auto-repair",
+    "short": "Huerta's Auto Repair",
+    "mark": "Huerta's",
+    "word": "Huerta's",
+    "kicker": "Auto repair · W Rialto Ave, Rialto",
+    "h1": [
+     "Overheating?",
+     "Bring it to Huerta's."
+    ],
+    "lede": "A neighborhood auto repair shop on West Rialto Avenue, open Monday to Saturday. Google reviewers mention fair prices, quick diagnostics and years of coming back.",
+    "street": "630 W Rialto Ave",
+    "zip": "92376",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Diagnose, cool, repair.",
+    "services": [
+     [
+      "Diagnostics",
+      "A reviewer's diagnostic took about half an hour."
+     ],
+     [
+      "Cooling system",
+      "Reviewers mention thermostat and coolant work on an overheating engine."
+     ],
+     [
+      "General repairs",
+      "Reviewers say they have come back for years."
+     ]
+    ],
+    "photos": [
+     [
+      7854074,
+      "Pouring coolant into a car engine"
+     ],
+     [
+      37396753,
+      "A car engine with the hood open"
+     ]
+    ],
+    "quotes": [
+     [
+      "George",
+      "aways does good work and fair price."
+     ],
+     [
+      "Ibrahim",
+      "he's professional with fair price"
+     ],
+     [
+      "Isaac",
+      "Great mechanic wont break the bank"
+     ],
+     [
+      "Jesus",
+      "The service was very good."
+     ]
+    ],
+    "look": 63
+   },
+   "note": "Researched Dec 18 (CA-9): no website, no topic chips; short reviews about fair prices. One 1-star review about a thermostat job."
   },
   {
    "id": 454,
@@ -9829,8 +9897,84 @@
    "place_id": "ChIJ5a9M83FNw4ARhLL1LodNuDs",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ5a9M83FNw4ARhLL1LodNuDs",
    "priority": "Medium",
-   "status": "new",
-   "added": "2026-12-16"
+   "status": "built",
+   "added": "2026-12-16",
+   "site": {
+    "folder": "rialto-oil-change-auto-repair",
+    "short": "Rialto Oil Change & Auto Repair",
+    "mark": "Rialto Oil",
+    "word": "Rialto Oil",
+    "kicker": "Auto repair · E Foothill Blvd, Rialto",
+    "h1": [
+     "Oil changed,",
+     "fluids topped off."
+    ],
+    "lede": "A father-and-son auto shop on East Foothill Boulevard in Rialto, open six days. Google reviewers mention oil changes, spark plugs, A/C checks and quick service.",
+    "street": "352 E Foothill Blvd",
+    "zip": "92376",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 2:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Oil, plugs, A/C.",
+    "services": [
+     [
+      "Oil changes",
+      "A Google review topic; one reviewer was done in under 30 minutes."
+     ],
+     [
+      "Spark plugs and tune-ups",
+      "Reviewers mention spark plug jobs and tune-ups."
+     ],
+     [
+      "A/C checks",
+      "A reviewer left with working A/C in under an hour."
+     ],
+     [
+      "Diagnostics",
+      "Reviewers mention diagnostics before a quote."
+     ]
+    ],
+    "photos": [
+     [
+      13065694,
+      "A mechanic in gloves pouring engine oil"
+     ],
+     [
+      6870297,
+      "Checking engine oil with a dipstick"
+     ]
+    ],
+    "quotes": [
+     [
+      "Francisco",
+      "Super friendly and fast service."
+     ],
+     [
+      "Dionise",
+      "They are great mechanics professional and really honest."
+     ],
+     [
+      "Al",
+      "I have to say they genuinely care about the client!"
+     ],
+     [
+      "Adriana",
+      "Extremely helpful and fast service."
+     ],
+     [
+      "Daisy",
+      "Love the service and affordable pricing!"
+     ]
+    ],
+    "look": 64
+   },
+   "note": "Researched Dec 18 (CA-9): no website. Rating 4.1; topics mechanics (10), manager (6); several 1-star reviews about upcharges. Reviewers describe a father-and-son shop."
   },
   {
    "id": 455,
@@ -11186,8 +11330,9 @@
    "place_id": "ChIJHzJQ67Oy3IARI4lJy5ihvSY",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJHzJQ67Oy3IARI4lJy5ihvSY",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-16"
+   "status": "skipped",
+   "added": "2026-12-16",
+   "note": "Skipped Dec 18 (CA-9): the listing shows its own website (qualitytireone.com)."
   },
   {
    "id": 495,
@@ -11433,8 +11578,88 @@
    "place_id": "ChIJqYmELiNNw4AR9CppZ3UCVkI",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJqYmELiNNw4AR9CppZ3UCVkI",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-16"
+   "status": "built",
+   "added": "2026-12-16",
+   "site": {
+    "folder": "cc-motorsports-rialto",
+    "short": "CC Motorsports",
+    "mark": "CC",
+    "word": "CC Moto",
+    "kicker": "Motorcycle repair · W Rialto Ave, Rialto",
+    "h1": [
+     "Dirt bikes to R6s,",
+     "tires to valve jobs."
+    ],
+    "lede": "A motorcycle repair shop on West Rialto Avenue, open weekdays. Google reviewers mention tires, valve adjustments, oil changes and Kymco repairs, and name Chris.",
+    "street": "685 W Rialto Ave",
+    "zip": "92376",
+    "hours": [
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Tires, valves, service.",
+    "services": [
+     [
+      "Tires mounted and balanced",
+      "'Tires' comes up in 9 Google reviews."
+     ],
+     [
+      "Valve adjustments",
+      "A Google review topic; reviewers mention an R6 and an LTR450."
+     ],
+     [
+      "Oil changes and servicing",
+      "'Oil change' and 'motorcycle servicing' come up in 3 reviews each."
+     ],
+     [
+      "Carb and fork work",
+      "A reviewer mentions a carb clean and a fork reseal."
+     ]
+    ],
+    "photos": [
+     [
+      3806255,
+      "A mechanic fixing a motorcycle tire with a wrench"
+     ],
+     [
+      11890957,
+      "A mechanic repairing a motorcycle engine"
+     ]
+    ],
+    "quotes": [
+     [
+      "Chris",
+      "Bike runs GREAT!"
+     ],
+     [
+      "Ruben",
+      "the most communicative and responsive mechanic I’ve ever met"
+     ],
+     [
+      "Alezander",
+      "Honest guy & fair prices."
+     ],
+     [
+      "Maurice",
+      "Great lil independent shop."
+     ],
+     [
+      "David",
+      "it was the best price I found in the Rialto area."
+     ],
+     [
+      "Vince",
+      "Excellent service, top notch mechanic!"
+     ]
+    ],
+    "look": 65
+   },
+   "note": "Researched Dec 18 (CA-9): no website. Motorcycle repair shop; topics tires (9), communicative staff (5), oil change, servicing, valve adjustment, Kymco repair. Reviewers name Chris."
   },
   {
    "id": 507,
@@ -11465,8 +11690,76 @@
    "place_id": "ChIJ5Vo4IKKz3IARzbNwgzNeujQ",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ5Vo4IKKz3IARzbNwgzNeujQ",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-16"
+   "status": "built",
+   "added": "2026-12-16",
+   "site": {
+    "folder": "p-s-truck-center-rialto",
+    "short": "P & S Truck Center",
+    "mark": "P & S",
+    "word": "P&S",
+    "kicker": "Truck parts & repair · E Valley Blvd, Rialto",
+    "h1": [
+     "Semi down?",
+     "Parts and a bay here."
+    ],
+    "lede": "A truck parts supplier and repair shop on East Valley Boulevard in Rialto, open six days. Google reviewers mention semi truck repair, professional mechanics, coolant and oil work, and name Edgar.",
+    "street": "161 E Valley Blvd",
+    "zip": "92376",
+    "hours": [
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "7:30 AM – 2:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Parts and repairs.",
+    "services": [
+     [
+      "Truck repair",
+      "'Truck repair' and 'professional mechanics' each come up in 3 Google reviews."
+     ],
+     [
+      "Truck parts",
+      "Listed on Google as a truck parts supplier; 'product selection' is a review topic."
+     ],
+     [
+      "Oil and coolant",
+      "Oil changes and coolant pipes come up in Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      7541343,
+      "A mechanic inspecting a truck engine"
+     ],
+     [
+      7019365,
+      "A mechanic working on a semi truck in a garage"
+     ]
+    ],
+    "quotes": [
+     [
+      "Moira",
+      "Great place to take your truck!"
+     ],
+     [
+      "Joe",
+      "Got me in and out in 4 hours and wonderfully priced."
+     ],
+     [
+      "Kane",
+      "He is professional and polite guy"
+     ],
+     [
+      "Thomas",
+      "Great place to do business with"
+     ]
+    ],
+    "look": 66
+   },
+   "note": "Researched Dec 18 (CA-9): no website. Google lists it as a truck parts supplier; topics truck repair (3), professional mechanics (3), coolant, oil. Reviewers name Edgar. Two 1-star reviews about price."
   },
   {
    "id": 509,
@@ -11498,8 +11791,9 @@
    "place_id": "ChIJkdfSjZRNw4ARhCQQW_ZUC0E",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJkdfSjZRNw4ARhCQQW_ZUC0E",
    "priority": "Medium",
-   "status": "new",
-   "added": "2026-12-16"
+   "status": "skipped",
+   "added": "2026-12-16",
+   "note": "Skipped Dec 18 (CA-9): the listing shows its own website (route66tintnaudio.com)."
   },
   {
    "id": 511,
@@ -11547,8 +11841,9 @@
    "place_id": "ChIJTasxPGlNw4ARSulhtqHGqHs",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJTasxPGlNw4ARSulhtqHGqHs",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-16"
+   "status": "skipped",
+   "added": "2026-12-16",
+   "note": "Skipped Dec 18 (CA-9): the listing shows its own website (marqueztruckrepairinc.com)."
   },
   {
    "id": 514,
@@ -12051,8 +12346,80 @@
    "place_id": "ChIJHRYcuapwuYYRGD9e3bsSMBE",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJHRYcuapwuYYRGD9e3bsSMBE",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-17"
+   "status": "built",
+   "added": "2026-12-17",
+   "site": {
+    "folder": "spotless-plumber",
+    "short": "Spotless Plumber",
+    "mark": "Spotless",
+    "word": "Spotless",
+    "kicker": "Plumber · Rialto and nearby",
+    "h1": [
+     "Leak in the kitchen?",
+     "Jason comes out."
+    ],
+    "lede": "A plumber listed as open 24 hours. Google reviewers mention leak repairs, water heaters, kitchen drains and quick responses, and name Jason.",
+    "area": "Comes to you",
+    "hours": [
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Leaks, heaters, drains.",
+    "services": [
+     [
+      "Leak repair",
+      "'Leak repair' comes up in 3 Google reviews."
+     ],
+     [
+      "Water heater repair",
+      "A Google review topic; one reviewer had a leak fixed the same day."
+     ],
+     [
+      "Drains and main lines",
+      "Reviewers mention a kitchen drain and a backed-up main line."
+     ]
+    ],
+    "photos": [
+     [
+      7220892,
+      "Hands adjusting a pipe under a kitchen sink"
+     ],
+     [
+      34295401,
+      "A chrome kitchen faucet with running water"
+     ]
+    ],
+    "quotes": [
+     [
+      "Brenda",
+      "fixed the issue, were friendly, professional, and knowledgeable."
+     ],
+     [
+      "HaiAu",
+      "Response time was very quick and professional."
+     ],
+     [
+      "Margaret",
+      "Quality of work and professionalism at its finest!"
+     ],
+     [
+      "Daniela",
+      "Jason was an absolutely amazing plumber!!"
+     ],
+     [
+      "Sara",
+      "available the same day and came out promptly on time as promised"
+     ]
+    ],
+    "look": 67
+   },
+   "note": "Researched Dec 18 (CA-9): no website, no street address (service area), 951 number, open 24 hours. Topics friendly staff (8), leak repair (3), punctuality (3). Reviewers name Jason."
   },
   {
    "id": 539,
@@ -12075,7 +12442,7 @@
    "name": "IE Plumbing Solutions",
    "category": "Plumber",
    "family": "plumb",
-   "city": "Rialto",
+   "city": "Beaumont",
    "address": "",
    "phone": "(951) 507-8652",
    "rating": 5.0,
@@ -12083,8 +12450,79 @@
    "place_id": "ChIJdxncBWSPbKwRfuHPiXhw43Q",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJdxncBWSPbKwRfuHPiXhw43Q",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-17"
+   "status": "built",
+   "added": "2026-12-17",
+   "site": {
+    "folder": "ie-plumbing-solutions",
+    "short": "IE Plumbing Solutions",
+    "mark": "IE Plumbing",
+    "word": "IE Plumbing",
+    "kicker": "Plumber · Beaumont area",
+    "h1": [
+     "Water heater out?",
+     "Gilbert's on the way."
+    ],
+    "lede": "A plumber serving the Beaumont area, open weekdays and Saturdays. Google reviewers mention water heaters, valves, punctuality and knowledgeable staff, and name Gilbert.",
+    "area": "Comes to you",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "10:00 AM – 5:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Heaters, fixtures, drains.",
+    "services": [
+     [
+      "Water heaters",
+      "'Water heater repair' comes up in 4 Google reviews; reviewers mention installs and de-scaling."
+     ],
+     [
+      "Toilets, faucets and showers",
+      "Reviewers mention a new toilet, shower heads and faucets."
+     ],
+     [
+      "Drains and valves",
+      "Clogged drains and valves come up in Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      12196323,
+      "A modern chrome bathroom faucet"
+     ],
+     [
+      4194866,
+      "A chrome shower head with water flowing"
+     ]
+    ],
+    "quotes": [
+     [
+      "Victoria",
+      "He’s very professional. His prices are fair."
+     ],
+     [
+      "Amy",
+      "Gilbert is great!"
+     ],
+     [
+      "Patty",
+      "Gilbert is awesome and very helpful with solutions!"
+     ],
+     [
+      "Cliff",
+      "he solved our mystery problem"
+     ],
+     [
+      "Mike",
+      "Gilbert is an awesome guy."
+     ]
+    ],
+    "look": 68
+   },
+   "note": "Researched Dec 18 (CA-9): no website, no street address. Reviewers mention Beaumont and Sun Lakes, so the city is Beaumont. 951 number. Topics knowledgeable staff (23), punctuality (9), efficiency (9). Reviewers name Gilbert and Erica."
   },
   {
    "id": 541,
@@ -12213,6 +12651,980 @@
    "priority": "Low",
    "status": "new",
    "added": "2026-12-17"
+  },
+  {
+   "id": 549,
+   "name": "Sandoval Roofing",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "Rialto",
+   "address": "630 W Ramona Dr",
+   "phone": "(909) 441-1336",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJq6p2dHNNw4ARHM6gBIMmDtA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJq6p2dHNNw4ARHM6gBIMmDtA",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 550,
+   "name": "Instaroof inc",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 648-9711",
+   "rating": 5.0,
+   "reviews": 18,
+   "place_id": "ChIJqWW0Lc8uREkRdGl6HpK0Zmc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJqWW0Lc8uREkRdGl6HpK0Zmc",
+   "priority": "Medium",
+   "status": "built",
+   "added": "2026-12-18",
+   "site": {
+    "folder": "instaroof",
+    "short": "Instaroof",
+    "mark": "Instaroof",
+    "word": "Instaroof",
+    "kicker": "Roofing contractor · Rialto and nearby",
+    "h1": [
+     "New roofs, repairs,",
+     "fascia. Ask Sergio."
+    ],
+    "lede": "A family-owned roofing company listed as open 24 hours. Google reviewers mention full re-roofs, repairs, knowledgeable staff and clean job sites, and name Sergio.",
+    "area": "Comes to you",
+    "hours": [
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Re-roofs and repairs.",
+    "services": [
+     [
+      "New roofs",
+      "Reviewers mention re-roofing homes, garages and porches, with new fascia."
+     ],
+     [
+      "Roof repairs",
+      "Including wind damage and repairs after a solar panel removal."
+     ],
+     [
+      "Clean-up",
+      "'Cleanliness' comes up in 3 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      37677476,
+      "Roofers working on the roof of a brick home"
+     ],
+     [
+      31771166,
+      "A roofer installing shingles on a new roof"
+     ]
+    ],
+    "quotes": [
+     [
+      "Stephanie",
+      "The service was prompt, professional, and reasonably priced."
+     ],
+     [
+      "Frankie",
+      "Final outcome and price were both great, 10/10."
+     ],
+     [
+      "Carlos",
+      "Great customer service from start to finish."
+     ],
+     [
+      "Raul",
+      "He will take care of your problems and local as well."
+     ]
+    ],
+    "look": 69
+   },
+   "note": "Researched Dec 18 (CA-9): no website, no street address, open 24 hours. Topics knowledgeable staff (6), cleanliness (3), welcoming staff (3). Reviewers name Sergio; family owned."
+  },
+  {
+   "id": 551,
+   "name": "SRC Roofing Corp",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(323) 356-6706",
+   "rating": 4.2,
+   "reviews": 5,
+   "place_id": "ChIJcfmkG6wjq6gRRm3-oQh7fEU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJcfmkG6wjq6gRRm3-oQh7fEU",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 552,
+   "name": "SRC Roofing and Electric",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 246-0711",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJbc-MYoumZgkRofsLayVWF-g",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbc-MYoumZgkRofsLayVWF-g",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 553,
+   "name": "Romer's Roofing",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 648-9066",
+   "rating": 5.0,
+   "reviews": 7,
+   "place_id": "ChIJP-p03jZTw4ARQtHh1ntgnEg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJP-p03jZTw4ARQtHh1ntgnEg",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 554,
+   "name": "Inland Empire Roofing Co LLC",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 883-7663",
+   "rating": 4.4,
+   "reviews": 15,
+   "place_id": "ChIJiSN8eO-t3IAR-QHbWPf0rz4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJiSN8eO-t3IAR-QHbWPf0rz4",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 555,
+   "name": "Betanco Construction and Remodeling",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 212-1142",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJyUXgKZoPyAkRPI9EkBGcGJ4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJyUXgKZoPyAkRPI9EkBGcGJ4",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 556,
+   "name": "Klaus Hofmann Roofing",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 355-1880",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJeYHaF3JMw4AR5yZP8YOaj6Y",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJeYHaF3JMw4AR5yZP8YOaj6Y",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 557,
+   "name": "Rodriguez Roofing",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 678-1422",
+   "rating": 3.7,
+   "reviews": 3,
+   "place_id": "ChIJU8vleW8LRiYRNXGOpAFuOGQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJU8vleW8LRiYRNXGOpAFuOGQ",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 558,
+   "name": "Lopez Roofing",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(951) 313-5478",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJVxeMKZlNw4ARskGWb9_3jVI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJVxeMKZlNw4ARskGWb9_3jVI",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 559,
+   "name": "Anguiano Roofing Inc",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 910-3129",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJQXM7OrlTw4ARR4GETuib0kw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJQXM7OrlTw4ARR4GETuib0kw",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 560,
+   "name": "Excellence Pro Painting Corp",
+   "category": "Painter",
+   "family": "paint",
+   "city": "Rialto",
+   "address": "849 N Clifford Ave",
+   "phone": "(323) 516-9293",
+   "rating": 5.0,
+   "reviews": 17,
+   "place_id": "ChIJpV4fcS5zj2MRW5OwCa-PRBo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJpV4fcS5zj2MRW5OwCa-PRBo",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 561,
+   "name": "Fairview Paint INC",
+   "category": "Contractor",
+   "family": "handy",
+   "city": "Rialto",
+   "address": "236 N Orange Ave",
+   "phone": "(951) 858-1598",
+   "rating": 5.0,
+   "reviews": 3,
+   "place_id": "ChIJu6xaD9VNw4ARCQbEwAPTBfc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJu6xaD9VNw4ARCQbEwAPTBfc",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 562,
+   "name": "Brush N Roll Painting",
+   "category": "Contractor",
+   "family": "handy",
+   "city": "Rialto",
+   "address": "859 W Valencia St",
+   "phone": "(909) 740-9057",
+   "rating": 5.0,
+   "reviews": 5,
+   "place_id": "ChIJyTXsl1k1w4ARymfRPW9vRoU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJyTXsl1k1w4ARymfRPW9vRoU",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 563,
+   "name": "JV PAINT CA",
+   "category": "Painting",
+   "family": "paint",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(951) 399-8410",
+   "rating": 5.0,
+   "reviews": 23,
+   "place_id": "ChIJm3D5koS8ZKkR7SdJ8FRCjzI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJm3D5koS8ZKkR7SdJ8FRCjzI",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "site": {
+    "folder": "jv-paint-ca",
+    "short": "JV Paint CA",
+    "mark": "JV Paint",
+    "word": "JV Paint",
+    "kicker": "House painter · Rialto and nearby",
+    "h1": [
+     "Prep, clean lines,",
+     "rooms done on time."
+    ],
+    "lede": "A painting company listed as open seven days, 7 AM to 8 PM. Google reviewers mention quality work, prep work, clean lines, fair pricing and on-time completion.",
+    "area": "Comes to you",
+    "hours": [
+     "7:00 AM – 8:00 PM",
+     "7:00 AM – 8:00 PM",
+     "7:00 AM – 8:00 PM",
+     "7:00 AM – 8:00 PM",
+     "7:00 AM – 8:00 PM",
+     "7:00 AM – 8:00 PM",
+     "7:00 AM – 8:00 PM"
+    ],
+    "svc_title": "Prep first, then paint.",
+    "services": [
+     [
+      "House and room painting",
+      "'Paint jobs' comes up in 6 Google reviews, 'room painting' and 'house painting' in 2 each."
+     ],
+     [
+      "Prep work",
+      "Mentioned in 3 Google reviews."
+     ],
+     [
+      "Clean lines, clean site",
+      "'Clean lines' and 'clean work area' are both Google review topics."
+     ]
+    ],
+    "photos": [
+     [
+      994164,
+      "A roller painting a wall gray"
+     ],
+     [
+      5798984,
+      "A paint roller on a ladder by a half-painted wall"
+     ]
+    ],
+    "rev_text": "'Quality work' comes up in 5 Google reviews, 'fair pricing' in 4 and 'attention to detail' in 3.",
+    "look": 70
+   },
+   "note": "Researched Dec 18 (CA-9): no website, no street address, 951 number, open daily 7 AM–8 PM. Topics paint jobs (6), quality work (5), fair pricing (4). No review bodies loaded."
+  },
+  {
+   "id": 564,
+   "name": "TOP OF THE LINE PAINTING",
+   "category": "Painting",
+   "family": "paint",
+   "city": "Rialto",
+   "address": "535 N Eucalyptus Ave",
+   "phone": "(909) 528-0348",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJ_wuYxadTw4ARasTYzeoLRj8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_wuYxadTw4ARasTYzeoLRj8",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 565,
+   "name": "Garcias pro painting services",
+   "category": "Painting",
+   "family": "paint",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 501-9974",
+   "rating": 5.0,
+   "reviews": 7,
+   "place_id": "ChIJr9qslyslbQQRfc-UgYx7eYc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJr9qslyslbQQRfc-UgYx7eYc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 566,
+   "name": "Prime Painting service inc",
+   "category": "Painting",
+   "family": "paint",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(323) 704-8180",
+   "rating": 5.0,
+   "reviews": 3,
+   "place_id": "ChIJM5uMQ6n37k4RSxq2dERh5NA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJM5uMQ6n37k4RSxq2dERh5NA",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 567,
+   "name": "Reyes Pro Paint & Designs",
+   "category": "Construction company",
+   "family": "paint",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(213) 601-4205",
+   "rating": 4.9,
+   "reviews": 38,
+   "place_id": "ChIJT3bDU4mqSioRo6TP2DcKMfU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJT3bDU4mqSioRo6TP2DcKMfU",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "site": {
+    "folder": "reyes-pro-paint-designs",
+    "short": "Reyes Pro Paint & Designs",
+    "mark": "Reyes Pro",
+    "word": "Reyes",
+    "kicker": "Roofing & painting · Comes to you",
+    "h1": [
+     "Roof leaking?",
+     "Uriel sends video."
+    ],
+    "lede": "Uriel Reyes and his crew handle roof repairs and painting. Google reviewers mention roofing, leaks, tile work and inspections, and say he shares video of the work.",
+    "area": "Comes to you",
+    "hours": [
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Closed",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Roofs, leaks, paint.",
+    "services": [
+     [
+      "Roof repairs",
+      "'Roofing' comes up in 23 Google reviews."
+     ],
+     [
+      "Leaks and inspections",
+      "'Leak' and 'inspections' each come up in 3 Google reviews."
+     ],
+     [
+      "Tile roofs",
+      "'Tiles' comes up in 4 Google reviews."
+     ],
+     [
+      "Painting",
+      "In the company's name; a reviewer recommends him for roofing and painting."
+     ]
+    ],
+    "photos": [
+     [
+      37623616,
+      "Two roofers repairing a roof"
+     ],
+     [
+      35450667,
+      "Terracotta roof tiles up close"
+     ]
+    ],
+    "quotes": [
+     [
+      "Kurt",
+      "He and his crew finished the job professionally the same day!"
+     ],
+     [
+      "Steph",
+      "came out and repaired our leak the same day!"
+     ],
+     [
+      "Yolanda",
+      "provided videos and pics of worked being done"
+     ],
+     [
+      "Lesley",
+      "I highly recommend Uriel Reyes for roofing and painting services."
+     ]
+    ],
+    "look": 71
+   },
+   "note": "Researched Dec 18 (CA-9): no website, no street address, 213 number. Google category Construction company; topics roofing (23), video (6), tiles (4). Reviewers name Uriel (Uriel Reyes)."
+  },
+  {
+   "id": 568,
+   "name": "Kirbo Popcorn Removal",
+   "category": "Painter",
+   "family": "paint",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 252-0283",
+   "rating": 5.0,
+   "reviews": 6,
+   "place_id": "ChIJ8-ZYOIxSw4AR5Ym7463ZzrI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ8-ZYOIxSw4AR5Ym7463ZzrI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 569,
+   "name": "Riverside House Painting",
+   "category": "Painter",
+   "family": "paint",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(951) 355-7049",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJT_UhPrT8yCURr6GUip9YmYg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJT_UhPrT8yCURr6GUip9YmYg",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 570,
+   "name": "GDL Painting Services Inc.",
+   "category": "Painter",
+   "family": "paint",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 810-8004",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJ4ZlGcbntwS8RLQSc_Ru_x4Y",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ4ZlGcbntwS8RLQSc_Ru_x4Y",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 571,
+   "name": "Najeras Painting LLC",
+   "category": "Painter",
+   "family": "paint",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 365-0065",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJB7sl_oPDSywRes7Z6Juj034",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJB7sl_oPDSywRes7Z6Juj034",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 572,
+   "name": "Alfonso Painting Services",
+   "category": "Painter",
+   "family": "paint",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 414-7706",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJ-21oFhBTw4ARI5JiffX72JY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ-21oFhBTw4ARI5JiffX72JY",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 573,
+   "name": "Relax I'll Clean",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 362-4119",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJ_emm-6pXw4ARCR80qJIl-58",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_emm-6pXw4ARCR80qJIl-58",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 574,
+   "name": "Dustbusters Housecleaning",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "177 W South St",
+   "phone": "(909) 936-9052",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJ9Zpj1kJNw4ARCDsRgVeVxD0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ9Zpj1kJNw4ARCDsRgVeVxD0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 575,
+   "name": "MC Cleaning Services LLC",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "261 N Vine Ave",
+   "phone": "(909) 676-7121",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJzxISV_NNw4ARQIxJU4NPtNQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJzxISV_NNw4ARQIxJU4NPtNQ",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 576,
+   "name": "Clean & Shine House Services",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 402-7521",
+   "rating": 4.8,
+   "reviews": 5,
+   "place_id": "ChIJ8w7CImVNw4AR70Mu216eGYE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ8w7CImVNw4AR70Mu216eGYE",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 577,
+   "name": "De Leon Cleaning Services",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 834-1672",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJUQ-C0p-eNWwRUKVQcCCWsUE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJUQ-C0p-eNWwRUKVQcCCWsUE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 578,
+   "name": "1st Choice Cleaning Service",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 518-4275",
+   "rating": 4.0,
+   "reviews": 4,
+   "place_id": "ChIJc6ffHwRJw4ARCAVE77s98ME",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJc6ffHwRJw4ARCAVE77s98ME",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 579,
+   "name": "Brightside Home Co.",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 710-0534",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJl7jemhtTj6gRDA0n68-v7Uc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJl7jemhtTj6gRDA0n68-v7Uc",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 580,
+   "name": "Bianca Cleaning Service",
+   "category": "Cleaners",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 562-7964",
+   "rating": 4.5,
+   "reviews": 8,
+   "place_id": "ChIJ29cvopmz3IAR60f8AcnQxGo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ29cvopmz3IAR60f8AcnQxGo",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 581,
+   "name": "Allegiant cleaning solutions",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 279-7394",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJR2JsoDdNw4ARBtg7fBo0Wi8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJR2JsoDdNw4ARBtg7fBo0Wi8",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 582,
+   "name": "Blissful Cleaning",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 488-4452",
+   "rating": 4.9,
+   "reviews": 37,
+   "place_id": "ChIJtTtD5QNb0GMR3bBLKCUDJUY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJtTtD5QNb0GMR3bBLKCUDJUY",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "site": {
+    "folder": "blissful-cleaning",
+    "short": "Blissful Cleaning",
+    "mark": "Blissful",
+    "word": "Blissful",
+    "kicker": "House cleaning · Rialto and nearby",
+    "h1": [
+     "Moving out?",
+     "Jose's team deep-cleans."
+    ],
+    "lede": "Jose, Cassandra and their team clean homes, including move-in and move-out cleans. Google reviewers mention thoroughness, deep cleans, spotless results and good communication.",
+    "area": "Comes to you",
+    "hours": null,
+    "hours_note": "No hours are listed on Google. Call to ask.",
+    "svc_title": "Move-ins, move-outs, deep cleans.",
+    "services": [
+     [
+      "Move-in and move-out cleaning",
+      "Several Google reviewers booked one."
+     ],
+     [
+      "Deep cleaning",
+      "'Deep clean' comes up in 3 Google reviews."
+     ],
+     [
+      "House cleaning",
+      "A reviewer mentions their regular maid service."
+     ]
+    ],
+    "photos": [
+     [
+      3935338,
+      "A bright empty room with a hardwood floor"
+     ],
+     [
+      5691496,
+      "A vacuum cleaner in the corner of a room"
+     ]
+    ],
+    "quotes": [
+     [
+      "Alisha",
+      "They did a move out cleaning and it is sparkling!"
+     ],
+     [
+      "Sam",
+      "They made my house look like new again!"
+     ],
+     [
+      "Christian",
+      "My home feels clean and comfy now!!!"
+     ],
+     [
+      "Mike",
+      "Not only was my place spotless when he was done"
+     ],
+     [
+      "Bobbi",
+      "They took their time and was very polite, professional and thorough."
+     ]
+    ],
+    "look": 72
+   },
+   "note": "Researched Dec 18 (CA-9): no website, no street address, no hours. Google category Janitorial service; topics thoroughness (7), deep clean (3). Reviewers name Jose and Cassandra."
+  },
+  {
+   "id": 583,
+   "name": "IMPORTED G.O.A.T.S Cleaning Services",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "987 1/2 W Rialto Ave",
+   "phone": "(909) 300-5557",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJ3f2k44pTw4ARnJWr5CJn57I",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ3f2k44pTw4ARnJWr5CJn57I",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 584,
+   "name": "Lily's housekeping",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 265-1691",
+   "rating": 5.0,
+   "reviews": 3,
+   "place_id": "ChIJSWL9kxJNw4ARb78CqYh4p78",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSWL9kxJNw4ARb78CqYh4p78",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 585,
+   "name": "Garcia's Deep Cleaning Services",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(415) 852-9277",
+   "rating": 5.0,
+   "reviews": 4,
+   "place_id": "ChIJ-ysIrVvQnwMRd9K-OTJl-_o",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ-ysIrVvQnwMRd9K-OTJl-_o",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 586,
+   "name": "John's Fast Act Cleaning",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 991-9153",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJ-xrnUP_qNAQRVNOU-FokocE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ-xrnUP_qNAQRVNOU-FokocE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 587,
+   "name": "Hot-Mess Express",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 257-8663",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJpbeBxnNLw4ARgram67K-4FI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJpbeBxnNLw4ARgram67K-4FI",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 588,
+   "name": "Mirror Mirror Cleaning Service",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 275-0218",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJafStFvNaUAkRl9b1aAqwR-Y",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJafStFvNaUAkRl9b1aAqwR-Y",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 589,
+   "name": "Laura & Patty Cleaning Service",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 343-5714",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJb-CV-uZNw4AR25UztT-m7Vw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJb-CV-uZNw4AR25UztT-m7Vw",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 590,
+   "name": "Candy's Professional House Cleaning",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 275-4937",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJcT3gJ25Nw4ARWi7VJ9Bvir0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJcT3gJ25Nw4ARWi7VJ9Bvir0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 591,
+   "name": "Spotless Society",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 835-0160",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJ41QQbpECna8ReGcAR7uv9M0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ41QQbpECna8ReGcAR7uv9M0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 592,
+   "name": "Mrs. Sparkle house cleaning",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 213-0938",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJLcgKI0lNw4ARm6yYEMI4KgM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJLcgKI0lNw4ARm6yYEMI4KgM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 593,
+   "name": "Impecable YJC",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Rialto",
+   "address": "",
+   "phone": "(909) 956-1361",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJCfubrAIGDGAR5jQJqKLdxY0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJCfubrAIGDGAR5jQJqKLdxY0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
   }
  ]
 }

@@ -1,6 +1,6 @@
 // Read one Google Maps listing for the California list (built-in browser, javascript_tool, on a
 // https://www.google.com/maps/place/?q=place_id:<id> page). Reads the overview, then opens the Reviews tab
-// (the only click) and reads the topic chips and the first reviews. Returns compact JSON.
+// (plus its "More" links) and reads the topic chips and the first reviews. Returns compact JSON.
 (async () => {
   const sleep = ms => new Promise(r => setTimeout(r, ms));
   const q = s => [...document.querySelectorAll(s)];
@@ -26,13 +26,16 @@
   if (tab) {
     tab.click();
     for (let i = 0; i < 20 && !q('.jftiEf').length; i++) await sleep(400);
-    await sleep(600);
+    // Dec 18: review cards often arrive before their text; wait for the text, then expand "More".
+    for (let i = 0; i < 20 && !q('.jftiEf .wiI7pd').length; i++) await sleep(400);
+    q('.jftiEf button.w8nwRe').forEach(b => b.click());
+    await sleep(700);
     out.topics = q('button[role=radio][aria-label]').map(b => b.getAttribute('aria-label')).filter(t => /mentioned/i.test(t)).slice(0, 10)
       .map(t => t.replace(/, mentioned in (\d+) reviews?/i, ' ($1)'));
     out.reviews = q('.jftiEf').slice(0, 10).map(r => ({
       by: (r.querySelector('.d4r55')?.innerText || '').split(' ')[0],
       stars: (r.querySelector('.kvMYJc')?.getAttribute('aria-label') || '').replace(/\D/g, '').slice(0, 1),
-      text: (r.querySelector('.wiI7pd')?.innerText || '').replace(/\s+/g, ' ').slice(0, 220),
+      text: (r.querySelector('.wiI7pd')?.innerText || '').replace(/\s+/g, ' ').slice(0, 300),
     })).filter(r => r.text);
   }
   return JSON.stringify(out);

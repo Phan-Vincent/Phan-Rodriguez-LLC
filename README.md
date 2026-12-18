@@ -341,6 +341,16 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `hernandez-tire-wheels-rialto/` | Hernandez Tire & Wheels | Rialto |
 | `rialto-tires/` | Rialto Tires | Rialto |
 | `smog-tune-technicians-rialto/` | Smog & Tune Technicians | Rialto |
+| `blissful-cleaning/` | Blissful Cleaning | Rialto |
+| `cc-motorsports-rialto/` | CC Motorsports | Rialto |
+| `huertas-auto-repair/` | Huerta's Auto Repair | Rialto |
+| `ie-plumbing-solutions/` | IE Plumbing Solutions | Beaumont |
+| `instaroof/` | Instaroof | Rialto |
+| `jv-paint-ca/` | JV Paint CA | Rialto |
+| `p-s-truck-center-rialto/` | P & S Truck Center | Rialto |
+| `reyes-pro-paint-designs/` | Reyes Pro Paint & Designs | Rialto |
+| `rialto-oil-change-auto-repair/` | Rialto Oil Change & Auto Repair | Rialto |
+| `spotless-plumber/` | Spotless Plumber | Rialto |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

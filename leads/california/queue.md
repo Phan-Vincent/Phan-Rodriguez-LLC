@@ -28,9 +28,9 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] handyman in Rialto, CA
 - [x] plumber in Rialto, CA
 - [x] electrician in Rialto, CA
-- [ ] roofing contractor in Rialto, CA
-- [ ] house painter in Rialto, CA
-- [ ] house cleaning in Rialto, CA
+- [x] roofing contractor in Rialto, CA
+- [x] house painter in Rialto, CA
+- [x] house cleaning in Rialto, CA
 - [ ] taqueria in Rialto, CA
 - [ ] bakery in Rialto, CA
 - [ ] barber shop in Rialto, CA
