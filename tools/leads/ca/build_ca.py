@@ -45,6 +45,10 @@ def art(i, s):
         a["rowsz"] = "6.6vw"
     if acc in ("#A16207", "#E0531F", "#B45309"):
         a["on_acc"] = ink
+    # Dec 18 (CA-10): in palettes whose star colour equals the accent, a block hero (accent background) drew h1 line 2
+    # in the background colour, so it was invisible. Use the ink colour there instead.
+    if hero == "block" and star == acc:
+        a["star"] = ink
     if i % 3 == 1 and hero != "block":
         a["serif"] = True
     if s.get("about_label"):

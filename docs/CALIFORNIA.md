@@ -49,6 +49,7 @@ Andrew's hands can't do click-heavy work, so do everything yourself and keep any
      `browser_batch` (a batch stops at 50 s). The same goes for Pexels searches.
    - Listings no longer have an `<h1>`; `listing_research.js` now waits for the Overview tab and reads the name from it.
    - Review text often loads after the review cards. If `reviews` comes back empty, take another tiny screenshot and run the snippet again; it now waits for the text and expands "More".
+   - Dec 18 (CA-10): when the review cards still don't appear, one real wheel scroll on the panel loads them: `computer` `scroll` at (180, 500), down, 5 ticks, `wait` 2 s, a tiny screenshot, then read the `.jftiEf` cards again. theCut (book.thecut.co) and Clover ordering pages count as booking/link pages, not websites.
    - A service-area listing (no street) has no real pin; its map position is just the search view. Don't use it to place the business. Reviewers' own place names are the better clue.
 4. **Photos that match the business.** Use real stock photos from Pexels, chosen for what this business actually does: its
    top review topics and its specialty (exhaust, A/C, transmissions, smog, brakes, tires, hedges, pipes, fades, nails, pan dulce…).

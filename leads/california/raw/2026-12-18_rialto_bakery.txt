@@ -1,0 +1,18 @@
+Sweet Tooth 909|4.7|208|Bakery|203 S Riverside Ave Unit 200||ChIJsX9aAWNNw4ARS1hXDvwozh8
+La Sabrosona Bakery Inc.|4.1|141|Bakery|584 W Foothill Blvd||ChIJeVhF2GRNw4ARkdpnKxma99c
+La Princesa Bakery|4.7|37|Bakery|303 E Foothill Blvd Ste e||ChIJ8SU3EWNNw4AReTGdSeJjWEc
+Vazquez Bakery|4.7|105|Bakery|2715 E Foothill Blvd #5||ChIJIaYyTpdSw4ARYjZiHoDx4rs
+Panaderia Guadalajara|4.4|135|Bakery|1149 Riverside Ave||ChIJceSeUYJNw4ARapOXEb8zS30
+Bridge City Donuts|4.5|233|Donuts|1304 W Foothill Blvd C||ChIJF7GQLQZNw4ARLAEsSpPrgI8
+HQ Sweet Treats|5.0|1|Cupcakes|||ChIJb8t6CGJNw4ARhcIduk3dhxI
+Sophias Freshh Donuts|4.1|120|Donuts|1150 N Riverside Ave||ChIJBfOkoINNw4AR3MzoMkGAQsc
+Donut Delicious Coffee Shop|4.5|173|Donuts|1231 N Cactus Ave Ste B||ChIJ1XLg95hNw4AR4nQmxldqQVQ
+Honeycomb Donuts|4.5|380|Donuts|354 S Riverside Ave||ChIJm8F0qF1Nw4ARqBT95khkdIo
+Zee Bee's Sweets|||Bakery|680 N Teakwood Ave||ChIJD0Y8sRlNw4ARPY1rGQtK3MI
+Soco’s sourdough|||Bakery|1313 W Victoria St||ChIJEyD4qNlNw4ARO8oKYpteelI
+Donut Palace|4.4|80|Donuts|463 W Baseline Rd||ChIJx1mK8ZtNw4ARg8nkWP-1q58
+Jessica’s Treats|||Bakery|1525 N Palm Ave #7||ChIJDxx4iY9Nw4AR-2OZbZfSk3E
+boxxes|||Bakery|2598 N Ayala Dr||ChIJC93SfgBNw4ARGAq1pMS-eaE
+De Boca en Boca Cakes|5.0|4|Wedding bakery|1680 W Rialto Ave||ChIJccoY_ABNw4AR8ryH-G2RPqU
+La Esperanza Bakery|4.0|4|Wedding bakery|2715 E Foothill Blvd #5||ChIJi5_BW5dSw4ARXZldQfgTVq8
+Howard's Donuts & Deli|4.7|312|Donuts|2666 E Foothill Blvd||ChIJwTUNMJdSw4ARvQ2vPlISaQw

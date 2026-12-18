@@ -13625,6 +13625,2001 @@
    "priority": "Low",
    "status": "new",
    "added": "2026-12-18"
+  },
+  {
+   "id": 594,
+   "name": "Birrieria y Taqueria Los Güeros #6",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "320 S Riverside Ave",
+   "phone": "(909) 402-7670",
+   "rating": 4.8,
+   "reviews": 100,
+   "place_id": "ChIJrfPilYtNw4ARBlHFap7czak",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJrfPilYtNw4ARBlHFap7czak",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-10): the listing links a Clover online-ordering page, not a website. Recently under new ownership; 'Los Güeros' has other numbered locations. Topics birria (23), consommé (6). Not built yet: check whether the group has a website first."
+  },
+  {
+   "id": 595,
+   "name": "Taqueria 2 Potrillos EXPRESS",
+   "category": "Tacos",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1508 S Riverside Ave Ste 101",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 54,
+   "place_id": "ChIJP1bAkT6z3IARqzPrZdOBc88",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJP1bAkT6z3IARqzPrZdOBc88",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 596,
+   "name": "Sazon It: Mexican Grill",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "943 W Foothill Blvd",
+   "phone": "(909) 961-2367",
+   "rating": 4.7,
+   "reviews": 256,
+   "place_id": "ChIJFRXhyZJNw4AR5J39WAMoZwA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJFRXhyZJNw4AR5J39WAMoZwA",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-10): no website on the listing. Closed Wednesdays. Topics molcajete (8), carne asada (8), birria (7), hand made tortillas (6).",
+   "site": {
+    "folder": "sazon-it-mexican-grill",
+    "short": "Sazon It: Mexican Grill",
+    "mark": "Sazón It",
+    "word": "Sazón",
+    "kicker": "Mexican restaurant · W Foothill Blvd, Rialto",
+    "h1": [
+     "Molcajetes and",
+     "handmade tortillas."
+    ],
+    "lede": "A sit-down Mexican restaurant on West Foothill Boulevard in Rialto, closed Wednesdays. Google reviewers mention the molcajete and carne asada most, along with birria, handmade tortillas, chilaquiles and pozole.",
+    "street": "943 W Foothill Blvd",
+    "zip": "92376",
+    "hours": [
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "Closed",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 8:00 PM",
+     "9:00 AM – 8:00 PM",
+     "8:00 AM – 7:00 PM"
+    ],
+    "svc_title": "Molcajete first.",
+    "svc_nav": "Menu",
+    "call_label": "Call ahead",
+    "about_label": "The kitchen",
+    "services": [
+     [
+      "Molcajete",
+      "Mentioned in 8 Google reviews."
+     ],
+     [
+      "Carne asada",
+      "Mentioned in 8."
+     ],
+     [
+      "Birria and quesobirria",
+      "Birria comes up in 7."
+     ],
+     [
+      "Handmade tortillas",
+      "Mentioned in 6."
+     ],
+     [
+      "Chilaquiles, pozole and chile relleno",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      37238845,
+      "A traditional Mexican molcajete dish"
+     ],
+     [
+      5737377,
+      "Carne asada cooking in a pan"
+     ]
+    ],
+    "quotes": [
+     [
+      "Eric",
+      "The food is excellent I like the enchilada trio so delicious."
+     ],
+     [
+      "Evan",
+      "Food was sooo flavorful and the meat was insanely tender!"
+     ],
+     [
+      "Just",
+      "I have found another favorite Mexican restaurant."
+     ],
+     [
+      "JC",
+      "Truly a great place to eat!"
+     ],
+     [
+      "Iveth",
+      "And the salsas are very good! Coffee was so good!!!!"
+     ]
+    ],
+    "look": 73
+   }
+  },
+  {
+   "id": 597,
+   "name": "El Calentano Restaurant",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1424 W Foothill Blvd Ste F",
+   "phone": "(909) 875-9392",
+   "rating": 4.6,
+   "reviews": 54,
+   "place_id": "ChIJC-VLkMNNw4ARXg92oxH_Zko",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJC-VLkMNNw4ARXg92oxH_Zko",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-10): Facebook page only (Tacos Calentano), no website, no hours on the listing. Topics sweet staff (6), asada burrito (5), birria (5). Not built yet: no hours; one review is a hygiene complaint."
+  },
+  {
+   "id": 598,
+   "name": "El Ojo De Agua Taqueria",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "830 E Foothill Blvd",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 1286,
+   "place_id": "ChIJjTHn65tSw4AR238-RFk_PRc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJjTHn65tSw4AR238-RFk_PRc",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 599,
+   "name": "Baqba Mexican Grill",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1165 Renaissance Pkwy #410",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 2286,
+   "place_id": "ChIJdysZKQBNw4ARQHpLGNWirqc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJdysZKQBNw4ARQHpLGNWirqc",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 600,
+   "name": "Don Carnitas De Michoacan",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "625 S Riverside Ave #p",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 165,
+   "place_id": "ChIJkVpghE5Nw4ARuyWIjKOyZKY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJkVpghE5Nw4ARuyWIjKOyZKY",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 601,
+   "name": "Taquería 2 Potrillos",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1255 W Foothill Blvd",
+   "phone": "",
+   "rating": 3.9,
+   "reviews": 536,
+   "place_id": "ChIJMchJET5Nw4ARGziRxz4gBPI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJMchJET5Nw4ARGziRxz4gBPI",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 602,
+   "name": "Tacos Unicos",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "2715 E Foothill Blvd #8",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 948,
+   "place_id": "ChIJIaYyTpdSw4ARtvzp1Q1qX9A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJIaYyTpdSw4ARtvzp1Q1qX9A",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 603,
+   "name": "Taco Joe's Mexican Restaurant",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1749 S Riverside Ave",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 1654,
+   "place_id": "ChIJeUcx9K6y3IAR-K7Rmx8kAZI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJeUcx9K6y3IAR-K7Rmx8kAZI",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 604,
+   "name": "Tacos El Parrillazo",
+   "category": "Mobile caterer",
+   "family": "food",
+   "city": "Rialto",
+   "address": "",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 13,
+   "place_id": "ChIJPz7tQvyt3IAREZlaVmJXqJk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPz7tQvyt3IAREZlaVmJXqJk",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 605,
+   "name": "Tacos Ensenada",
+   "category": "Fast Food",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1230 W Foothill Blvd Ste 6",
+   "phone": "",
+   "rating": 3.8,
+   "reviews": 84,
+   "place_id": "ChIJ0XejYulNw4ARiq5y4_ozZis",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ0XejYulNw4ARiq5y4_ozZis",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 606,
+   "name": "Tacos El Guero",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "105 W Merrill Ave",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 176,
+   "place_id": "ChIJ67OnV6dNw4AR-JX6sHYC3t0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ67OnV6dNw4AR-JX6sHYC3t0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 607,
+   "name": "SaborYucateco",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "303 E Foothill Blvd Unit D",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 198,
+   "place_id": "ChIJHWrjk15Mw4ARrgcozf-dBYU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJHWrjk15Mw4ARrgcozf-dBYU",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Checked Dec 18 (CA-10): listing shows its own website, saboryucatecoca.com."
+  },
+  {
+   "id": 608,
+   "name": "La morenita tacos estilo Tijuana",
+   "category": "Delivery Restaurant",
+   "family": "food",
+   "city": "Rialto",
+   "address": "439 N Eucalyptus Ave",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 38,
+   "place_id": "ChIJG_lIJ11Tw4ARjlw6BbzWCFg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJG_lIJ11Tw4ARjlw6BbzWCFg",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 609,
+   "name": "Armando's Mexican Food",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "630 W Baseline Rd",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 332,
+   "place_id": "ChIJCTysoKFNw4AR9WM9CzuV8kc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJCTysoKFNw4AR9WM9CzuV8kc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 610,
+   "name": "Tacos Gavilan",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "115 E Baseline Rd",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 3764,
+   "place_id": "ChIJXTm7oYNNw4ARNfFJJDJpqNg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXTm7oYNNw4ARNfFJJDJpqNg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 611,
+   "name": "Tortas Ahogadas Chapala",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "402 E Foothill Blvd",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 1181,
+   "place_id": "ChIJoVAhkGJNw4ARARnuYCIGdcs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJoVAhkGJNw4ARARnuYCIGdcs",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 612,
+   "name": "Tacos me vale",
+   "category": "Food producer",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1590 W Foothill Blvd",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJt1T5hPdNw4ARpkcE3S9Qt-s",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJt1T5hPdNw4ARpkcE3S9Qt-s",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 613,
+   "name": "El Parrillazo Rialto",
+   "category": "Restaurant",
+   "family": "food",
+   "city": "Rialto",
+   "address": "286 W Foothill Blvd",
+   "phone": "",
+   "rating": 3.7,
+   "reviews": 3,
+   "place_id": "ChIJsc8Cf_JNw4ARYo57qicHC2Q",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJsc8Cf_JNw4ARYo57qicHC2Q",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 614,
+   "name": "Speedway Mex Grill",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "300 S Riverside Ave",
+   "phone": "(909) 503-7628",
+   "rating": 4.6,
+   "reviews": 60,
+   "place_id": "ChIJp1pijOFNw4ARYkhQUOLRZlA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJp1pijOFNw4ARYkhQUOLRZlA",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-10): no website on the listing. Has a drive-through. One reviewer mentions 'the Riverside Ave location', so there may be other locations. Topics pastrami chili cheese fries, ribeye steak sandwich, carne asada tacos, cheeseburger.",
+   "site": {
+    "folder": "speedway-mex-grill",
+    "short": "Speedway Mex Grill",
+    "mark": "Speedway",
+    "word": "Speedway",
+    "kicker": "Mexican grill · S Riverside Ave, Rialto",
+    "h1": [
+     "Chili cheese fries,",
+     "through the drive-thru."
+    ],
+    "lede": "A Mexican grill with a drive-through on South Riverside Avenue in Rialto, open every day from early morning to 9 PM. Google reviewers mention the pastrami chili cheese fries, the ribeye steak sandwich, carne asada tacos, cheeseburgers and sweet cashiers.",
+    "street": "300 S Riverside Ave",
+    "zip": "92376",
+    "hours": [
+     "8:00 AM – 9:00 PM",
+     "8:00 AM – 9:00 PM",
+     "8:00 AM – 9:00 PM",
+     "8:00 AM – 9:00 PM",
+     "7:00 AM – 9:00 PM",
+     "7:00 AM – 9:00 PM",
+     "7:00 AM – 9:00 PM"
+    ],
+    "svc_title": "Fries, tacos, burgers.",
+    "svc_nav": "Menu",
+    "call_label": "Call ahead",
+    "about_label": "The grill",
+    "services": [
+     [
+      "Pastrami chili cheese fries",
+      "A Google review topic."
+     ],
+     [
+      "Ribeye steak sandwich",
+      "A Google review topic."
+     ],
+     [
+      "Carne asada tacos",
+      "Mentioned in 3 Google reviews."
+     ],
+     [
+      "Cheeseburgers and quesadillas",
+      ""
+     ],
+     [
+      "Drive-through",
+      "Listed on Google."
+     ]
+    ],
+    "photos": [
+     [
+      18346262,
+      "A burger with fries and chili"
+     ],
+     [
+      6789880,
+      "A basket of cheesy french fries"
+     ]
+    ],
+    "quotes": [
+     [
+      "Juliann",
+      "If you want delicious, fresh, good quality food, you should definitely go here."
+     ],
+     [
+      "leina",
+      "Yummy burgers and fries Excellent service and cool atmosphere"
+     ],
+     [
+      "Monse",
+      "Amazing service, great food, very affordable prices."
+     ],
+     [
+      "Lorell",
+      "The food is really good."
+     ],
+     [
+      "E",
+      "This place is good. Portions are nice!"
+     ]
+    ],
+    "look": 74
+   }
+  },
+  {
+   "id": 615,
+   "name": "Tacos ChicanX",
+   "category": "Tacos",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1248 W Merrill Ave",
+   "phone": "",
+   "rating": 3.4,
+   "reviews": 5,
+   "place_id": "ChIJ7RHZAJpNw4ARwX40yATEIvE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ7RHZAJpNw4ARwX40yATEIvE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 616,
+   "name": "Espinoza’s Family Restaurant",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1503 S Riverside Ave",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 1740,
+   "place_id": "ChIJL8zJnVtNw4ARySNDRdKxTmE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJL8zJnVtNw4ARySNDRdKxTmE",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 617,
+   "name": "Baja king fish tacos food truck",
+   "category": "Tacos",
+   "family": "food",
+   "city": "Rialto",
+   "address": "300 W Baseline Rd",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 11,
+   "place_id": "ChIJjekZflBNw4ARErX94uj2A2g",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJjekZflBNw4ARErX94uj2A2g",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 618,
+   "name": "Chiva Coco Restaurante",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "148 W Foothill Blvd",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 413,
+   "place_id": "ChIJPdcLzHpNw4AR9uSzxiafHBo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPdcLzHpNw4AR9uSzxiafHBo",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 619,
+   "name": "Tortas Y Jugos Las Glorias Rialto",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1511 S Riverside Ave",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 601,
+   "place_id": "ChIJeUp6VKyy3IARVSBlirrDAUA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJeUp6VKyy3IARVSBlirrDAUA",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 620,
+   "name": "Taqueria La Guacamaya",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Rialto",
+   "address": "409 E Foothill Blvd",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 18,
+   "place_id": "ChIJ_9fUTsZNw4ARr8b-_XBmyD8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_9fUTsZNw4ARr8b-_XBmyD8",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 621,
+   "name": "Panaderia Guadalajara",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1149 Riverside Ave",
+   "phone": "(909) 873-5339",
+   "rating": 4.4,
+   "reviews": 135,
+   "place_id": "ChIJceSeUYJNw4ARapOXEb8zS30",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJceSeUYJNw4ARapOXEb8zS30",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-10): no website on the listing. Takeout only. One 1-star reviewer says the shop was closed during listed morning hours. Topics sweet bread (18), bolillo (15).",
+   "site": {
+    "folder": "panaderia-guadalajara",
+    "short": "Panaderia Guadalajara",
+    "mark": "Guadalajara",
+    "word": "Panadería",
+    "kicker": "Mexican bakery · N Riverside Ave, Rialto",
+    "h1": [
+     "Pan dulce and",
+     "bolillos, made daily."
+    ],
+    "lede": "A family Mexican bakery on North Riverside Avenue in Rialto, open every day from 7 AM. Google reviewers mention the sweet bread and bolillos most, along with conchas and corn bread. Reviewers say to come early because items sell out.",
+    "street": "1149 N Riverside Ave",
+    "zip": "92376",
+    "hours": [
+     "7:00 AM – 8:00 PM",
+     "7:00 AM – 8:00 PM",
+     "7:00 AM – 8:00 PM",
+     "7:00 AM – 8:00 PM",
+     "7:00 AM – 8:00 PM",
+     "7:00 AM – 8:00 PM",
+     "7:00 AM – 8:00 PM"
+    ],
+    "svc_title": "Sweet bread and bolillos.",
+    "svc_nav": "Bakery",
+    "call_label": "Call ahead",
+    "about_label": "The bakery",
+    "services": [
+     [
+      "Pan dulce",
+      "'Sweet bread' comes up in 18 Google reviews."
+     ],
+     [
+      "Bolillos",
+      "Mentioned in 15. A reviewer ordered a large batch for a quinceañera."
+     ],
+     [
+      "Conchas",
+      "Mentioned in 3."
+     ],
+     [
+      "Corn bread",
+      "Mentioned in 2."
+     ]
+    ],
+    "photos": [
+     [
+      12097596,
+      "Freshly baked conchas on a tray"
+     ],
+     [
+      36445197,
+      "Freshly baked bread rolls"
+     ]
+    ],
+    "quotes": [
+     [
+      "Steven",
+      "Great tasting Mexican Sweet Bread made daily. Love it."
+     ],
+     [
+      "Yasmin",
+      "This bakery has the best mini conchita's ever"
+     ],
+     [
+      "Jackiee",
+      "The bread is soft and is not overly sweet."
+     ],
+     [
+      "Mia",
+      "the bread is just that amazing and fresh."
+     ],
+     [
+      "Chris",
+      "Great pan dulce."
+     ]
+    ],
+    "look": 75
+   }
+  },
+  {
+   "id": 622,
+   "name": "Bridge City Donuts",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1304 W Foothill Blvd C",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 233,
+   "place_id": "ChIJF7GQLQZNw4ARLAEsSpPrgI8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJF7GQLQZNw4ARLAEsSpPrgI8",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Checked Dec 18 (CA-10): listing shows its own website, bridgecitydonuts.com."
+  },
+  {
+   "id": 623,
+   "name": "HQ Sweet Treats",
+   "category": "Cupcakes",
+   "family": "food",
+   "city": "Rialto",
+   "address": "",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJb8t6CGJNw4ARhcIduk3dhxI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJb8t6CGJNw4ARhcIduk3dhxI",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 624,
+   "name": "Sophias Freshh Donuts",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1150 N Riverside Ave",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 120,
+   "place_id": "ChIJBfOkoINNw4AR3MzoMkGAQsc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJBfOkoINNw4AR3MzoMkGAQsc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 625,
+   "name": "Donut Delicious Coffee Shop",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1231 N Cactus Ave Ste B",
+   "phone": "(909) 676-2838",
+   "rating": 4.5,
+   "reviews": 173,
+   "place_id": "ChIJ1XLg95hNw4AR4nQmxldqQVQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ1XLg95hNw4AR4nQmxldqQVQ",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-10): no website on the listing. Topics croissants (16), sandwiches (14), boba (4), ham and cheese (4).",
+   "site": {
+    "folder": "donut-delicious-coffee-shop",
+    "short": "Donut Delicious Coffee Shop",
+    "mark": "Donut Delicious",
+    "word": "Delicious",
+    "kicker": "Donut shop · N Cactus Ave, Rialto",
+    "h1": [
+     "Jalapeño croissants",
+     "and fluffy donuts."
+    ],
+    "lede": "A donut and coffee shop on North Cactus Avenue in Rialto, open from 5 AM. Google reviewers mention the croissants and sandwiches most, especially the ham, cheese and jalapeño croissant, along with fresh donuts, boba and coffee smoothies.",
+    "street": "1231 N Cactus Ave Ste B",
+    "zip": "92376",
+    "hours": [
+     "5:00 AM – 6:00 PM",
+     "5:00 AM – 6:00 PM",
+     "5:00 AM – 6:00 PM",
+     "5:00 AM – 6:00 PM",
+     "5:00 AM – 6:00 PM",
+     "5:00 AM – 6:00 PM",
+     "5:00 AM – 2:00 PM"
+    ],
+    "svc_title": "Donuts, croissants, sandwiches.",
+    "svc_nav": "Menu",
+    "call_label": "Call ahead",
+    "about_label": "The shop",
+    "services": [
+     [
+      "Croissant sandwiches",
+      "'Croissants' comes up in 16 Google reviews, sandwiches in 14."
+     ],
+     [
+      "Ham, cheese and jalapeño",
+      "Mentioned in several reviews."
+     ],
+     [
+      "Donuts",
+      "Reviewers call them soft and fluffy."
+     ],
+     [
+      "Boba and coffee smoothies",
+      "Boba comes up in 4."
+     ]
+    ],
+    "photos": [
+     [
+      15249757,
+      "Croissant sandwiches with ham and cheese"
+     ],
+     [
+      37220991,
+      "Three stacked glazed donuts"
+     ]
+    ],
+    "quotes": [
+     [
+      "Steven",
+      "Not just a donut shop, their sandwiches and bagels are great too."
+     ],
+     [
+      "Frank",
+      "their croissant sandwiches are big, fluffy and excellent."
+     ],
+     [
+      "Luke",
+      "Perfect place to get donuts for the team!"
+     ],
+     [
+      "Olivia",
+      "theirs are soft, fluffy, good the next day!!"
+     ],
+     [
+      "Deirdre",
+      "Double mocha fudge blended is so bomb!!"
+     ]
+    ],
+    "look": 76
+   }
+  },
+  {
+   "id": 626,
+   "name": "Honeycomb Donuts",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Rialto",
+   "address": "354 S Riverside Ave",
+   "phone": "(909) 258-2888",
+   "rating": 4.5,
+   "reviews": 380,
+   "place_id": "ChIJm8F0qF1Nw4ARqBT95khkdIo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJm8F0qF1Nw4ARqBT95khkdIo",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-10): no website on the listing. Open 4 AM–9 PM daily. Topics croissants (11), sandwiches (8), friendly owners (7), fresh donuts (6). A reviewer names Lee.",
+   "site": {
+    "folder": "honeycomb-donuts",
+    "short": "Honeycomb Donuts",
+    "mark": "Honeycomb",
+    "word": "Honeycomb",
+    "kicker": "Donut shop · S Riverside Ave, Rialto",
+    "h1": [
+     "Open at 4 AM,",
+     "every day of the week."
+    ],
+    "lede": "A donut shop on South Riverside Avenue in Rialto, open 4 AM to 9 PM every day. Google reviewers mention the croissants, sandwiches, fresh donuts and homemade muffins, and the friendly owners.",
+    "street": "354 S Riverside Ave",
+    "zip": "92376",
+    "hours": [
+     "4:00 AM – 9:00 PM",
+     "4:00 AM – 9:00 PM",
+     "4:00 AM – 9:00 PM",
+     "4:00 AM – 9:00 PM",
+     "4:00 AM – 9:00 PM",
+     "4:00 AM – 9:00 PM",
+     "4:00 AM – 9:00 PM"
+    ],
+    "svc_title": "Donuts and more.",
+    "svc_nav": "Menu",
+    "call_label": "Call ahead",
+    "about_label": "The shop",
+    "services": [
+     [
+      "Fresh donuts",
+      "Mentioned in 6 Google reviews."
+     ],
+     [
+      "Croissants",
+      "Mentioned in 11."
+     ],
+     [
+      "Sandwiches and bagels",
+      "Sandwiches come up in 8."
+     ],
+     [
+      "Muffins",
+      "Mentioned in 4."
+     ],
+     [
+      "Apple fritters",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      36536896,
+      "An assortment of donuts"
+     ],
+     [
+      29642273,
+      "Fresh homemade muffins with a crumb topping"
+     ]
+    ],
+    "quotes": [
+     [
+      "Lina",
+      "Lovely people! Always ready to greet you."
+     ],
+     [
+      "Brian",
+      "I love the people that work there and they always treat you right"
+     ],
+     [
+      "Steven",
+      "don't underestimate the croissants as well. They are great!"
+     ],
+     [
+      "Diane",
+      "try home made muffins to die for"
+     ],
+     [
+      "Jeff",
+      "Great place to get donuts."
+     ]
+    ],
+    "look": 77
+   }
+  },
+  {
+   "id": 627,
+   "name": "Zee Bee's Sweets",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Rialto",
+   "address": "680 N Teakwood Ave",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJD0Y8sRlNw4ARPY1rGQtK3MI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJD0Y8sRlNw4ARPY1rGQtK3MI",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 628,
+   "name": "Soco’s sourdough",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1313 W Victoria St",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJEyD4qNlNw4ARO8oKYpteelI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJEyD4qNlNw4ARO8oKYpteelI",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 629,
+   "name": "Donut Palace",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Rialto",
+   "address": "463 W Baseline Rd",
+   "phone": "(909) 877-2123",
+   "rating": 4.4,
+   "reviews": 80,
+   "place_id": "ChIJx1mK8ZtNw4ARg8nkWP-1q58",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJx1mK8ZtNw4ARg8nkWP-1q58",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-10): no website on the listing. Weekdays 5 AM–7 PM, weekends 5 AM–1 PM. Topics fresh donuts (5), smoothies (3), thai tea shake (2).",
+   "site": {
+    "folder": "donut-palace-rialto",
+    "short": "Donut Palace",
+    "mark": "Donut Palace",
+    "word": "Palace",
+    "kicker": "Donut shop · W Baseline Rd, Rialto",
+    "h1": [
+     "Thai tea shakes",
+     "and soft donuts."
+    ],
+    "lede": "A donut shop on West Baseline Road in Rialto, open from 5 AM every day. Google reviewers mention fresh, soft donuts, smoothies and shakes, including the Thai tea shake, and breakfast sandwiches.",
+    "street": "463 W Baseline Rd",
+    "zip": "92376",
+    "hours": [
+     "5:00 AM – 7:00 PM",
+     "5:00 AM – 7:00 PM",
+     "5:00 AM – 7:00 PM",
+     "5:00 AM – 7:00 PM",
+     "5:00 AM – 7:00 PM",
+     "5:00 AM – 1:00 PM",
+     "5:00 AM – 1:00 PM"
+    ],
+    "svc_title": "Donuts and shakes.",
+    "svc_nav": "Menu",
+    "call_label": "Call ahead",
+    "about_label": "The shop",
+    "services": [
+     [
+      "Fresh donuts",
+      "Mentioned in 5 Google reviews."
+     ],
+     [
+      "Smoothies and shakes",
+      "Smoothies come up in 3; the Thai tea shake in 2."
+     ],
+     [
+      "Breakfast sandwiches",
+      "Mentioned in reviews."
+     ],
+     [
+      "Coffee",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      30023630,
+      "Assorted donut holes in a paper bag"
+     ],
+     [
+      33241821,
+      "A glass of iced Thai tea"
+     ]
+    ],
+    "quotes": [
+     [
+      "Mike",
+      "Best donuts in town! You can tell they are made fresh daily."
+     ],
+     [
+      "Deanna",
+      "Just tried a Thai Tea shake, so so good."
+     ],
+     [
+      "Windy",
+      "This is a great donut shop that has awesome customer service."
+     ],
+     [
+      "Glenn",
+      "the donuts are super fresh. Recommended!!!"
+     ],
+     [
+      "Danielle",
+      "these are the best donuts!"
+     ]
+    ],
+    "look": 78
+   }
+  },
+  {
+   "id": 630,
+   "name": "Jessica’s Treats",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1525 N Palm Ave #7",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJDxx4iY9Nw4AR-2OZbZfSk3E",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJDxx4iY9Nw4AR-2OZbZfSk3E",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 631,
+   "name": "boxxes",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Rialto",
+   "address": "2598 N Ayala Dr",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJC93SfgBNw4ARGAq1pMS-eaE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJC93SfgBNw4ARGAq1pMS-eaE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 632,
+   "name": "De Boca en Boca Cakes",
+   "category": "Wedding bakery",
+   "family": "food",
+   "city": "Rialto",
+   "address": "1680 W Rialto Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 4,
+   "place_id": "ChIJccoY_ABNw4AR8ryH-G2RPqU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJccoY_ABNw4AR8ryH-G2RPqU",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 633,
+   "name": "La Esperanza Bakery",
+   "category": "Wedding bakery",
+   "family": "food",
+   "city": "Rialto",
+   "address": "2715 E Foothill Blvd #5",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 4,
+   "place_id": "ChIJi5_BW5dSw4ARXZldQfgTVq8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJi5_BW5dSw4ARXZldQfgTVq8",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 634,
+   "name": "KINGGDOMCUTZZ BARBERSHOP",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "710 E Foothill Blvd",
+   "phone": "(909) 780-9498",
+   "rating": 5.0,
+   "reviews": 152,
+   "place_id": "ChIJGzHkLABTw4ARctvshFpbkSU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJGzHkLABTw4ARctvshFpbkSU",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-10): the listing links only a booking page on theCut (book.thecut.co), no website. Reviewers name Danny (owner), Juan and David. Topics welcoming atmosphere (13), clean cuts (5), designs (5). Closed Sundays.",
+   "site": {
+    "folder": "kinggdomcutzz-barbershop",
+    "short": "Kinggdomcutzz Barbershop",
+    "mark": "Kinggdomcutzz",
+    "word": "Kinggdom",
+    "kicker": "Barber shop · E Foothill Blvd, Rialto",
+    "h1": [
+     "Danny's chair,",
+     "clean cuts and designs."
+    ],
+    "lede": "A barber shop on East Foothill Boulevard in Rialto, closed Sundays. Google reviewers mention a welcoming atmosphere, clean cuts, designs and attention to detail, and name the owner Danny and barber Juan.",
+    "street": "710 E Foothill Blvd",
+    "zip": "92376",
+    "hours": [
+     "9:30 AM – 6:30 PM",
+     "9:30 AM – 6:30 PM",
+     "9:30 AM – 6:30 PM",
+     "9:30 AM – 6:30 PM",
+     "9:30 AM – 6:30 PM",
+     "7:30 AM – 4:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Fades, beards, designs.",
+    "call_label": "Call the shop",
+    "services": [
+     [
+      "Clean cuts and fades",
+      "'Clean cuts' comes up in 5 Google reviews."
+     ],
+     [
+      "Designs",
+      "Mentioned in 5."
+     ],
+     [
+      "Beard trims",
+      "Reviewers mention them."
+     ],
+     [
+      "Kids' cuts",
+      "Mentioned in 3; reviewers say the barbers are patient with kids."
+     ]
+    ],
+    "photos": [
+     [
+      5853395,
+      "A barber trimming a man's beard"
+     ],
+     [
+      33448216,
+      "A haircut in progress with electric clippers"
+     ]
+    ],
+    "quotes": [
+     [
+      "Drew",
+      "Fantastic place to get a solid cut."
+     ],
+     [
+      "Walter",
+      "Solid barber, good vibes, and clean cuts. Highly recommend!"
+     ],
+     [
+      "Omar",
+      "place was clean and the haircut was phenomenal"
+     ],
+     [
+      "Alexis",
+      "This is a great place to get your cut at an affordable price."
+     ],
+     [
+      "Malik",
+      "there’s nobody who fades like Danny"
+     ]
+    ],
+    "look": 80
+   }
+  },
+  {
+   "id": 635,
+   "name": "New Era Barber Studio",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "678 W Baseline Rd Ste C",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 608,
+   "place_id": "ChIJJXT1-SlNw4ARtQjqynQ_Ap4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJXT1-SlNw4ARtQjqynQ_Ap4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 636,
+   "name": "Enhanced Barberstudio",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "1374 W Foothill Blvd",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 69,
+   "place_id": "ChIJhV188mtNw4ARhoY6HWBAjig",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhV188mtNw4ARhoY6HWBAjig",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Checked Dec 18 (CA-10): listing shows its own website, enhancedbarber.com."
+  },
+  {
+   "id": 637,
+   "name": "Barbershop Legends 2",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "172 E Baseline Rd",
+   "phone": "(909) 990-0166",
+   "rating": 4.9,
+   "reviews": 137,
+   "place_id": "ChIJfQCOruxNw4ARti_SpZbfJIU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJfQCOruxNw4ARti_SpZbfJIU",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-10): no website on the listing. Reviewers name Terry, Edgar, Javier, JD, Adrian and Sam. Topics clean cut (6), welcoming staff (5), kids' cuts (4), short wait time (4). A sister listing, Barbershop Legends (1244 W Baseline Rd), was not checked.",
+   "site": {
+    "folder": "barbershop-legends-2",
+    "short": "Barbershop Legends 2",
+    "mark": "Legends 2",
+    "word": "Legends",
+    "kicker": "Barber shop · E Baseline Rd, Rialto",
+    "h1": [
+     "Kids' cuts, fades",
+     "and a short wait."
+    ],
+    "lede": "A barber shop on East Baseline Road in Rialto, open seven days. Google reviewers mention clean cuts, kids' cuts, short waits and walk-ins, and name barbers Terry, Edgar, Javier, Adrian and Sam.",
+    "street": "172 E Baseline Rd",
+    "zip": "92376",
+    "hours": [
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 3:00 PM"
+    ],
+    "svc_title": "Cuts for every age.",
+    "call_label": "Call the shop",
+    "services": [
+     [
+      "Fades and clean cuts",
+      "'Clean cut' comes up in 6 Google reviews."
+     ],
+     [
+      "Kids' cuts",
+      "Mentioned in 4."
+     ],
+     [
+      "Lineups",
+      "Mentioned in 2."
+     ],
+     [
+      "Walk-ins",
+      "Reviewers say the wait was short; appointments help on busy days."
+     ]
+    ],
+    "photos": [
+     [
+      7697363,
+      "A young boy getting a haircut in a barbershop"
+     ],
+     [
+      39559270,
+      "A barber using clippers on a haircut"
+     ]
+    ],
+    "quotes": [
+     [
+      "Zidas",
+      "Terry did great with my son."
+     ],
+     [
+      "Rey",
+      "Edgar is a very great experienced fast cutting barber"
+     ],
+     [
+      "Lisa",
+      "Very clean shop, and pretty cool vibe."
+     ],
+     [
+      "Marina",
+      "Customer service is top tier and barbers are welcoming."
+     ],
+     [
+      "Julio",
+      "I leave feeling good about myself everytime."
+     ]
+    ],
+    "look": 79
+   }
+  },
+  {
+   "id": 638,
+   "name": "Abs BarberStudio 8.0 ( ABBS )",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "1135 Renaissance Pkwy #610",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 174,
+   "place_id": "ChIJTVX9lnNNw4ARBZhkFgL5P1E",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJTVX9lnNNw4ARBZhkFgL5P1E",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 639,
+   "name": "Certified Barber Studio",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "223 S Riverside Ave",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 27,
+   "place_id": "ChIJhQJBa8VNw4AR_WOgY2mK9Tg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhQJBa8VNw4AR_WOgY2mK9Tg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 640,
+   "name": "Five Star Barber Studio",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "1519A S Riverside Ave",
+   "phone": "(909) 237-5123",
+   "rating": 4.7,
+   "reviews": 271,
+   "place_id": "ChIJwZjxqNCz3IART9ewNa5OBK0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJwZjxqNCz3IART9ewNa5OBK0",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-10): the listing links only a Squire booking page, no website. Reviewers name Sammy, Gael, Hector, Danny, Adrian, Shorty, Richard, Gino and Jose. Topics friendly staff (49), welcoming atmosphere (31), clean cuts (10). A 'Five Star Barber Shop 2' is listed in Fontana.",
+   "site": {
+    "folder": "five-star-barber-studio",
+    "short": "Five Star Barber Studio",
+    "mark": "Five Star",
+    "word": "Five Star",
+    "kicker": "Barber shop · S Riverside Ave, Rialto",
+    "h1": [
+     "Friendly chairs,",
+     "open till 9 most nights."
+    ],
+    "lede": "A barber studio on South Riverside Avenue in Rialto, open until 9 PM Tuesday to Friday. 'Friendly staff' comes up in 49 Google reviews, and reviewers name barbers including Hector, Gael, Adrian, Shorty, Richard and Jose.",
+    "street": "1519A S Riverside Ave",
+    "zip": "92376",
+    "hours": [
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 9:00 PM",
+     "9:00 AM – 9:00 PM",
+     "9:00 AM – 9:00 PM",
+     "9:00 AM – 9:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 3:00 PM"
+    ],
+    "svc_title": "Cuts, kids and walk-ins.",
+    "call_label": "Call the shop",
+    "services": [
+     [
+      "Clean cuts and fades",
+      "'Clean cuts' comes up in 10 Google reviews, 'fresh cut' in 8."
+     ],
+     [
+      "Walk-ins",
+      "Mentioned in 8."
+     ],
+     [
+      "Kids' haircuts",
+      "Mentioned in 6."
+     ],
+     [
+      "Mustache trims and low tapers",
+      ""
+     ]
+    ],
+    "photos": [
+     [
+      7518689,
+      "A sleek barbershop interior"
+     ],
+     [
+      7697366,
+      "A barber trimming a boy's hair"
+     ]
+    ],
+    "quotes": [
+     [
+      "Michelle",
+      "Shorty is amazing Barber to my son and husband."
+     ],
+     [
+      "Marvin",
+      "The shop is clean and everybody is very welcoming."
+     ],
+     [
+      "Yeganeh",
+      "Gael was welcoming and professional"
+     ],
+     [
+      "Michael",
+      "Cool spot for a nice cut!"
+     ],
+     [
+      "Santiago",
+      "Definitely recommend asking for him!"
+     ]
+    ],
+    "look": 81
+   }
+  },
+  {
+   "id": 641,
+   "name": "A Cut Above The Rest Rialto",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "461 W Baseline Rd",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 258,
+   "place_id": "ChIJi47M9ptNw4AR9y7JaqCraqs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJi47M9ptNw4AR9y7JaqCraqs",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 642,
+   "name": "Gent's Barbershop Rialto",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "2012 Riverside Ave Ste C",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 335,
+   "place_id": "ChIJ66grrfJNw4ARNxjm5yhCOKI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ66grrfJNw4ARNxjm5yhCOKI",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 643,
+   "name": "His and Hers Barbershop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "136 E Foothill Blvd",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 115,
+   "place_id": "ChIJUTMmsWRNw4ARXncghcHmhZU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJUTMmsWRNw4ARXncghcHmhZU",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 644,
+   "name": "Barbershop Legends",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "1244 W Baseline Rd Ste B",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 135,
+   "place_id": "ChIJDWvvA-5Nw4AR7NR731sN1ww",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJDWvvA-5Nw4AR7NR731sN1ww",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 645,
+   "name": "EMPIRE CUTZ BARBERSHOP",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "1613 S Riverside Ave A1",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 56,
+   "place_id": "ChIJi-8I3IWz3IARGuAqHr8qooI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJi-8I3IWz3IARGuAqHr8qooI",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 646,
+   "name": "Kerms barbershop 2.0",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "1230 W Foothill Blvd Ste c",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 44,
+   "place_id": "ChIJBxRZolFNw4ARUXMrnVTcaAY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJBxRZolFNw4ARUXMrnVTcaAY",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 647,
+   "name": "King's Barbers",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "505 S Pepper Ave Unit D",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 170,
+   "place_id": "ChIJF9BjoKVSw4AR3Vy6UCwcZ4s",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJF9BjoKVSw4AR3Vy6UCwcZ4s",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 648,
+   "name": "M1 Barbershop & Clothing Store",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "202 N Riverside Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJFROfG2pNw4AR3VVBvqzQC2c",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJFROfG2pNw4AR3VVBvqzQC2c",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 649,
+   "name": "Major Leagues Barbers",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "658 Bloomington Ave",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 104,
+   "place_id": "ChIJb8JgXEhNw4ARbm0XORNpvTo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJb8JgXEhNw4ARbm0XORNpvTo",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 650,
+   "name": "Bridge City Barbers Ca.",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "243 W Foothill Blvd",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 39,
+   "place_id": "ChIJPaK4DUhNw4ARrngxuNDk6n0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPaK4DUhNw4ARrngxuNDk6n0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 651,
+   "name": "Premier Barbers",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "550 W Foothill Blvd",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 134,
+   "place_id": "ChIJXTC2MHJNw4ARwHfimyYm6nc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXTC2MHJNw4ARwHfimyYm6nc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 652,
+   "name": "Get fresh barbershop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "264 W Baseline Rd",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 22,
+   "place_id": "ChIJx3oBfvRNw4ARh_Rpe3-hQ34",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJx3oBfvRNw4ARh_Rpe3-hQ34",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 653,
+   "name": "Hector & Mary's Barber Beauty Salon",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "1424 W Foothill Blvd Ste c",
+   "phone": "",
+   "rating": 3.8,
+   "reviews": 73,
+   "place_id": "ChIJA8y7UAZNw4ARfhlYCKCwrwM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJA8y7UAZNw4ARfhlYCKCwrwM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 654,
+   "name": "Classikcutz Barbershop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "579-A E Foothill Blvd",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 31,
+   "place_id": "ChIJWxalEp9Tw4ARjcs9MB5G-A4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJWxalEp9Tw4ARjcs9MB5G-A4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 655,
+   "name": "Royal Hair Salon & Barber",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "1231 N Cactus Ave C",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 79,
+   "place_id": "ChIJ1XLg95hNw4AR_L4DAhQfPvA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ1XLg95hNw4AR_L4DAhQfPvA",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 656,
+   "name": "STATE BARBERSHOP",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 11,
+   "place_id": "ChIJrXEFKAlNw4ARYiZKRGDRMSw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJrXEFKAlNw4ARYiZKRGDRMSw",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 657,
+   "name": "Blendz Barbershop studio",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "2850 E Foothill Blvd Ste 201",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 72,
+   "place_id": "ChIJe865mtpNw4ARAYyM3ZV2Bes",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJe865mtpNw4ARAYyM3ZV2Bes",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 658,
+   "name": "Blessed Nation Barber Studio",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "141 W Foothill Blvd",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 148,
+   "place_id": "ChIJYyIpfLdNw4ARCbOb1fXTOX4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJYyIpfLdNw4ARCbOb1fXTOX4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 659,
+   "name": "RARE IE Barbershop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "115 W Rialto Ave",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 76,
+   "place_id": "ChIJBWFtr2dNw4ARLpQUdYvJ7rE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJBWFtr2dNw4ARLpQUdYvJ7rE",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 660,
+   "name": "Barber and Beauty F.B.",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "344 N Riverside Ave",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 96,
+   "place_id": "ChIJK0wwqltNw4ARSXbkcTd9-oc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJK0wwqltNw4ARSXbkcTd9-oc",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 661,
+   "name": "Franks Barber & Beauty Shop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "315 W Foothill Blvd",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 73,
+   "place_id": "ChIJkwReOnBNw4ARNcBQyDAu3GY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJkwReOnBNw4ARNcBQyDAu3GY",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 662,
+   "name": "It's About Time Barbershop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "426 W Foothill Blvd",
+   "phone": "(909) 503-6788",
+   "rating": 4.8,
+   "reviews": 74,
+   "place_id": "ChIJn5W8v3FNw4ARqWLKPVr2u-0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJn5W8v3FNw4ARqWLKPVr2u-0",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-10): no website on the listing. Reviewers name Anthony (owner), LV and Charles. Only five topic chips (haircut, atmosphere, job, music, barbers). Closed Sundays.",
+   "site": {
+    "folder": "its-about-time-barbershop",
+    "short": "It's About Time Barbershop",
+    "mark": "It's About Time",
+    "word": "About Time",
+    "kicker": "Barber shop · W Foothill Blvd, Rialto",
+    "h1": [
+     "Good cuts,",
+     "good conversation."
+    ],
+    "lede": "A barber shop on West Foothill Boulevard in Rialto, closed Sundays. Google reviewers mention the atmosphere, the music and the conversation, and name the owner Anthony and barbers LV and Charles. Some have been coming for twenty years.",
+    "street": "426 W Foothill Blvd",
+    "zip": "92376",
+    "hours": [
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 7:00 PM",
+     "9:00 AM – 5:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Haircuts, all ages.",
+    "call_label": "Call the shop",
+    "services": [
+     [
+      "Haircuts",
+      "Mentioned in 8 Google reviews."
+     ],
+     [
+      "Kids' cuts",
+      "Reviewers bring their toddlers and sons."
+     ],
+     [
+      "The atmosphere",
+      "Mentioned in 6; music in 2."
+     ]
+    ],
+    "photos": [
+     [
+      37764947,
+      "A vintage barbershop with classic chairs"
+     ],
+     [
+      7447147,
+      "A barber trimming a man's hair with clippers"
+     ]
+    ],
+    "quotes": [
+     [
+      "Kush",
+      "The shop itself was extremely nice with a wonderful atmosphere and friendly staff."
+     ],
+     [
+      "Ileana",
+      "Great guys doing great cuts. Highly recommend."
+     ],
+     [
+      "Charles",
+      "when you explain the type of cut you want he get the vision."
+     ],
+     [
+      "Betty",
+      "I love the customer service and they are very friendly."
+     ],
+     [
+      "Gregory",
+      "he does an excellent job"
+     ]
+    ],
+    "look": 82
+   }
+  },
+  {
+   "id": 663,
+   "name": "Loan's Beauty & Barber Shop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "625 S Riverside Ave M",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 89,
+   "place_id": "ChIJk8SnpFtNw4ARMPSOjsWdO1k",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJk8SnpFtNw4ARMPSOjsWdO1k",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 664,
+   "name": "Flight fadez Barber Shop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "115 W Rialto Ave",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 70,
+   "place_id": "ChIJFQgei61Tw4AR6XpVLrqgWXI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJFQgei61Tw4AR6XpVLrqgWXI",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 665,
+   "name": "Minor Goods",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "1240 N Fitzgerald Ave #102",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 43,
+   "place_id": "ChIJo9c41WlNw4ARrWq5HOOkDJI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJo9c41WlNw4ARrWq5HOOkDJI",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 666,
+   "name": "Legacy Cuts",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "380 W Foothill Blvd",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 9,
+   "place_id": "ChIJHUTY_a5Nw4ARrVpgjakyvcg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJHUTY_a5Nw4ARrVpgjakyvcg",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 667,
+   "name": "King of Kings Barber Shop LLC",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "380 W Foothill Blvd",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 103,
+   "place_id": "ChIJdx5nlndNw4ARCfFYK5BaJYQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJdx5nlndNw4ARCfFYK5BaJYQ",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 668,
+   "name": "Ace cuts barbershop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "625 S Riverside Ave",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 13,
+   "place_id": "ChIJd7gWj1FNw4AR0ThDuJ0wJkk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJd7gWj1FNw4AR0ThDuJ0wJkk",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
   }
  ]
 }

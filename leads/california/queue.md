@@ -31,9 +31,9 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] roofing contractor in Rialto, CA
 - [x] house painter in Rialto, CA
 - [x] house cleaning in Rialto, CA
-- [ ] taqueria in Rialto, CA
-- [ ] bakery in Rialto, CA
-- [ ] barber shop in Rialto, CA
+- [x] taqueria in Rialto, CA
+- [x] bakery in Rialto, CA
+- [x] barber shop in Rialto, CA
 - [ ] nail salon in Rialto, CA
 - [ ] hair salon in Rialto, CA
 

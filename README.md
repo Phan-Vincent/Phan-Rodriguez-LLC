@@ -351,6 +351,16 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `reyes-pro-paint-designs/` | Reyes Pro Paint & Designs | Rialto |
 | `rialto-oil-change-auto-repair/` | Rialto Oil Change & Auto Repair | Rialto |
 | `spotless-plumber/` | Spotless Plumber | Rialto |
+| `barbershop-legends-2/` | Barbershop Legends 2 | Rialto |
+| `donut-delicious-coffee-shop/` | Donut Delicious Coffee Shop | Rialto |
+| `donut-palace-rialto/` | Donut Palace | Rialto |
+| `five-star-barber-studio/` | Five Star Barber Studio | Rialto |
+| `honeycomb-donuts/` | Honeycomb Donuts | Rialto |
+| `its-about-time-barbershop/` | It's About Time Barbershop | Rialto |
+| `kinggdomcutzz-barbershop/` | Kinggdomcutzz Barbershop | Rialto |
+| `panaderia-guadalajara/` | Panaderia Guadalajara | Rialto |
+| `sazon-it-mexican-grill/` | Sazon It: Mexican Grill | Rialto |
+| `speedway-mex-grill/` | Speedway Mex Grill | Rialto |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 
