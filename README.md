@@ -383,6 +383,16 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `solis-auto-repair-colton/` | Solis Auto Repair | Colton |
 | `trevago-auto/` | Trevago Auto | Colton |
 | `twl-2-tire-center/` | TWL #2 Tire Center | Colton |
+| `abs-barberstudio/` | Abs BarberStudio 8.0 | Rialto |
+| `barbershop-legends/` | Barbershop Legends | Rialto |
+| `blessed-nation-barber-studio/` | Blessed Nation Barber Studio | Rialto |
+| `christinas-housekeeping/` | Christina's Housekeeping | Lake Arrowhead |
+| `loans-beauty-barber-shop/` | Loan's Beauty & Barber Shop | Rialto |
+| `maggis-beauty-barber-salon/` | Maggi's Beauty and Barber | Rialto |
+| `redlands-painting/` | Redlands Painting | Redlands |
+| `robinson-painting/` | Robinson Painting | Redlands |
+| `stars-home-sweet-home-cleaning/` | Stars Home Sweet Home | Colton |
+| `t-nails-spa/` | T-Nails & Spa | Bloomington |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

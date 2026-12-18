@@ -43,11 +43,11 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] tire shop in Colton, CA
 - [x] landscaping in Colton, CA
 - [x] handyman in Colton, CA
-- [ ] plumber in Colton, CA
-- [ ] electrician in Colton, CA
-- [ ] roofing contractor in Colton, CA
-- [ ] house painter in Colton, CA
-- [ ] house cleaning in Colton, CA
+- [x] plumber in Colton, CA
+- [x] electrician in Colton, CA
+- [x] roofing contractor in Colton, CA
+- [x] house painter in Colton, CA
+- [x] house cleaning in Colton, CA
 - [ ] taqueria in Colton, CA
 - [ ] bakery in Colton, CA
 - [ ] barber shop in Colton, CA

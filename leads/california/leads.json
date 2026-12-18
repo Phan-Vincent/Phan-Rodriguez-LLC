@@ -14863,8 +14863,9 @@
    "place_id": "ChIJJXT1-SlNw4ARtQjqynQ_Ap4",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJXT1-SlNw4ARtQjqynQ_Ap4",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): skipped, own website newerabarberstudios.com on the listing."
   },
   {
    "id": 636,
@@ -14983,14 +14984,87 @@
    "family": "barber",
    "city": "Rialto",
    "address": "1135 Renaissance Pkwy #610",
-   "phone": "",
+   "phone": "(909) 341-8860",
    "rating": 4.9,
    "reviews": 174,
    "place_id": "ChIJTVX9lnNNw4ARBZhkFgL5P1E",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJTVX9lnNNw4ARBZhkFgL5P1E",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): the listing's website link is an Acuity booking page (abbs8.as.me), not a website. Open seven days. Reviewers name Karlos, Kevin, Danny, Leo, Lionel and Mario.",
+   "site": {
+    "folder": "abs-barberstudio",
+    "short": "Abs BarberStudio 8.0",
+    "mark": "ABBS",
+    "word": "ABBS",
+    "kicker": "Barber shop · Renaissance Pkwy, Rialto",
+    "h1": [
+     "Fresh cuts for",
+     "dads and their boys."
+    ],
+    "lede": "A barber shop on Renaissance Parkway in Rialto, open seven days, with appointments through its online booking page. Google reviewers call it welcoming, clean and kid-friendly, and name barbers Karlos, Kevin, Danny, Leo and Lionel.",
+    "street": "1135 Renaissance Pkwy #610",
+    "zip": "92376",
+    "hours": [
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 3:00 PM"
+    ],
+    "svc_title": "Cuts for all ages.",
+    "call_label": "Call the shop",
+    "services": [
+     [
+      "Haircuts",
+      "'Attention to detail' and 'clean cuts' are Google review topics."
+     ],
+     [
+      "Kids' cuts",
+      "'Kid-friendly' comes up in 8 Google reviews."
+     ],
+     [
+      "A welcoming shop",
+      "'Welcoming atmosphere' comes up in 9; 'cleanliness' in 5."
+     ]
+    ],
+    "photos": [
+     [
+      7697358,
+      "A young boy getting a haircut from a barber"
+     ],
+     [
+      39559305,
+      "A barber styling a client's hair"
+     ]
+    ],
+    "quotes": [
+     [
+      "Jaanet",
+      "My boys always leave looking fresh and feeling confident."
+     ],
+     [
+      "Anthony",
+      "He took his time, paid attention to the details"
+     ],
+     [
+      "Benny",
+      "he listened to exactly what I told him"
+     ],
+     [
+      "Diego",
+      "he always makes my haircut look so clean!"
+     ],
+     [
+      "Matthew",
+      "makes you feel comfortable every time you're in the chair."
+     ]
+    ],
+    "look": 109
+   }
   },
   {
    "id": 639,
@@ -15114,8 +15188,9 @@
    "place_id": "ChIJi47M9ptNw4AR9y7JaqCraqs",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJi47M9ptNw4AR9y7JaqCraqs",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): skipped, own website haircutsrialto.com on the listing."
   },
   {
    "id": 642,
@@ -15124,14 +15199,15 @@
    "family": "barber",
    "city": "Rialto",
    "address": "2012 Riverside Ave Ste C",
-   "phone": "",
+   "phone": "(909) 904-4368",
    "rating": 4.5,
    "reviews": 335,
    "place_id": "ChIJ66grrfJNw4ARNxjm5yhCOKI",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ66grrfJNw4ARNxjm5yhCOKI",
    "priority": "High",
    "status": "new",
-   "added": "2026-12-18"
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): the listing links a Squire booking page only, but a reviewer mentions 'the other gents barbershops', so it is part of a group that may have a website (same rule as Los Güeros #6). Not built."
   },
   {
    "id": 643,
@@ -15156,14 +15232,87 @@
    "family": "barber",
    "city": "Rialto",
    "address": "1244 W Baseline Rd Ste B",
-   "phone": "",
+   "phone": "(909) 990-0115",
    "rating": 4.5,
    "reviews": 135,
    "place_id": "ChIJDWvvA-5Nw4AR7NR731sN1ww",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJDWvvA-5Nw4AR7NR731sN1ww",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): no website. Same name as Barbershop Legends 2 (built CA-10); not confirmed as related. A reviewer says it is cash only. Reviewers name Chris, Benji, Franco, JD and Firme. One 2-star review about a second haircut.",
+   "site": {
+    "folder": "barbershop-legends",
+    "short": "Barbershop Legends",
+    "mark": "Legends",
+    "word": "Legends",
+    "kicker": "Barber shop · W Baseline Rd, Rialto",
+    "h1": [
+     "Fades, tapers,",
+     "straight-blade lineups."
+    ],
+    "lede": "A barber shop on West Baseline Road in Rialto. Google reviewers mention fades, tapers, line-ups and straight-blade work, kids' first haircuts and a relaxed shop with sports and music on, and name barbers Chris, Benji, Franco, JD and Firme.",
+    "street": "1244 W Baseline Rd Ste B",
+    "zip": "92376",
+    "hours": [
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 2:00 PM"
+    ],
+    "svc_title": "Walk in or book ahead.",
+    "call_label": "Call the shop",
+    "services": [
+     [
+      "Fades and tapers",
+      "Reviewers mention low fades, tapers, line-ups and straight-blade work."
+     ],
+     [
+      "Kids' cuts",
+      "'Kid-friendly' comes up in 12 Google reviews; 'first haircut' in 2."
+     ],
+     [
+      "Walk-ins or appointments",
+      "Reviewers do both; one notes the shop is cash only."
+     ]
+    ],
+    "photos": [
+     [
+      7697481,
+      "A barber using a straight razor"
+     ],
+     [
+      10775080,
+      "A barber giving a haircut with clippers"
+     ]
+    ],
+    "quotes": [
+     [
+      "Ricardo",
+      "made sure everything came out exactly how I wanted."
+     ],
+     [
+      "Veronica",
+      "His haircuts have always been 10/10."
+     ],
+     [
+      "William",
+      "Place has a nice vibe, Tasteful wall art"
+     ],
+     [
+      "Lisa",
+      "He's very professional and took his time"
+     ],
+     [
+      "Hector",
+      "Benji is a skillfull barber!"
+     ]
+    ],
+    "look": 114
+   }
   },
   {
    "id": 645,
@@ -15380,14 +15529,87 @@
    "family": "barber",
    "city": "Rialto",
    "address": "141 W Foothill Blvd",
-   "phone": "",
+   "phone": "(909) 485-8959",
    "rating": 4.5,
    "reviews": 148,
    "place_id": "ChIJYyIpfLdNw4ARCbOb1fXTOX4",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJYyIpfLdNw4ARCbOb1fXTOX4",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): the listing's website link is a Setmore booking page (blessednationbarbers.setmore.com), not a website. Open seven days. Reviewers name the owner Danny and barbers Alexis, Lex, Ivan and Mario. One 2-star review about an uneven cut.",
+   "site": {
+    "folder": "blessed-nation-barber-studio",
+    "short": "Blessed Nation Barber Studio",
+    "mark": "Blessed Nation",
+    "word": "Blessed",
+    "kicker": "Barber shop · W Foothill Blvd, Rialto",
+    "h1": [
+     "Clean shop,",
+     "good vibe, sharp cuts."
+    ],
+    "lede": "A barber shop on West Foothill Boulevard in Rialto, open seven days, with appointments through its Setmore booking page. Google reviewers mention a clean shop, polite staff and kid-friendly cuts, and name the owner Danny and barbers Alexis, Lex, Ivan and Mario.",
+    "street": "141 W Foothill Blvd",
+    "zip": "92376",
+    "hours": [
+     "10:00 AM – 6:30 PM",
+     "10:00 AM – 6:30 PM",
+     "10:00 AM – 6:30 PM",
+     "10:00 AM – 6:30 PM",
+     "10:00 AM – 6:30 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM"
+    ],
+    "svc_title": "Haircuts for the whole family.",
+    "call_label": "Call the shop",
+    "services": [
+     [
+      "Haircuts and fades",
+      "'Clean cuts', 'quality cuts' and 'fades' are Google review topics."
+     ],
+     [
+      "Kids' cuts",
+      "'Kid-friendly' comes up in 10 Google reviews."
+     ],
+     [
+      "Booked or squeezed in",
+      "'Appointment scheduling' and 'flexible scheduling' are review topics."
+     ]
+    ],
+    "photos": [
+     [
+      18503633,
+      "A man getting a haircut with clippers"
+     ],
+     [
+      34702982,
+      "A barber trimming a young man's hair"
+     ]
+    ],
+    "quotes": [
+     [
+      "Andrew",
+      "Staff is friendly and very welcoming! The Shop is always clean."
+     ],
+     [
+      "Louie",
+      "Alexis is always on time and does a great job on my haircuts."
+     ],
+     [
+      "Pat",
+      "We are always pleased with the cut and courteous service"
+     ],
+     [
+      "Annissa",
+      "He's very clean and organized."
+     ],
+     [
+      "Dave",
+      "Lex exceeded my expectations"
+     ]
+    ],
+    "look": 110
+   }
   },
   {
    "id": 659,
@@ -15533,14 +15755,87 @@
    "family": "barber",
    "city": "Rialto",
    "address": "625 S Riverside Ave M",
-   "phone": "",
+   "phone": "(909) 820-3162",
    "rating": 4.6,
    "reviews": 89,
    "place_id": "ChIJk8SnpFtNw4ARMPSOjsWdO1k",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJk8SnpFtNw4ARMPSOjsWdO1k",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): no website. Closed Sundays on Google, but one reviewer says they are open Sundays 10 AM–6 PM; the page shows Google's hours. Reviewers name the owner Loan and Sylvia.",
+   "site": {
+    "folder": "loans-beauty-barber-shop",
+    "short": "Loan's Beauty & Barber Shop",
+    "mark": "Loan's",
+    "word": "Loan's",
+    "kicker": "Barber & beauty · S Riverside Ave, Rialto",
+    "h1": [
+     "Quick, precise cuts",
+     "for 30-year regulars."
+    ],
+    "lede": "A barber and beauty shop on South Riverside Avenue run by its owner, Loan, who cuts both men's and women's hair. Google reviewers have been coming for 20 and 30 years and mention quick, precise cuts without a long wait.",
+    "street": "625 S Riverside Ave M",
+    "zip": "92376",
+    "hours": [
+     "10:30 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Men, women and kids.",
+    "call_label": "Call the shop",
+    "services": [
+     [
+      "Men's haircuts",
+      "A Google review topic; reviewers say she's fast and precise."
+     ],
+     [
+      "Women's cuts",
+      "Reviewers say she cuts both men's and women's hair."
+     ],
+     [
+      "Kids",
+      "'Kid-friendly' comes up in 6 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      7755222,
+      "A hairdresser cutting hair with scissors"
+     ],
+     [
+      12464837,
+      "A barber giving a man a modern haircut"
+     ]
+    ],
+    "quotes": [
+     [
+      "Estell",
+      "She knows her regular customers by name and their cut."
+     ],
+     [
+      "Darling",
+      "Loan is always very nice and quick."
+     ],
+     [
+      "Joe",
+      "Ms. Loan is fast and precise"
+     ],
+     [
+      "Veronica",
+      "She knows both men and women hair cuts."
+     ],
+     [
+      "Carlos",
+      "Simple, quick and efficient."
+     ]
+    ],
+    "look": 112
+   }
   },
   {
    "id": 664,
@@ -15603,8 +15898,9 @@
    "place_id": "ChIJdx5nlndNw4ARCfFYK5BaJYQ",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJdx5nlndNw4ARCfFYK5BaJYQ",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): skipped, own website kingofkingsbarbershop.net on the listing."
   },
   {
    "id": 668,
@@ -15635,8 +15931,9 @@
    "place_id": "ChIJAYCvsexNw4ARnbVhwjUC_nw",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJAYCvsexNw4ARnbVhwjUC_nw",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): skipped, own website luciennailspa.com on the listing."
   },
   {
    "id": 670,
@@ -15987,16 +16284,89 @@
    "name": "T-Nails & Spa",
    "category": "Nail salon",
    "family": "nails",
-   "city": "Rialto",
+   "city": "Bloomington",
    "address": "1061 Bloomington Ave",
-   "phone": "",
+   "phone": "(909) 874-4438",
    "rating": 4.4,
    "reviews": 165,
    "place_id": "ChIJ3XTqdTRNw4ARL7FqDLMmNjs",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ3XTqdTRNw4ARL7FqDLMmNjs",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): no website. The listing address is in Bloomington (92316), not Rialto, so the city is Bloomington. Closed Sundays. Reviewers name Tom, Lee and Jacqueline. Two low reviews (2 and 1 star) about a regular's treatment and a set's design.",
+   "site": {
+    "folder": "t-nails-spa",
+    "short": "T-Nails & Spa",
+    "mark": "T-Nails",
+    "word": "T-Nails",
+    "kicker": "Nail salon · Bloomington Ave, Bloomington",
+    "h1": [
+     "Bring the design,",
+     "Tom will paint it."
+    ],
+    "lede": "A nail salon on Bloomington Avenue, closed Sundays. Google reviewers mention custom nail art, dip powder and gel manicures, pedicures and friendly staff, and name Tom, Lee and Jacqueline. One suggests calling ahead to make an appointment.",
+    "street": "1061 Bloomington Ave",
+    "zip": "92316",
+    "hours": [
+     "9:30 AM – 6:30 PM",
+     "9:30 AM – 6:30 PM",
+     "9:30 AM – 6:30 PM",
+     "9:30 AM – 6:30 PM",
+     "9:30 AM – 6:30 PM",
+     "9:30 AM – 6:30 PM",
+     "Closed"
+    ],
+    "svc_title": "Designs, dip, gel, pedicures.",
+    "call_label": "Call the salon",
+    "services": [
+     [
+      "Nail art",
+      "Reviewers bring in their own designs, from holiday sets to bold ones."
+     ],
+     [
+      "Dip powder and gel",
+      "Both are Google review topics."
+     ],
+     [
+      "Pedicures",
+      "A reviewer mentions a pedicure with a massage."
+     ]
+    ],
+    "photos": [
+     [
+      7066298,
+      "A hand with polka dot nail art"
+     ],
+     [
+      4965824,
+      "Nails with geometric nail art"
+     ]
+    ],
+    "quotes": [
+     [
+      "T",
+      "Tom always does a great job, and he is very artistic!"
+     ],
+     [
+      "Jenny",
+      "Lee and Jacqueline are the best!"
+     ],
+     [
+      "Ashley",
+      "Everyone is so kind, friendly, and talented."
+     ],
+     [
+      "Marie",
+      "Service is quick and friendly !"
+     ],
+     [
+      "Brittany",
+      "Tom was amazing"
+     ]
+    ],
+    "look": 111
+   }
   },
   {
    "id": 683,
@@ -16123,8 +16493,9 @@
    "place_id": "ChIJDVhdnUwxw4ARlxYmOebvuBo",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJDVhdnUwxw4ARlxYmOebvuBo",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): skipped, the listing is in Upland (373 E Foothill Blvd # B, Upland 91786), not Rialto."
   },
   {
    "id": 691,
@@ -16477,14 +16848,87 @@
    "family": "hair",
    "city": "Rialto",
    "address": "306 E Foothill Blvd",
-   "phone": "",
+   "phone": "(909) 889-3062",
    "rating": 4.5,
    "reviews": 92,
    "place_id": "ChIJYyiCPmNNw4ARvhbomliOm1M",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJYyiCPmNNw4ARvhbomliOm1M",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): no website; listed as 'Beauty salon'. Open seven days. Reviewers name Martha, Denise and Perla. One 1-star review about a highlights job.",
+   "site": {
+    "folder": "maggis-beauty-barber-salon",
+    "short": "Maggi's Beauty and Barber",
+    "mark": "Maggi's",
+    "word": "Maggi's",
+    "kicker": "Beauty salon · E Foothill Blvd, Rialto",
+    "h1": [
+     "Color, highlights,",
+     "cuts and trims."
+    ],
+    "lede": "A beauty and barber salon on East Foothill Boulevard in Rialto, open seven days. Google reviewers mention hair color, highlights, trims, butterfly and wolf cuts, and name stylists Martha, Denise and Perla. One walked in on a Sunday and was seated right away.",
+    "street": "306 E Foothill Blvd",
+    "zip": "92376",
+    "hours": [
+     "11:00 AM – 5:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "10:00 AM – 4:30 PM"
+    ],
+    "svc_title": "Color, cuts and styling.",
+    "call_label": "Call the salon",
+    "services": [
+     [
+      "Color and highlights",
+      "Reviewers mention full color, purple, chocolate brown and blonde highlights."
+     ],
+     [
+      "Cuts and trims",
+      "'Trim' comes up in 6 Google reviews; butterfly and wolf cuts in 2 each."
+     ],
+     [
+      "Kids",
+      "Parents bring their daughters; 'kid-friendly' is a review topic."
+     ]
+    ],
+    "photos": [
+     [
+      8468125,
+      "A hairdresser applying color to a woman's hair"
+     ],
+     [
+      3993125,
+      "A hairdresser choosing hair dye from a shelf"
+     ]
+    ],
+    "quotes": [
+     [
+      "Alma",
+      "She gave my daughter exactly what she had asked for."
+     ],
+     [
+      "Nina",
+      "the best color I have ever had"
+     ],
+     [
+      "Sue",
+      "I went in and was sat right away."
+     ],
+     [
+      "Miguel",
+      "She paid close attention to detail"
+     ],
+     [
+      "Judith",
+      "Denise did a great job."
+     ]
+    ],
+    "look": 113
+   }
   },
   {
    "id": 700,
@@ -16668,8 +17112,9 @@
    "place_id": "ChIJKZsDC7pNw4ARdq9MgBNjIBg",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJKZsDC7pNw4ARdq9MgBNjIBg",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): skipped, own website lsafricanhairbraiding.com on the listing."
   },
   {
    "id": 707,
@@ -18028,8 +18473,9 @@
    "place_id": "ChIJKXNQpJit3IAR91uVQnWgbN0",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJKXNQpJit3IAR91uVQnWgbN0",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-18"
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): skipped, the listing shows no phone (498a S La Cadena Dr; reviewers name the owner Evan/Everardo; cash only)."
   },
   {
    "id": 741,
@@ -18878,6 +19324,610 @@
    "priority": "Medium",
    "status": "new",
    "added": "2026-12-18"
+  },
+  {
+   "id": 770,
+   "name": "E-Z Plumbing",
+   "category": "Plumber",
+   "family": "plumb",
+   "city": "Colton",
+   "address": "1110 Blue Ridge Ln",
+   "phone": "(909) 799-5907",
+   "rating": 4.7,
+   "reviews": 14,
+   "place_id": "ChIJaZ_RHl-s3IAR4INFstYt2qE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJaZ_RHl-s3IAR4INFstYt2qE",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 771,
+   "name": "Clear Water Plumbing Services",
+   "category": "Plumber",
+   "family": "plumb",
+   "city": "Colton",
+   "address": "",
+   "phone": "(909) 990-1299",
+   "rating": 4.9,
+   "reviews": 15,
+   "place_id": "ChIJuRhGrF7Y2oARDSJKYvA2jSg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJuRhGrF7Y2oARDSJKYvA2jSg",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 772,
+   "name": "S&W Electric Company",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Colton",
+   "address": "",
+   "phone": "(909) 641-4530",
+   "rating": 5.0,
+   "reviews": 17,
+   "place_id": "ChIJI-soai7fbmURO-MeBpCVGlw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJI-soai7fbmURO-MeBpCVGlw",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 773,
+   "name": "Safeway Construction Co",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Colton",
+   "address": "1474 N Miller Dr A-B",
+   "phone": "(909) 824-6441",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJeygJCyyt3IARkB5HvT7xBvU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJeygJCyyt3IARkB5HvT7xBvU",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 774,
+   "name": "MVE Electric inc.",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Colton",
+   "address": "",
+   "phone": "(909) 703-0961",
+   "rating": 5.0,
+   "reviews": 5,
+   "place_id": "ChIJaSU6iL5BHK0REwvFDIB9Oko",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJaSU6iL5BHK0REwvFDIB9Oko",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 775,
+   "name": "BCM Electric Inc.",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Colton",
+   "address": "",
+   "phone": "(909) 342-4598",
+   "rating": 5.0,
+   "reviews": 5,
+   "place_id": "ChIJR91R9lEO0AwRHEUUQQZB-8k",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJR91R9lEO0AwRHEUUQQZB-8k",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 776,
+   "name": "Colton Reliable Roofing Services",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "Colton",
+   "address": "195 W Valley Blvd",
+   "phone": "(840) 235-5527",
+   "rating": 5.0,
+   "reviews": 3,
+   "place_id": "ChIJ7Rq4wFat3IARk-auaZUQt2E",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ7Rq4wFat3IARk-auaZUQt2E",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 777,
+   "name": "Image Painting Co",
+   "category": "Painter",
+   "family": "paint",
+   "city": "Colton",
+   "address": "1912 S Cordova Ave",
+   "phone": "(909) 838-9049",
+   "rating": 3.0,
+   "reviews": 1,
+   "place_id": "ChIJAdkCTKKt3IARu3fu69Y0kLE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJAdkCTKKt3IARu3fu69Y0kLE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 778,
+   "name": "Rudy's Painting Co, Inc.",
+   "category": "Painter",
+   "family": "paint",
+   "city": "Colton",
+   "address": "",
+   "phone": "(951) 221-5992",
+   "rating": 5.0,
+   "reviews": 18,
+   "place_id": "ChIJ2S46r0ev3IARVGOsDSY5uNc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ2S46r0ev3IARVGOsDSY5uNc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 779,
+   "name": "Robinson Painting",
+   "category": "Painter",
+   "family": "paint",
+   "city": "Redlands",
+   "address": "",
+   "phone": "(909) 528-7832",
+   "rating": 5.0,
+   "reviews": 46,
+   "place_id": "ChIJNSuXE58X24ARjF34aRc_qHk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJNSuXE58X24ARjF34aRc_qHk",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): no website, no street address; closed Sundays. Found in the Colton house-painter search. The listing pin is a broad service-area point (near Lakeview), and the one reviewer who names a place has a Craftsman home in Redlands, so the city is Redlands. Reviewers name Johnny Robinson.",
+   "site": {
+    "folder": "robinson-painting",
+    "short": "Robinson Painting",
+    "mark": "Robinson",
+    "word": "Robinson",
+    "kicker": "House painter · Redlands and nearby",
+    "h1": [
+     "Cabinets, colors,",
+     "every detail right."
+    ],
+    "lede": "Johnny Robinson and his crew paint homes inside and out, along with kitchen cabinets and drywall repairs. Google reviewers mention attention to detail, careful color matching, quick quotes and a polite crew.",
+    "area": "Comes to you",
+    "hours": [
+     "8:00 AM – 6:30 PM",
+     "8:30 AM – 6:30 PM",
+     "8:00 AM – 6:30 PM",
+     "8:00 AM – 6:30 PM",
+     "8:00 AM – 6:30 PM",
+     "8:00 AM – 4:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Cabinets, rooms, exteriors.",
+    "services": [
+     [
+      "Kitchen cabinets",
+      "'Kitchen cabinets' comes up in 4 Google reviews."
+     ],
+     [
+      "Interior and exterior painting",
+      "'House painting' comes up in 4; reviewers had both done."
+     ],
+     [
+      "Color matching",
+      "Mentioned in 3; reviewers say he helped them settle their colors."
+     ]
+    ],
+    "photos": [
+     [
+      37030080,
+      "A kitchen with blue painted cabinets"
+     ],
+     [
+      6474450,
+      "Hands holding a fan of paint swatches"
+     ]
+    ],
+    "quotes": [
+     [
+      "Jackie",
+      "the most meticulous contractor we have ever had."
+     ],
+     [
+      "Sheridan",
+      "Johnny is a great communicator and very detail-oriented."
+     ],
+     [
+      "Krista",
+      "quick to respond to texts, quick to provide a quote"
+     ],
+     [
+      "Anne",
+      "made absolutely sure all the color matches were right."
+     ],
+     [
+      "Ruth",
+      "always on time and fairly priced."
+     ]
+    ],
+    "look": 107
+   }
+  },
+  {
+   "id": 780,
+   "name": "Jose Antunez Construction Inc.",
+   "category": "General contractor",
+   "family": "handy",
+   "city": "Colton",
+   "address": "270 E L St",
+   "phone": "(909) 749-0933",
+   "rating": 5.0,
+   "reviews": 7,
+   "place_id": "ChIJ3fsc-z2t3IARKAuzVBxNZKQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ3fsc-z2t3IARKAuzVBxNZKQ",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 781,
+   "name": "Redlands Painting",
+   "category": "Painter",
+   "family": "paint",
+   "city": "Redlands",
+   "address": "",
+   "phone": "(909) 725-8724",
+   "rating": 4.8,
+   "reviews": 60,
+   "place_id": "ChIJPVzqkWOq3IARlrtDNd19TTU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPVzqkWOq3IARlrtDNd19TTU",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): no website, no street address; open daily 8 AM–8 PM. Found in the Colton house-painter search; the listing pin and reviewers are in Redlands and the nearby mountains, so the city is Redlands. Reviewers name Steve. One 1-star review about a job on a 100-year-old building.",
+   "site": {
+    "folder": "redlands-painting",
+    "short": "Redlands Painting",
+    "mark": "Redlands Painting",
+    "word": "Redlands",
+    "kicker": "House painter · Redlands area",
+    "h1": [
+     "Stucco, trim, doors,",
+     "inside and out."
+    ],
+    "lede": "Steve and his crew paint house interiors and exteriors, and the listing shows them open seven days, 8 AM to 8 PM. Google reviewers mention stucco repairs, doors and trim, popcorn-ceiling removal, quick estimates and daily clean-up.",
+    "area": "Comes to you",
+    "hours": [
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM"
+    ],
+    "svc_title": "Repair first, then paint.",
+    "services": [
+     [
+      "Interior and exterior painting",
+      "'Interior' comes up in 8 Google reviews; several reviewers had both done."
+     ],
+     [
+      "Stucco repair",
+      "'Stucco' comes up in 5 reviews; one says he fixed fallen stucco before painting."
+     ],
+     [
+      "Doors, trim and fascia",
+      "'Doors' comes up in 5; reviewers also mention trim, fascia and shutters."
+     ]
+    ],
+    "photos": [
+     [
+      1917849,
+      "A man painting a house wall outdoors"
+     ],
+     [
+      31608472,
+      "A painter on a ladder applying white paint"
+     ]
+    ],
+    "quotes": [
+     [
+      "Kari",
+      "They gave me a very competitive price & did an amazing job!"
+     ],
+     [
+      "Noah",
+      "Steve is one of hardest working painters I have ever seen."
+     ],
+     [
+      "Delia",
+      "Steve was there within the hour and did an excellent job!"
+     ],
+     [
+      "David",
+      "He and his crew were professional and fast."
+     ],
+     [
+      "Victoria",
+      "They were friendly and easy to talk to."
+     ]
+    ],
+    "look": 106
+   }
+  },
+  {
+   "id": 782,
+   "name": "Ofs",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Colton",
+   "address": "2851 S La Cadena Dr Spc 90",
+   "phone": "(909) 653-2546",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJjUUD2iyt3IARfCESITXD5rI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJjUUD2iyt3IARfCESITXD5rI",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 783,
+   "name": "Tamazula's Cleaning Services",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Colton",
+   "address": "1315 S Meadow Ln # 123",
+   "phone": "(909) 824-7018",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJbyXuzVus3IARHk6VEoZjcqo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbyXuzVus3IARHk6VEoZjcqo",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 784,
+   "name": "Jennie's Maid services",
+   "category": "Cleaners",
+   "family": "clean",
+   "city": "Colton",
+   "address": "357 E G St Apt 16",
+   "phone": "(909) 843-2293",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJy5pU11St3IARXehXIkTaSoQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJy5pU11St3IARXehXIkTaSoQ",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 785,
+   "name": "Hijar's Cleaning Services",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Colton",
+   "address": "",
+   "phone": "(909) 756-9107",
+   "rating": 5.0,
+   "reviews": 3,
+   "place_id": "ChIJBQIgZmyt3IARZdxSxWi24dI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJBQIgZmyt3IARZdxSxWi24dI",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 786,
+   "name": "Stars home sweet home cleaning service",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Colton",
+   "address": "",
+   "phone": "(909) 516-5554",
+   "rating": 4.9,
+   "reviews": 42,
+   "place_id": "ChIJFYGjxj0W_yER1Ri7UdK3RaY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJFYGjxj0W_yER1Ri7UdK3RaY",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): no website, no street address; closed Sundays and Mondays. The listing pin is a broad service-area point (zoom 8, off the Orange County coast) and no reviewer names a place, so the lead stays under Colton, where the search found it. Reviewers name Star and team members Albert, Geraldine, Chantelle and Raquel.",
+   "site": {
+    "folder": "stars-home-sweet-home-cleaning",
+    "short": "Stars Home Sweet Home",
+    "mark": "Stars",
+    "word": "Stars",
+    "kicker": "House cleaning · Comes to you",
+    "h1": [
+     "Deep cleans,",
+     "every corner done."
+    ],
+    "lede": "Star and her team clean homes, from regular visits to deep cleans and greasy kitchen cabinets. Google reviewers mention thoroughness, punctuality, fair prices and a friendly crew that doesn't judge.",
+    "area": "Comes to you",
+    "hours": [
+     "Closed",
+     "10:00 AM – 5:00 PM",
+     "10:00 AM – 5:00 PM",
+     "10:00 AM – 5:00 PM",
+     "10:00 AM – 5:00 PM",
+     "9:00 AM – 1:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Deep cleans and regular visits.",
+    "services": [
+     [
+      "Deep cleaning",
+      "'Deep cleaning' comes up in 10 Google reviews."
+     ],
+     [
+      "Kitchens",
+      "'Kitchen cleaning' comes up in 5; one reviewer had greasy cabinets cleaned."
+     ],
+     [
+      "Regular visits",
+      "One reviewer books a visit every two weeks."
+     ]
+    ],
+    "photos": [
+     [
+      5591908,
+      "Hands in yellow gloves cleaning a kitchen counter"
+     ],
+     [
+      9562379,
+      "A clean glass shower enclosure"
+     ]
+    ],
+    "quotes": [
+     [
+      "justin",
+      "She and her team cleaned every corner of the house thoroughly."
+     ],
+     [
+      "Marcelle",
+      "Everything is immaculate after she is done cleaning."
+     ],
+     [
+      "Eddie",
+      "leaves everything looking fresh and spotless."
+     ],
+     [
+      "Linton",
+      "My floors and counters are so shiny"
+     ],
+     [
+      "Brittani",
+      "gets things done efficiently"
+     ]
+    ],
+    "look": 108
+   }
+  },
+  {
+   "id": 787,
+   "name": "Amezcua house cleaning llc",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Colton",
+   "address": "",
+   "phone": "(909) 226-3186",
+   "rating": 4.4,
+   "reviews": 8,
+   "place_id": "ChIJCzsz0eE1w4ARLQyxMGcyQeg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJCzsz0eE1w4ARLQyxMGcyQeg",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 788,
+   "name": "Aroma House Cleaning Service",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Colton",
+   "address": "",
+   "phone": "(909) 415-9474",
+   "rating": 5.0,
+   "reviews": 6,
+   "place_id": "ChIJ51SpUPev-KsR7XnGXHPfgJQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ51SpUPev-KsR7XnGXHPfgJQ",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 789,
+   "name": "Christina's Housekeeping Services",
+   "category": "Cleaners",
+   "family": "clean",
+   "city": "Lake Arrowhead",
+   "address": "",
+   "phone": "(909) 677-7099",
+   "rating": 4.6,
+   "reviews": 52,
+   "place_id": "ChIJS0t8PG-pxIARsoGko5Mhtd0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJS0t8PG-pxIARsoGko5Mhtd0",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-13): no website, no street address; listed as 'Cleaners'. Found in the Colton house-cleaning search, but the listing pin and the reviewers place it in the mountains (Lake Arrowhead, Crestline, Running Springs), so the city is Lake Arrowhead. Reviewers name Christina and her husband.",
+   "site": {
+    "folder": "christinas-housekeeping",
+    "short": "Christina's Housekeeping",
+    "mark": "Christina's",
+    "word": "Christina's",
+    "kicker": "House & cabin cleaning · Lake Arrowhead area",
+    "h1": [
+     "Cabins and rentals,",
+     "ready for guests."
+    ],
+    "lede": "Christina, her husband and their crew clean homes, cabins and vacation rentals. Google reviewers mention cabins in Lake Arrowhead, Crestline and Running Springs, and praise the thoroughness, prompt replies and fair pricing.",
+    "area": "Comes to you",
+    "hours": [
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM"
+    ],
+    "svc_title": "Cabins, rentals and homes.",
+    "services": [
+     [
+      "Vacation-rental cleaning",
+      "'Renting' comes up in 9 Google reviews, 'rental cleaning' in 4."
+     ],
+     [
+      "House cleaning",
+      "Mentioned in 9 reviews; one home was cleaned to list it for sale."
+     ],
+     [
+      "Cabin cleaning",
+      "Reviewers' cabins are in Lake Arrowhead, Crestline and Running Springs."
+     ]
+    ],
+    "photos": [
+     [
+      9056703,
+      "A cozy wooden cabin interior"
+     ],
+     [
+      9788329,
+      "Hands making a bed with white linens"
+     ]
+    ],
+    "quotes": [
+     [
+      "Melissa",
+      "Her team did a great job cleaning and making everything spotless."
+     ],
+     [
+      "Orian",
+      "Christina is reliable, has great communication and shows up on time!"
+     ],
+     [
+      "Tom",
+      "communicates promptly when the house is clean and ready for our guests."
+     ],
+     [
+      "Ashley",
+      "Hard working, always on time, very personable, reasonable rates"
+     ],
+     [
+      "David",
+      "The house looks amazing!"
+     ]
+    ],
+    "look": 105
+   }
   }
  ]
 }
