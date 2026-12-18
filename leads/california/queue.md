@@ -34,11 +34,11 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] taqueria in Rialto, CA
 - [x] bakery in Rialto, CA
 - [x] barber shop in Rialto, CA
-- [ ] nail salon in Rialto, CA
-- [ ] hair salon in Rialto, CA
+- [x] nail salon in Rialto, CA
+- [x] hair salon in Rialto, CA
 
 ## Colton
-- [ ] auto repair in Colton, CA
+- [x] auto repair in Colton, CA
 - [ ] auto body shop in Colton, CA
 - [ ] tire shop in Colton, CA
 - [ ] landscaping in Colton, CA

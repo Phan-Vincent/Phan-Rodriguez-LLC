@@ -15620,6 +15620,2321 @@
    "priority": "Medium",
    "status": "new",
    "added": "2026-12-18"
+  },
+  {
+   "id": 669,
+   "name": "Lucien Nail & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "280 W Baseline Rd",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 1072,
+   "place_id": "ChIJAYCvsexNw4ARnbVhwjUC_nw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJAYCvsexNw4ARnbVhwjUC_nw",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 670,
+   "name": "Magic Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "364 S Riverside Ave",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 320,
+   "place_id": "ChIJ6f9KqF1Nw4ARTJcVm0Q5BOg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ6f9KqF1Nw4ARTJcVm0Q5BOg",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 671,
+   "name": "Dorita's Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "202 N Riverside Ave Suite C",
+   "phone": "(909) 838-7363",
+   "rating": 4.8,
+   "reviews": 93,
+   "place_id": "ChIJA79wx4lNw4ARYBu-1wpMF_s",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJA79wx4lNw4ARYBu-1wpMF_s",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Skipped Dec 18 (CA-11): the listing shows a website, doritasnails.com."
+  },
+  {
+   "id": 672,
+   "name": "Renaissance Nail & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "1175 Renaissance Pkwy Unit 630",
+   "phone": "",
+   "rating": 3.6,
+   "reviews": 341,
+   "place_id": "ChIJmZrbtCpNw4AR6GE269bque0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJmZrbtCpNw4AR6GE269bque0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 673,
+   "name": "Serena Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "625 S Riverside Ave N",
+   "phone": "(909) 874-0125",
+   "rating": 4.5,
+   "reviews": 175,
+   "place_id": "ChIJk8SnpFtNw4ARYWlg7nWR7IU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJk8SnpFtNw4ARYWlg7nWR7IU",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-11): the listing links a Facebook page only, no website. Reviewers name Emily, Nhu and Nancy. Topics friendly staff (40), relaxing atmosphere (10), sweet staff (5), same day appointment (2), last-minute appointments (2), acrylic nails (2).",
+   "site": {
+    "folder": "serena-nails",
+    "short": "Serena Nails",
+    "mark": "Serena",
+    "word": "Serena",
+    "kicker": "Nail salon · S Riverside Ave, Rialto",
+    "h1": [
+     "Your nail vision,",
+     "done with care."
+    ],
+    "lede": "A nail salon on South Riverside Avenue in Rialto, open Monday to Saturday. 'Friendly staff' comes up in 40 Google reviews, and reviewers name Emily, Nhu and Nancy for acrylics, fills and builder gel.",
+    "street": "625 S Riverside Ave N",
+    "zip": "92376",
+    "hours": [
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Sets, fills, designs.",
+    "services": [
+     [
+      "Acrylic sets and fills",
+      "Both come up in Google reviews."
+     ],
+     [
+      "Designs",
+      "Reviewers bring detailed nail designs to life here."
+     ],
+     [
+      "Builder gel and dip",
+      "Reviewers mention builder gel repairs and dip manicures."
+     ],
+     [
+      "Same-day appointments",
+      "Mentioned in 2; call ahead."
+     ]
+    ],
+    "photos": [
+     [
+      16363473,
+      "A beautician applying nail extensions"
+     ],
+     [
+      28712961,
+      "Hands with elegant acrylic nails"
+     ]
+    ],
+    "quotes": [
+     [
+      "Jocelyne",
+      "they're always able to make my visions come to life."
+     ],
+     [
+      "Gia",
+      "Had a great calming experience"
+     ],
+     [
+      "Vanessa",
+      "Nancy is such a great nail tech."
+     ],
+     [
+      "Jeanette",
+      "Emily always executes exactly what I want."
+     ],
+     [
+      "Emily",
+      "they're fantastic with children!!!!"
+     ]
+    ],
+    "call_label": "Call the salon",
+    "look": 88
+   }
+  },
+  {
+   "id": 674,
+   "name": "5 Points Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "509 S Riverside Ave",
+   "phone": "",
+   "rating": 3.8,
+   "reviews": 84,
+   "place_id": "ChIJwdUTeVxNw4AROuDV0eKB88o",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJwdUTeVxNw4AROuDV0eKB88o",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 675,
+   "name": "Summer Nails & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "935 W Foothill Blvd",
+   "phone": "(909) 961-2333",
+   "rating": 4.4,
+   "reviews": 105,
+   "place_id": "ChIJbfBHZwxNw4ARJDweQQJ5pzw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbfBHZwxNw4ARJDweQQJ5pzw",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-11): no website on the listing. Reviewers name Janet and Ivan. Topics friendly staff (18), pedicure (9), toes (6), cleanliness (6), sweet staff (5), manicures (4), appointment required (2). Two 1-star reviews (a full set, a long wait).",
+   "site": {
+    "folder": "summer-nails-spa",
+    "short": "Summer Nails & Spa",
+    "mark": "Summer",
+    "word": "Summer",
+    "kicker": "Nail salon · W Foothill Blvd, Rialto",
+    "h1": [
+     "Pedicures and",
+     "a quick appointment."
+    ],
+    "lede": "A nail salon and spa on West Foothill Boulevard in Rialto, open until 7 PM on weekdays. 'Friendly staff' comes up in 18 Google reviews and pedicures in 9; reviewers say to ask for Janet.",
+    "street": "935 W Foothill Blvd",
+    "zip": "92376",
+    "hours": [
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 5:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Hands and feet.",
+    "services": [
+     [
+      "Pedicures",
+      "Mentioned in 9 Google reviews."
+     ],
+     [
+      "Manicures and full sets",
+      "Mentioned in 4; reviewers bring nail art ideas."
+     ],
+     [
+      "Appointments",
+      "Reviewers say they call and get in quickly; 2 say an appointment is needed."
+     ]
+    ],
+    "photos": [
+     [
+      34930135,
+      "A woman receiving a pedicure"
+     ],
+     [
+      34930151,
+      "A nail technician doing a manicure"
+     ]
+    ],
+    "quotes": [
+     [
+      "Lizet",
+      "Janet did my nail and pedicure and she was the sweetest!"
+     ],
+     [
+      "Eric",
+      "Ask for Janet. So far the best I've had in Rialto!"
+     ],
+     [
+      "Rich",
+      "We call and always get an appointment quickly."
+     ],
+     [
+      "Jazmin",
+      "Excellent customer service never busy always take their time"
+     ],
+     [
+      "Jhaniya",
+      "they never do us wrong!"
+     ]
+    ],
+    "call_label": "Call the salon",
+    "look": 90
+   }
+  },
+  {
+   "id": 676,
+   "name": "Rainbow Nails & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "583 E Foothill Blvd",
+   "phone": "(909) 820-4964",
+   "rating": 4.3,
+   "reviews": 173,
+   "place_id": "ChIJM_BZn51Sw4AR40V7OK6EOr0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJM_BZn51Sw4AR40V7OK6EOr0",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-18",
+   "note": "Skipped Dec 18 (CA-11): the listing shows a placeyes.top directory page as its website (same rule as Diamond Nail Shop's www-cafe.com page)."
+  },
+  {
+   "id": 677,
+   "name": "T & M Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "1424 W Foothill Blvd # B",
+   "phone": "",
+   "rating": 3.5,
+   "reviews": 107,
+   "place_id": "ChIJA8y7UAZNw4ARl397M8XT_Zk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJA8y7UAZNw4ARl397M8XT_Zk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 678,
+   "name": "Angel nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "204 E Baseline Rd",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 164,
+   "place_id": "ChIJQ2e1YoFNw4ARea4vRUi8X7c",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJQ2e1YoFNw4ARea4vRUi8X7c",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 679,
+   "name": "Kelly Nails & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "1613 S Riverside Ave # C",
+   "phone": "",
+   "rating": 3.4,
+   "reviews": 136,
+   "place_id": "ChIJW1FzNKyy3IAR8bgrb2KVJCM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJW1FzNKyy3IAR8bgrb2KVJCM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 680,
+   "name": "Diana Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "1134 Riverside Ave",
+   "phone": "",
+   "rating": 3.5,
+   "reviews": 202,
+   "place_id": "ChIJX3CFp4NNw4AR0XrLASVWMUk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJX3CFp4NNw4AR0XrLASVWMUk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 681,
+   "name": "IT GIRL SUITES Beauty Salon",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "1244 W Baseline Rd Unit C",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 51,
+   "place_id": "ChIJ7-Jz6htNw4AR0Iksz_b9OK4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ7-Jz6htNw4AR0Iksz_b9OK4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 682,
+   "name": "T-Nails & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "1061 Bloomington Ave",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 165,
+   "place_id": "ChIJ3XTqdTRNw4ARL7FqDLMmNjs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ3XTqdTRNw4ARL7FqDLMmNjs",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 683,
+   "name": "Queen Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "250 W Foothill Blvd",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 94,
+   "place_id": "ChIJZRIbdXBNw4ARKFpOak68RJI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJZRIbdXBNw4ARKFpOak68RJI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 684,
+   "name": "Expo Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "2026 N Riverside Ave",
+   "phone": "",
+   "rating": 3.7,
+   "reviews": 37,
+   "place_id": "ChIJfYl1x_JNw4ARvDb0vyXhGsM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJfYl1x_JNw4ARvDb0vyXhGsM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 685,
+   "name": "Beauty Zone by Jandary",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "118 Riverside Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJB5obbgBNw4ARNWbopG7yg9I",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJB5obbgBNw4ARNWbopG7yg9I",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 686,
+   "name": "SimplyJusMe",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "531 N Beechwood Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJw3dsCDNNw4ARagK25WhxqEM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJw3dsCDNNw4ARagK25WhxqEM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 687,
+   "name": "sammy's nail art",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "210 Beechwood Ave #478",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 5,
+   "place_id": "ChIJ78Z432lNw4ARTkZkTYSAXAU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ78Z432lNw4ARTkZkTYSAXAU",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 688,
+   "name": "Bebe Nails & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "1270 Foothill Blvd G",
+   "phone": "",
+   "rating": 3.2,
+   "reviews": 99,
+   "place_id": "ChIJzViNkwhNw4ARZA3LlSRAEpU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJzViNkwhNw4ARZA3LlSRAEpU",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 689,
+   "name": "Fill'in My Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "114 N Riverside Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJ5-8VVHhNw4ARLWQK_hSYsrs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ5-8VVHhNw4ARLWQK_hSYsrs",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 690,
+   "name": "Sunrise Nails & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "373 East Foothill Boulevard",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 130,
+   "place_id": "ChIJDVhdnUwxw4ARlxYmOebvuBo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJDVhdnUwxw4ARlxYmOebvuBo",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 691,
+   "name": "Perfect Nails & Hair",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Rialto",
+   "address": "576 W Foothill Blvd",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJSe8-TRpNw4AR2icKefpu_XA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSe8-TRpNw4AR2icKefpu_XA",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 692,
+   "name": "House of Aesthetics",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "288 N Riverside Ave",
+   "phone": "",
+   "rating": 3.9,
+   "reviews": 7,
+   "place_id": "ChIJe1NIVStNw4AR19iXfqlr1j0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJe1NIVStNw4AR19iXfqlr1j0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 693,
+   "name": "A Fresh Start Beauty Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "105 S Riverside Ave",
+   "phone": "(909) 562-0463",
+   "rating": 4.6,
+   "reviews": 140,
+   "place_id": "ChIJtwq0VmZNw4ARAhSB0v7sWDs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJtwq0VmZNw4ARAhSB0v7sWDs",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-11): no website and no hours on the listing. Listed as Beauty salon. Reviewers name Ramona (Mona) for hair and 'Reddz Nailz' for nails. Topics hair styling (13), locs (8), comfortable atmosphere (7), pleasant staff (4), silk press (3), healthy hair (3). One 1-star review about a long appointment.",
+   "site": {
+    "folder": "a-fresh-start-beauty-salon",
+    "short": "A Fresh Start Beauty Salon",
+    "mark": "Fresh Start",
+    "word": "Fresh Start",
+    "kicker": "Beauty salon · S Riverside Ave, Rialto",
+    "h1": [
+     "Locs, silk press,",
+     "and Ramona's touch."
+    ],
+    "lede": "A beauty salon on South Riverside Avenue in Rialto. 'Hair styling' comes up in 13 Google reviews and locs in 8; reviewers name Ramona for cuts, sew-ins and silk presses, and say she brought their hair back to health.",
+    "street": "105 S Riverside Ave",
+    "zip": "92376",
+    "hours": null,
+    "hours_note": "No hours are listed on Google. Call to ask.",
+    "svc_title": "Styling, locs, care.",
+    "services": [
+     [
+      "Locs",
+      "Mentioned in 8 Google reviews."
+     ],
+     [
+      "Silk press and sew-ins",
+      "A silk press comes up in 3; a reviewer had a sew-in install."
+     ],
+     [
+      "Healthy hair",
+      "Mentioned in 3; reviewers say Ramona saved their hair."
+     ],
+     [
+      "Nails",
+      "Reviewers also get their nails done here."
+     ]
+    ],
+    "photos": [
+     [
+      18523828,
+      "A stylist styling a client's locs"
+     ],
+     [
+      36808843,
+      "A hairdresser styling locs"
+     ]
+    ],
+    "quotes": [
+     [
+      "Jennifer",
+      "Ramona is truly a hair goddess."
+     ],
+     [
+      "Patrice",
+      "She's professional & a great communicator!"
+     ],
+     [
+      "Renee",
+      "Ramona made me feel welcome."
+     ],
+     [
+      "Zenesia",
+      "She hears my vision and gives me what I want"
+     ],
+     [
+      "Janae",
+      "She's Personable and KNOWS hair"
+     ]
+    ],
+    "call_label": "Call the salon",
+    "look": 94
+   }
+  },
+  {
+   "id": 694,
+   "name": "Alys Beauty Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "420 S Riverside Ave Unit 105",
+   "phone": "(909) 874-0626",
+   "rating": 4.8,
+   "reviews": 82,
+   "place_id": "ChIJuyU5VlxNw4ARi7SUkf3PCmo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJuyU5VlxNw4ARi7SUkf3PCmo",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-11): no website on the listing. Listed as Beauty salon. Reviewers name Judith (highlights) and Raisa; one says the stylist is bilingual. Topics haircut (19), hair dye (5), curtain bangs (2), long layers (2). Two 1-star reviews about how they were treated.",
+   "site": {
+    "folder": "alys-beauty-salon",
+    "short": "Alys Beauty Salon",
+    "mark": "Alys",
+    "word": "Alys",
+    "kicker": "Beauty salon · S Riverside Ave, Rialto",
+    "h1": [
+     "Cut, color and",
+     "Judith's highlights."
+    ],
+    "lede": "A neighborhood beauty salon on South Riverside Avenue in Rialto, open Monday to Saturday. 'Haircut' comes up in 19 Google reviews and hair dye in 5; reviewers bring their daughters and name Judith for highlights.",
+    "street": "420 S Riverside Ave Unit 105",
+    "zip": "92376",
+    "hours": [
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "9:00 AM – 5:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Cuts, color, layers.",
+    "services": [
+     [
+      "Haircuts",
+      "Mentioned in 19 Google reviews, including curtain bangs and long layers."
+     ],
+     [
+      "Color and highlights",
+      "Hair dye comes up in 5; reviewers ask for Judith."
+     ],
+     [
+      "Kids and family",
+      "'Kid-friendly' comes up in 2; reviewers bring their daughters."
+     ]
+    ],
+    "photos": [
+     [
+      29555469,
+      "A hairdresser applying foil highlights"
+     ],
+     [
+      23349912,
+      "A hairdresser combing wet hair"
+     ]
+    ],
+    "quotes": [
+     [
+      "Pam",
+      "I go to Judith for my highlights every single time!!"
+     ],
+     [
+      "Nancy",
+      "they always leave my hair looking stunning!"
+     ],
+     [
+      "Samantha",
+      "Very good service; I loved my haircut."
+     ],
+     [
+      "Truly",
+      "Not only did they gladly take me in the same day"
+     ],
+     [
+      "Gladys",
+      "I bring my daughter here to cut and straighten her hair."
+     ]
+    ],
+    "call_label": "Call the salon",
+    "look": 84
+   }
+  },
+  {
+   "id": 695,
+   "name": "Prescilla's Beauty Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "162 S Riverside Ave",
+   "phone": "(909) 421-8310",
+   "rating": 4.7,
+   "reviews": 63,
+   "place_id": "ChIJ82jTq2dNw4ARK60b-49jZSk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ82jTq2dNw4ARK60b-49jZSk",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-11): no website on the listing. Listed as Beauty salon. Reviewers name Nelly (Nelida), Rosie and Elena (Nena). Topics haircut (8), hair (4), hair color (3), hair styling (3), blonde hair (2). One 1-star review says the price at the shop was higher than the phone quote.",
+   "site": {
+    "folder": "prescillas-beauty-salon",
+    "short": "Prescilla's Beauty Salon",
+    "mark": "Prescilla's",
+    "word": "Prescilla's",
+    "kicker": "Beauty salon · S Riverside Ave, Rialto",
+    "h1": [
+     "Blonde, done right.",
+     "Ask for Nelly."
+    ],
+    "lede": "A beauty salon on South Riverside Avenue in Rialto, open Tuesday to Saturday. Google reviewers come for cuts, color and highlights, and name Nelly, Rosie and Elena; some have been coming for ten years or more.",
+    "street": "162 S Riverside Ave",
+    "zip": "92376",
+    "hours": [
+     "Closed",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "8:00 AM – 5:30 PM",
+     "Closed"
+    ],
+    "svc_title": "Color, cuts, styling.",
+    "services": [
+     [
+      "Blonde and color",
+      "Reviewers go blonde with Nelly; hair color comes up in 3 Google reviews."
+     ],
+     [
+      "Highlights",
+      "Reviewers mention caramel and chocolate highlights with Rosie."
+     ],
+     [
+      "Haircuts",
+      "Mentioned in 8."
+     ]
+    ],
+    "photos": [
+     [
+      7440065,
+      "A hairstylist combing blonde hair"
+     ],
+     [
+      8468038,
+      "A hairstylist applying hair dye"
+     ]
+    ],
+    "quotes": [
+     [
+      "Itzel",
+      "Nelly is awesome and I highly recommend her services!!"
+     ],
+     [
+      "Lupe",
+      "She ALWAYS gets my hair blonde how I want it."
+     ],
+     [
+      "Leonardo",
+      "Elena (Nena) best hairstylist I've ever had."
+     ],
+     [
+      "Lv",
+      "Love the way Rosie does my hair."
+     ],
+     [
+      "Ray",
+      "got me in quick so friendly as well"
+     ]
+    ],
+    "call_label": "Call the salon",
+    "look": 86
+   }
+  },
+  {
+   "id": 696,
+   "name": "House of Style",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "444 E Foothill Blvd Ste D",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 29,
+   "place_id": "ChIJfUeqjmJNw4ARA4HuMpmFlNk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJfUeqjmJNw4ARA4HuMpmFlNk",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 697,
+   "name": "Coy S Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "1613 S Riverside Ave",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 71,
+   "place_id": "ChIJW1FzNKyy3IAR1ho-41liKwc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJW1FzNKyy3IAR1ho-41liKwc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 698,
+   "name": "Hair Over Heels Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "140 S Riverside Ave",
+   "phone": "",
+   "rating": 3.9,
+   "reviews": 53,
+   "place_id": "ChIJDbTyVGZNw4ARbpmJn0GsgRs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJDbTyVGZNw4ARbpmJn0GsgRs",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 699,
+   "name": "Maggi's Beauty and Barber Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "306 E Foothill Blvd",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 92,
+   "place_id": "ChIJYyiCPmNNw4ARvhbomliOm1M",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJYyiCPmNNw4ARvhbomliOm1M",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 700,
+   "name": "Genesis Beauty Studio",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "224 S Palm Ave",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 23,
+   "place_id": "ChIJfRCY2WdNw4ARYBsUGZATv3c",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJfRCY2WdNw4ARYBsUGZATv3c",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 701,
+   "name": "Lizz Beauty Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "2715 E Foothill Blvd suite #9",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 25,
+   "place_id": "ChIJY18B25tSw4ARBV9-hsS0YNM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJY18B25tSw4ARBV9-hsS0YNM",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 702,
+   "name": "Hair By Reny's",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "303 E Foothill Blvd # H",
+   "phone": "(909) 820-1537",
+   "rating": 4.6,
+   "reviews": 78,
+   "place_id": "ChIJ8SU3EWNNw4ARXRkeJOexTSk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ8SU3EWNNw4ARXRkeJOexTSk",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-11): no website on the listing. Listed as Beauty salon; reviewers name Hernando (barber), Maria, Olga and Maribel. Topics barber (13), great cuts (6), eyebrow trim (3), beard trim (2), kid's haircuts (2), women's haircuts (2). One reviewer calls it Remy's Barber & Beauty Services.",
+   "site": {
+    "folder": "hair-by-renys",
+    "short": "Hair By Reny's",
+    "mark": "Reny's",
+    "word": "Reny's",
+    "kicker": "Barber & beauty · E Foothill Blvd, Rialto",
+    "h1": [
+     "Cuts for him, her",
+     "and the kids."
+    ],
+    "lede": "A barber and beauty salon on East Foothill Boulevard in Rialto, open seven days a week. 'Barber' comes up in 13 Google reviews; reviewers name Hernando for cuts, beards and brows, and Olga, Maria and Maribel for styles and perms.",
+    "street": "303 E Foothill Blvd # H",
+    "zip": "92376",
+    "hours": [
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "9:00 AM – 5:00 PM",
+     "10:00 AM – 5:00 PM"
+    ],
+    "svc_title": "Barber and beauty.",
+    "services": [
+     [
+      "Haircuts",
+      "'Great cuts' comes up in 6 Google reviews; men's, women's and kids' cuts are all mentioned."
+     ],
+     [
+      "Beards and brows",
+      "Beard trims and eyebrow shaping come up in reviews."
+     ],
+     [
+      "Styles and perms",
+      "A reviewer had a cut, style and perm with Olga."
+     ]
+    ],
+    "photos": [
+     [
+      4625629,
+      "A haircut and beard grooming session"
+     ],
+     [
+      39559309,
+      "A smiling man getting a haircut"
+     ]
+    ],
+    "quotes": [
+     [
+      "Lizbeth",
+      "Hernando is amazing with kids!"
+     ],
+     [
+      "Luis",
+      "he's always courteous and professional. Highly recommended."
+     ],
+     [
+      "Yavé",
+      "Very professional, attentive, and precise."
+     ],
+     [
+      "Josie",
+      "Reasonable prices for great professional hair services!"
+     ],
+     [
+      "Monica",
+      "understood exactly what I wanted.. she delivered!!"
+     ]
+    ],
+    "call_label": "Call the salon",
+    "look": 92
+   }
+  },
+  {
+   "id": 703,
+   "name": "Diamond Beauty Studio",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "314 S Riverside Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 14,
+   "place_id": "ChIJ_TgxA-ZNw4ARWP2qWWxnPWw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_TgxA-ZNw4ARWP2qWWxnPWw",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 704,
+   "name": "Magy Beauty Salon & Barber",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "380 W Foothill Blvd",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 5,
+   "place_id": "ChIJGTl9ynFNw4ARtkttDuKmdJU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJGTl9ynFNw4ARtkttDuKmdJU",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 705,
+   "name": "Bailey's Hair Design",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "720 Bloomington Ave Ste A",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 27,
+   "place_id": "ChIJV20QNEhNw4AR6mitUiYg3wo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJV20QNEhNw4AR6mitUiYg3wo",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 706,
+   "name": "L&S African hair braiding",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "1410 W Foothill Blvd",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 166,
+   "place_id": "ChIJKZsDC7pNw4ARdq9MgBNjIBg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJKZsDC7pNw4ARdq9MgBNjIBg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 707,
+   "name": "Forever Young Hair Studio",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "576 W Foothill Blvd",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 12,
+   "place_id": "ChIJcUATIgBNw4AR7qANvVHKcrk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJcUATIgBNw4AR7qANvVHKcrk",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 708,
+   "name": "Studio mv5 hairsalon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "378 S Riverside Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 5,
+   "place_id": "ChIJX0lv9aBNw4ARyH6P9AFvR0Q",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJX0lv9aBNw4ARyH6P9AFvR0Q",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 709,
+   "name": "Advanced Aesthetics",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "1436 N Ayala Dr Ste A B",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 7,
+   "place_id": "ChIJnxGiy7tNw4AR_fBJwQA6NDM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJnxGiy7tNw4AR_fBJwQA6NDM",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 710,
+   "name": "Henry's haircut salon",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "429 S Riverside Ave",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 5,
+   "place_id": "ChIJfUjj_7FNw4ARoqOYnvPBDo4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJfUjj_7FNw4ARoqOYnvPBDo4",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 711,
+   "name": "Alphonsine African Hair Braiding",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "1745 Eagle Rd",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 33,
+   "place_id": "ChIJzyvSlYxNw4ARTIf-RNjjm_Y",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJzyvSlYxNw4ARTIf-RNjjm_Y",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 712,
+   "name": "Sil's Barber & Beauty Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "755 E Foothill Blvd",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 14,
+   "place_id": "ChIJZVlxbZxSw4ARF8taQJEzjOs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJZVlxbZxSw4ARF8taQJEzjOs",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 713,
+   "name": "Sunrise Barber & Beauty Salon",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "251 E Baseline Rd",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 39,
+   "place_id": "ChIJWV2Be4FNw4ARKXyDGYJBP30",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJWV2Be4FNw4ARKXyDGYJBP30",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 714,
+   "name": "Fade Inn Barber Shop #5",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "547 S Riverside Ave",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 50,
+   "place_id": "ChIJtWuwlmlNw4ARaP3cZOPO8FE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJtWuwlmlNw4ARaP3cZOPO8FE",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 715,
+   "name": "D’Colores Barber & Beauty Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "881 E Foothill Blvd # A",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 18,
+   "place_id": "ChIJ20Lb4jJTw4ARE00XIaEEwcI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ20Lb4jJTw4ARE00XIaEEwcI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 716,
+   "name": "Belen Beauty Salon and Barber",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "259 Bloomington Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 4,
+   "place_id": "ChIJ9eGa2IlNw4ARRtN9RXHkmK0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ9eGa2IlNw4ARRtN9RXHkmK0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 717,
+   "name": "Nadine african hair braiding",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "1374 W Foothill Blvd",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 28,
+   "place_id": "ChIJaQ2JGY1Tw4AR3N571YeEvsA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJaQ2JGY1Tw4AR3N571YeEvsA",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 718,
+   "name": "Shekinah Beauty & Barber Shop",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "576 W Foothill Blvd Ste 5047",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 21,
+   "place_id": "ChIJN-RFBHBNw4ARozaQhAgSiw4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJN-RFBHBNw4ARozaQhAgSiw4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 719,
+   "name": "Star Haircuts",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Rialto",
+   "address": "519 Foothill Blvd # F",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 23,
+   "place_id": "ChIJ2yVDI3JNw4ARP0JLFx4LlSY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ2yVDI3JNw4ARP0JLFx4LlSY",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 720,
+   "name": "Brian's Barber Beauty Salon",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Rialto",
+   "address": "409 S Riverside Ave",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 7,
+   "place_id": "ChIJVXxqV1xNw4AR6ZrK6zWlFb0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJVXxqV1xNw4AR6ZrK6zWlFb0",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 721,
+   "name": "Colton Orozco Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "1288 N Mt Vernon Ave",
+   "phone": "(909) 872-1940",
+   "rating": 4.9,
+   "reviews": 44,
+   "place_id": "ChIJafJbu5Kt3IARkEqAqPPiGwc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJafJbu5Kt3IARkEqAqPPiGwc",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-11): no website on the listing. Reviewers name Alan and his dad. Topics honest mechanics (4), honest people (4), customer care (3), no unnecessary work (2). One 1-star review disputes a brake quote.",
+   "site": {
+    "folder": "colton-orozco-auto-repair",
+    "short": "Colton Orozco Auto Repair",
+    "mark": "Orozco",
+    "word": "Orozco",
+    "kicker": "Auto repair · N Mt Vernon Ave, Colton",
+    "h1": [
+     "Honest mechanics,",
+     "no extra work."
+    ],
+    "lede": "A family auto repair shop on North Mount Vernon Avenue in Colton, open weekdays and Saturday mornings. Google reviewers call it honest and fairly priced, and say Alan and his dad are good at finding what's wrong.",
+    "street": "1288 N Mt Vernon Ave",
+    "zip": "92324",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 1:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Find it, fix it, fairly.",
+    "services": [
+     [
+      "Diagnostics",
+      "A reviewer says they found a noise's cause within minutes."
+     ],
+     [
+      "Oil changes",
+      "A reviewer mentions an oil change on a Honda Civic."
+     ],
+     [
+      "General repairs",
+      "'No unnecessary work' and 'honest mechanics' come up in Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      8985618,
+      "A mechanic inspecting a car's underside in a workshop"
+     ],
+     [
+      8986036,
+      "A mechanic using a light to inspect a car's undercarriage"
+     ]
+    ],
+    "quotes": [
+     [
+      "Joel",
+      "Rare to find honest and friendly mechanics"
+     ],
+     [
+      "Rick",
+      "they found problem with in minutes fair price"
+     ],
+     [
+      "Diane",
+      "Honest, good mechanical work!"
+     ],
+     [
+      "Maria",
+      "really nice and good at diagnosing what was wrong"
+     ],
+     [
+      "Karicza",
+      "Orozco Auto Repair has become my go-to mechanic shop."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 83
+   }
+  },
+  {
+   "id": 722,
+   "name": "Oscar's Auto Care & Smog Services",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "1315 N Mt Vernon Ave B",
+   "phone": "(909) 370-2817",
+   "rating": 4.7,
+   "reviews": 101,
+   "place_id": "ChIJJ__T5des3IARW5Jo5iu6WAM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJ__T5des3IARW5Jo5iu6WAM",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-11): no website on the listing. Shares 1315 N Mt Vernon Ave with TWL #2 Tire Center. Reviewers name Oscar. Topics honest mechanic (6), tires (3), good communication (3), fair (3), same day repair (2), oil change (2).",
+   "site": {
+    "folder": "oscars-auto-care-smog",
+    "short": "Oscar's Auto Care & Smog Services",
+    "mark": "Oscar's",
+    "word": "Oscar's",
+    "kicker": "Auto repair & smog · N Mt Vernon Ave, Colton",
+    "h1": [
+     "Smog, brakes, oil.",
+     "Oscar explains it all."
+    ],
+    "lede": "An auto repair and smog shop on North Mount Vernon Avenue in Colton, open from 7 AM on weekdays. 'Honest mechanic' comes up in Google reviews, and reviewers say Oscar shows and explains what the car needs.",
+    "street": "1315 N Mt Vernon Ave B",
+    "zip": "92324",
+    "hours": [
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "8:00 AM – 2:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Smog and the rest.",
+    "services": [
+     [
+      "Smog checks",
+      "Reviewers mention fast smog checks and help getting a Jeep to pass."
+     ],
+     [
+      "Oil changes and brakes",
+      "Reviewers say they bring their cars for both."
+     ],
+     [
+      "Batteries and headlights",
+      "A reviewer had battery terminals and a headlight fixed."
+     ],
+     [
+      "Same-day repairs",
+      "'Same day repair' comes up in 2 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      32282232,
+      "A car battery with jumper cables attached"
+     ],
+     [
+      10959176,
+      "A polished car exhaust system"
+     ]
+    ],
+    "quotes": [
+     [
+      "Michael",
+      "Oscar is the best. Very honest and professional."
+     ],
+     [
+      "Christian",
+      "Fast smog checks and always double checks my cars"
+     ],
+     [
+      "Machel",
+      "Oscar helped me with my smog certification on my Jeep."
+     ],
+     [
+      "Ana",
+      "Prices are extremely fair."
+     ],
+     [
+      "Anthony",
+      "My 4RUNNER was fixed the same day"
+     ],
+     [
+      "Carmen",
+      "they treat you with kindness and respect."
+     ]
+    ],
+    "call_label": "Call Oscar's",
+    "look": 85
+   }
+  },
+  {
+   "id": 723,
+   "name": "Proshop Automotive Inc",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "1441 N La Cadena Dr",
+   "phone": "(909) 777-9000",
+   "rating": 4.6,
+   "reviews": 132,
+   "place_id": "ChIJlagp9ymt3IARo3TFXvgmSks",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJlagp9ymt3IARo3TFXvgmSks",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-11): no website on the listing. Weekdays only. Reviewers name Anabel at the front desk and call it family owned. Topics pricing (21), courteous staff (8), oil change (7), attention to detail (3), truck repair (2). One reviewer says prices run a bit higher than nearby shops.",
+   "site": {
+    "folder": "proshop-automotive",
+    "short": "Proshop Automotive",
+    "mark": "Proshop",
+    "word": "Proshop",
+    "kicker": "Auto repair · N La Cadena Dr, Colton",
+    "h1": [
+     "Trucks, cars,",
+     "straight answers."
+    ],
+    "lede": "A family-owned auto repair shop on North La Cadena Drive in Colton, open weekdays. Google reviewers say the staff are courteous and up front about cost, and name Anabel at the front desk.",
+    "street": "1441 N La Cadena Dr",
+    "zip": "92324",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Maintenance to major work.",
+    "services": [
+     [
+      "Routine maintenance",
+      "Oil changes come up in 7 Google reviews."
+     ],
+     [
+      "Truck repair",
+      "Reviewers mention fuel supply and power problems on trucks."
+     ],
+     [
+      "Brakes and alternators",
+      "Reviewers had rotors and an alternator done."
+     ]
+    ],
+    "photos": [
+     [
+      7541357,
+      "An auto mechanic working on an engine"
+     ],
+     [
+      7564863,
+      "A mechanic in overalls inspecting an engine"
+     ]
+    ],
+    "quotes": [
+     [
+      "Joey",
+      "Fast, friendly and professional service."
+     ],
+     [
+      "Christina",
+      "They are up front with cost and reasonable."
+     ],
+     [
+      "Carmen",
+      "Fixed my car in 4hours and had me on my way"
+     ],
+     [
+      "Jason",
+      "They didn't try to sell me on a bunch of parts"
+     ],
+     [
+      "Lydia",
+      "I have finally found an honest, worry free place"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 87
+   }
+  },
+  {
+   "id": 724,
+   "name": "Colton auto electric & repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "464 Fogg St",
+   "phone": "(909) 370-0328",
+   "rating": 4.5,
+   "reviews": 24,
+   "place_id": "ChIJLxMyvHGt3IARt7R82y6onrY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJLxMyvHGt3IARt7R82y6onrY",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 725,
+   "name": "Solis Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "499 E Laurel St",
+   "phone": "(909) 514-0078",
+   "rating": 4.4,
+   "reviews": 32,
+   "place_id": "ChIJA48cSiit3IAR3XyNPu01ybg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJA48cSiit3IAR3XyNPu01ybg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 726,
+   "name": "Trevago Auto",
+   "category": "Mechanic",
+   "family": "auto",
+   "city": "Colton",
+   "address": "1321 N Mt Vernon Ave Ste b",
+   "phone": "(909) 213-4942",
+   "rating": 5.0,
+   "reviews": 30,
+   "place_id": "ChIJ1bh6sDut3IARrgWEQGroPeE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ1bh6sDut3IARrgWEQGroPeE",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 727,
+   "name": "J & F Auto Repair LLC",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "375 W F St",
+   "phone": "(909) 433-9837",
+   "rating": 4.2,
+   "reviews": 22,
+   "place_id": "ChIJOdAtoDyt3IARVhRdc1V63oI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJOdAtoDyt3IARVhRdc1V63oI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 728,
+   "name": "A & G Serrano Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "1605 N Rancho Ave",
+   "phone": "(909) 514-0306",
+   "rating": 3.6,
+   "reviews": 30,
+   "place_id": "ChIJ0aVMLMtSw4ARtJcQrvOH-74",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ0aVMLMtSw4ARtJcQrvOH-74",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 729,
+   "name": "D&B Smog & Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "1263 N Mt Vernon Ave",
+   "phone": "(909) 824-1403",
+   "rating": 5.0,
+   "reviews": 7,
+   "place_id": "ChIJdYzXrnmt3IARsidRVPYWXq4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJdYzXrnmt3IARsidRVPYWXq4",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 730,
+   "name": "La Cadena Smog Check",
+   "category": "Smog inspection station",
+   "family": "auto",
+   "city": "Colton",
+   "address": "494 S La Cadena Dr",
+   "phone": "(909) 639-7002",
+   "rating": 4.9,
+   "reviews": 199,
+   "place_id": "ChIJAeUYEAyt3IARwgPxw9cJWDQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJAeUYEAyt3IARwgPxw9cJWDQ",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-11): no website on the listing. Listed as Smog inspection station. Reviewers name Jaime and call it family owned. Topics welcoming staff (14), free snacks (7), clean waiting room (6), no appointment needed (3), fast staff (3), honest staff (3), retest fee (2).",
+   "site": {
+    "folder": "la-cadena-smog-check",
+    "short": "La Cadena Smog Check",
+    "mark": "La Cadena",
+    "word": "La Cadena",
+    "kicker": "Smog check · S La Cadena Dr, Colton",
+    "h1": [
+     "In and out",
+     "in about 20 minutes."
+    ],
+    "lede": "A family smog check station on South La Cadena Drive in Colton, open from 8 AM Monday to Saturday. Google reviewers mention no appointment needed, a clean waiting room with snacks and water, and fast service from Jaime.",
+    "street": "494 S La Cadena Dr",
+    "zip": "92324",
+    "hours": [
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 2:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Smog checks, done fast.",
+    "services": [
+     [
+      "Smog checks",
+      "Reviewers say they were done in under 20 minutes."
+     ],
+     [
+      "No appointment",
+      "'No appointment needed' comes up in 3 Google reviews."
+     ],
+     [
+      "Waiting room",
+      "Clean, with free snacks and water; mentioned in 7."
+     ]
+    ],
+    "photos": [
+     [
+      8986031,
+      "A car exhaust system"
+     ],
+     [
+      27258913,
+      "A car exhaust pipe up close"
+     ]
+    ],
+    "quotes": [
+     [
+      "Victor",
+      "Honestly one of the fastest smog check places i've ever been to."
+     ],
+     [
+      "Rosalie",
+      "This is the nicest smog place I've been to."
+     ],
+     [
+      "Yareli",
+      "I was in and out in less than 20 minutes"
+     ],
+     [
+      "Anna",
+      "I did not need an appointment"
+     ],
+     [
+      "Jose",
+      "Jaime helped me and he was quick."
+     ]
+    ],
+    "call_label": "Call the station",
+    "look": 89
+   }
+  },
+  {
+   "id": 731,
+   "name": "Grande Auto Body",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "Colton",
+   "address": "761 Colton Ave",
+   "phone": "(909) 370-2526",
+   "rating": 4.8,
+   "reviews": 83,
+   "place_id": "ChIJ9R616CCt3IAR_Wd85ihRPsY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ9R616CCt3IAR_Wd85ihRPsY",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-11): no website on the listing. Reviewers name the owner, Lino, and call it a family business. Topics family owned business (8), honest work (5), paint job (4), attention to detail (4), paint match (3), fender skirts repair (2).",
+   "site": {
+    "folder": "grande-auto-body",
+    "short": "Grande Auto Body",
+    "mark": "Grande",
+    "word": "Grande",
+    "kicker": "Auto body · Colton Ave, Colton",
+    "h1": [
+     "Fenders fixed,",
+     "not just replaced."
+    ],
+    "lede": "A family-run auto body shop on Colton Avenue in Colton, open Monday to Saturday. Google reviewers name the owner, Lino, and mention honest work, matched paint and dents repaired that other shops wanted to replace.",
+    "street": "761 Colton Ave",
+    "zip": "92324",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 4:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Body, paint, lights.",
+    "services": [
+     [
+      "Collision and dents",
+      "Reviewers had fenders, bumpers and a passenger side repaired."
+     ],
+     [
+      "Paint and paint match",
+      "Paint jobs come up in 4 Google reviews, paint match in 3."
+     ],
+     [
+      "Lights",
+      "Reviewers had headlights and light assemblies installed."
+     ]
+    ],
+    "photos": [
+     [
+      10127189,
+      "A car with a dented body panel"
+     ],
+     [
+      24960483,
+      "A scratched car door up close"
+     ]
+    ],
+    "quotes": [
+     [
+      "Lisa",
+      "BEST BODY SHOP EVERRRR!!! Always answers the phone and is a family business."
+     ],
+     [
+      "Frank",
+      "Mom and pop shop i recommend!"
+     ],
+     [
+      "Eddie",
+      "Great family run operation."
+     ],
+     [
+      "Arturo",
+      "This place fixed my car like new"
+     ],
+     [
+      "Jesse",
+      "it looks good as new!"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 91
+   }
+  },
+  {
+   "id": 732,
+   "name": "Philly Smog Check",
+   "category": "Smog inspection station",
+   "family": "auto",
+   "city": "Colton",
+   "address": "602 N Mt Vernon Ave",
+   "phone": "(909) 835-2788",
+   "rating": 4.8,
+   "reviews": 63,
+   "place_id": "ChIJXbQfCYat3IAR6tQQDVw6J0M",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXbQfCYat3IAR6tQQDVw6J0M",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 733,
+   "name": "EZ Auto SMOG",
+   "category": "Smog inspection station",
+   "family": "auto",
+   "city": "Colton",
+   "address": "291 W H St C",
+   "phone": "(949) 813-5210",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJy6DHseGt3IARpjKR6AX2tpQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJy6DHseGt3IARpjKR6AX2tpQ",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 734,
+   "name": "BRAD'S MOBILE MASTER TECH SERVICE",
+   "category": "Mechanic",
+   "family": "auto",
+   "city": "Colton",
+   "address": "901 E Washington St",
+   "phone": "(951) 524-8027",
+   "rating": 4.1,
+   "reviews": 13,
+   "place_id": "ChIJaRYDyDyt3IARGtK0sQZ7Ou4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJaRYDyDyt3IARGtK0sQZ7Ou4",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 735,
+   "name": "Maldonado Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Colton",
+   "address": "370 S La Cadena Dr",
+   "phone": "(909) 550-3289",
+   "rating": 4.8,
+   "reviews": 103,
+   "place_id": "ChIJF04X9hmt3IARA_1Gg_Mfhic",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJF04X9hmt3IARA_1Gg_Mfhic",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-18",
+   "note": "Researched Dec 18 (CA-11): no website on the listing. Open seven days. Reviewers call it family owned. Topics used tires (7), tire selection (5), Michelin tires (3), tire balancing (3), courteous staff (3), speed (3), early opening hours (2).",
+   "site": {
+    "folder": "maldonado-tires",
+    "short": "Maldonado Tires",
+    "mark": "Maldonado",
+    "word": "Maldonado",
+    "kicker": "Tire shop · S La Cadena Dr, Colton",
+    "h1": [
+     "Used tires in stock,",
+     "mounted in minutes."
+    ],
+    "lede": "A family-owned tire shop on South La Cadena Drive in Colton, open seven days a week. Google reviewers mention a wide selection of used tires, including Michelins, and tires mounted and balanced in about 20 minutes.",
+    "street": "370 S La Cadena Dr",
+    "zip": "92324",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 3:00 PM",
+     "9:00 AM – 2:00 PM"
+    ],
+    "svc_title": "Tires, fast.",
+    "services": [
+     [
+      "Used tires",
+      "Mentioned in 7 Google reviews; selection in 5."
+     ],
+     [
+      "Mounting and balancing",
+      "Balancing comes up in 3; reviewers say it took minutes."
+     ],
+     [
+      "Installs",
+      "A reviewer had tires bought elsewhere installed."
+     ],
+     [
+      "Hard-to-find sizes",
+      "A reviewer suggests calling ahead for low-profile sizes."
+     ]
+    ],
+    "photos": [
+     [
+      34642048,
+      "A mechanic repairing a tire in a workshop"
+     ],
+     [
+      38448743,
+      "A pile of used tires"
+     ]
+    ],
+    "quotes": [
+     [
+      "Emanuel",
+      "Definitely Colton's tire spot"
+     ],
+     [
+      "Ray",
+      "They had the tires mounted and balanced in 20 mins!"
+     ],
+     [
+      "Rick",
+      "Maldonado's had plenty in stock."
+     ],
+     [
+      "Monica",
+      "We are always in and out"
+     ],
+     [
+      "Patrick",
+      "if need tire fast this is the place"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 93
+   }
+  },
+  {
+   "id": 736,
+   "name": "Colton Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Colton",
+   "address": "399 W Valley Blvd",
+   "phone": "(909) 219-5175",
+   "rating": 4.3,
+   "reviews": 115,
+   "place_id": "ChIJ5eaSDU6t3IARNEgb6f41xZg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ5eaSDU6t3IARNEgb6f41xZg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 737,
+   "name": "Hans Automotive",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "370 E F St",
+   "phone": "(909) 824-9010",
+   "rating": 5.0,
+   "reviews": 14,
+   "place_id": "ChIJPfW6kSGt3IARyO1DQzSKsU8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPfW6kSGt3IARyO1DQzSKsU8",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 738,
+   "name": "B&A Auto sales",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "814 Colton Ave",
+   "phone": "(909) 777-0057",
+   "rating": 4.5,
+   "reviews": 13,
+   "place_id": "ChIJMTMQMZKt3IARiUPPp-U56Os",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJMTMQMZKt3IARiUPPp-U56Os",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 739,
+   "name": "FUTURE HYBRIDS AUTO REPAIR LLC.",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "481 E Laurel St",
+   "phone": "(909) 284-3219",
+   "rating": 3.6,
+   "reviews": 28,
+   "place_id": "ChIJB0cAzQ-t3IAR4qZdhMCE660",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJB0cAzQ-t3IAR4qZdhMCE660",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 740,
+   "name": "Inland Empire Tire Services",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Colton",
+   "address": "498a S La Cadena Dr",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 36,
+   "place_id": "ChIJKXNQpJit3IAR91uVQnWgbN0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJKXNQpJit3IAR91uVQnWgbN0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 741,
+   "name": "Los 2 Hermanos Truck N Auto",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "1388 N La Cadena Dr",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 15,
+   "place_id": "ChIJ5VRuvimt3IAR-i80AS2vvsA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ5VRuvimt3IAR-i80AS2vvsA",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 742,
+   "name": "Colton Transmission",
+   "category": "Transmission shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "1321 N Mt Vernon Ave Ste A",
+   "phone": "(909) 222-4460",
+   "rating": 3.8,
+   "reviews": 80,
+   "place_id": "ChIJIwk9q4at3IAR0Wuk2uscymE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJIwk9q4at3IAR0Wuk2uscymE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 743,
+   "name": "Vernon Transmission",
+   "category": "Transmission shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "1321 N Mt Vernon Ave Ste a",
+   "phone": "(951) 542-0304",
+   "rating": 5.0,
+   "reviews": 9,
+   "place_id": "ChIJndbErsqt3IARV4g-u2mRKKE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJndbErsqt3IARV4g-u2mRKKE",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 744,
+   "name": "TWL #2 Tire Center",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Colton",
+   "address": "1315 N Mt Vernon Ave B",
+   "phone": "(909) 824-2207",
+   "rating": 4.2,
+   "reviews": 131,
+   "place_id": "ChIJSYW0-9es3IARNeWshxyz31U",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSYW0-9es3IARNeWshxyz31U",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 745,
+   "name": "Toro’s Auto",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "1364 Camino Real suite.110",
+   "phone": "(909) 735-2771",
+   "rating": 5.0,
+   "reviews": 8,
+   "place_id": "ChIJj10qc5-t3IAR5JSo5kGR11E",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJj10qc5-t3IAR5JSo5kGR11E",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 746,
+   "name": "S & H Tires & Autobody",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "Colton",
+   "address": "540 N Mt Vernon Ave",
+   "phone": "(909) 496-8942",
+   "rating": 4.9,
+   "reviews": 8,
+   "place_id": "ChIJ4WidC-Cs3IARapEkpn6dmqE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ4WidC-Cs3IARapEkpn6dmqE",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 747,
+   "name": "Mingo's Transmissions",
+   "category": "Transmission shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "462 Fogg St",
+   "phone": "(909) 824-3170",
+   "rating": 4.2,
+   "reviews": 19,
+   "place_id": "ChIJk5dFwQ2t3IARgwt8YRm7tUI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJk5dFwQ2t3IARgwt8YRm7tUI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 748,
+   "name": "5 Star Auto Body & Paint Shop",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "Colton",
+   "address": "319 N Rexford St",
+   "phone": "(909) 825-8825",
+   "rating": 4.2,
+   "reviews": 11,
+   "place_id": "ChIJhbYd1Vat3IARo_5LZQL21Ks",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhbYd1Vat3IARo_5LZQL21Ks",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 749,
+   "name": "Amcal Automotive",
+   "category": "Auto machine shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "320 N Rexford St #1805",
+   "phone": "(909) 824-1439",
+   "rating": 4.3,
+   "reviews": 29,
+   "place_id": "ChIJp4eJKVGt3IARRqXEeCE4u-o",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJp4eJKVGt3IARRqXEeCE4u-o",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 750,
+   "name": "We Care Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "661 S La Cadena Dr",
+   "phone": "(909) 370-1360",
+   "rating": 2.0,
+   "reviews": 4,
+   "place_id": "ChIJXZCfmxCt3IAR-wwJq099bR4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXZCfmxCt3IAR-wwJq099bR4",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 751,
+   "name": "Fender Benderz",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "Colton",
+   "address": "1120 S Rancho Ave",
+   "phone": "(909) 422-1200",
+   "rating": 4.1,
+   "reviews": 25,
+   "place_id": "ChIJ96jWHQyt3IARD_cA_JHcfKw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ96jWHQyt3IARD_cA_JHcfKw",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 752,
+   "name": "Obezzo's Auto Center",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "1321 N Mt Vernon Ave Ste b",
+   "phone": "(909) 433-0634",
+   "rating": 4.2,
+   "reviews": 5,
+   "place_id": "ChIJn78C5Nes3IAR8RynaNiiQbM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJn78C5Nes3IAR8RynaNiiQbM",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 753,
+   "name": "Mr. Colton Mobile Auto Mechanic",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "266 W B St",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJI3f7VgCt3IAR8OZ4qfMVf_8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJI3f7VgCt3IAR8OZ4qfMVf_8",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 754,
+   "name": "Jautorepairs",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "1098 S Santo Antonio Dr",
+   "phone": "(760) 449-2650",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJPfOFQXGt3IARK-83fYw5a_s",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPfOFQXGt3IARK-83fYw5a_s",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 755,
+   "name": "Fofos Off-Road",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Colton",
+   "address": "291 W H St",
+   "phone": "(714) 251-1064",
+   "rating": 5.0,
+   "reviews": 25,
+   "place_id": "ChIJrR5eEwCt3IARsYwBpWeQw98",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJrR5eEwCt3IARsYwBpWeQw98",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 756,
+   "name": "Apex Auto Glass Colton",
+   "category": "Auto glass repair service",
+   "family": "auto",
+   "city": "Colton",
+   "address": "500 S Rancho Ave",
+   "phone": "(909) 665-7061",
+   "rating": 5.0,
+   "reviews": 4,
+   "place_id": "ChIJBzPrc7Kt3IARjI4SvobFUOw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJBzPrc7Kt3IARjI4SvobFUOw",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
+  },
+  {
+   "id": 757,
+   "name": "Cabrera automotive",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Colton",
+   "address": "1388 N La Cadena Dr",
+   "phone": "(323) 384-1906",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJPV3l6nKt3IARdPl6bBRzxa8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPV3l6nKt3IARdPl6bBRzxa8",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-18"
   }
  ]
 }

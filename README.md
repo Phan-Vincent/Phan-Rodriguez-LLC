@@ -361,6 +361,18 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `panaderia-guadalajara/` | Panaderia Guadalajara | Rialto |
 | `sazon-it-mexican-grill/` | Sazon It: Mexican Grill | Rialto |
 | `speedway-mex-grill/` | Speedway Mex Grill | Rialto |
+| `colton-orozco-auto-repair/` | Colton Orozco Auto Repair | Colton |
+| `alys-beauty-salon/` | Alys Beauty Salon | Rialto |
+| `oscars-auto-care-smog/` | Oscar's Auto Care & Smog Services | Colton |
+| `prescillas-beauty-salon/` | Prescilla's Beauty Salon | Rialto |
+| `proshop-automotive/` | Proshop Automotive | Colton |
+| `serena-nails/` | Serena Nails | Rialto |
+| `la-cadena-smog-check/` | La Cadena Smog Check | Colton |
+| `summer-nails-spa/` | Summer Nails & Spa | Rialto |
+| `grande-auto-body/` | Grande Auto Body | Colton |
+| `hair-by-renys/` | Hair By Reny's | Rialto |
+| `maldonado-tires/` | Maldonado Tires | Colton |
+| `a-fresh-start-beauty-salon/` | A Fresh Start Beauty Salon | Rialto |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 
