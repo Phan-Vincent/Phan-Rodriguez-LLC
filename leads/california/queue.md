@@ -48,9 +48,9 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] roofing contractor in Colton, CA
 - [x] house painter in Colton, CA
 - [x] house cleaning in Colton, CA
-- [ ] taqueria in Colton, CA
-- [ ] bakery in Colton, CA
-- [ ] barber shop in Colton, CA
+- [x] taqueria in Colton, CA
+- [x] bakery in Colton, CA
+- [x] barber shop in Colton, CA
 - [ ] nail salon in Colton, CA
 - [ ] hair salon in Colton, CA
 

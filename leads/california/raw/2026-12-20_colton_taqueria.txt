@@ -1,0 +1,37 @@
+Tacos El Callejon|4.4|409|Restaurant|1231 E Washington St||ChIJUcLDKwOt3IARMGb-oJ3lD0s
+Tacos La Central|4.4|2921|Mexican|920 N Mt Vernon Ave||ChIJIa7wQ9-s3IARDyMgMzPx7Pc
+Tacos Y Más|4.4|1345|Mexican|1290 N Mt Vernon Ave||ChIJLXdNihSt3IARX18yO41Jv5o
+Miloria Cocina Mexicana|4.7|18|Mexican|1600 W Valley Blvd||ChIJO--CLpmt3IARJM8K6jzk-rM
+El Rey "Express" Mexican Grill|4.6|159|Mexican|1600 W Valley Blvd Suite 400||ChIJm3UMkIOt3IARB_0r-X-exb8
+Cabeza estilo Sinaloa|4.6|220|Mexican|1497 N Mt Vernon Ave||ChIJYz1nSwCt3IAROWnSodx35rU
+Hijas de Villa|4.8|51|Mexican|2671 Reche Canyon Rd||ChIJs_BpyjG_3IARDcgt73tjzU4
+Cotijas Taco Shop|4.2|1170|Mexican|1089 E Washington St||ChIJz-T07FWs3IARNO-RoJiUhYc
+Al Coyote|4.3|347|Mexican|1705 E Washington St #108||ChIJbX58EVms3IARuMKz09BCVWQ
+Tacos|4.6|15|Tacos|2084 W Valley Blvd||ChIJCfh1lgWz3IARiMcoAdZaQbQ
+El Taquito|4.5|1035|Restaurant|1475 N Mt Vernon Ave||ChIJGd7TG9as3IARAZqsQYPmMkM
+La Tapatia Taqueria y Mariscos|4.6|490|Mexican|2100 N Rancho Ave Ste C||ChIJuWGVJ8lSw4ARyqw4M3A2bNc
+Birrieria El Tijuanazo|4.6|1791|Mexican|479 S La Cadena Dr||ChIJTX6fCRqt3IAR0o104rGOh6I
+Leno's Rico Taco|4.1|892|Mexican|549 W Valley Blvd||ChIJVVYbMTyt3IARTgXurK9WA1Q
+La Sexy Michelada|4.3|340|Mexican|889 E Valley Blvd||ChIJafJioYOt3IAROrrHcjuWPcg
+Tacos el Comal|4.9|16|Caterer|||ChIJa_HnAtmt3IARj80D1t6bji8
+Chulas Tacos|4.3|57|Restaurant|||ChIJ55Yc_Lmt3IARhV_s9gwWK_A
+El buen sabor birria y barbacoa.|4.2|382|Mexican|801 N La Cadena Dr||ChIJURh4XiSt3IARhKuXNbg1AhM
+PataSalada seafood|5.0|12|Restaurant|276 N La Cadena Dr||ChIJJyDQhZ2t3IAR54cPw1pGMmI
+Tortas Las Glorias|4.2|1029|Mexican torta restaurant|1197 N Mt Vernon Ave||ChIJJVUpcNis3IARdGm0X-_R7ZY
+El Paraíso Sinaloense|4.3|70|Restaurant|1498 N Mt Vernon Ave||ChIJz3k0Jxat3IARp4ajAJdLHxA
+Alexas Cafe Mexican Grill|4.2|154|Restaurant|1145 N Mt Vernon Ave||ChIJHypovXmt3IAR1qup5KPEPYI
+Manuelita's Mexican Food|4.4|537|Mexican|1591 N Rancho Ave||ChIJP2LVNFqs3IARiIrG0FfsIoo
+Algo Bien Sinaloense|4.2|640|Mexican|1000 E Washington St||ChIJDXDDaANTw4ARzdavvdfF130
+Mariscos el Camarón Loco # 3|4.3|89|Seafood|531 S La Cadena Dr||ChIJlWvNLASt3IARa3JSxgyBKB8
+La Veranda Mexican Cocina Bar & Grill|4.1|783|Mexican|1296 N Mt Vernon Ave||ChIJNVjG89es3IAREV0G5y7fSiY
+Amapola Rico Taco|4.1|670|Mexican|291 E Valley Blvd A||ChIJhS7hpBit3IARFvafzlIRN_M
+Myla mexican bistro|4.0|179|Mexican|610 W Valley Blvd||ChIJ91BLsLat3IAR669FTLmWDGo
+Mariscos Espinoza|4.0|510|Mexican|195 W Valley Blvd||ChIJbz5ahdis3IAR7tqjOnGOjt4
+Maria's Cafe Mexican Restaurant|4.1|1417|Mexican|2049 E Washington St Ste 2A||ChIJK53sPF6s3IARrLXmBwbk6mU
+Neighborhood Market|4.5|284|Mexican|2531 S La Cadena Dr||ChIJ9byEaL6t3IARPorMcp84H2c
+Los Portales Meat Market #2|4.6|206|Mexican|1102 N 9th St||ChIJjUZZ4CWt3IARDLoq-uXA16A
+El Pollo Dorado & Mexican Food|4.6|87|Takeout Restaurant|1628 E Washington St||ChIJZ_D1ulms3IAR1gMPFHALBVI
+Tacos El Parrillazo|4.3|13|Mobile caterer|||ChIJPz7tQvyt3IAREZlaVmJXqJk
+Churrito Loco|4.3|463|Restaurant|1703 E Washington St||ChIJFVn4sJyt3IAR9-bS0C1AzNQ
+Pescaderia Espinoza|4.2|296|Seafood|924 Colton Ave #2545||ChIJf9DHKtms3IAR-C05UcRNzZM
+La Cocina|3.7|54|Mexican|1250 Washington St||ChIJk0SBUx2t3IARAxJZxuvBodA

@@ -393,6 +393,17 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `robinson-painting/` | Robinson Painting | Redlands |
 | `stars-home-sweet-home-cleaning/` | Stars Home Sweet Home | Colton |
 | `t-nails-spa/` | T-Nails & Spa | Bloomington |
+| `25-8-hitters-barber-studio/` | 25/8 Hitters Barber Studio | Colton |
+| `capillusculture-barbershop/` | Capillusculture Barbershop | Colton |
+| `colton-barber-shop/` | Colton Barber Shop | Colton |
+| `donut-star-colton/` | Donut Star Colton | Colton |
+| `el-taquito-colton/` | El Taquito | Colton |
+| `empire-barber-studio/` | Empire Barber Studio | Colton |
+| `hall-of-fades-barbershop/` | Hall of Fades Barbershop | Colton |
+| `kings-court-barber-shop/` | Kings Court Barber Shop | Colton |
+| `la-tapatia-taqueria-y-mariscos/` | La Tapatia Taqueria y Mariscos | Colton |
+| `lizs-barber-beauty/` | Liz's Barber & Beauty | Colton |
+| `primecut-barbershop/` | Primecut Barbershop | Colton |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

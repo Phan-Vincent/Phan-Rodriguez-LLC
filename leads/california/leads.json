@@ -19928,6 +19928,2001 @@
     ],
     "look": 105
    }
+  },
+  {
+   "id": 790,
+   "name": "Tacos El Callejon",
+   "category": "Restaurant",
+   "family": "food",
+   "city": "Colton",
+   "address": "1231 E Washington St",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 409,
+   "place_id": "ChIJUcLDKwOt3IARMGb-oJ3lD0s",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJUcLDKwOt3IARMGb-oJ3lD0s",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 791,
+   "name": "Miloria Cocina Mexicana",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "1600 W Valley Blvd",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 18,
+   "place_id": "ChIJO--CLpmt3IARJM8K6jzk-rM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJO--CLpmt3IARJM8K6jzk-rM",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 792,
+   "name": "El Rey \"Express\" Mexican Grill",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "1600 W Valley Blvd Suite 400",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 159,
+   "place_id": "ChIJm3UMkIOt3IARB_0r-X-exb8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJm3UMkIOt3IARB_0r-X-exb8",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 793,
+   "name": "Cabeza estilo Sinaloa",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "1497 N Mt Vernon Ave",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 220,
+   "place_id": "ChIJYz1nSwCt3IAROWnSodx35rU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJYz1nSwCt3IAROWnSodx35rU",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 794,
+   "name": "Hijas de Villa",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "2671 Reche Canyon Rd",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 51,
+   "place_id": "ChIJs_BpyjG_3IARDcgt73tjzU4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJs_BpyjG_3IARDcgt73tjzU4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 795,
+   "name": "Cotijas Taco Shop",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "1089 E Washington St",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 1170,
+   "place_id": "ChIJz-T07FWs3IARNO-RoJiUhYc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJz-T07FWs3IARNO-RoJiUhYc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 796,
+   "name": "Al Coyote",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "1705 E Washington St #108",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 347,
+   "place_id": "ChIJbX58EVms3IARuMKz09BCVWQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbX58EVms3IARuMKz09BCVWQ",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 797,
+   "name": "Tacos",
+   "category": "Tacos",
+   "family": "food",
+   "city": "Colton",
+   "address": "2084 W Valley Blvd",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 15,
+   "place_id": "ChIJCfh1lgWz3IARiMcoAdZaQbQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJCfh1lgWz3IARiMcoAdZaQbQ",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 798,
+   "name": "El Taquito",
+   "category": "Restaurant",
+   "family": "food",
+   "city": "Colton",
+   "address": "1475 N Mt Vernon Ave",
+   "phone": "(909) 825-2731",
+   "rating": 4.5,
+   "reviews": 1035,
+   "place_id": "ChIJGd7TG9as3IARAZqsQYPmMkM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJGd7TG9as3IARAZqsQYPmMkM",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-14): no website on the listing. Topics burritos (137), Mexican food (75), chile relleno (26), carne asada burrito (26), chile verde (25), shredded beef tacos (23).",
+   "site": {
+    "folder": "el-taquito-colton",
+    "short": "El Taquito",
+    "mark": "El Taquito",
+    "word": "Taquito",
+    "kicker": "Mexican restaurant · N Mt Vernon Ave, Colton",
+    "h1": [
+     "Burritos and",
+     "chile rellenos."
+    ],
+    "lede": "A Mexican restaurant on North Mt Vernon Avenue in Colton, open seven days, with dine-in, takeout and outdoor seating. Google reviewers mention the burritos most, along with chile relleno, chile verde, shredded beef tacos and the Colton Fire Burrito, and several have been coming for decades.",
+    "street": "1475 N Mt Vernon Ave",
+    "zip": "92324",
+    "hours": [
+     "11:00 AM – 8:00 PM",
+     "11:00 AM – 8:00 PM",
+     "11:00 AM – 8:00 PM",
+     "11:00 AM – 8:00 PM",
+     "11:00 AM – 9:00 PM",
+     "11:00 AM – 9:00 PM",
+     "11:00 AM – 4:00 PM"
+    ],
+    "svc_title": "Burritos first.",
+    "svc_nav": "Menu",
+    "call_label": "Call ahead",
+    "about_label": "The kitchen",
+    "services": [
+     [
+      "Burritos",
+      "Mentioned in 137 Google reviews; the carne asada burrito in 26."
+     ],
+     [
+      "Chile relleno and chile verde",
+      "Mentioned in 26 and 25."
+     ],
+     [
+      "Tacos",
+      "Shredded beef in 23, chicken in 20."
+     ],
+     [
+      "Colton Fire Burrito",
+      "Mentioned in 14."
+     ],
+     [
+      "Guacamole",
+      "Mentioned in 17."
+     ]
+    ],
+    "photos": [
+     [
+      27588767,
+      "A burrito split open to show the filling"
+     ],
+     [
+      28446152,
+      "A plated stuffed pepper"
+     ]
+    ],
+    "quotes": [
+     [
+      "Angela",
+      "Had the Colton Fire Burrito, Wet w/Green Sauce & Cheese!"
+     ],
+     [
+      "Phoebe",
+      "And there salsa is amazing."
+     ],
+     [
+      "Oscar",
+      "Consistently good food!! Fast service, good price."
+     ],
+     [
+      "Jeffrey",
+      "The dining area is clean and shaded."
+     ],
+     [
+      "Billy",
+      "Im on my 48th yr of coming here."
+     ]
+    ],
+    "look": 123
+   }
+  },
+  {
+   "id": 799,
+   "name": "La Tapatia Taqueria y Mariscos",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "2100 N Rancho Ave Ste C",
+   "phone": "(909) 332-7171",
+   "rating": 4.6,
+   "reviews": 490,
+   "place_id": "ChIJuWGVJ8lSw4ARyqw4M3A2bNc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJuWGVJ8lSw4ARyqw4M3A2bNc",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-14): no website on the listing. Google showed only Christmas-week holiday hours for Thursday and Friday. A reviewer hears there is a similar place in Fontana. Staff named: Yesenia, Jesse, Jocelyn. One 1-star review about price and a card fee.",
+   "site": {
+    "folder": "la-tapatia-taqueria-y-mariscos",
+    "short": "La Tapatia Taqueria y Mariscos",
+    "mark": "La Tapatia",
+    "word": "Tapatia",
+    "kicker": "Taqueria y mariscos · N Rancho Ave, Colton",
+    "h1": [
+     "Handmade tortillas,",
+     "mariscos and a buffet."
+    ],
+    "lede": "A taqueria and seafood restaurant on North Rancho Avenue in Colton, open seven days. Google reviewers mention the buffet most, along with handmade tortillas, quesabirria, carne asada tacos, seafood soups and cocktails, and a self-serve salsa bar.",
+    "street": "2100 N Rancho Ave Ste C",
+    "zip": "92324",
+    "hours": [
+     "9:00 AM – 8:30 PM",
+     "9:00 AM – 8:30 PM",
+     "9:00 AM – 8:30 PM",
+     "Call to check",
+     "Call to check",
+     "9:00 AM – 9:00 PM",
+     "9:00 AM – 9:00 PM"
+    ],
+    "hours_note": "Google showed only Christmas-week holiday hours for Thursday and Friday.",
+    "svc_title": "Tacos, mariscos, buffet.",
+    "svc_nav": "Menu",
+    "call_label": "Call ahead",
+    "about_label": "The kitchen",
+    "services": [
+     [
+      "Buffet",
+      "Mentioned in 28 Google reviews."
+     ],
+     [
+      "Handmade tortillas",
+      "Mentioned in 15."
+     ],
+     [
+      "Tacos and quesabirria",
+      "Quesabirria in 9, carne asada tacos in 8."
+     ],
+     [
+      "Mariscos",
+      "Reviewers mention 7 seas soup, shrimp and octopus cocktails and tostadas."
+     ],
+     [
+      "Aguas frescas and salsa bar",
+      "Cucumber and strawberry aguas frescas, self-serve salsa and sides."
+     ]
+    ],
+    "photos": [
+     [
+      12031516,
+      "A stack of fresh corn tortillas"
+     ],
+     [
+      38953827,
+      "A traditional Mexican seafood dish"
+     ]
+    ],
+    "quotes": [
+     [
+      "Savannah",
+      "I love the self serve salsa and sides or radish."
+     ],
+     [
+      "Iwona",
+      "always on point with freshness and taste."
+     ],
+     [
+      "Michael",
+      "The caldo de rez, my favorite, is well seasoned"
+     ],
+     [
+      "Enrique",
+      "I had a cocktail de Camaron con pulpo."
+     ],
+     [
+      "Evangelina",
+      "Love the food and flavor!"
+     ]
+    ],
+    "look": 124
+   }
+  },
+  {
+   "id": 800,
+   "name": "Leno's Rico Taco",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "549 W Valley Blvd",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 892,
+   "place_id": "ChIJVVYbMTyt3IARTgXurK9WA1Q",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJVVYbMTyt3IARTgXurK9WA1Q",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 801,
+   "name": "La Sexy Michelada",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "889 E Valley Blvd",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 340,
+   "place_id": "ChIJafJioYOt3IAROrrHcjuWPcg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJafJioYOt3IAROrrHcjuWPcg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 802,
+   "name": "Tacos el Comal",
+   "category": "Caterer",
+   "family": "food",
+   "city": "Colton",
+   "address": "",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 16,
+   "place_id": "ChIJa_HnAtmt3IARj80D1t6bji8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJa_HnAtmt3IARj80D1t6bji8",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 803,
+   "name": "Chulas Tacos",
+   "category": "Restaurant",
+   "family": "food",
+   "city": "Colton",
+   "address": "",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 57,
+   "place_id": "ChIJ55Yc_Lmt3IARhV_s9gwWK_A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ55Yc_Lmt3IARhV_s9gwWK_A",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 804,
+   "name": "El buen sabor birria y barbacoa.",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "801 N La Cadena Dr",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 382,
+   "place_id": "ChIJURh4XiSt3IARhKuXNbg1AhM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJURh4XiSt3IARhKuXNbg1AhM",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 805,
+   "name": "PataSalada seafood",
+   "category": "Restaurant",
+   "family": "food",
+   "city": "Colton",
+   "address": "276 N La Cadena Dr",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 12,
+   "place_id": "ChIJJyDQhZ2t3IAR54cPw1pGMmI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJyDQhZ2t3IAR54cPw1pGMmI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 806,
+   "name": "Tortas Las Glorias",
+   "category": "Mexican torta restaurant",
+   "family": "food",
+   "city": "Colton",
+   "address": "1197 N Mt Vernon Ave",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 1029,
+   "place_id": "ChIJJVUpcNis3IARdGm0X-_R7ZY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJVUpcNis3IARdGm0X-_R7ZY",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 807,
+   "name": "El Paraíso Sinaloense",
+   "category": "Restaurant",
+   "family": "food",
+   "city": "Colton",
+   "address": "1498 N Mt Vernon Ave",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 70,
+   "place_id": "ChIJz3k0Jxat3IARp4ajAJdLHxA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJz3k0Jxat3IARp4ajAJdLHxA",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 808,
+   "name": "Alexas Cafe Mexican Grill",
+   "category": "Restaurant",
+   "family": "food",
+   "city": "Colton",
+   "address": "1145 N Mt Vernon Ave",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 154,
+   "place_id": "ChIJHypovXmt3IAR1qup5KPEPYI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJHypovXmt3IAR1qup5KPEPYI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 809,
+   "name": "Manuelita's Mexican Food",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "1591 N Rancho Ave",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 537,
+   "place_id": "ChIJP2LVNFqs3IARiIrG0FfsIoo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJP2LVNFqs3IARiIrG0FfsIoo",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-20",
+   "note": "Checked Dec 20 (CA-14): skipped, own website on the listing (manuelitasmexican-food.com)."
+  },
+  {
+   "id": 810,
+   "name": "Algo Bien Sinaloense",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "1000 E Washington St",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 640,
+   "place_id": "ChIJDXDDaANTw4ARzdavvdfF130",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJDXDDaANTw4ARzdavvdfF130",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 811,
+   "name": "Mariscos el Camarón Loco # 3",
+   "category": "Seafood",
+   "family": "food",
+   "city": "Colton",
+   "address": "531 S La Cadena Dr",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 89,
+   "place_id": "ChIJlWvNLASt3IARa3JSxgyBKB8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJlWvNLASt3IARa3JSxgyBKB8",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 812,
+   "name": "La Veranda Mexican Cocina Bar & Grill",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "1296 N Mt Vernon Ave",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 783,
+   "place_id": "ChIJNVjG89es3IAREV0G5y7fSiY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJNVjG89es3IAREV0G5y7fSiY",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 813,
+   "name": "Amapola Rico Taco",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "291 E Valley Blvd A",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 670,
+   "place_id": "ChIJhS7hpBit3IARFvafzlIRN_M",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhS7hpBit3IARFvafzlIRN_M",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 814,
+   "name": "Myla mexican bistro",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "610 W Valley Blvd",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 179,
+   "place_id": "ChIJ91BLsLat3IAR669FTLmWDGo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ91BLsLat3IAR669FTLmWDGo",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 815,
+   "name": "Mariscos Espinoza",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "195 W Valley Blvd",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 510,
+   "place_id": "ChIJbz5ahdis3IAR7tqjOnGOjt4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbz5ahdis3IAR7tqjOnGOjt4",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 816,
+   "name": "Maria's Cafe Mexican Restaurant",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "2049 E Washington St Ste 2A",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 1417,
+   "place_id": "ChIJK53sPF6s3IARrLXmBwbk6mU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJK53sPF6s3IARrLXmBwbk6mU",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 817,
+   "name": "Neighborhood Market",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "2531 S La Cadena Dr",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 284,
+   "place_id": "ChIJ9byEaL6t3IARPorMcp84H2c",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ9byEaL6t3IARPorMcp84H2c",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 818,
+   "name": "Los Portales Meat Market #2",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "1102 N 9th St",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 206,
+   "place_id": "ChIJjUZZ4CWt3IARDLoq-uXA16A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJjUZZ4CWt3IARDLoq-uXA16A",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 819,
+   "name": "El Pollo Dorado & Mexican Food",
+   "category": "Takeout Restaurant",
+   "family": "food",
+   "city": "Colton",
+   "address": "1628 E Washington St",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 87,
+   "place_id": "ChIJZ_D1ulms3IAR1gMPFHALBVI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJZ_D1ulms3IAR1gMPFHALBVI",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 820,
+   "name": "Churrito Loco",
+   "category": "Restaurant",
+   "family": "food",
+   "city": "Colton",
+   "address": "1703 E Washington St",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 463,
+   "place_id": "ChIJFVn4sJyt3IAR9-bS0C1AzNQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJFVn4sJyt3IAR9-bS0C1AzNQ",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-20",
+   "note": "Checked Dec 20 (CA-14): skipped, own website on the listing (eatchurritoloco.com); a reviewer mentions a Moreno Valley location."
+  },
+  {
+   "id": 821,
+   "name": "Pescaderia Espinoza",
+   "category": "Seafood",
+   "family": "food",
+   "city": "Colton",
+   "address": "924 Colton Ave #2545",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 296,
+   "place_id": "ChIJf9DHKtms3IAR-C05UcRNzZM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJf9DHKtms3IAR-C05UcRNzZM",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 822,
+   "name": "La Cocina",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Colton",
+   "address": "1250 Washington St",
+   "phone": "",
+   "rating": 3.7,
+   "reviews": 54,
+   "place_id": "ChIJk0SBUx2t3IARAxJZxuvBodA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJk0SBUx2t3IARAxJZxuvBodA",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 823,
+   "name": "Maple Lane Bakery",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Colton",
+   "address": "150 S La Cadena Dr",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 3,
+   "place_id": "ChIJbwu3tRmt3IARk8P7te6pPxs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbwu3tRmt3IARk8P7te6pPxs",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 824,
+   "name": "Donut Star Colton",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Colton",
+   "address": "736 W Valley Blvd",
+   "phone": "(909) 422-1122",
+   "rating": 4.5,
+   "reviews": 168,
+   "place_id": "ChIJ72csut6t3IARFfVkcYVrvII",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ72csut6t3IARFfVkcYVrvII",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-14): no website on the listing. Listed open 24 hours with a drive-through. A reviewer says it closed for a while and is back. Two 1-star reviews about a late-night staff member.",
+   "site": {
+    "folder": "donut-star-colton",
+    "short": "Donut Star Colton",
+    "mark": "Donut Star",
+    "word": "Donut",
+    "kicker": "Donut shop · W Valley Blvd, Colton",
+    "h1": [
+     "Donuts, croissants,",
+     "open 24 hours."
+    ],
+    "lede": "A donut shop on West Valley Boulevard in Colton, listed as open 24 hours with a drive-through. Google reviewers mention iced coffee, ham and cheese croissants with jalapeños, boba and Thai tea, and a clean, welcoming shop.",
+    "street": "736 W Valley Blvd",
+    "zip": "92324",
+    "hours": [
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Day or night.",
+    "svc_nav": "Menu",
+    "call_label": "Call ahead",
+    "about_label": "The shop",
+    "services": [
+     [
+      "Donuts",
+      "Reviewers call them fluffy and not too sweet."
+     ],
+     [
+      "Croissant sandwiches",
+      "Ham and cheese croissants come up in 5 reviews, often with jalapeños."
+     ],
+     [
+      "Iced coffee, boba and Thai tea",
+      "Iced coffee in 6 reviews; boba in 5."
+     ],
+     [
+      "Drive-through",
+      "Mentioned in 16 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      12900864,
+      "Two iced coffees with ice"
+     ],
+     [
+      28442287,
+      "A ham and cheese croissant"
+     ]
+    ],
+    "quotes": [
+     [
+      "June",
+      "love the drive thru and the donuts are yum!"
+     ],
+     [
+      "Ashley",
+      "The place is welcoming, spacious and clean."
+     ],
+     [
+      "Edith",
+      "the ham and cheese with jalapeños It's so good"
+     ],
+     [
+      "Sara",
+      "Not too sweet or too dense, but perfectly moist and fluffy"
+     ],
+     [
+      "Pam",
+      "Awesome customer service, clean cafe!"
+     ]
+    ],
+    "look": 125
+   }
+  },
+  {
+   "id": 825,
+   "name": "2 TABLESPOONZ BAKERY AND PATISSERIE, LLC",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Colton",
+   "address": "1315 S Meadow Ln #249",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJE4tkG62t3IARfM6Z1jUv9Z0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJE4tkG62t3IARfM6Z1jUv9Z0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 826,
+   "name": "J & J Donuts & Ice Cream",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Colton",
+   "address": "2100 N Rancho Ave G",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 54,
+   "place_id": "ChIJWVAy3MhSw4ARoxghrp0ffUY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJWVAy3MhSw4ARoxghrp0ffUY",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 827,
+   "name": "M.s. Donuts",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Colton",
+   "address": "2097 E Washington St Ste 1A",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 210,
+   "place_id": "ChIJy5m4HV6s3IAR9-9i3LKS2hE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJy5m4HV6s3IAR9-9i3LKS2hE",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-20",
+   "note": "Checked Dec 20 (CA-14): skipped, own website on the listing (msdonutscolton.com)."
+  },
+  {
+   "id": 828,
+   "name": "Flantastic.INC",
+   "category": "Dessert shop",
+   "family": "food",
+   "city": "Colton",
+   "address": "183 E H St",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 10,
+   "place_id": "ChIJrV1hgtKt3IARanluxyQbvlA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJrV1hgtKt3IARanluxyQbvlA",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 829,
+   "name": "STUDIO 909 BARBERING",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "823 W Valley Blvd",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 17,
+   "place_id": "ChIJg-smDWOt3IARLUnT1J3dcdQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJg-smDWOt3IARLUnT1J3dcdQ",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 830,
+   "name": "Empire Barber Studio",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "2049 E Washington St Unit 2C",
+   "phone": "(909) 572-3002",
+   "rating": 4.9,
+   "reviews": 136,
+   "place_id": "ChIJi0pv8Cmt3IARM1LA9wefjgg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJi0pv8Cmt3IARM1LA9wefjgg",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-14): Booksy booking page only (empirebarberstudio64.booksy.com), no website. Reviewers name Eddie (owner), Kevin (KC) and Jason. Two 1-star reviews (cut shorter than shown; a missed patch).",
+   "site": {
+    "folder": "empire-barber-studio",
+    "short": "Empire Barber Studio",
+    "mark": "Empire",
+    "word": "Empire",
+    "kicker": "Barber shop · E Washington St, Colton",
+    "h1": [
+     "Burst fades,",
+     "designs and kids' cuts."
+    ],
+    "lede": "A barber shop on East Washington Street in Colton with several barbers, open seven days. Google reviewers mention fresh, clean cuts, burst fades, designs, kids' cuts and short waits, and name barbers Eddie (the owner), Kevin and Jason.",
+    "street": "2049 E Washington St Unit 2C",
+    "zip": "92324",
+    "hours": [
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "10:00 AM – 3:00 PM"
+    ],
+    "svc_title": "Several chairs, short waits.",
+    "call_label": "Call the shop",
+    "services": [
+     [
+      "Fades",
+      "'Fresh cuts' comes up in 7 Google reviews; burst fades in 2."
+     ],
+     [
+      "Designs",
+      "A reviewer says Jason is good for designs."
+     ],
+     [
+      "Kids' cuts",
+      "Mentioned in 4 reviews."
+     ],
+     [
+      "Walk-ins and last-minute appointments",
+      "Each comes up in 2 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      39559324,
+      "A man with a modern fade haircut"
+     ],
+     [
+      7447148,
+      "A barber styling hair with clippers"
+     ]
+    ],
+    "quotes": [
+     [
+      "Crystal",
+      "Many Barbers at this location so wait time is very minimal"
+     ],
+     [
+      "Alberto",
+      "he never disappoints!"
+     ],
+     [
+      "Seth",
+      "Good for designs and communicates well on what style fits for you best."
+     ],
+     [
+      "Kristie",
+      "He has been cutting my children's hair since they were little"
+     ],
+     [
+      "Eric",
+      "Eddie pays attention to details and really takes his time"
+     ]
+    ],
+    "look": 117
+   }
+  },
+  {
+   "id": 831,
+   "name": "COLTON BARBER SHOP",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "299 W Olive St #D",
+   "phone": "(909) 634-7384",
+   "rating": 4.3,
+   "reviews": 107,
+   "place_id": "ChIJY88D5i-t3IARKF6JyvEKmDw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJY88D5i-t3IARKF6JyvEKmDw",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-14): the listing's website field is only a google.com search link, not a website. Listing zip is 92346. Reviewers name Patty, Angie, Eddie and Juan. Three 1-star reviews (a rushed fade, staff attitude, the owner's cuts).",
+   "site": {
+    "folder": "colton-barber-shop",
+    "short": "Colton Barber Shop",
+    "mark": "Colton Barber",
+    "word": "Colton",
+    "kicker": "Barber shop · W Olive St, Colton",
+    "h1": [
+     "No frills,",
+     "just a good haircut."
+    ],
+    "lede": "A barber shop on West Olive Street in Colton, closed Sundays. Google reviewers mention a clean shop, kids' haircuts, short waits and a pool table, and name barbers Patty, Angie and Eddie.",
+    "street": "299 W Olive St #D",
+    "zip": "92346",
+    "hours": [
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 5:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Walk in for a cut.",
+    "call_label": "Call the shop",
+    "services": [
+     [
+      "Haircuts",
+      "'Haircut' comes up in 11 Google reviews; 'fresh cut' in 3."
+     ],
+     [
+      "Kids' haircuts",
+      "Mentioned in 2 reviews."
+     ],
+     [
+      "A clean shop",
+      "'Cleanliness' comes up in 3 reviews; one mentions a pool table and refreshments."
+     ]
+    ],
+    "photos": [
+     [
+      12505400,
+      "A classic barber chair"
+     ],
+     [
+      37063421,
+      "A pool table set up with balls"
+     ]
+    ],
+    "quotes": [
+     [
+      "Martha",
+      "Shop is very clean."
+     ],
+     [
+      "Freddy",
+      "Patty is very reliable and friendly!"
+     ],
+     [
+      "William",
+      "no frills, just a great haircut and kind people"
+     ],
+     [
+      "Jeff",
+      "Super clean shop courteous staff"
+     ],
+     [
+      "Jose",
+      "Angie delivers a clean cut and fantastic customer service."
+     ]
+    ],
+    "look": 119
+   }
+  },
+  {
+   "id": 832,
+   "name": "Primecut barbershop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "1705 E Washington St #102A",
+   "phone": "(909) 264-3169",
+   "rating": 4.9,
+   "reviews": 141,
+   "place_id": "ChIJwTiuveqt3IARMs46gglk-Ek",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJwTiuveqt3IARMs46gglk-Ek",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-14): no website on the listing. Reviewers describe it as family owned and name Rasheed (also spelled Rashid), Mohammad and Jamal.",
+   "site": {
+    "folder": "primecut-barbershop",
+    "short": "Primecut Barbershop",
+    "mark": "Primecut",
+    "word": "Prime",
+    "kicker": "Barber shop · E Washington St, Colton",
+    "h1": [
+     "Family-owned,",
+     "detail-first barbers."
+    ],
+    "lede": "A family-owned barber shop on East Washington Street in Colton, open seven days. Google reviewers mention friendly staff, attention to detail, beard trims, walk-ins, and complimentary water, coffee and snacks, and name barbers Rasheed, Mohammad and Jamal.",
+    "street": "1705 E Washington St #102A",
+    "zip": "92324",
+    "hours": [
+     "9:00 AM – 8:00 PM",
+     "9:00 AM – 8:00 PM",
+     "9:00 AM – 8:00 PM",
+     "9:00 AM – 8:00 PM",
+     "9:00 AM – 8:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 6:00 PM"
+    ],
+    "svc_title": "Walk in or call ahead.",
+    "call_label": "Call the shop",
+    "services": [
+     [
+      "Haircuts and fades",
+      "'Attention to detail' comes up in 12 Google reviews; 'friendly staff' in 37."
+     ],
+     [
+      "Beard trims",
+      "Mentioned in 4 reviews."
+     ],
+     [
+      "Kids' first haircuts",
+      "'First haircut' and 'snacks for kids' come up in 2 reviews each."
+     ],
+     [
+      "Walk-ins",
+      "Reviewers walk in or call ahead; 'walk-in' comes up in 3."
+     ]
+    ],
+    "photos": [
+     [
+      3998413,
+      "A man getting a beard trim at a barbershop"
+     ],
+     [
+      3992850,
+      "A modern barbershop interior"
+     ]
+    ],
+    "quotes": [
+     [
+      "Hassan",
+      "One of the best barbershops around!"
+     ],
+     [
+      "Seth",
+      "These gentlemen are a master of their craft."
+     ],
+     [
+      "Simon",
+      "Sunday walked in, was attended right away"
+     ],
+     [
+      "Rohaan",
+      "a clean, sharp fade that perfectly matches my style."
+     ],
+     [
+      "Tim",
+      "Rashid is truly a master of his craft."
+     ]
+    ],
+    "look": 116
+   }
+  },
+  {
+   "id": 833,
+   "name": "Crown Cuts",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "760 N Pennsylvania Ave",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 89,
+   "place_id": "ChIJx6p0Jzut3IARUjP6txkRl5M",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJx6p0Jzut3IARUjP6txkRl5M",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 834,
+   "name": "Colton Cut Barber Shop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "632 W Valley Blvd",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 63,
+   "place_id": "ChIJy9mMhD6t3IAR-Hi9WVa3sk0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJy9mMhD6t3IAR-Hi9WVa3sk0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 835,
+   "name": "HALL OF FADES BARBERSHOP",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "1230 E Washington St Ste P8",
+   "phone": "(909) 222-4821",
+   "rating": 4.8,
+   "reviews": 148,
+   "place_id": "ChIJx4QUN0qt3IARAuA6qvTqlYs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJx4QUN0qt3IARAuA6qvTqlYs",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-14): Instagram page only on the listing (instagram.com/HOF.BARBERSHOP), no website. Reviewers name Eddie, Sergio, Bryan, Fernando, Omar and Ray.",
+   "site": {
+    "folder": "hall-of-fades-barbershop",
+    "short": "Hall of Fades Barbershop",
+    "mark": "Hall of Fades",
+    "word": "Fades",
+    "kicker": "Barber shop · E Washington St, Colton",
+    "h1": [
+     "Clean fades,",
+     "sharp beard lineups."
+    ],
+    "lede": "A barber shop on East Washington Street in Colton, open seven days. Google reviewers mention fresh, clean cuts, beard and eyebrow lineups, a clean shop and kid-friendly service, and name barbers Eddie, Sergio, Bryan, Fernando, Omar and Ray.",
+    "street": "1230 E Washington St Ste P8",
+    "zip": "92324",
+    "hours": [
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM"
+    ],
+    "svc_title": "Walk in or book ahead.",
+    "call_label": "Call the shop",
+    "services": [
+     [
+      "Fades and clean cuts",
+      "'Fresh cut' comes up in 7 Google reviews; 'clean cuts' in 6."
+     ],
+     [
+      "Beard and eyebrow lineups",
+      "Reviewers mention beard lineups and eyebrows."
+     ],
+     [
+      "Kids' cuts",
+      "'Kid-friendly' comes up in 16 reviews."
+     ],
+     [
+      "Walk-ins or appointments",
+      "'Walk-in' comes up in 6 reviews; appointment scheduling in 5."
+     ]
+    ],
+    "photos": [
+     [
+      7518713,
+      "A barber lining up a man's beard"
+     ],
+     [
+      33461079,
+      "A barber cutting hair with clippers and a comb"
+     ]
+    ],
+    "quotes": [
+     [
+      "Mark",
+      "Thank you Fernando for the clean cut and cool convo."
+     ],
+     [
+      "Ty",
+      "The shop is always clean and well taken care of."
+     ],
+     [
+      "Sammy",
+      "Need a fresh cut, this is the spot."
+     ],
+     [
+      "Paul",
+      "when you make appointments they're right on schedule"
+     ],
+     [
+      "Adrian",
+      "Hands down the best barber shop in the ie"
+     ]
+    ],
+    "look": 115
+   }
+  },
+  {
+   "id": 836,
+   "name": "Karell Barber shop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "272 S La Cadena Dr",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 12,
+   "place_id": "ChIJj7TiFbmt3IAR7dzC0QBk6RQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJj7TiFbmt3IAR7dzC0QBk6RQ",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 837,
+   "name": "25/8 hitters barber studio",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "2661 Reche Canyon Rd",
+   "phone": "(760) 641-4936",
+   "rating": 4.7,
+   "reviews": 110,
+   "place_id": "ChIJvVPXbwCt3IARiAib5T9HeI4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJvVPXbwCt3IARiAib5T9HeI4",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-14): no website on the listing. 760 number. Reviewers name the owner Alan and barbers Angel, Diego, Adam, Mario and JC, and mention a weekday special (price not put on the page). One 1-star review.",
+   "site": {
+    "folder": "25-8-hitters-barber-studio",
+    "short": "25/8 Hitters Barber Studio",
+    "mark": "25/8 Hitters",
+    "word": "Hitters",
+    "kicker": "Barber studio · Reche Canyon Rd, Colton",
+    "h1": [
+     "Reche Canyon's",
+     "family barber studio."
+    ],
+    "lede": "A barber studio on Reche Canyon Road in Colton, open seven days. Google reviewers mention friendly staff, kid-friendly cuts, braids and shaves, and name the owner Alan along with barbers Angel, Diego, Adam, Mario and JC.",
+    "street": "2661 Reche Canyon Rd",
+    "zip": "92324",
+    "hours": [
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 3:00 PM"
+    ],
+    "svc_title": "Bring the whole family.",
+    "call_label": "Call the studio",
+    "services": [
+     [
+      "Kids' haircuts",
+      "'Kid-friendly' comes up in 12 Google reviews."
+     ],
+     [
+      "Haircuts and fades",
+      "'Friendly staff' comes up in 32 reviews; 'skilled barbers' in 4."
+     ],
+     [
+      "Braids",
+      "Braids come up in 2 reviews."
+     ],
+     [
+      "Shaves",
+      "Mentioned in 2 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      12887080,
+      "A young boy with braided hair"
+     ],
+     [
+      2521978,
+      "A barber shaving a man's beard with a razor"
+     ]
+    ],
+    "quotes": [
+     [
+      "Melissa",
+      "What a hidden gem in Reche Canyon to get your hair cut."
+     ],
+     [
+      "Miranda",
+      "Angel helped my son right away and did a great job."
+     ],
+     [
+      "Jena",
+      "Always bring my kids here. Family atmosphere."
+     ],
+     [
+      "Steven",
+      "Thank you Diego who did a great job with my haircut"
+     ],
+     [
+      "David",
+      "He is one of the best in the business."
+     ]
+    ],
+    "look": 118
+   }
+  },
+  {
+   "id": 838,
+   "name": "CAPILLUSCULTURE BARBERSHOP",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "1040 S Mt Vernon Ave Unit H",
+   "phone": "(909) 586-0430",
+   "rating": 4.8,
+   "reviews": 84,
+   "place_id": "ChIJFQIouc6t3IARuozUPt55xHs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJFQIouc6t3IARuozUPt55xHs",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-14): no website on the listing (a reviewer says one barber has his own booking page). MO' CUTZ is listed at the same unit. Reviewers name Romeo, Nelson, Isaac and Johnathan.",
+   "site": {
+    "folder": "capillusculture-barbershop",
+    "short": "Capillusculture Barbershop",
+    "mark": "Capillusculture",
+    "word": "Capillus",
+    "kicker": "Barber shop · S Mt Vernon Ave, Colton",
+    "h1": [
+     "Patient with kids,",
+     "sharp for everyone."
+    ],
+    "lede": "A barber shop on South Mt Vernon Avenue in Colton, open seven days. Google reviewers mention a welcoming shop, patience with kids, walk-ins and free drinks, and name barbers Romeo, Nelson, Isaac and Johnathan.",
+    "street": "1040 S Mt Vernon Ave Unit H",
+    "zip": "92324",
+    "hours": [
+     "10:00 AM – 8:00 PM",
+     "10:00 AM – 8:00 PM",
+     "10:00 AM – 8:00 PM",
+     "10:00 AM – 8:00 PM",
+     "10:00 AM – 8:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 5:00 PM"
+    ],
+    "svc_title": "Kids welcome, walk-ins too.",
+    "call_label": "Call the shop",
+    "services": [
+     [
+      "Kids' haircuts",
+      "'Kid-friendly' comes up in 19 Google reviews; 'kid's haircut' in 7."
+     ],
+     [
+      "Haircuts and fades",
+      "'Welcoming atmosphere' comes up in 20 reviews; 'clean cuts' in 3."
+     ],
+     [
+      "Walk-ins",
+      "Mentioned in 4 reviews; 'free drinks' in 3."
+     ]
+    ],
+    "photos": [
+     [
+      7697673,
+      "A barber cutting a young boy's hair"
+     ],
+     [
+      19664861,
+      "A barber giving a boy a haircut"
+     ]
+    ],
+    "quotes": [
+     [
+      "Jennifer",
+      "Romeo is always available… takes pride in his work"
+     ],
+     [
+      "Sergio",
+      "Nelson did a great job and was real patient"
+     ],
+     [
+      "Joe",
+      "this place is kid friendly too."
+     ],
+     [
+      "Nature",
+      "Clean shop, great energy, and quality work."
+     ],
+     [
+      "Nathan",
+      "Romeo is an amazing barber, great with people and kids."
+     ]
+    ],
+    "look": 120
+   }
+  },
+  {
+   "id": 839,
+   "name": "Kings Court Barber Shop Colton",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "705 Colton Ave",
+   "phone": "(909) 222-4208",
+   "rating": 4.8,
+   "reviews": 66,
+   "place_id": "ChIJV_Hjt-qt3IARbr6l6rutyac",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJV_Hjt-qt3IARbr6l6rutyac",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-14): Vagaro booking page only (vagaro.com/kingscourtbarbers), no website. Google showed only Christmas-week holiday hours for Thursday and Friday. Reviewers name Gilberto (Gilbert) and Danny.",
+   "site": {
+    "folder": "kings-court-barber-shop",
+    "short": "Kings Court Barber Shop",
+    "mark": "Kings Court",
+    "word": "Kings",
+    "kicker": "Barber shop · Colton Ave, Colton",
+    "h1": [
+     "Kid-friendly cuts,",
+     "fresh line-ups."
+    ],
+    "lede": "A barber shop on Colton Avenue in Colton, closed Sundays. Google reviewers mention a clean, relaxing shop, kid-friendly cuts with a TV and a superhero cape, beard trims and line-ups, and name barbers Gilberto and Danny.",
+    "street": "705 Colton Ave",
+    "zip": "92324",
+    "hours": [
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 7:00 PM",
+     "Call to check",
+     "Call to check",
+     "9:00 AM – 7:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Google showed only Christmas-week holiday hours for Thursday and Friday.",
+    "svc_title": "Bring the kids.",
+    "call_label": "Call the shop",
+    "services": [
+     [
+      "Kids' cuts",
+      "'Kid-friendly' comes up in 8 Google reviews."
+     ],
+     [
+      "Fades and line-ups",
+      "Reviewers mention fades, line-ups and designs."
+     ],
+     [
+      "Beard trims",
+      "Mentioned in 3 reviews."
+     ],
+     [
+      "Appointments",
+      "'Appointment scheduling' comes up in 4 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      7697487,
+      "A smiling boy in a barber chair"
+     ],
+     [
+      3998417,
+      "A barber trimming a man's beard"
+     ]
+    ],
+    "quotes": [
+     [
+      "Raymond",
+      "This is my go to spot for my sons and I."
+     ],
+     [
+      "Erick",
+      "Clean and well kept, very relaxing, respectful environment."
+     ],
+     [
+      "Ethan",
+      "Gilbert gives the best fade I've ever had hands down."
+     ],
+     [
+      "Richard",
+      "Gilberto will definitely take care of you!"
+     ],
+     [
+      "Hugo",
+      "Great service, minimal wait, and reasonable prices."
+     ]
+    ],
+    "look": 122
+   }
+  },
+  {
+   "id": 840,
+   "name": "Liz's Barber & Beauty",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "1035 S Mt Vernon Ave H",
+   "phone": "(909) 370-1035",
+   "rating": 4.8,
+   "reviews": 89,
+   "place_id": "ChIJLUKtJP-s3IARWChyq4uzhZo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJLUKtJP-s3IARWChyq4uzhZo",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-14): Instagram page only on the listing, no website. Reviewers name Liz, her mom, Rosy (also Rosie, Rosa) and Miriam. One 1-star review about a missed appointment.",
+   "site": {
+    "folder": "lizs-barber-beauty",
+    "short": "Liz's Barber & Beauty",
+    "mark": "Liz's",
+    "word": "Liz's",
+    "kicker": "Barber & beauty · S Mt Vernon Ave, Colton",
+    "h1": [
+     "Cuts, color",
+     "and brows on Mt Vernon."
+    ],
+    "lede": "A barber and beauty shop on South Mt Vernon Avenue in Colton, closed Sundays. Google reviewers mention haircuts for the whole family, hair coloring and eyebrows, and name Liz, her mom, and stylists Rosy and Miriam. It gets busy, so reviewers suggest mornings or calling ahead.",
+    "street": "1035 S Mt Vernon Ave H",
+    "zip": "92324",
+    "hours": [
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Call to ask when they're free.",
+    "call_label": "Call the shop",
+    "services": [
+     [
+      "Haircuts",
+      "'Haircut' comes up in 17 Google reviews, for kids and adults."
+     ],
+     [
+      "Hair color",
+      "'Hair coloring' and 'dyed' come up in 2 reviews each."
+     ],
+     [
+      "Eyebrows",
+      "A reviewer had a haircut and eyebrows done."
+     ],
+     [
+      "Appointments",
+      "A reviewer says you can schedule ahead; another suggests calling to ask when they're free."
+     ]
+    ],
+    "photos": [
+     [
+      3993312,
+      "A hairstylist dyeing a woman's hair"
+     ],
+     [
+      7697350,
+      "A boy with curly hair getting a haircut"
+     ]
+    ],
+    "quotes": [
+     [
+      "Serinna",
+      "She Cares about what her customer wants."
+     ],
+     [
+      "Betzy",
+      "I dyed it black and it came out beautiful"
+     ],
+     [
+      "Analia",
+      "she did an amazing job."
+     ],
+     [
+      "Ligia",
+      "Amazing personality very clean and hygienic."
+     ],
+     [
+      "Sasha",
+      "Call & Ask When They Will Be Free."
+     ]
+    ],
+    "look": 121
+   }
+  },
+  {
+   "id": 841,
+   "name": "Implements Barber Company",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "1080 E Washington St",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 18,
+   "place_id": "ChIJz4o0OwCt3IARnsgySRkKLvI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJz4o0OwCt3IARnsgySRkKLvI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 842,
+   "name": "Private Millionaires Barber Studio",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "1740 E Washington St",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 36,
+   "place_id": "ChIJjcHjr2mt3IARKAi6LqnPIA4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJjcHjr2mt3IARKAi6LqnPIA4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 843,
+   "name": "cuttzbyantt",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "2049 E Washington St",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 10,
+   "place_id": "ChIJ6W-Wnryt3IAR_dSKeEbjhHU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ6W-Wnryt3IAR_dSKeEbjhHU",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 844,
+   "name": "Bel-Air Haircut",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "1638 E Washington St",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJ62gdnK6t3IARMAV-kIvF3Ys",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ62gdnK6t3IARMAV-kIvF3Ys",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 845,
+   "name": "Xclusive Blendz Club",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "562 W Valley Blvd",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 38,
+   "place_id": "ChIJv4tq9yWt3IARIEx-5nPl9d4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJv4tq9yWt3IARIEx-5nPl9d4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 846,
+   "name": "Uri’s Beauty & Barber Shop",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "Colton Professional Building, 809 N La Cadena Dr",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 23,
+   "place_id": "ChIJabR8ZySt3IAROxtyQ6vlAwY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJabR8ZySt3IAROxtyQ6vlAwY",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 847,
+   "name": "Judith's Barber & Beauty Salon",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "810 E H St",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 65,
+   "place_id": "ChIJA5DcLP6t3IARpPq1FNkWgIE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJA5DcLP6t3IARpPq1FNkWgIE",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 848,
+   "name": "Hip Hop Barber And Beauty",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "1035 S Mt Vernon Ave Ste a",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 46,
+   "place_id": "ChIJG9HlO_-s3IARPhFkU3xfTk4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJG9HlO_-s3IARPhFkU3xfTk4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 849,
+   "name": "Creative Cutz and Styles",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "1638 E Washington St",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 68,
+   "place_id": "ChIJ6WtNn1ms3IARoxH7UWgav7E",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ6WtNn1ms3IARoxH7UWgav7E",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 850,
+   "name": "The Rugged studio",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "1265 N Mt Vernon Ave B",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 9,
+   "place_id": "ChIJg-JqkfOt3IARGs56E58LveA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJg-JqkfOt3IARGs56E58LveA",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 851,
+   "name": "Yoli’s Barber Shop #2",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "900 Colton Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 6,
+   "place_id": "ChIJ5y3KwzGt3IARv7xUACxYj4I",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ5y3KwzGt3IARv7xUACxYj4I",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 852,
+   "name": "Eman The Barber",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "1220 E Washington St",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 9,
+   "place_id": "ChIJe7-d_aqt3IARo9xmvG1eiYU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJe7-d_aqt3IARo9xmvG1eiYU",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 853,
+   "name": "Family Beauty Barber Shop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "272 S La Cadena Dr",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 29,
+   "place_id": "ChIJPeil6xmt3IARHtIlqP_uYdw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPeil6xmt3IARHtIlqP_uYdw",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 854,
+   "name": "HairCutters Salon & Barbershop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "1220 E Washington St #A20",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 9,
+   "place_id": "ChIJ3c6D2las3IARxFkxUt13lQo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ3c6D2las3IARxFkxUt13lQo",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 855,
+   "name": "3D studio by dhany",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "190 W H St",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 28,
+   "place_id": "ChIJT9ezSfat3IARpjRZCH4EiOo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJT9ezSfat3IARpjRZCH4EiOo",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 856,
+   "name": "MO’ CUTZ",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "1040 S Mt Vernon Ave Unit H",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJ25_xqk6t3IARsntwiLjEQAM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ25_xqk6t3IARsntwiLjEQAM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 857,
+   "name": "The Nines Barbershop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Colton",
+   "address": "1498A N Mt Vernon Ave",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJhUxvCdas3IAR6o0AnNj14qI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhUxvCdas3IAR6o0AnNj14qI",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 858,
+   "name": "La Tijera Hair Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "632 W Valley Blvd #105",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 19,
+   "place_id": "ChIJE-D-20-t3IARQsFzLzS-mPI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJE-D-20-t3IARQsFzLzS-mPI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 859,
+   "name": "The beauty hour salon suites",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "1430 E Cooley Dr Suite 230",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 3,
+   "place_id": "ChIJg77ovlit3IARKXEVHtLMZlw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJg77ovlit3IARKXEVHtLMZlw",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 860,
+   "name": "Vara's Beauty Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "833 W Valley Blvd",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 34,
+   "place_id": "ChIJEf3FiipTw4ARI_BE4gIy3Us",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJEf3FiipTw4ARI_BE4gIy3Us",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
   }
  ]
 }
