@@ -404,6 +404,16 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `la-tapatia-taqueria-y-mariscos/` | La Tapatia Taqueria y Mariscos | Colton |
 | `lizs-barber-beauty/` | Liz's Barber & Beauty | Colton |
 | `primecut-barbershop/` | Primecut Barbershop | Colton |
+| `the-tune-up-clinic-redlands/` | The Tune Up Clinic | Redlands |
+| `kellems-automotive/` | Kellems Automotive | Redlands |
+| `foreign-auto-tech-redlands/` | Foreign Auto Tech | Redlands |
+| `redlands-auto-repair-pros/` | Redlands Auto Repair Pros | Redlands |
+| `tomas-smog-redlands/` | Tomas Smog | Redlands |
+| `garys-viking-tire-auto/` | Gary's Viking Tire & Auto | Redlands |
+| `simply-toyota-redlands/` | Simply Toyota | Redlands |
+| `j-c-transmissions-redlands/` | J & C Transmissions | Redlands |
+| `redlands-muffler-brake/` | Redlands Muffler and Brake | Redlands |
+| `atlas-auto-glass-redlands/` | Atlas Auto Glass | Redlands |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

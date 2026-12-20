@@ -51,11 +51,11 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] taqueria in Colton, CA
 - [x] bakery in Colton, CA
 - [x] barber shop in Colton, CA
-- [ ] nail salon in Colton, CA
-- [ ] hair salon in Colton, CA
+- [x] nail salon in Colton, CA
+- [x] hair salon in Colton, CA
 
 ## Redlands
-- [ ] auto repair in Redlands, CA
+- [x] auto repair in Redlands, CA
 - [ ] auto body shop in Redlands, CA
 - [ ] tire shop in Redlands, CA
 - [ ] landscaping in Redlands, CA

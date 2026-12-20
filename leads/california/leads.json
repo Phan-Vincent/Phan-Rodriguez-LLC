@@ -21923,6 +21923,1434 @@
    "priority": "High",
    "status": "new",
    "added": "2026-12-20"
+  },
+  {
+   "id": 861,
+   "name": "Mar Nails Studio",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Colton",
+   "address": "1265 N Mt Vernon Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 32,
+   "place_id": "ChIJKQlbJmOt3IAR-3j5a4NUgJY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJKQlbJmOt3IAR-3j5a4NUgJY",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 862,
+   "name": "Lee's Nail & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Colton",
+   "address": "1705 E Washington St #102",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 98,
+   "place_id": "ChIJ3R0VDlms3IAR1-7fRNGHOfM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ3R0VDlms3IAR1-7fRNGHOfM",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 863,
+   "name": "L a Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Colton",
+   "address": "1159 N Mt Vernon Ave",
+   "phone": "",
+   "rating": 3.3,
+   "reviews": 138,
+   "place_id": "ChIJVyofcNis3IARqI_N-QQJuWc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJVyofcNis3IARqI_N-QQJuWc",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 864,
+   "name": "L&K Nail Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Colton",
+   "address": "2097 E Washington St #1H",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 116,
+   "place_id": "ChIJTXpOHV6s3IAROcvzAJMBEXs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJTXpOHV6s3IAROcvzAJMBEXs",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 865,
+   "name": "Totally Nails & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Colton",
+   "address": "1100 S Mt Vernon Ave # F",
+   "phone": "",
+   "rating": 2.8,
+   "reviews": 173,
+   "place_id": "ChIJq6R0Sv-s3IARGJK4ElpG7XE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJq6R0Sv-s3IARGJK4ElpG7XE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 866,
+   "name": "Pro Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Colton",
+   "address": "282 N La Cadena Dr",
+   "phone": "",
+   "rating": 3.8,
+   "reviews": 132,
+   "place_id": "ChIJC7phjiKt3IARaecAVoGTVpo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJC7phjiKt3IARaecAVoGTVpo",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 867,
+   "name": "Hollywood Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Colton",
+   "address": "1622 E Washington St",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 126,
+   "place_id": "ChIJPVlfulms3IARdxy_DJjgbgQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPVlfulms3IARdxy_DJjgbgQ",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 868,
+   "name": "Jennifer Hair & Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Colton",
+   "address": "1091 S Mt Vernon Ave D",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 131,
+   "place_id": "ChIJEb3XWv-s3IARyy1EFQF_Vjk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJEb3XWv-s3IARyy1EFQF_Vjk",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 869,
+   "name": "Isabella's Hair Design",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "1606 E Washington St",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 75,
+   "place_id": "ChIJt7dluVms3IARwfuF3fNJlUE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJt7dluVms3IARwfuF3fNJlUE",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 870,
+   "name": "Moreno Beauty Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "415 W Valley Blvd Ste 5",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 9,
+   "place_id": "ChIJve18AD2t3IART_SnPXI_MMk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJve18AD2t3IART_SnPXI_MMk",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 871,
+   "name": "Colton Beauty Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "301 N 7th St",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 38,
+   "place_id": "ChIJx3B10SKt3IARdx9e6qpsIb0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJx3B10SKt3IARdx9e6qpsIb0",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 872,
+   "name": "Beautiful Divas Hair Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "1705 E Washington St #107",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 68,
+   "place_id": "ChIJaVoAF1ms3IARHv_W6jJgXAg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJaVoAF1ms3IARHv_W6jJgXAg",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 873,
+   "name": "NV361 Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "361 W Valley Blvd",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 29,
+   "place_id": "ChIJYcxUGj2t3IARo8tSpw2hnl0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJYcxUGj2t3IARo8tSpw2hnl0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 874,
+   "name": "Melanie's Beauty Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "420 S La Cadena Dr",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 7,
+   "place_id": "ChIJgwpDGhqt3IARcr_xXm8r4Fo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJgwpDGhqt3IARcr_xXm8r4Fo",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 875,
+   "name": "Ashé Beauty &Barber",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "1359 N Mt Vernon Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 6,
+   "place_id": "ChIJwTanli6t3IARPNODkfxe0u0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJwTanli6t3IARPNODkfxe0u0",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 876,
+   "name": "Avila Cutz",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "190 W H St Ste 104",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 4,
+   "place_id": "ChIJR6E0tU2A5AoRV1zRBbW8K-Y",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJR6E0tU2A5AoRV1zRBbW8K-Y",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 877,
+   "name": "Master Touch Beauty Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "1705 E Washington St #112B",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 33,
+   "place_id": "ChIJaVoAF1ms3IARrdRxx48yP3c",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJaVoAF1ms3IARrdRxx48yP3c",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 878,
+   "name": "Hair Cuts",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "272 S La Cadena Dr",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 1,
+   "place_id": "ChIJdU3rr6Ot3IARD4Guckwwsng",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJdU3rr6Ot3IARD4Guckwwsng",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 879,
+   "name": "@NAIOMYSBEAUTY",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "1344 N Mt Vernon Ave",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 8,
+   "place_id": "ChIJT30QRx-v3IARdQS926l3nTo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJT30QRx-v3IARdQS926l3nTo",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 880,
+   "name": "Glamm plugg Hair Studio",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "1265 N La Cadena Dr Ste 2",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJf-pKCZit3IARYk-XmnBHLxk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJf-pKCZit3IARYk-XmnBHLxk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 881,
+   "name": "Olga's Beauty Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "1606 E Washington St",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJM8zZ-lyt3IARtiE3vHHL3WY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJM8zZ-lyt3IARtiE3vHHL3WY",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 882,
+   "name": "soul sistas braids",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "1174 Mohave Dr",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJ4RvNSRSt3IARvZealnSHTpc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ4RvNSRSt3IARvZealnSHTpc",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 883,
+   "name": "Little Black Chair Beauty Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Colton",
+   "address": "660 W Valley Blvd",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJYT0x4-ut3IARHZ0MzuJo2V0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJYT0x4-ut3IARHZ0MzuJo2V0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 884,
+   "name": "The Tune Up Clinic",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "1636 W Redlands Blvd",
+   "phone": "(909) 792-2522",
+   "rating": 4.9,
+   "reviews": 757,
+   "place_id": "ChIJOz0Wf1er3IARNVNzhJ3WkUE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJOz0Wf1er3IARNVNzhJ3WkUE",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "site": {
+    "folder": "the-tune-up-clinic-redlands",
+    "short": "The Tune Up Clinic",
+    "mark": "Tune Up Clinic",
+    "word": "Tune-Up",
+    "kicker": "Oil changes & tune-ups · W Redlands Blvd, Redlands",
+    "h1": [
+     "Oil change in",
+     "about twenty minutes."
+    ],
+    "lede": "An auto repair shop on West Redlands Boulevard, open seven days. 'Oil change' comes up in 88 Google reviews, and reviewers say they explain the work before they start and don't upsell.",
+    "street": "1636 W Redlands Blvd",
+    "zip": "92373",
+    "hours": [
+     "7:30 AM – 4:30 PM",
+     "7:30 AM – 4:30 PM",
+     "7:30 AM – 4:30 PM",
+     "7:30 AM – 4:30 PM",
+     "7:30 AM – 4:30 PM",
+     "8:00 AM – 3:00 PM",
+     "8:00 AM – 3:00 PM"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Quick, and no upsell.",
+    "services": [
+     [
+      "Oil changes",
+      "Mentioned in 88 Google reviews, synthetic included."
+     ],
+     [
+      "Smog checks",
+      "Reviewers bring their cars here for smog and oil."
+     ],
+     [
+      "Tire rotations and fluid checks",
+      "Rotations, filter and fluid checks come up in reviews."
+     ],
+     [
+      "Transmission flush",
+      "Mentioned by reviewers alongside tune-ups."
+     ]
+    ],
+    "photos": [
+     [
+      41253514,
+      "A mechanic's hand replacing an oil filter"
+     ],
+     [
+      41253525,
+      "A mechanic checking engine oil with a dipstick"
+     ]
+    ],
+    "quotes": [
+     [
+      "Karly",
+      "Amazing service !! Sweet people and so quick!"
+     ],
+     [
+      "Drew",
+      "they take me right away and I'm gone in twenty minutes."
+     ],
+     [
+      "David",
+      "Taylor has always been on point with fast service and fair pricing"
+     ],
+     [
+      "Aurelio",
+      "They're always fast, straightforward, and fair"
+     ],
+     [
+      "Desiree",
+      "explained to me everything they need to do and why"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 126
+   },
+   "note": "Tune Up Clinic research Dec 20 (CA-15): no website. Topics oil change (88), kind staff (22), no upselling (10), smog check (7), no pressure sales (3), tire rotations (2), transmission flush (2). Reviewers name Taylor and Rick."
+  },
+  {
+   "id": 885,
+   "name": "Kellems Automotive",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "1667 W Redlands Blvd B",
+   "phone": "(909) 798-6851",
+   "rating": 4.8,
+   "reviews": 322,
+   "place_id": "ChIJhX3H21Gq3IARAQ6HqNlpYJk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhX3H21Gq3IARAQ6HqNlpYJk",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "site": {
+    "folder": "kellems-automotive",
+    "short": "Kellems Automotive",
+    "mark": "Kellems",
+    "word": "Kellems",
+    "kicker": "Auto repair · W Redlands Blvd, Redlands",
+    "h1": [
+     "Family-run.",
+     "No run-around."
+    ],
+    "lede": "A family-run auto repair shop on West Redlands Boulevard. Google reviewers mention smog checks, diagnostics, A/C, brakes and clutches, and name Elias and Blue; one has come for 15 years.",
+    "street": "1667 W Redlands Blvd B",
+    "zip": "92373",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 2:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Fixed what was needed.",
+    "services": [
+     [
+      "Smog checks",
+      "Mentioned in 24 Google reviews."
+     ],
+     [
+      "Diagnostics",
+      "Mentioned in 9 reviews."
+     ],
+     [
+      "A/C, alternators and belts",
+      "Reviewers had A/C, alternator and drive belts done."
+     ],
+     [
+      "Brakes, shocks and clutches",
+      "Pads, rotors, rear shocks and a clutch come up in reviews."
+     ]
+    ],
+    "photos": [
+     [
+      40649186,
+      "A mechanic checking an engine with diagnostic equipment"
+     ],
+     [
+      30684554,
+      "A hand adjusting a car's air conditioning"
+     ]
+    ],
+    "quotes": [
+     [
+      "Emily",
+      "Very honest and helpful team."
+     ],
+     [
+      "Stephanie",
+      "Fixed what was needed with no run around."
+     ],
+     [
+      "Sonya",
+      "Elias and Blue are the best!"
+     ],
+     [
+      "Georgia",
+      "Nice people and they do a good job with my car"
+     ],
+     [
+      "Cesar",
+      "their integrity make them a sure bet in auto service and repair."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 127
+   },
+   "note": "Researched Dec 20 (CA-15): no website. Topics smog check (24), kind staff (18), diagnostics (9), honest mechanic (7), friendly owners (6), family-like atmosphere (5), oil change (5), brake repair (4). Reviewers name Elias, Blue and Mr Kellem. One 1-star review about a fuel pump job."
+  },
+  {
+   "id": 886,
+   "name": "Kev’s Auto Service",
+   "category": "Auto machine shop",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "1000 Pine Ave",
+   "phone": "(909) 701-5899",
+   "rating": 4.8,
+   "reviews": 4,
+   "place_id": "ChIJzToenCar3IARpOldaB8aZjk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJzToenCar3IARpOldaB8aZjk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 887,
+   "name": "Foreign Auto Tech",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "1635 W Redlands Blvd",
+   "phone": "(909) 335-9575",
+   "rating": 4.5,
+   "reviews": 115,
+   "place_id": "ChIJ4VG400-q3IARuHn3zUkXdQc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ4VG400-q3IARuHn3zUkXdQc",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "site": {
+    "folder": "foreign-auto-tech-redlands",
+    "short": "Foreign Auto Tech",
+    "mark": "Foreign Auto Tech",
+    "word": "Euro",
+    "kicker": "European car repair · W Redlands Blvd, Redlands",
+    "h1": [
+     "BMW, Mercedes,",
+     "VW and Jaguar."
+    ],
+    "lede": "An auto repair shop on West Redlands Boulevard that Google reviewers trust with European cars: BMW comes up in 7 reviews, and others bring Mercedes, a VW GTI and a 1995 Jaguar XJ6.",
+    "street": "1635 W Redlands Blvd",
+    "zip": "92373",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "European cars, done right.",
+    "services": [
+     [
+      "BMW repair",
+      "Mentioned in 7 Google reviews."
+     ],
+     [
+      "Mercedes and VW",
+      "Several reviewers bring their Mercedes and VWs here."
+     ],
+     [
+      "Drivetrain and transmission",
+      "Transmission and differential work come up in reviews."
+     ],
+     [
+      "Same-day repairs",
+      "A reviewer had a Mercedes in and out the same day."
+     ]
+    ],
+    "photos": [
+     [
+      28611533,
+      "A classic BMW with its hood open in a repair garage"
+     ],
+     [
+      31604650,
+      "A BMW engine block up close"
+     ]
+    ],
+    "quotes": [
+     [
+      "Gabrielle",
+      "professional, friendly, straightforward and honest."
+     ],
+     [
+      "Carl",
+      "They keep big red, my 1995 Jaguar XJ6 running well."
+     ],
+     [
+      "Anthony",
+      "I always receive great service here for my Mercedes."
+     ],
+     [
+      "Mark",
+      "I feel like they treated my car as if it was theirs."
+     ],
+     [
+      "Jessi",
+      "Had my vehicle in and out of there the same day!!"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 128
+   },
+   "note": "Researched Dec 20 (CA-15): no website. Topics quality work (9), BMW (7), honesty (5), trustworthy staff (4), european car repair (2), transmission (2). Reviewers name Yaser (service advisor). One 1-star review about an A/C service."
+  },
+  {
+   "id": 888,
+   "name": "a2z mobile auto repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "100 San Juan Ave",
+   "phone": "(909) 633-9528",
+   "rating": 3.9,
+   "reviews": 21,
+   "place_id": "ChIJJRMvS6-r3IARjo069DJIoh0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJRMvS6-r3IARjo069DJIoh0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 889,
+   "name": "Redlands Auto Repair Pros",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "1647 W Redlands Blvd Unit B",
+   "phone": "(909) 798-5153",
+   "rating": 4.6,
+   "reviews": 21,
+   "place_id": "ChIJW6JMYhGr3IARP0nQTgP2sfs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJW6JMYhGr3IARP0nQTgP2sfs",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "site": {
+    "folder": "redlands-auto-repair-pros",
+    "short": "Redlands Auto Repair Pros",
+    "mark": "Auto Repair Pros",
+    "word": "Pros",
+    "kicker": "Auto repair · W Redlands Blvd, Redlands",
+    "h1": [
+     "Brakes, oil,",
+     "alignment. Ask Ricky."
+    ],
+    "lede": "An auto repair shop on West Redlands Boulevard. Google reviewers name Ricky and Jacob, bring everything from a Porsche Macan to a fleet of rental cars, and say the team explains what they're replacing and why.",
+    "street": "1647 W Redlands Blvd Unit B",
+    "zip": "92373",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Explained, then fixed.",
+    "services": [
+     [
+      "Oil changes and filters",
+      "Oil comes up in 5 Google reviews."
+     ],
+     [
+      "Brakes and rotors",
+      "Mentioned in 4 reviews."
+     ],
+     [
+      "Wheel alignment",
+      "Mentioned in 3 reviews."
+     ],
+     [
+      "Foreign cars",
+      "Reviewers bring BMW, Mercedes, Porsche and Range Rover."
+     ]
+    ],
+    "photos": [
+     [
+      39839904,
+      "A worker finishing automotive brake parts"
+     ],
+     [
+      41253518,
+      "A person checking a car's oil level"
+     ]
+    ],
+    "quotes": [
+     [
+      "Anthony",
+      "Reliable, honest and efficient."
+     ],
+     [
+      "Adrien",
+      "The best place to take your car."
+     ],
+     [
+      "Joel",
+      "Really awesome service, cheers guys"
+     ],
+     [
+      "Justin",
+      "They were very speedy, considerate of my time"
+     ],
+     [
+      "D",
+      "The key is in the name, \"Pro's\""
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 129
+   },
+   "note": "Researched Dec 20 (CA-15): no website. Topics oil (5), helpful team (4), brakes (4), wheel alignment (3), oil change (3), BMW (2), AC (2). Reviewers name Ricky and Jacob; several bring Porsche, Range Rover, Mercedes and BMW. One 1-star review is about the steps at the smog shop next door."
+  },
+  {
+   "id": 890,
+   "name": "Econo Lube N' Tune & Brakes",
+   "category": "Oil change service",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "1636 W Redlands Blvd",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 144,
+   "place_id": "ChIJ3UUYJFCq3IARXP0ZjeOoQgo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ3UUYJFCq3IARXP0ZjeOoQgo",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 891,
+   "name": "Tomas Smog",
+   "category": "Smog inspection station",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "526 Texas St",
+   "phone": "(909) 798-5335",
+   "rating": 4.4,
+   "reviews": 82,
+   "place_id": "ChIJSzqAd2yq3IAR133XR_68BSg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSzqAd2yq3IAR133XR_68BSg",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "site": {
+    "folder": "tomas-smog-redlands",
+    "short": "Tomas Smog",
+    "mark": "Tomas Smog",
+    "word": "Smog",
+    "kicker": "Smog checks & tires · Texas St, Redlands",
+    "h1": [
+     "Smog check,",
+     "in and out."
+    ],
+    "lede": "A smog inspection station on Texas Street in Redlands that also sells wheels and tires. Google reviewers mention short waits, a clean shop and Saturday hours; one says he was done in 15 minutes.",
+    "street": "526 Texas St",
+    "zip": "92374",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 2:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Smog, then tires.",
+    "services": [
+     [
+      "Smog checks",
+      "Mentioned in 11 Google reviews."
+     ],
+     [
+      "New tires",
+      "Mentioned in 5 reviews."
+     ],
+     [
+      "Wheels",
+      "A reviewer notes they sell wheels and tires too."
+     ],
+     [
+      "Saturday smog",
+      "Open Saturdays until 2 PM."
+     ]
+    ],
+    "photos": [
+     [
+      8985662,
+      "A mechanic inspecting a vehicle in a shop"
+     ],
+     [
+      37091330,
+      "Four black alloy wheels from above"
+     ]
+    ],
+    "quotes": [
+     [
+      "Robert",
+      "Great place to smog your car or truck Very friendly"
+     ],
+     [
+      "Jeff",
+      "Was in and out in 15 minutes."
+     ],
+     [
+      "Alexandro",
+      "Competitive prices for tires."
+     ],
+     [
+      "Frank",
+      "He greeted us with a smile and treated us with respect."
+     ],
+     [
+      "Tiss",
+      "Super clean shop, extremely kind, professional and fast service."
+     ]
+    ],
+    "call_label": "Call the station",
+    "look": 130
+   },
+   "note": "Researched Dec 20 (CA-15): no website. Smog inspection station that also sells wheels and tires. Topics smog check (11), new tires (5), kind workers (4), no wait (3), coupons (3), efficiency (3). A reviewer says it is under new management (Robert, owner); others name Jaime and Mr. Moon. Two 1-star reviews (a DMV submission, a failed retest); one 4-star says it costs a little more than nearby stations."
+  },
+  {
+   "id": 892,
+   "name": "Gary's Viking Tire & Auto",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Redlands",
+   "address": "609 W Colton Ave",
+   "phone": "(909) 798-2704",
+   "rating": 4.8,
+   "reviews": 89,
+   "place_id": "ChIJayYJImyq3IARq2ysWDS1Jx4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJayYJImyq3IARq2ysWDS1Jx4",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "site": {
+    "folder": "garys-viking-tire-auto",
+    "short": "Gary's Viking Tire & Auto",
+    "mark": "Viking Tire",
+    "word": "Viking",
+    "kicker": "Tires & auto service · W Colton Ave, Redlands",
+    "h1": [
+     "Tires, patches,",
+     "oil, rotations."
+    ],
+    "lede": "A tire shop on West Colton Avenue in Redlands. Google reviewers name Ray and Mike, come back for years, and mention tire patches, a castor alignment, travel-trailer tires and oil changes.",
+    "street": "609 W Colton Ave",
+    "zip": "92374",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Honest tire work.",
+    "services": [
+     [
+      "New tires",
+      "Reviewers buy sets of tires here for cars, trucks and 4Runners."
+     ],
+     [
+      "Patches",
+      "A reviewer had an inside patch done on a pickup tire."
+     ],
+     [
+      "Alignments",
+      "A reviewer had a castor alignment done on a truck."
+     ],
+     [
+      "Oil changes and rotations",
+      "Reviewers say they now come for oil changes too."
+     ]
+    ],
+    "photos": [
+     [
+      5640639,
+      "Rows of tires arranged on a rack"
+     ],
+     [
+      17623850,
+      "A man cleaning a car wheel"
+     ]
+    ],
+    "quotes": [
+     [
+      "Marianne",
+      "Honest place I trust."
+     ],
+     [
+      "James",
+      "Great work guys! Thanks!"
+     ],
+     [
+      "Stephanie",
+      "Quick service. Clean shop. Good price."
+     ],
+     [
+      "Megan",
+      "They always take great care of us and the prices are reasonable!"
+     ],
+     [
+      "Scott",
+      "Promised the car to be finished by 5:00 it was ready by noon."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 131
+   },
+   "note": "Researched Dec 20 (CA-15): no website. Topics honest (4), oil change (2), tires (2), truck (2), quality work (2). Reviewers name Ray and Mike; one has followed Ray for almost 30 years."
+  },
+  {
+   "id": 893,
+   "name": "Simply Toyota",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "1195 W Park Ave",
+   "phone": "(909) 798-8344",
+   "rating": 4.9,
+   "reviews": 32,
+   "place_id": "ChIJcc9_sEGq3IARe4gOJdyw9Og",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJcc9_sEGq3IARe4gOJdyw9Og",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "site": {
+    "folder": "simply-toyota-redlands",
+    "short": "Simply Toyota",
+    "mark": "Simply Toyota",
+    "word": "Toyota",
+    "kicker": "Toyota, Lexus & Scion repair · W Park Ave, Redlands",
+    "h1": [
+     "Toyota only.",
+     "Joe on the tools."
+    ],
+    "lede": "An auto repair shop on West Park Avenue in Redlands that works on Toyotas. Google reviewers say Joe, the owner, is hands-on, and bring Lexus and Scion cars, a RAV4, an MR2 and a 1989 pickup.",
+    "street": "1195 W Park Ave",
+    "zip": "92373",
+    "hours": [
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "7:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Dealer quality, not dealer prices.",
+    "services": [
+     [
+      "Toyota repair and diagnostics",
+      "Reviewers say the owner does the diagnostics himself."
+     ],
+     [
+      "Lexus and Scion",
+      "Each mentioned in Google reviews."
+     ],
+     [
+      "Leaks and gaskets",
+      "Gasket replacement comes up in 2 reviews."
+     ],
+     [
+      "Scheduled service",
+      "A reviewer booked a 30k service a week ahead."
+     ]
+    ],
+    "photos": [
+     [
+      16659570,
+      "A Toyota engine up close"
+     ],
+     [
+      12555012,
+      "Two mechanics working on a car engine"
+     ]
+    ],
+    "quotes": [
+     [
+      "Larry",
+      "The shop specializes in toyotas."
+     ],
+     [
+      "Michael",
+      "Great service, friendly staff."
+     ],
+     [
+      "Ignacio",
+      "The staff was helpful, friendly and courtious"
+     ],
+     [
+      "Natalie",
+      "The shop is nothing fancy, but they are honest and reasonably priced."
+     ],
+     [
+      "Cary",
+      "they don't try to upsell me stuff I didn't ask for."
+     ]
+    ],
+    "call_label": "Call to book",
+    "look": 132
+   },
+   "note": "Researched Dec 20 (CA-15): no website. Toyota specialist. Topics polite staff (4), work quality (4), oil (3), Lexus repair (2), Scion repair (2), gasket replacement (2), no upsell (2), booking in advance (2). Reviewers name Joe (owner and master mechanic), Max, Joseph and Lynn. One 2-star review about $120 of extra work not agreed in advance."
+  },
+  {
+   "id": 894,
+   "name": "J & C Transmissions Shop",
+   "category": "Transmission shop",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "524 Texas St",
+   "phone": "(909) 793-6721",
+   "rating": 4.5,
+   "reviews": 122,
+   "place_id": "ChIJj95SeGyq3IAR_tdmBVDUH4A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJj95SeGyq3IAR_tdmBVDUH4A",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "site": {
+    "folder": "j-c-transmissions-redlands",
+    "short": "J & C Transmissions",
+    "mark": "J & C",
+    "word": "J&C",
+    "kicker": "Transmission shop · Texas St, Redlands",
+    "h1": [
+     "Transmissions,",
+     "diffs and clutches."
+    ],
+    "lede": "A transmission shop on Texas Street in Redlands. Google reviewers name Roman, praise fair prices and clear diagnoses, and bring everything from a 71 GMC truck to a Miata drift car.",
+    "street": "524 Texas St",
+    "zip": "92374",
+    "hours": [
+     "9:00 AM – 4:30 PM",
+     "9:00 AM – 4:30 PM",
+     "9:00 AM – 4:30 PM",
+     "9:00 AM – 4:30 PM",
+     "9:00 AM – 4:30 PM",
+     "Closed",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Diagnosed, then fixed.",
+    "services": [
+     [
+      "Transmission repair",
+      "Fair pricing comes up in 8 Google reviews."
+     ],
+     [
+      "Leaks and slipping",
+      "Reviewers had leaks found and slipping fixed."
+     ],
+     [
+      "Differentials",
+      "A ring-and-pinion swap and a rear differential come up in reviews."
+     ],
+     [
+      "Clutches and bearings",
+      "Each mentioned in 2 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      39364367,
+      "A manual transmission gear shifter"
+     ],
+     [
+      7568427,
+      "Metal gears inside a machine up close"
+     ]
+    ],
+    "quotes": [
+     [
+      "Peter",
+      "They were able to get my transmission fixed quickly for a fair price."
+     ],
+     [
+      "Cam",
+      "They always ask for authorization prior to repairs"
+     ],
+     [
+      "Michelle",
+      "Alex came to my rescue!"
+     ],
+     [
+      "Nathan",
+      "Glad to have this shop in town!"
+     ],
+     [
+      "Dan",
+      "I'll be back! God Bless."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 133
+   },
+   "note": "Researched Dec 20 (CA-15): no website. Topics fair pricing (8), diagnoses (8), quality job (4), knowledgeable owner (3), clutch replacement (2), truck repair (2), bearings replacement (2). Reviewers name Roman (also spelled Rolman), Alex and Cecilia. One 1-star review about the manager. Next door to Tomas Smog (526 Texas St)."
+  },
+  {
+   "id": 895,
+   "name": "Redlands Muffler and Brake Services",
+   "category": "Muffler shop",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "1165 W Park Ave",
+   "phone": "(909) 793-1243",
+   "rating": 4.7,
+   "reviews": 113,
+   "place_id": "ChIJ_cO5L2yq3IARctY-l3Lsbs8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_cO5L2yq3IARctY-l3Lsbs8",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "site": {
+    "folder": "redlands-muffler-brake",
+    "short": "Redlands Muffler and Brake",
+    "mark": "Redlands Muffler",
+    "word": "Muffler",
+    "kicker": "Mufflers & exhaust · W Park Ave, Redlands",
+    "h1": [
+     "Clean welds,",
+     "same-day exhaust."
+    ],
+    "lede": "A muffler shop on West Park Avenue in Redlands. Google reviewers mention mufflers, catalytic converters, tailpipes and cracked exhaust brackets, often done the same day, and Gus the shop cat.",
+    "street": "1165 W Park Ave",
+    "zip": "92373",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Exhaust work, welded right.",
+    "services": [
+     [
+      "Muffler replacement",
+      "Mentioned in 8 Google reviews."
+     ],
+     [
+      "Catalytic converters",
+      "Mentioned in 8 reviews."
+     ],
+     [
+      "Welds and tailpipes",
+      "Welds come up in 11 reviews, tailpipes in 4."
+     ],
+     [
+      "Axle-back and aftermarket installs",
+      "A reviewer had an axle-back exhaust fitted."
+     ]
+    ],
+    "photos": [
+     [
+      4489733,
+      "A mechanic welding inside a car workshop"
+     ],
+     [
+      28641471,
+      "Rows of used catalytic converters"
+     ]
+    ],
+    "quotes": [
+     [
+      "Ash",
+      "Extremely quick and affordable."
+     ],
+     [
+      "Andy",
+      "Welded it back together. Perfect!!!"
+     ],
+     [
+      "Ryan",
+      "The welds they did were spectacular"
+     ],
+     [
+      "Cam",
+      "all clean welds and exactly what I asked for."
+     ],
+     [
+      "Adolfo",
+      "The repair was done same day."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 134
+   },
+   "note": "Researched Dec 20 (CA-15): no website. Muffler shop. Topics pricing (17), welds (11), catalytic converter repair (8), muffler replacement (8), tailpipe repair (4), quick work (3), diagnosis (3). A reviewer names Beto; reviewers also mention Gus the shop cat. One reviewer says over 40 years in business. Next door to Simply Toyota (1195 W Park Ave)."
+  },
+  {
+   "id": 896,
+   "name": "Redlands Mobile Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "612 Tennessee St",
+   "phone": "(909) 345-8094",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJAV1XFwCr3IAR3tZX9Y1sc4o",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJAV1XFwCr3IAR3tZX9Y1sc4o",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 897,
+   "name": "Nicks Old Car Specialty (Nicks)",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "Redlands",
+   "address": "517 Nevada St",
+   "phone": "(909) 798-1078",
+   "rating": 4.3,
+   "reviews": 6,
+   "place_id": "ChIJRyrke02q3IARnM0LPk4IyGg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJRyrke02q3IARnM0LPk4IyGg",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 898,
+   "name": "Atlas Auto Glass",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "448 Tennessee St",
+   "phone": "(909) 800-3267",
+   "rating": 4.9,
+   "reviews": 73,
+   "place_id": "ChIJoVF7DFar3IAR2ouo3_88HP8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJoVF7DFar3IAR2ouo3_88HP8",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-20",
+   "site": {
+    "folder": "atlas-auto-glass-redlands",
+    "short": "Atlas Auto Glass",
+    "mark": "Atlas",
+    "word": "Atlas",
+    "kicker": "Auto glass · Tennessee St, Redlands",
+    "h1": [
+     "Cracked windshield?",
+     "Ask for Sam."
+    ],
+    "lede": "An auto glass shop on Tennessee Street in Redlands. 'Windshield replacement' comes up in 27 Google reviews; others mention side windows, window regulators, sunroofs and break-in repairs, often the same day.",
+    "street": "448 Tennessee St",
+    "zip": "92373",
+    "hours": null,
+    "hours_note": "No hours are listed on Google. Call to ask.",
+    "svc_title": "Glass, fixed the same day.",
+    "services": [
+     [
+      "Windshield replacement",
+      "Mentioned in 27 Google reviews."
+     ],
+     [
+      "Side and back windows",
+      "Reviewers had door and rear glass replaced after break-ins."
+     ],
+     [
+      "Window regulators",
+      "A reviewer had a snapped window cord fixed."
+     ],
+     [
+      "Sunroof repair",
+      "Mentioned in 2 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      8478211,
+      "A mechanic's hands fitting a car windshield"
+     ],
+     [
+      11950154,
+      "A technician repairing a car windshield"
+     ]
+    ],
+    "quotes": [
+     [
+      "Christopher",
+      "Highly recommend Atlas Auto Glass..."
+     ],
+     [
+      "Ana",
+      "Sam and Gus were very professional and helpful."
+     ],
+     [
+      "Janessa",
+      "They got me in same day and work was done within the hour."
+     ],
+     [
+      "Eric",
+      "Experts work here!"
+     ],
+     [
+      "Josue",
+      "I ended up here by chance, and I am glad I did."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 135
+   },
+   "note": "Researched Dec 20 (CA-15): no website and no hours on the listing. Listed as Auto repair shop; it is an auto glass shop. Topics windshield replacement (27), new windshield (25), kind staff (7), friendly owner (4), quality work (3), sunroof repair (2), emergency help (2). Reviewers name Sam and Gus."
+  },
+  {
+   "id": 899,
+   "name": "Official Brake & Lamp Adjusting Station",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "430 Texas St",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJI--Egmyq3IARvFyUMLDxfCk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJI--Egmyq3IARvFyUMLDxfCk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 900,
+   "name": "Pit Stop",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "517 E Redlands Blvd",
+   "phone": "(909) 335-1042",
+   "rating": 4.3,
+   "reviews": 61,
+   "place_id": "ChIJEYSKK2yq3IARZru_razIG5o",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJEYSKK2yq3IARZru_razIG5o",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 901,
+   "name": "Franklin's Garage",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "300 E Stuart Ave",
+   "phone": "(909) 792-3830",
+   "rating": 5.0,
+   "reviews": 3,
+   "place_id": "ChIJr02FWwuq3IARvMwaW_GNt_Q",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJr02FWwuq3IARvMwaW_GNt_Q",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
   }
  ]
 }
