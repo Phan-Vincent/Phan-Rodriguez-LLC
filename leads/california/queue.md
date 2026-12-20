@@ -56,10 +56,10 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 
 ## Redlands
 - [x] auto repair in Redlands, CA
-- [ ] auto body shop in Redlands, CA
-- [ ] tire shop in Redlands, CA
-- [ ] landscaping in Redlands, CA
-- [ ] handyman in Redlands, CA
+- [x] auto body shop in Redlands, CA
+- [x] tire shop in Redlands, CA
+- [x] landscaping in Redlands, CA
+- [x] handyman in Redlands, CA
 - [ ] plumber in Redlands, CA
 - [ ] electrician in Redlands, CA
 - [ ] roofing contractor in Redlands, CA

@@ -20000,14 +20000,98 @@
    "family": "food",
    "city": "Colton",
    "address": "2671 Reche Canyon Rd",
-   "phone": "",
+   "phone": "(909) 222-4422",
    "rating": 4.8,
    "reviews": 51,
    "place_id": "ChIJs_BpyjG_3IARDcgt73tjzU4",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJs_BpyjG_3IARDcgt73tjzU4",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-16): no website. Mexican restaurant in Reche Canyon. Listing: dine-in, takeout, no-contact delivery. Topics food (13), tacos (5), authentic Mexican food (4), salsa (3), food truck (3), welcoming atmosphere (3), homemade taste (2), fish (2), carne asada (2), fresh food (2). Reviewers name the owner, Yesenia; one mentions new staff and owner. Listing address reads '2671 Reche Canyon Rd #92324'.",
+   "site": {
+    "folder": "hijas-de-villa",
+    "short": "Hijas de Villa",
+    "mark": "Hijas de Villa",
+    "word": "Villa",
+    "kicker": "Mexican restaurant · Reche Canyon Rd, Colton",
+    "h1": [
+     "Fish tacos up",
+     "Reche Canyon."
+    ],
+    "lede": "A Mexican restaurant on Reche Canyon Road in Colton, run by its owner, Yesenia. Google reviewers mention handmade tortillas, fish and shrimp tacos, Gobernador tacos, guacamole and salsa, and wild burros on the road outside.",
+    "street": "2671 Reche Canyon Rd",
+    "zip": "92324",
+    "hours": [
+     "10:00 AM – 8:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 8:00 PM",
+     "10:00 AM – 10:00 PM",
+     "10:00 AM – 10:00 PM",
+     "8:30 AM – 7:00 PM"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Made fresh, tortillas too.",
+    "svc_nav": "Menu",
+    "services": [
+     [
+      "Fish and shrimp tacos",
+      "Reviewers mention fish tacos, shrimp tacos and fish taco enchilados."
+     ],
+     [
+      "Gobernador tacos",
+      "A reviewer says to make sure you try them."
+     ],
+     [
+      "Guacamole, chips and salsa",
+      "'Salsa' comes up in 3 Google reviews."
+     ],
+     [
+      "Handmade tortillas",
+      "A reviewer says the tortillas are made by hand."
+     ],
+     [
+      "Shrimp coctel and carne asada",
+      "Named by reviewers."
+     ]
+    ],
+    "photos": [
+     [
+      8448322,
+      "Fish tacos with fresh cilantro and lime"
+     ],
+     [
+      27603308,
+      "Guacamole in a stone bowl with tortilla chips"
+     ]
+    ],
+    "quotes": [
+     [
+      "Jon",
+      "Great food made fresh and wonderful owner."
+     ],
+     [
+      "Marilynn",
+      "Make sure you try the Gobernador tacos."
+     ],
+     [
+      "Qudsia",
+      "The guacamole is to die for."
+     ],
+     [
+      "Cristhian",
+      "The food left me speechless."
+     ],
+     [
+      "Samuel",
+      "It’s a bit hidden but it’s really good."
+     ]
+    ],
+    "call_label": "Call ahead",
+    "about_label": "The kitchen",
+    "look": 145
+   }
   },
   {
    "id": 795,
@@ -20559,7 +20643,8 @@
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJjUZZ4CWt3IARDLoq-uXA16A",
    "priority": "High",
    "status": "new",
-   "added": "2026-12-20"
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-16), not built: the listing links an Instagram page (losportalesofficial) only, but it is a numbered location (#2) of a group that may have a website; same rule as Los Güeros #6."
   },
   {
    "id": 819,
@@ -20568,14 +20653,98 @@
    "family": "food",
    "city": "Colton",
    "address": "1628 E Washington St",
-   "phone": "",
+   "phone": "(909) 420-0023",
    "rating": 4.6,
    "reviews": 87,
    "place_id": "ChIJZ_D1ulms3IAR1gMPFHALBVI",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJZ_D1ulms3IAR1gMPFHALBVI",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-16): no website. Takeout restaurant, open daily 9-7; listing says drive-through and delivery. Topics tamales (7), beans (6), potato salad (5), rotisserie chicken (4), carne asada (4), juicy chicken (3), welcoming staff (3), carne asada nachos (2). Reviewers call it family owned and a new addition to Colton, and mention whole-wheat tortillas. Next door to Isabella's Hair Design (1606 E Washington St).",
+   "site": {
+    "folder": "el-pollo-dorado-colton",
+    "short": "El Pollo Dorado",
+    "mark": "El Pollo Dorado",
+    "word": "Dorado",
+    "kicker": "Takeout · E Washington St, Colton",
+    "h1": [
+     "Rotisserie chicken,",
+     "tamales, every day."
+    ],
+    "lede": "A family-owned takeout spot on East Washington Street in Colton, open every day with a drive-through. Google reviewers mention the rotisserie chicken, tamales, rice and beans, potato salad and carne asada, plus whole-wheat tortillas.",
+    "street": "1628 E Washington St",
+    "zip": "92324",
+    "hours": [
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Chicken first.",
+    "svc_nav": "Menu",
+    "services": [
+     [
+      "Rotisserie chicken",
+      "Mentioned in 4 Google reviews; 'juicy chicken' in 3 more."
+     ],
+     [
+      "Tamales",
+      "Mentioned in 7 reviews."
+     ],
+     [
+      "Rice, beans and potato salad",
+      "Beans come up in 6 reviews, potato salad in 5."
+     ],
+     [
+      "Carne asada",
+      "Mentioned in 4; reviewers had the bowl, burrito and nachos."
+     ],
+     [
+      "Whole-wheat tortillas",
+      "A reviewer says they are a rare find."
+     ]
+    ],
+    "photos": [
+     [
+      27643014,
+      "A roasted rotisserie chicken with crispy skin"
+     ],
+     [
+      10949543,
+      "Corn-husk tamales on a wooden board"
+     ]
+    ],
+    "quotes": [
+     [
+      "Alberto",
+      "Probably the best rotisserie chicken in town."
+     ],
+     [
+      "Nick",
+      "Their carne asada bowl is packed!"
+     ],
+     [
+      "Isabel",
+      "Food tasted authentic and fresh."
+     ],
+     [
+      "Leilani",
+      "The chicken, rice and potato salad are so good!"
+     ],
+     [
+      "Sue",
+      "I got the carne asada burrito with everything."
+     ]
+    ],
+    "call_label": "Call ahead",
+    "about_label": "The kitchen",
+    "look": 146
+   }
   },
   {
    "id": 820,
@@ -21101,14 +21270,85 @@
    "family": "barber",
    "city": "Colton",
    "address": "760 N Pennsylvania Ave",
-   "phone": "",
+   "phone": "(909) 213-3194",
    "rating": 4.3,
    "reviews": 89,
    "place_id": "ChIJx6p0Jzut3IARUjP6txkRl5M",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJx6p0Jzut3IARUjP6txkRl5M",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-16): no website and no hours on the listing. Barber shop. Topics haircut (11), friendly staff (8), kid-friendly (3), family owned (2), welcoming atmosphere (2), attention to detail (2). Reviewers describe a small family-owned shop with two or three barbers, mostly men's cuts, one stylist for women's hair, and appointments kept on time. Two 1-star reviews (parking during a party next door, service).",
+   "site": {
+    "folder": "crown-cuts-colton",
+    "short": "Crown Cuts",
+    "mark": "Crown Cuts",
+    "word": "Crown",
+    "kicker": "Barber shop · N Pennsylvania Ave, Colton",
+    "h1": [
+     "On time, every",
+     "time, family owned."
+    ],
+    "lede": "A small, family-owned barber shop on North Pennsylvania Avenue in Colton. Google reviewers mention fades and tapers, kids' cuts, a stylist for women's hair, and appointments that start when they're set.",
+    "street": "760 N Pennsylvania Ave",
+    "zip": "92324",
+    "hours": null,
+    "hours_note": "No hours are listed on Google. Call to ask.",
+    "svc_title": "Small shop, steady hands.",
+    "services": [
+     [
+      "Fades and tapers",
+      "'Haircut' comes up in 11 Google reviews."
+     ],
+     [
+      "Kids' cuts",
+      "A reviewer has brought his kids for years."
+     ],
+     [
+      "Women's cuts",
+      "Reviewers say one stylist specializes in women's hair."
+     ],
+     [
+      "Appointments",
+      "Reviewers say set times are kept, with no waiting."
+     ]
+    ],
+    "photos": [
+     [
+      33448218,
+      "A hairdresser cutting a client's hair"
+     ],
+     [
+      4351727,
+      "A barber trimming a man's hair"
+     ]
+    ],
+    "quotes": [
+     [
+      "Missy",
+      "Very welcoming and great service."
+     ],
+     [
+      "Matthew",
+      "The atmosphere is very family oriented."
+     ],
+     [
+      "Enica",
+      "Friendly service and great fades and tapers."
+     ],
+     [
+      "Javier",
+      "Scheduling on point."
+     ],
+     [
+      "Michael",
+      "they set a appointment time and stick to it, no waiting."
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The shop",
+    "look": 143
+   }
   },
   {
    "id": 834,
@@ -21117,14 +21357,93 @@
    "family": "barber",
    "city": "Colton",
    "address": "632 W Valley Blvd",
-   "phone": "",
+   "phone": "(909) 503-5040",
    "rating": 4.6,
    "reviews": 63,
    "place_id": "ChIJy9mMhD6t3IAR-Hi9WVa3sk0",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJy9mMhD6t3IAR-Hi9WVa3sk0",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-16): no website; the listing links an Instagram page (coltoncutsofficial) only. Barber shop. Topics haircut (8), welcoming atmosphere (6), friendly staff (6), kid-friendly (5), job (3), welcoming owner (2). Reviewers name owner Ruben and barbers Dave/David, Eddie and Jason; one says the shop was remodeled and offers a deal on every tenth cut. One 1-star (cut, cleanliness, phones). Near Xclusive Blendz Club (562 W Valley Blvd).",
+   "site": {
+    "folder": "colton-cut-barber-shop",
+    "short": "Colton Cut",
+    "mark": "Colton Cut",
+    "word": "Colton Cut",
+    "kicker": "Barber shop · W Valley Blvd, Colton",
+    "h1": [
+     "Drop, high, low,",
+     "flat tops."
+    ],
+    "lede": "A family barber shop on West Valley Boulevard in Colton, run by its owner, Ruben. Google reviewers mention bald and drop fades, flat tops and designs, a remodeled shop and barbers who are good with kids.",
+    "street": "632 W Valley Blvd",
+    "zip": "92324",
+    "hours": [
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "8:00 AM – 3:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "You call it, they cut it.",
+    "services": [
+     [
+      "Fades",
+      "Reviewers mention bald, drop, high and low fades."
+     ],
+     [
+      "Flat tops and designs",
+      "Named by reviewers."
+     ],
+     [
+      "Kids' cuts",
+      "'Kid-friendly' comes up in 5 Google reviews; a reviewer says they put a movie on for waiting kids."
+     ],
+     [
+      "Loyalty cut",
+      "A reviewer mentions a deal on every tenth haircut. Ask at the shop."
+     ]
+    ],
+    "photos": [
+     [
+      12074386,
+      "Rear view of a man's fresh fade"
+     ],
+     [
+      7697477,
+      "A young boy smiling in a barber chair"
+     ]
+    ],
+    "quotes": [
+     [
+      "Jeffery",
+      "great place good people. my new spot!!"
+     ],
+     [
+      "Joseph",
+      "There is a little bit of a wait but well worth it ."
+     ],
+     [
+      "Monique",
+      "Family atmosphere, locally owned and operated"
+     ],
+     [
+      "Jeni",
+      "They made me feel welcome."
+     ],
+     [
+      "Martin",
+      "Eddie did a Great job on my Fade hair cut"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop",
+    "look": 142
+   }
   },
   {
    "id": 835,
@@ -21627,14 +21946,93 @@
    "family": "barber",
    "city": "Colton",
    "address": "1740 E Washington St",
-   "phone": "",
+   "phone": "(909) 430-4591",
    "rating": 4.9,
    "reviews": 36,
    "place_id": "ChIJjcHjr2mt3IARKAi6LqnPIA4",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJjcHjr2mt3IARKAi6LqnPIA4",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-16): no website on the listing, but a 1-star reviewer mentions 'the website and instagram', so it may have a site the listing doesn't show (confirm). Barber shop. Topics haircut (12), good vibes (10), barbers (6), attention to detail (3), attention (3), clean place (2), hospitality (2), Fabian (2). Reviewers name Fabian, Robert/Rob, Sebastian and Angel. One reviewer says walk-ins are a priority; the 1-star was turned away as a walk-in.",
+   "site": {
+    "folder": "private-millionaires-barber-studio",
+    "short": "Private Millionaires",
+    "mark": "Private Millionaires",
+    "word": "Millionaires",
+    "kicker": "Barber studio · E Washington St, Colton",
+    "h1": [
+     "Sharp cuts,",
+     "good vibes."
+    ],
+    "lede": "A barber studio on East Washington Street in Colton. 'Good vibes' comes up in 10 Google reviews; reviewers mention clean fades, attention to detail, a modern shop and barbers who are patient with small kids.",
+    "street": "1740 E Washington St",
+    "zip": "92324",
+    "hours": [
+     "Closed",
+     "11:00 AM – 6:00 PM",
+     "11:00 AM – 6:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Fades with detail.",
+    "services": [
+     [
+      "Haircuts and fades",
+      "'Haircut' comes up in 12 Google reviews."
+     ],
+     [
+      "Walk-ins",
+      "One reviewer was helped on the spot three times; call to check first."
+     ],
+     [
+      "Kids' cuts",
+      "A parent brings a 2-year-old son here."
+     ],
+     [
+      "Haircut advice",
+      "Reviewers say the barbers help with advice on the cut."
+     ]
+    ],
+    "photos": [
+     [
+      4625626,
+      "A barber giving a man a stylish haircut"
+     ],
+     [
+      7781848,
+      "Profile of a man with a fresh, stylish haircut"
+     ]
+    ],
+    "quotes": [
+     [
+      "Selina",
+      "They truly keep Walk ins a priority."
+     ],
+     [
+      "Nahilea",
+      "Love taking my 2 year old son to Sebastian"
+     ],
+     [
+      "Dismi",
+      "Rob always gets my cut spot on and prices are just right."
+     ],
+     [
+      "Jose",
+      "that barber Fabian left me looking good and feeling good"
+     ],
+     [
+      "Daniel",
+      "The cut was sharp, the fade was perfect"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop",
+    "look": 141
+   }
   },
   {
    "id": 843,
@@ -21681,8 +22079,9 @@
    "place_id": "ChIJv4tq9yWt3IARIEx-5nPl9d4",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJv4tq9yWt3IARIEx-5nPl9d4",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "skipped",
+   "added": "2026-12-20",
+   "note": "Skipped Dec 20 (CA-16): the listing shows a website (xclusiveblendzclub.netlify.app)."
   },
   {
    "id": 846,
@@ -21707,14 +22106,93 @@
    "family": "barber",
    "city": "Colton",
    "address": "810 E H St",
-   "phone": "",
+   "phone": "(909) 213-5439",
    "rating": 4.4,
    "reviews": 65,
    "place_id": "ChIJA5DcLP6t3IARpPq1FNkWgIE",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJA5DcLP6t3IARpPq1FNkWgIE",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-16): no website. Listed as Barber shop; a barber and beauty salon. Topics friendly staff (12), kid-friendly (4), stylists (3), barbers (3), kids' haircut (2), wait times (2). Reviewers name Judith and Veronica. A reviewer says it gets busy and to make an appointment. 1-star reviews: opened late one morning, staff talking and arguing.",
+   "site": {
+    "folder": "judiths-barber-beauty-salon",
+    "short": "Judith's Barber & Beauty",
+    "mark": "Judith's",
+    "word": "Judith",
+    "kicker": "Barber & beauty · E H St, Colton",
+    "h1": [
+     "Kids, moms and",
+     "dads, one chair."
+    ],
+    "lede": "A barber and beauty salon on East H Street in Colton. 'Friendly staff' comes up in 12 Google reviews; families bring toddlers, kids and teens, and reviewers mention cuts for men and women and styling for events.",
+    "street": "810 E H St",
+    "zip": "92324",
+    "hours": [
+     "9:00 AM – 6:00 PM",
+     "Closed",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "8:00 AM – 4:00 PM",
+     "8:00 AM – 4:00 PM"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Cuts for the whole family.",
+    "services": [
+     [
+      "Kids' cuts",
+      "'Kid-friendly' comes up in 4 Google reviews; a reviewer's 3-year-old gets cut here."
+     ],
+     [
+      "Men's cuts",
+      "Reviewers say the barbers cut hair really well."
+     ],
+     [
+      "Women's cuts and styling",
+      "A reviewer had her hair cut and styled for an event."
+     ],
+     [
+      "Appointments",
+      "A reviewer says it gets busy, so book if you can."
+     ]
+    ],
+    "photos": [
+     [
+      7697384,
+      "A smiling child getting a haircut"
+     ],
+     [
+      3993455,
+      "A female hairstylist holding scissors"
+     ]
+    ],
+    "quotes": [
+     [
+      "Jerry",
+      "Very nice barbers who cut hair really well."
+     ],
+     [
+      "Herica",
+      "Judith is friendly. She greeted us with a smile."
+     ],
+     [
+      "Raymond",
+      "Great cuts at good prices."
+     ],
+     [
+      "Christopher",
+      "Best to make an appt if you can. They get busy"
+     ],
+     [
+      "Roderick",
+      "Wait times are fast, and Veronica is awsome."
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The salon",
+    "look": 144
+   }
   },
   {
    "id": 848,
@@ -21841,8 +22319,9 @@
    "place_id": "ChIJT9ezSfat3IARpjRZCH4EiOo",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJT9ezSfat3IARpjRZCH4EiOo",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "skipped",
+   "added": "2026-12-20",
+   "note": "Skipped Dec 20 (CA-16): the listing shows a website (3dstudiobydhany.com)."
   },
   {
    "id": 856,
@@ -21931,14 +22410,93 @@
    "family": "nails",
    "city": "Colton",
    "address": "1265 N Mt Vernon Ave",
-   "phone": "",
+   "phone": "(909) 780-6793",
    "rating": 5.0,
    "reviews": 32,
    "place_id": "ChIJKQlbJmOt3IAR-3j5a4NUgJY",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJKQlbJmOt3IAR-3j5a4NUgJY",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-16): no website; the listing links an Instagram page (_mar_nails) only. Nail salon. Topics relaxing atmosphere (3), pleasant place (3), clean place (2), friendly staff (2). Reviewers name Marisol and Joselyn/Jocelyn; one congratulates the salon on its opening.",
+   "site": {
+    "folder": "mar-nails-studio",
+    "short": "Mar Nails Studio",
+    "mark": "Mar Nails",
+    "word": "Mar",
+    "kicker": "Nail salon · N Mt Vernon Ave, Colton",
+    "h1": [
+     "Bring the inspo.",
+     "Marisol recreates it."
+    ],
+    "lede": "A nail studio on North Mt Vernon Avenue in Colton. Google reviewers describe it as clean and relaxing, and mention acrylic overlays, custom shapes and nail designs copied from the photos they bring in.",
+    "street": "1265 N Mt Vernon Ave",
+    "zip": "92324",
+    "hours": [
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Sets made to your photo.",
+    "services": [
+     [
+      "Acrylic overlays",
+      "A reviewer had an acrylic overlay that came out exactly as wanted."
+     ],
+     [
+      "Designs from your inspo",
+      "Reviewers bring photos and say the artist recreates them."
+     ],
+     [
+      "Shape and style",
+      "A reviewer got the exact shape and style she asked for."
+     ],
+     [
+      "Design suggestions",
+      "A reviewer who could not decide got ideas from her nail artist."
+     ]
+    ],
+    "photos": [
+     [
+      6045539,
+      "Hands applying false nail tips at a table"
+     ],
+     [
+      17471377,
+      "Hands showing elegant gradient nails"
+     ]
+    ],
+    "quotes": [
+     [
+      "Dulce",
+      "This place is beautiful and relaxing!"
+     ],
+     [
+      "Jessica",
+      "My nail artist Marisol is very creative…"
+     ],
+     [
+      "Mariela",
+      "Marisol is incredibly sweet and super talented."
+     ],
+     [
+      "Shunasi",
+      "It’s always clean and the girls are very friendly."
+     ],
+     [
+      "Janet",
+      "I've been getting my nails done with Jocelyn for about a year now"
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The studio",
+    "look": 137
+   }
   },
   {
    "id": 862,
@@ -21947,14 +22505,89 @@
    "family": "nails",
    "city": "Colton",
    "address": "1705 E Washington St #102",
-   "phone": "",
+   "phone": "(909) 783-7711",
    "rating": 4.6,
    "reviews": 98,
    "place_id": "ChIJ3R0VDlms3IAR1-7fRNGHOfM",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ3R0VDlms3IAR1-7fRNGHOfM",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-16): no website. Nail salon. Topics friendly staff (16), work (12), customer care (5), gel polish (3), good place (3), Sarah (2), value for money (2). Reviewers name Sara/Sarah and 'T'. One 1-star about an acrylic set; a 4-star says the pedicure tubs have no plastic liners. Same plaza as Al Coyote (1705 E Washington St #108).",
+   "site": {
+    "folder": "lees-nail-spa-colton",
+    "short": "Lee's Nail & Spa",
+    "mark": "Lee's",
+    "word": "Lee's",
+    "kicker": "Nail salon · E Washington St, Colton",
+    "h1": [
+     "Pedicures, fills",
+     "and gel, six days."
+    ],
+    "lede": "A nail salon on East Washington Street in Colton, open Monday to Saturday. 'Friendly staff' comes up in 16 Google reviews; reviewers mention pedicures, fills, full sets and gel polish, and some have been coming for years.",
+    "street": "1705 E Washington St #102",
+    "zip": "92324",
+    "hours": [
+     "9:30 AM – 7:00 PM",
+     "9:30 AM – 7:00 PM",
+     "9:30 AM – 7:00 PM",
+     "9:30 AM – 7:00 PM",
+     "9:30 AM – 7:00 PM",
+     "9:30 AM – 7:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Hands and feet, done right.",
+    "services": [
+     [
+      "Pedicures",
+      "The service reviewers mention most."
+     ],
+     [
+      "Fills and full sets",
+      "Reviewers had fills and full acrylic sets."
+     ],
+     [
+      "Gel polish",
+      "Mentioned in 3 Google reviews."
+     ],
+     [
+      "Manicures",
+      "Reviewers book hands and feet together."
+     ]
+    ],
+    "photos": [
+     [
+      17056222,
+      "A beautician applying polish to toenails"
+     ],
+     [
+      31091768,
+      "A professional pedicure in a spa chair"
+     ]
+    ],
+    "quotes": [
+     [
+      "Pyt",
+      "Sara is my nail tech she is amazing."
+     ],
+     [
+      "Doug",
+      "Worth the wait, always friendly, courteous, and they listen to you."
+     ],
+     [
+      "Becky",
+      "Sarah did an excellent job!"
+     ],
+     [
+      "Erlanda",
+      "Worth every dime."
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The salon",
+    "look": 138
+   }
   },
   {
    "id": 863,
@@ -22043,14 +22676,89 @@
    "family": "nails",
    "city": "Colton",
    "address": "1091 S Mt Vernon Ave D",
-   "phone": "",
+   "phone": "(909) 370-3613",
    "rating": 4.3,
    "reviews": 131,
    "place_id": "ChIJEb3XWv-s3IARyy1EFQF_Vjk",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJEb3XWv-s3IARyy1EFQF_Vjk",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-16): no website. Listed as Nail salon; it does hair and nails. Topics haircuts (7), pedicure (5), manicure (3), waxing (2), hair dye (2), color (2), cleanliness (2). Reviewers name Richard/Richie/Ritchie (hair) and Christine/Kristine (nails). Several 1-star reviews (a 6.5-hour colour, crooked nails, a slow pedicure, a walk-in turned away at 5:30 PM). Near Liz's Barber & Beauty (1035 S Mt Vernon Ave).",
+   "site": {
+    "folder": "jennifer-hair-nails",
+    "short": "Jennifer Hair & Nails",
+    "mark": "Jennifer",
+    "word": "Jennifer",
+    "kicker": "Hair & nails · S Mt Vernon Ave, Colton",
+    "h1": [
+     "A cut and a set,",
+     "one appointment."
+    ],
+    "lede": "A hair and nail salon on South Mt Vernon Avenue in Colton. Google reviewers mention haircuts most, along with pedicures, manicures, gel nails, colour and waxing, and like getting hair and nails done in the same place.",
+    "street": "1091 S Mt Vernon Ave D",
+    "zip": "92324",
+    "hours": [
+     "9:30 AM – 7:00 PM",
+     "9:30 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Hair and nails, side by side.",
+    "services": [
+     [
+      "Haircuts",
+      "Mentioned in 7 Google reviews; one reviewer had split ends removed and long layers cut."
+     ],
+     [
+      "Pedicures and manicures",
+      "Mentioned in 5 and 3 reviews."
+     ],
+     [
+      "Gel nails",
+      "A reviewer says they do a great gel nail."
+     ],
+     [
+      "Colour and waxing",
+      "Each mentioned in 2 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      3993442,
+      "A hairstylist cutting a woman's hair"
+     ],
+     [
+      19239100,
+      "A beautician giving a manicure"
+     ]
+    ],
+    "quotes": [
+     [
+      "Natalie",
+      "She took her time and made sure my nails were perfect."
+     ],
+     [
+      "Dan",
+      "Richie is a hair styling wizard."
+     ],
+     [
+      "Vera",
+      "The place is clean and they do a great gel nail."
+     ],
+     [
+      "Danelle",
+      "I love getting my hair and nails at the same place"
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The salon",
+    "look": 139
+   }
   },
   {
    "id": 869,
@@ -22059,14 +22767,93 @@
    "family": "hair",
    "city": "Colton",
    "address": "1606 E Washington St",
-   "phone": "",
+   "phone": "(909) 783-6629",
    "rating": 4.5,
    "reviews": 75,
    "place_id": "ChIJt7dluVms3IARwfuF3fNJlUE",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJt7dluVms3IARwfuF3fNJlUE",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-16): no website. Hair salon. Topics friendly staff (14), healthy hair (5), hair color (5), relaxing atmosphere (4), kind staff (4), affordability (3), kids' haircuts (2), last-minute appointment (2). Reviewers name Isabel/Isabella, Rosie and Diana. One 1-star about a stylist gossiping. Next door to El Pollo Dorado (1628 E Washington St).",
+   "site": {
+    "folder": "isabellas-hair-design",
+    "short": "Isabella's Hair Design",
+    "mark": "Isabella's",
+    "word": "Isabella",
+    "kicker": "Hair salon · E Washington St, Colton",
+    "h1": [
+     "Damaged hair?",
+     "Isabel and Rosie fix it."
+    ],
+    "lede": "A hair salon on East Washington Street in Colton. Google reviewers mention colour, layered cuts and kids' cuts, and stylists who bring damaged and bleached hair back to healthy; whole families come here.",
+    "street": "1606 E Washington St",
+    "zip": "92324",
+    "hours": [
+     "Closed",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "9:00 AM – 5:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Healthy hair, for the family.",
+    "services": [
+     [
+      "Colour and dye",
+      "'Hair color' comes up in 5 Google reviews."
+     ],
+     [
+      "Repairing damaged hair",
+      "'Healthy hair' comes up in 5; reviewers had bleach damage fixed and deep conditioning."
+     ],
+     [
+      "Cuts and layers",
+      "A reviewer brought three pictures and got the cut she wanted."
+     ],
+     [
+      "Kids' cuts",
+      "Mentioned in 2 reviews; parents bring their kids and teens."
+     ]
+    ],
+    "photos": [
+     [
+      3993323,
+      "A woman receiving a hair colouring treatment"
+     ],
+     [
+      3993445,
+      "A stylist cutting a client's wet hair"
+     ]
+    ],
+    "quotes": [
+     [
+      "Ana",
+      "Isabelle was amazing, she was kind and very professional."
+     ],
+     [
+      "Heather",
+      "Rosie took great care of me!"
+     ],
+     [
+      "Hanna",
+      "she did the cleanest neatest cut I've ever had!!!"
+     ],
+     [
+      "Raquel",
+      "she always takes the time to fix it!"
+     ],
+     [
+      "Destany",
+      "My whole family comes here :)"
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The salon",
+    "look": 140
+   }
   },
   {
    "id": 870,
@@ -22129,8 +22916,9 @@
    "place_id": "ChIJYcxUGj2t3IARo8tSpw2hnl0",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJYcxUGj2t3IARo8tSpw2hnl0",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "skipped",
+   "added": "2026-12-20",
+   "note": "Skipped Dec 20 (CA-16): the listing shows a website (nv361salon.com)."
   },
   {
    "id": 874,
@@ -22713,8 +23501,9 @@
    "place_id": "ChIJ3UUYJFCq3IARXP0ZjeOoQgo",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ3UUYJFCq3IARXP0ZjeOoQgo",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "skipped",
+   "added": "2026-12-20",
+   "note": "Skipped Dec 20 (CA-16): Econo Lube N' Tune is a franchise chain."
   },
   {
    "id": 891,
@@ -23333,8 +24122,82 @@
    "place_id": "ChIJEYSKK2yq3IARZru_razIG5o",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJEYSKK2yq3IARZru_razIG5o",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 20 (CA-16): no website. Auto repair shop. Topics oil (8), U-Haul rental (4), kind staff (4), speed (4), oil change (3), honest (3), car repairs (3). A reviewer calls it AST Pit Stop. One reviewer says the shop has changed owners. 1-star reviews are about a truck rental price and a 2020 repair complaint; a 2-star says the mechanics are not ASE certified.",
+   "site": {
+    "folder": "pit-stop-redlands",
+    "short": "Pit Stop",
+    "mark": "Pit Stop",
+    "word": "Pit Stop",
+    "kicker": "Auto repair · E Redlands Blvd, Redlands",
+    "h1": [
+     "Engine light on?",
+     "Pull into Pit Stop."
+    ],
+    "lede": "An auto repair shop on East Redlands Boulevard in Redlands. Google reviewers mention oil changes most, along with check-engine lights, spark plugs, brakes, shocks and tires, and say the crew explains the work before doing it.",
+    "street": "517 E Redlands Blvd",
+    "zip": "92373",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 1:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Routine work, done quick.",
+    "services": [
+     [
+      "Oil changes",
+      "'Oil' comes up in 8 Google reviews; one reviewer was in and out in 7 minutes."
+     ],
+     [
+      "Check-engine lights",
+      "A reviewer had the work explained in detail before the light was cleared."
+     ],
+     [
+      "Brakes, shocks and spark plugs",
+      "Named by reviewers as everyday jobs here."
+     ],
+     [
+      "Tires",
+      "A reviewer bought tires on an appointment that was ready on time."
+     ]
+    ],
+    "photos": [
+     [
+      34204035,
+      "A car dashboard showing a warning light"
+     ],
+     [
+      8985704,
+      "A mechanic checking a car engine under an open hood"
+     ]
+    ],
+    "quotes": [
+     [
+      "Patrick",
+      "The staff is kind, helpful, and prompt in their service!"
+     ],
+     [
+      "Ada",
+      "They were upfront and did only what was necessary on my car."
+     ],
+     [
+      "Dee",
+      "they were ready for me when I arrived on time."
+     ],
+     [
+      "Patricia",
+      "They explained to me in detail the necessary work my car needed"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 136
+   }
   },
   {
    "id": 901,
@@ -23348,6 +24211,138 @@
    "reviews": 3,
    "place_id": "ChIJr02FWwuq3IARvMwaW_GNt_Q",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJr02FWwuq3IARvMwaW_GNt_Q",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 902,
+   "name": "Gr body shop",
+   "category": "Car inspection station",
+   "family": "body",
+   "city": "Redlands",
+   "address": "1422 Clay St",
+   "phone": "(909) 735-9719",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJ0fclLcGr3IAR5Ldd34N5BSk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ0fclLcGr3IAR5Ldd34N5BSk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 903,
+   "name": "S&A Tires and Wheels",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Redlands",
+   "address": "1029 Orange St",
+   "phone": "(909) 571-8918",
+   "rating": 4.7,
+   "reviews": 258,
+   "place_id": "ChIJBfKTpHGq3IARWBcbQcXbL6k",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJBfKTpHGq3IARWBcbQcXbL6k",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-20",
+   "note": "Skipped Dec 20 (CA-16): the listing shows a website (syatiresandwheels.com)."
+  },
+  {
+   "id": 904,
+   "name": "Buy Any Tires Depot",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Redlands",
+   "address": "1541 W Redlands Blvd",
+   "phone": "(909) 637-2525",
+   "rating": 4.8,
+   "reviews": 240,
+   "place_id": "ChIJ0b0LK0Kq3IARwgmhvpmwwYQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ0b0LK0Kq3IARwgmhvpmwwYQ",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-20",
+   "note": "Skipped Dec 20 (CA-16): the listing shows a website (tireboom.com, a multi-location group)."
+  },
+  {
+   "id": 905,
+   "name": "Discount Auto and Tire",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Redlands",
+   "address": "746 E Citrus Ave",
+   "phone": "(909) 335-6895",
+   "rating": 4.4,
+   "reviews": 390,
+   "place_id": "ChIJRaHC7gmq3IAR_GzS3TqM3TU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJRaHC7gmq3IAR_GzS3TqM3TU",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-20",
+   "note": "Skipped Dec 20 (CA-16): the listing shows a website (discountautoandtireservice.com)."
+  },
+  {
+   "id": 906,
+   "name": "Pruetts Precision Alignment",
+   "category": "Wheel alignment service",
+   "family": "tire",
+   "city": "Redlands",
+   "address": "2030 W Park Ave",
+   "phone": "(909) 798-6797",
+   "rating": 4.3,
+   "reviews": 69,
+   "place_id": "ChIJQy_GhbKr3IARmhUuGIIMxyg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJQy_GhbKr3IARmhUuGIIMxyg",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-20",
+   "note": "Skipped Dec 20 (CA-16): the listing shows a website (pruettsalignment.com)."
+  },
+  {
+   "id": 907,
+   "name": "Rancho Vide Landscape",
+   "category": "Landscaper",
+   "family": "land",
+   "city": "Redlands",
+   "address": "1519 W Cypress Ave",
+   "phone": "(909) 335-8200",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJY4H63Yqp3IARg34956MuUvI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJY4H63Yqp3IARg34956MuUvI",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 908,
+   "name": "Synergy Home and Garden Solutions",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Redlands",
+   "address": "760 Mulvihill Ave",
+   "phone": "(909) 206-8606",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJhdt6K-Sr3IARZpE_YyDfHZo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhdt6K-Sr3IARZpE_YyDfHZo",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-20"
+  },
+  {
+   "id": 909,
+   "name": "The Handy Guyz",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Redlands",
+   "address": "1670 W Park Ave",
+   "phone": "(909) 809-9475",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJq6pqA0-q3IARCW1I8YrafFw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJq6pqA0-q3IARCW1I8YrafFw",
    "priority": "Low",
    "status": "new",
    "added": "2026-12-20"

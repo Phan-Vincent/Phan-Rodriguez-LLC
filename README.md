@@ -414,6 +414,17 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `j-c-transmissions-redlands/` | J & C Transmissions | Redlands |
 | `redlands-muffler-brake/` | Redlands Muffler and Brake | Redlands |
 | `atlas-auto-glass-redlands/` | Atlas Auto Glass | Redlands |
+| `pit-stop-redlands/` | Pit Stop | Redlands |
+| `mar-nails-studio/` | Mar Nails Studio | Colton |
+| `lees-nail-spa-colton/` | Lee's Nail & Spa | Colton |
+| `jennifer-hair-nails/` | Jennifer Hair & Nails | Colton |
+| `isabellas-hair-design/` | Isabella's Hair Design | Colton |
+| `private-millionaires-barber-studio/` | Private Millionaires | Colton |
+| `colton-cut-barber-shop/` | Colton Cut | Colton |
+| `crown-cuts-colton/` | Crown Cuts | Colton |
+| `judiths-barber-beauty-salon/` | Judith's Barber & Beauty | Colton |
+| `hijas-de-villa/` | Hijas de Villa | Colton |
+| `el-pollo-dorado-colton/` | El Pollo Dorado | Colton |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 
