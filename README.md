@@ -425,6 +425,17 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `judiths-barber-beauty-salon/` | Judith's Barber & Beauty | Colton |
 | `hijas-de-villa/` | Hijas de Villa | Colton |
 | `el-pollo-dorado-colton/` | El Pollo Dorado | Colton |
+| `richards-best-plumbing/` | Richards Best Plumbing | Redlands |
+| `family-electric-redlands/` | Family Electric | Redlands |
+| `the-don-solutions/` | The Don Solutions | Redlands |
+| `4-life-cleaning-solutions/` | 4 Life Cleaning Solutions | Redlands |
+| `advantage-window-solar/` | Advantage Window & Solar | Redlands |
+| `varas-beauty-salon/` | Vara's Beauty Salon | Colton |
+| `tacos-el-callejon/` | Tacos El Callejon | Colton |
+| `hip-hop-barber-beauty/` | Hip Hop Barber & Beauty | Colton |
+| `uris-beauty-barber/` | Uri’s Beauty & Barber | Colton |
+| `el-paraiso-sinaloense/` | El Paraíso Sinaloense | Colton |
+| `j-j-donuts-ice-cream/` | J & J Donuts & Ice Cream | Colton |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

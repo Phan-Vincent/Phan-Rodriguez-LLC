@@ -60,11 +60,11 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] tire shop in Redlands, CA
 - [x] landscaping in Redlands, CA
 - [x] handyman in Redlands, CA
-- [ ] plumber in Redlands, CA
-- [ ] electrician in Redlands, CA
-- [ ] roofing contractor in Redlands, CA
-- [ ] house painter in Redlands, CA
-- [ ] house cleaning in Redlands, CA
+- [x] plumber in Redlands, CA
+- [x] electrician in Redlands, CA
+- [x] roofing contractor in Redlands, CA
+- [x] house painter in Redlands, CA
+- [x] house cleaning in Redlands, CA
 - [ ] taqueria in Redlands, CA
 - [ ] bakery in Redlands, CA
 - [ ] barber shop in Redlands, CA

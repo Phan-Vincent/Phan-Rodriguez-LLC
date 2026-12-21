@@ -19936,14 +19936,94 @@
    "family": "food",
    "city": "Colton",
    "address": "1231 E Washington St",
-   "phone": "",
+   "phone": "(909) 219-5044",
    "rating": 4.4,
    "reviews": 409,
    "place_id": "ChIJUcLDKwOt3IARMGb-oJ3lD0s",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJUcLDKwOt3IARMGb-oJ3lD0s",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 21 (CA-17): no website. Listed as 'Restaurant'; dine-in and takeout. Topics salsas (61), carne asada (48), salsa bar (20), handmade tortillas (14), quesabirria (11), surf and turf taco (10), aguas frescas (10). The listing showed only holiday hours for Thursday and Friday this week (Dec 24-25), so the page says 'Call to check' for those two days. 1-star reviews: a potato taco that tasted off, a piece of foil in a torta.",
+   "site": {
+    "folder": "tacos-el-callejon",
+    "short": "Tacos El Callejon",
+    "mark": "El Callejon",
+    "word": "Callejon",
+    "kicker": "Tacos · E Washington St, Colton",
+    "h1": [
+     "Tiny taqueria,",
+     "big salsa bar."
+    ],
+    "lede": "A small taqueria on East Washington Street in Colton. Salsas come up in 61 Google reviews and carne asada in 48; reviewers also order the quesabirria, the surf and turf taco and tortillas made by hand.",
+    "street": "1231 E Washington St",
+    "zip": "92324",
+    "hours": [
+     "9:00 AM – 10:00 PM",
+     "9:00 AM – 10:00 PM",
+     "9:00 AM – 10:00 PM",
+     "Call to check",
+     "Call to check",
+     "9:00 AM – 11:00 PM",
+     "9:00 AM – 9:00 PM"
+    ],
+    "hours_note": "Google was showing holiday hours for Thursday and Friday when this page was made.",
+    "svc_title": "What people order.",
+    "svc_nav": "Menu",
+    "services": [
+     [
+      "Carne asada",
+      "Named in 48 Google reviews, in tacos and burritos."
+     ],
+     [
+      "Quesabirria",
+      "11 reviews; one calls it the star."
+     ],
+     [
+      "Surf and turf taco",
+      "Comes up in 10 reviews."
+     ],
+     [
+      "Salsa bar and aguas frescas",
+      "The salsa bar is in 20 reviews; reviewers mention jamaica and piña-mango."
+     ]
+    ],
+    "photos": [
+     [
+      7613561,
+      "Steak tacos with cilantro and onion"
+     ],
+     [
+      5737247,
+      "Bowls of red salsa with fresh peppers"
+     ]
+    ],
+    "quotes": [
+     [
+      "Angel",
+      "Great meal, will be back!"
+     ],
+     [
+      "Corey",
+      "Quesabirria was the star."
+     ],
+     [
+      "Lil",
+      "The agua de Jamaica was really good, and we loved the salsas too."
+     ],
+     [
+      "Sil",
+      "Delicious food and amazing customer service!"
+     ],
+     [
+      "Alan",
+      "it packs some great mexican eats"
+     ]
+    ],
+    "call_label": "Call ahead",
+    "about_label": "The taqueria",
+    "look": 153
+   }
   },
   {
    "id": 791,
@@ -19968,14 +20048,15 @@
    "family": "food",
    "city": "Colton",
    "address": "1600 W Valley Blvd Suite 400",
-   "phone": "",
+   "phone": "(909) 728-5507",
    "rating": 4.6,
    "reviews": 159,
    "place_id": "ChIJm3UMkIOt3IARB_0r-X-exb8",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJm3UMkIOt3IARB_0r-X-exb8",
    "priority": "High",
    "status": "new",
-   "added": "2026-12-20"
+   "added": "2026-12-20",
+   "note": "Researched Dec 21 (CA-17): not built yet. No website of its own; the listing links a Toast ordering page. A reviewer saw an 'Under New Management' sign and another says the name changed; no hours were read. Check the name and hours again before building."
   },
   {
    "id": 793,
@@ -19984,14 +20065,15 @@
    "family": "food",
    "city": "Colton",
    "address": "1497 N Mt Vernon Ave",
-   "phone": "",
+   "phone": "(909) 746-9315",
    "rating": 4.6,
    "reviews": 220,
    "place_id": "ChIJYz1nSwCt3IAROWnSodx35rU",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJYz1nSwCt3IAROWnSodx35rU",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "skipped",
+   "added": "2026-12-20",
+   "note": "Researched Dec 21 (CA-17): skipped. Own website on the listing (taculichicabezaderesestilosinaloaca.com)."
   },
   {
    "id": 794,
@@ -20116,14 +20198,15 @@
    "family": "food",
    "city": "Colton",
    "address": "1705 E Washington St #108",
-   "phone": "",
+   "phone": "(909) 872-1172",
    "rating": 4.3,
    "reviews": 347,
    "place_id": "ChIJbX58EVms3IARuMKz09BCVWQ",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbX58EVms3IARuMKz09BCVWQ",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "skipped",
+   "added": "2026-12-20",
+   "note": "Researched Dec 21 (CA-17): skipped. Own website on the listing (alcoyotemexicanrestaurant.com)."
   },
   {
    "id": 797,
@@ -20459,14 +20542,90 @@
    "family": "food",
    "city": "Colton",
    "address": "1498 N Mt Vernon Ave",
-   "phone": "",
-   "rating": 4.3,
-   "reviews": 70,
+   "phone": "(909) 219-5101",
+   "rating": 4.4,
+   "reviews": 71,
    "place_id": "ChIJz3k0Jxat3IARp4ajAJdLHxA",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJz3k0Jxat3IARp4ajAJdLHxA",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 21 (CA-17): no website; the listing links Instagram (elparaisosinaloense). Listed as 'Restaurant'; dine-in and takeout. Listing now 4.4 (71). Topics gorditas (5), Sinaloan food (3), attentive waitress (3), barbecue (3), fresh tortillas (2), white menudo (2), barley drink (2), barbacoa (2). Reviewers name Brenda. 1-star reviews: small portions, a long wait and a $14 card charge; an employee's manners.",
+   "site": {
+    "folder": "el-paraiso-sinaloense",
+    "short": "El Paraíso Sinaloense",
+    "mark": "El Paraíso",
+    "word": "Paraíso",
+    "kicker": "Sinaloan food · N Mt Vernon Ave, Colton",
+    "h1": [
+     "Gorditas y menudo,",
+     "the Sinaloa way."
+    ],
+    "lede": "A Sinaloan restaurant on North Mount Vernon Avenue in Colton. Google reviewers mention gorditas, white menudo, barbacoa, pozole and fresh tortillas, and a waitress who explains what you are being served.",
+    "street": "1498 N Mt Vernon Ave",
+    "zip": "92324",
+    "hours": [
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM"
+    ],
+    "svc_title": "What to try first.",
+    "svc_nav": "Menu",
+    "services": [
+     [
+      "Gorditas",
+      "The dish named most, in 5 Google reviews."
+     ],
+     [
+      "White menudo and pozole",
+      "'White menudo' comes up in 2 reviews."
+     ],
+     [
+      "Barbacoa and tacos de cabeza",
+      "Reviewers say it tastes like home cooking."
+     ],
+     [
+      "Cebada",
+      "The barley drink comes up in 2 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      15780649,
+      "A bowl of Mexican soup topped with fresh herbs and onion"
+     ],
+     [
+      14174415,
+      "A corn tortilla being turned on a hot grill"
+     ]
+    ],
+    "quotes": [
+     [
+      "Jessie",
+      "the food had so much flavor"
+     ],
+     [
+      "Ingris",
+      "Place was so clean and organized."
+     ],
+     [
+      "Bianca",
+      "This place has great food, and the best customer service !!!"
+     ],
+     [
+      "Nestor",
+      "Food was great!"
+     ]
+    ],
+    "call_label": "Call ahead",
+    "about_label": "The restaurant",
+    "look": 156,
+    "hours_note": "Hours as listed on Google."
+   }
   },
   {
    "id": 808,
@@ -20930,14 +21089,94 @@
    "family": "food",
    "city": "Colton",
    "address": "2100 N Rancho Ave G",
-   "phone": "",
+   "phone": "(909) 885-0842",
    "rating": 4.4,
    "reviews": 54,
    "place_id": "ChIJWVAy3MhSw4ARoxghrp0ffUY",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJWVAy3MhSw4ARoxghrp0ffUY",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 21 (CA-17): no website. Donut shop, open daily 4:30 AM-1 PM; takeout. Topics donuts (7), ham (4), morning (3), mom and pop shop (2), cheese croissant (2), owners (2). Reviewers name Bun, the owner. One 2-star review about service one morning.",
+   "site": {
+    "folder": "j-j-donuts-ice-cream",
+    "short": "J & J Donuts & Ice Cream",
+    "mark": "J & J",
+    "word": "J & J",
+    "kicker": "Donut shop · N Rancho Ave, Colton",
+    "h1": [
+     "Fresh donuts",
+     "from 4:30 AM."
+    ],
+    "lede": "A mom-and-pop donut shop on North Rancho Avenue in Colton, open every day until 1 PM. Google reviewers come for fresh donuts, apple fritters and hot ham and cheese croissants, and one family has been coming for 30 years.",
+    "street": "2100 N Rancho Ave, Ste G",
+    "zip": "92324",
+    "hours": [
+     "4:30 AM – 1:00 PM",
+     "4:30 AM – 1:00 PM",
+     "4:30 AM – 1:00 PM",
+     "4:30 AM – 1:00 PM",
+     "4:30 AM – 1:00 PM",
+     "4:30 AM – 1:00 PM",
+     "4:30 AM – 1:00 PM"
+    ],
+    "svc_title": "Before work, before noon.",
+    "svc_nav": "Menu",
+    "services": [
+     [
+      "Donuts",
+      "Made fresh daily, say reviewers; 'donuts' comes up in 7 reviews."
+     ],
+     [
+      "Ham and cheese croissants",
+      "A 15-year regular orders the one with jalapeños."
+     ],
+     [
+      "Apple fritters",
+      "A reviewer's other favorite."
+     ],
+     [
+      "Egg rolls",
+      "A reviewer got two for $5."
+     ]
+    ],
+    "photos": [
+     [
+      30512881,
+      "Fresh glazed donuts in a box"
+     ],
+     [
+      19568145,
+      "Ham and cheese croissants on a plate"
+     ]
+    ],
+    "quotes": [
+     [
+      "Ricardo",
+      "100% the best donuts I ever had for a really good price"
+     ],
+     [
+      "Diane",
+      "Donuts are fresh daily and never disappoint."
+     ],
+     [
+      "Katheren",
+      "The hot ham and cheese croissants are awesome"
+     ],
+     [
+      "Chazz",
+      "very fair prices, fresh donuts made daily and service with a smile"
+     ],
+     [
+      "Azu",
+      "Very nice owners."
+     ]
+    ],
+    "call_label": "Call ahead",
+    "about_label": "The shop",
+    "look": 157,
+    "hours_note": "Hours as listed on Google."
+   }
   },
   {
    "id": 827,
@@ -22090,14 +22329,89 @@
    "family": "hair",
    "city": "Colton",
    "address": "Colton Professional Building, 809 N La Cadena Dr",
-   "phone": "",
+   "phone": "(909) 674-8130",
    "rating": 4.7,
    "reviews": 23,
    "place_id": "ChIJabR8ZySt3IAROxtyQ6vlAwY",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJabR8ZySt3IAROxtyQ6vlAwY",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 21 (CA-17): no website. Listed as 'Beauty salon' in the Colton Professional Building, open seven days. Topics haircut (3), work (3). Reviewers name Uri, Ernesto, Mike and Mickie; older reviews use the shop's earlier names (Polly's / Rosie's Beauty Hut) and earlier staff, which the page leaves out. One 1-star review about a woman's haircut.",
+   "site": {
+    "folder": "uris-beauty-barber",
+    "short": "Uri’s Beauty & Barber",
+    "mark": "Uri’s",
+    "word": "Uri’s",
+    "kicker": "Beauty & barber · N La Cadena Dr, Colton",
+    "h1": [
+     "An old-school shop",
+     "on La Cadena."
+    ],
+    "lede": "A beauty and barber shop in the Colton Professional Building on North La Cadena Drive, open seven days. Google reviewers name Uri, Ernesto and Mike, and describe a quiet, old-school room where families wait together.",
+    "street": "809 N La Cadena Dr",
+    "zip": "92324",
+    "hours": [
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "8:00 AM – 6:00 PM",
+     "9:00 AM – 4:00 PM"
+    ],
+    "svc_title": "Cuts for sons, dads and moms.",
+    "find": "In the Colton Professional Building.",
+    "services": [
+     [
+      "Haircuts",
+      "Uri cuts one reviewer's sons while Ernesto trims hers."
+     ],
+     [
+      "Barber cuts",
+      "A reviewer followed Mike here from his Redlands shop."
+     ],
+     [
+      "Salon services",
+      "Listed on Google as a beauty salon; call and ask what they can do for you."
+     ]
+    ],
+    "photos": [
+     [
+      7697709,
+      "A vintage barber chair in a classic shop"
+     ],
+     [
+      12685937,
+      "A red vintage barber chair"
+     ]
+    ],
+    "quotes": [
+     [
+      "Jennifer",
+      "wait times are doable and their work is great"
+     ],
+     [
+      "Steve",
+      "Old school style barbershop / salon."
+     ],
+     [
+      "Marina",
+      "He's a great barber and feels like home"
+     ],
+     [
+      "Maricruz",
+      "Thank you for your great work and dedication to your clients."
+     ],
+     [
+      "Roy",
+      "Excellent service, no issues with either Mike or Uri"
+     ]
+    ],
+    "about_label": "The shop",
+    "look": 155,
+    "hours_note": "Hours as listed on Google."
+   }
   },
   {
    "id": 847,
@@ -22201,14 +22515,92 @@
    "family": "barber",
    "city": "Colton",
    "address": "1035 S Mt Vernon Ave Ste a",
-   "phone": "",
+   "phone": "(909) 777-0181",
    "rating": 4.3,
    "reviews": 46,
    "place_id": "ChIJG9HlO_-s3IARPhFkU3xfTk4",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJG9HlO_-s3IARPhFkU3xfTk4",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 21 (CA-17): no website. Listed as 'Barber shop', open seven days. Topics haircuts (7), friendly staff (5), barbers (5), straight razor (2), sharp cut (2), hair styling (2). Reviewers name Blanca, Dominique, Florence, Alan and Unc. A 1-star review says the phone goes unanswered, and a 2-star is unhappy with a cut.",
+   "site": {
+    "folder": "hip-hop-barber-beauty",
+    "short": "Hip Hop Barber & Beauty",
+    "mark": "Hip Hop",
+    "word": "Hip Hop",
+    "kicker": "Barber & beauty · S Mt Vernon Ave, Colton",
+    "h1": [
+     "Skin fades to",
+     "healthy hair."
+    ],
+    "lede": "A barber and beauty shop on South Mount Vernon Avenue in Colton, open seven days. Google reviewers mention skin fades, straight-razor work, a 4-year-old's haircut and hair care, and name Blanca, Dominique, Florence, Alan and Unc.",
+    "street": "1035 S Mt Vernon Ave, Ste A",
+    "zip": "92324",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM"
+    ],
+    "svc_title": "Both sides of the shop.",
+    "services": [
+     [
+      "Fades and sharp cuts",
+      "A reviewer's barber took his time on a skin fade."
+     ],
+     [
+      "Straight razor",
+      "Mentioned in 2 Google reviews."
+     ],
+     [
+      "Kids' cuts",
+      "A mother says her 4-year-old's cut was perfection."
+     ],
+     [
+      "Hair care and styling",
+      "A reviewer credits Florence with healthy-looking hair."
+     ]
+    ],
+    "photos": [
+     [
+      12464838,
+      "A barber edging a haircut with a straight razor"
+     ],
+     [
+      39559262,
+      "A fresh haircut being finished with trimmers"
+     ]
+    ],
+    "quotes": [
+     [
+      "Alden",
+      "If you are looking for a sharp cut. This is the place to go."
+     ],
+     [
+      "Jonathan",
+      "He took his time never rushed and knows how to use a straight razor."
+     ],
+     [
+      "Cora",
+      "She had my hair looking healthy."
+     ],
+     [
+      "Boan",
+      "She did a great job and fast."
+     ],
+     [
+      "Barbara",
+      "Will be bringing him here forever!"
+     ]
+    ],
+    "about_label": "The shop",
+    "look": 154,
+    "hours_note": "Hours as listed on Google."
+   }
   },
   {
    "id": 849,
@@ -22394,14 +22786,93 @@
    "family": "hair",
    "city": "Colton",
    "address": "833 W Valley Blvd",
-   "phone": "",
+   "phone": "(909) 763-2059",
    "rating": 4.5,
    "reviews": 34,
    "place_id": "ChIJEf3FiipTw4ARI_BE4gIy3Us",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJEf3FiipTw4ARI_BE4gIy3Us",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "built",
+   "added": "2026-12-20",
+   "note": "Researched Dec 21 (CA-17): no website. Listed as 'Beauty salon'. Few topics: stylists (2), hair (2). Reviewers name Socorro and praise color. One 1-star review about a 50-minute wait past the appointment time.",
+   "site": {
+    "folder": "varas-beauty-salon",
+    "short": "Vara's Beauty Salon",
+    "mark": "Vara's",
+    "word": "Vara's",
+    "kicker": "Hair salon · W Valley Blvd, Colton",
+    "h1": [
+     "Color that fits you,",
+     "cuts that take time."
+    ],
+    "lede": "A beauty salon on West Valley Boulevard in Colton. Google reviewers come for hair color, haircuts and fixes to other salons' mistakes, and name Socorro as the stylist to ask for.",
+    "street": "833 W Valley Blvd",
+    "zip": "92324",
+    "hours": [
+     "Closed",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 4:00 PM",
+     "8:00 AM – 4:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Mostly color, always careful.",
+    "services": [
+     [
+      "Hair color",
+      "The thing reviewers mention most; Socorro matches it to your skin tone."
+     ],
+     [
+      "Cuts and styling",
+      "A reviewer says they do not rush."
+     ],
+     [
+      "Color and cut fixes",
+      "One reviewer came twice to have other stylists' mistakes put right."
+     ],
+     [
+      "Appointments",
+      "A reviewer recommends booking, especially for special occasions."
+     ]
+    ],
+    "photos": [
+     [
+      20238659,
+      "A stylist applying hair color with foils"
+     ],
+     [
+      29555682,
+      "Hands folding foil during a hair-color treatment"
+     ]
+    ],
+    "quotes": [
+     [
+      "Monica",
+      "Great Haircuts great color."
+     ],
+     [
+      "Alberto",
+      "Only place my wife gets her hair done."
+     ],
+     [
+      "Anita",
+      "Great hair cut and style."
+     ],
+     [
+      "Richard",
+      "The owner really knows what she's doing when it comes to hair."
+     ],
+     [
+      "Lora",
+      "Made me look so good Socorro is such a nice lady"
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The salon",
+    "look": 152,
+    "hours_note": "Hours as listed on Google."
+   }
   },
   {
    "id": 861,
@@ -24346,6 +24817,916 @@
    "priority": "Low",
    "status": "new",
    "added": "2026-12-20"
+  },
+  {
+   "id": 910,
+   "name": "Family electric",
+   "category": "Electrical installation service",
+   "family": "electric",
+   "city": "Redlands",
+   "address": "234 Hartzell Ave",
+   "phone": "(909) 531-3177",
+   "rating": 5.0,
+   "reviews": 26,
+   "place_id": "ChIJw3p5hKqr3IAReh1fVijWt6k",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJw3p5hKqr3IAReh1fVijWt6k",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-17): no website. Listed as 'Electrical installation service'; the address is on a residential street, so the page says 'Comes to you'. Topics punctuality (9), friendliness (9), cleanup (3), efficiency (3), EV charger (2), clear estimate (2). Reviewers name Miguel.",
+   "site": {
+    "folder": "family-electric-redlands",
+    "short": "Family Electric",
+    "mark": "Family Electric",
+    "word": "Family",
+    "kicker": "Electrician · Redlands",
+    "h1": [
+     "Miguel shows up",
+     "when he says he will."
+    ],
+    "lede": "Miguel is an electrician in Redlands who comes to you, Monday to Thursday. 'Punctuality' and 'friendliness' each come up in 9 Google reviews, and reviewers mention clear estimates, careful work and a clean job site.",
+    "area": "Comes to you",
+    "hours": [
+     "8:00 AM – 3:00 PM",
+     "8:00 AM – 3:00 PM",
+     "8:00 AM – 3:00 PM",
+     "8:00 AM – 3:00 PM",
+     "Closed",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Chargers, fans, lights.",
+    "services": [
+     [
+      "EV chargers",
+      "A reviewer had a home charger installed for a new electric car."
+     ],
+     [
+      "Lights and switches",
+      "Reviewers mention a chandelier, a lamp post and a light that had no switch."
+     ],
+     [
+      "Whole-house fans",
+      "One was replaced on time, clean-up included."
+     ],
+     [
+      "Generator transfer switches",
+      "A reviewer had an emergency kit installed."
+     ]
+    ],
+    "photos": [
+     [
+      27355826,
+      "A home electric-car charger mounted on a brick wall"
+     ],
+     [
+      7640991,
+      "A man fixing a pendant light fixture"
+     ]
+    ],
+    "quotes": [
+     [
+      "Sebastien",
+      "He gave us great advice and went above and beyond"
+     ],
+     [
+      "Bill",
+      "He came on time and performed the task in a clean, efficient manner."
+     ],
+     [
+      "Maureen",
+      "Miguel is very pleasant and knowledgeable."
+     ],
+     [
+      "Bob",
+      "Showed up exactly when he said he would, gave a clear estimate"
+     ],
+     [
+      "Ross",
+      "We're very grateful for his excellent work."
+     ]
+    ],
+    "call_label": "Call Miguel",
+    "look": 148,
+    "hours_note": "Hours as listed on Google.",
+    "hero": "block"
+   }
+  },
+  {
+   "id": 911,
+   "name": "Electric Services",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Redlands",
+   "address": "1590 Industrial Park Ave",
+   "phone": "(909) 494-5751",
+   "rating": 5.0,
+   "reviews": 3,
+   "place_id": "ChIJJaei1e9V24ARqX7BYDzVx_0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJaei1e9V24ARqX7BYDzVx_0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 912,
+   "name": "Davidsons Electric",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Redlands",
+   "address": "451 Kansas St",
+   "phone": "(909) 793-2806",
+   "rating": 3.8,
+   "reviews": 9,
+   "place_id": "ChIJL8Vhlkaq3IARw_DYGj17BeQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJL8Vhlkaq3IARw_DYGj17BeQ",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 913,
+   "name": "Safeway Electric",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Redlands",
+   "address": "",
+   "phone": "(909) 792-0611",
+   "rating": 4.5,
+   "reviews": 2,
+   "place_id": "ChIJ0QOetQ2q3IARUbBSo8xmZnw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ0QOetQ2q3IARUbBSo8xmZnw",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 914,
+   "name": "King electric",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Redlands",
+   "address": "431 Mulvihill Ave",
+   "phone": "(909) 353-5716",
+   "rating": 4.0,
+   "reviews": 4,
+   "place_id": "ChIJWSwkPeCr3IARla8Y13DGNVg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJWSwkPeCr3IARla8Y13DGNVg",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 915,
+   "name": "Sea Bright Solar",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Redlands",
+   "address": "1785 Industrial Park Ave Building A",
+   "phone": "(909) 347-5451",
+   "rating": 4.3,
+   "reviews": 149,
+   "place_id": "ChIJQVgW31Oq3IARbc8WgYzVL_c",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJQVgW31Oq3IARbc8WgYzVL_c",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-17): skipped. The listing's contact link goes to the company's own website (solar4ca.com)."
+  },
+  {
+   "id": 916,
+   "name": "Konikow Electric",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Redlands",
+   "address": "1148 Webster St",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 4,
+   "place_id": "ChIJ3-gYH-ek3IAR6843ktpzmuk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ3-gYH-ek3IAR6843ktpzmuk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 917,
+   "name": "All Purpose Electric",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Redlands",
+   "address": "1325 E Citrus Ave",
+   "phone": "(909) 485-9608",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJFVOq3jdX24ARgOy2jPhdJu8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJFVOq3jdX24ARgOy2jPhdJu8",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 918,
+   "name": "De Young Power Systems",
+   "category": "Hardware store",
+   "family": "electric",
+   "city": "Redlands",
+   "address": "2011 W Park Ave",
+   "phone": "(909) 748-7400",
+   "rating": 3.0,
+   "reviews": 2,
+   "place_id": "ChIJBzSh6bKr3IARfdfqc8XhGwE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJBzSh6bKr3IARfdfqc8XhGwE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 919,
+   "name": "All Phase Electrical",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Redlands",
+   "address": "827 Anderson Ct",
+   "phone": "(951) 538-4054",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJJZV-8H9V24ARybGt7liGFRk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJZV-8H9V24ARybGt7liGFRk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 920,
+   "name": "United Electric",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Redlands",
+   "address": "1773 E Gould St",
+   "phone": "(909) 688-3648",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJrQ6Blsir3IARgpdxkc8IyJw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJrQ6Blsir3IARgpdxkc8IyJw",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 921,
+   "name": "Longfellow Electric Company",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Redlands",
+   "address": "",
+   "phone": "(909) 202-3809",
+   "rating": 5.0,
+   "reviews": 3,
+   "place_id": "ChIJ_yLrJwrwKwARYmL3NpER2Xc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_yLrJwrwKwARYmL3NpER2Xc",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 922,
+   "name": "Tidy Bee Maid Services",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Redlands",
+   "address": "1316 Sylvan Blvd",
+   "phone": "(909) 232-3391",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJnZbUFq1V24ARynOuXkGBWDI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJnZbUFq1V24ARynOuXkGBWDI",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 923,
+   "name": "EM Cleaning Services LLC.",
+   "category": "Janitorial service",
+   "family": "clean",
+   "city": "Redlands",
+   "address": "1752 E Lugonia Ave #117-504",
+   "phone": "(323) 605-1921",
+   "rating": 5.0,
+   "reviews": 3,
+   "place_id": "ChIJlRqmP31V24ARxU0iYj1dqY0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJlRqmP31V24ARxU0iYj1dqY0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 924,
+   "name": "Loma Linda Mini Maids II",
+   "category": "Cleaners",
+   "family": "clean",
+   "city": "Redlands",
+   "address": "126 W Colton Ave",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJD51zEnKq3IARSdW8_iW_JAg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJD51zEnKq3IARSdW8_iW_JAg",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 925,
+   "name": "Cleaning Crew",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Redlands",
+   "address": "",
+   "phone": "(909) 289-2003",
+   "rating": 1.0,
+   "reviews": 1,
+   "place_id": "ChIJq6qqql6r3IARqeSpFNDuoK8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJq6qqql6r3IARqeSpFNDuoK8",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 926,
+   "name": "4 Life Cleaning Solutions",
+   "category": "Janitorial service",
+   "family": "clean",
+   "city": "Redlands",
+   "address": "",
+   "phone": "(909) 528-2898",
+   "rating": 5.0,
+   "reviews": 27,
+   "place_id": "ChIJXTHxbQkOggoRl5VHWSIc7P4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXTHxbQkOggoRl5VHWSIc7P4",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-17): no website, no street address (service area). Listed as 'Janitorial service', open 24 hours. Topics deep clean (6), thoroughness (5), attention to detail (5), affordable pricing (4), trustworthiness (4). Reviewers name Dorian; a Redlands pottery studio is a regular client.",
+   "site": {
+    "folder": "4-life-cleaning-solutions",
+    "short": "4 Life Cleaning Solutions",
+    "mark": "4 Life Cleaning",
+    "word": "4 Life",
+    "kicker": "Home & office cleaning · Redlands area",
+    "h1": [
+     "Homes, offices,",
+     "even a pottery studio."
+    ],
+    "lede": "Dorian and his team clean homes and workplaces around Redlands. 'Deep clean' comes up in 6 Google reviews, and reviewers mention regular office visits, follow-up cleans and a pottery studio that never stays clean for long.",
+    "area": "Comes to you",
+    "hours": [
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours"
+    ],
+    "svc_title": "One deep clean, or every week.",
+    "services": [
+     [
+      "Deep cleaning",
+      "Mentioned in 6 Google reviews; one was done just before a baby came home."
+     ],
+     [
+      "Office and studio cleaning",
+      "Reviewers have Dorian back on a regular basis."
+     ],
+     [
+      "House cleaning",
+      "'Attention to detail' comes up in 5 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      38767972,
+      "A cleaner sweeping an office beside shelves of files"
+     ],
+     [
+      10567271,
+      "A person wiping down a wooden desk"
+     ]
+    ],
+    "quotes": [
+     [
+      "Kelli",
+      "Dorian cleans our office and we are very happy with the service"
+     ],
+     [
+      "Sari",
+      "he left our house sparkling!!"
+     ],
+     [
+      "Allison",
+      "I felt very confident bringing my baby home to a clean house!"
+     ],
+     [
+      "Zach",
+      "Dorian came in and made the house look SPOTLESS!!"
+     ],
+     [
+      "Darnell",
+      "Dorian was friendly, professional, thorough, and provided outstanding service."
+     ]
+    ],
+    "call_label": "Call Dorian",
+    "look": 150,
+    "hours_note": "Hours as listed on Google."
+   }
+  },
+  {
+   "id": 927,
+   "name": "Golden HQ Cleaning Solutions LLC",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Redlands",
+   "address": "",
+   "phone": "(424) 496-3176",
+   "rating": 5.0,
+   "reviews": 13,
+   "place_id": "ChIJbYHi0UpD80wRwdkdToIks_E",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbYHi0UpD80wRwdkdToIks_E",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 928,
+   "name": "Wishy Washy Wash House",
+   "category": "Laundromat",
+   "family": "clean",
+   "city": "Redlands",
+   "address": "1150 Brookside Ave # B",
+   "phone": "(909) 792-6416",
+   "rating": 4.1,
+   "reviews": 150,
+   "place_id": "ChIJNbrS7T2q3IARjWkaPPTWC2U",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJNbrS7T2q3IARjWkaPPTWC2U",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 929,
+   "name": "Advantage Window & Solar Cleaning",
+   "category": "Window cleaning service",
+   "family": "clean",
+   "city": "Redlands",
+   "address": "325 Alabama St #11",
+   "phone": "(909) 454-8141",
+   "rating": 5.0,
+   "reviews": 20,
+   "place_id": "ChIJYcz82a6BbC8R6437Hf4UmWE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJYcz82a6BbC8R6437Hf4UmWE",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-17): no website. Listed as 'Window cleaning service' at 325 Alabama St #11; the crew works at customers' homes, so the page says 'Comes to you'. Topics solar panel cleaning (10), solar panels (8), tile shower cleaning (2), before and after photos (2). Reviewers name Jay and Blake; one job was in Beaumont.",
+   "site": {
+    "folder": "advantage-window-solar",
+    "short": "Advantage Window & Solar",
+    "mark": "Advantage",
+    "word": "Advantage",
+    "kicker": "Window & solar cleaning · Redlands",
+    "h1": [
+     "Dusty panels?",
+     "Jay washes them clear."
+    ],
+    "lede": "Jay and Blake clean solar panels and windows from Redlands out to Beaumont. 'Solar panel cleaning' comes up in 10 Google reviews; reviewers mention before-and-after photos, quick replies and fair prices.",
+    "area": "Comes to you",
+    "hours": [
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "8:00 AM – 7:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Panels, panes and tile.",
+    "services": [
+     [
+      "Solar panel cleaning",
+      "Mentioned in 10 Google reviews; one roof had gone 8 years without it."
+     ],
+     [
+      "Window cleaning",
+      "A reviewer had windows and panels done together."
+     ],
+     [
+      "Tile shower cleaning",
+      "Comes up in 2 reviews."
+     ],
+     [
+      "Pigeon-proofing check",
+      "A reviewer had his looked over during the visit."
+     ]
+    ],
+    "photos": [
+     [
+      14673364,
+      "A man cleaning solar panels with a brush"
+     ],
+     [
+      634007,
+      "A man cleaning a large window with a squeegee"
+     ]
+    ],
+    "quotes": [
+     [
+      "Lorelyn",
+      "Now they look brand new!! Highly recommend"
+     ],
+     [
+      "Linda",
+      "The before and after pictures say it all."
+     ],
+     [
+      "Mike",
+      "Their price was very reasonable"
+     ],
+     [
+      "Christine",
+      "Their customer service was exceptional"
+     ],
+     [
+      "Chris",
+      "did an amazing job on my solar panels."
+     ]
+    ],
+    "look": 151,
+    "hours_note": "Hours as listed on Google."
+   }
+  },
+  {
+   "id": 930,
+   "name": "Shauns Painting Services",
+   "category": "Painter",
+   "family": "paint",
+   "city": "Redlands",
+   "address": "918 W Palm Ave",
+   "phone": "(682) 328-8680",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJIaUqLDSr3IAR7wlkV75w66I",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJIaUqLDSr3IAR7wlkV75w66I",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 931,
+   "name": "Steve McKenzie Painting",
+   "category": "Painter",
+   "family": "paint",
+   "city": "Redlands",
+   "address": "",
+   "phone": "(909) 435-7092",
+   "rating": 5.0,
+   "reviews": 4,
+   "place_id": "ChIJHftbF9RV24ARDqUAs_kKJdo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJHftbF9RV24ARDqUAs_kKJdo",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 932,
+   "name": "Pintura de casas",
+   "category": "Painter",
+   "family": "paint",
+   "city": "Redlands",
+   "address": "507 W Pioneer Ave",
+   "phone": "(909) 728-3162",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJ0dZzuPGr3IARmNOxZLxOe2c",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ0dZzuPGr3IARmNOxZLxOe2c",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 933,
+   "name": "Discount Plumbing & Home Improvement",
+   "category": "Plumber",
+   "family": "plumb",
+   "city": "Redlands",
+   "address": "1208 Del Haven Ct",
+   "phone": "(909) 910-1315",
+   "rating": 4.3,
+   "reviews": 10,
+   "place_id": "ChIJOTdpiONV24AR4hn3rVVVSrc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJOTdpiONV24AR4hn3rVVVSrc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 934,
+   "name": "Quality plumbing company",
+   "category": "Plumber",
+   "family": "plumb",
+   "city": "Redlands",
+   "address": "10350 Stone Ct",
+   "phone": "(909) 212-4319",
+   "rating": 5.0,
+   "reviews": 16,
+   "place_id": "ChIJu9f1XkxV24AR3SdhoYDayMo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJu9f1XkxV24AR3SdhoYDayMo",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 935,
+   "name": "Adams Family Plumbing LLC",
+   "category": "Plumber",
+   "family": "plumb",
+   "city": "Redlands",
+   "address": "",
+   "phone": "(909) 567-1912",
+   "rating": 5.0,
+   "reviews": 14,
+   "place_id": "ChIJNXZteZLphIERQp_uKAL5m1A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJNXZteZLphIERQp_uKAL5m1A",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 936,
+   "name": "K.E. Rodgers, Inc.",
+   "category": "",
+   "family": "plumb",
+   "city": "Redlands",
+   "address": "530 Texas St",
+   "phone": "(909) 735-5038",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJX50ldmyq3IARd79GYvgWuIM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJX50ldmyq3IARd79GYvgWuIM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 937,
+   "name": "Richards Best plumbing",
+   "category": "Plumber",
+   "family": "plumb",
+   "city": "Redlands",
+   "address": "",
+   "phone": "(909) 716-8645",
+   "rating": 4.9,
+   "reviews": 63,
+   "place_id": "ChIJ0_ygya9Vw4ARBuTp9wFsbTc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ0_ygya9Vw4ARBuTp9wFsbTc",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-17): no website, no street address (service area; the map position is only a search view, city taken from the Redlands search). Listed open 24 hours. Topics punctuality (7), leak repair (6), polite staff (5), quality work (5), low cost (3). Reviewers name Richard; several call the business A&R Plumbing, so confirm the trading name.",
+   "site": {
+    "folder": "richards-best-plumbing",
+    "short": "Richards Best Plumbing",
+    "mark": "Richards Best",
+    "word": "Richards",
+    "kicker": "Plumber · Redlands area",
+    "h1": [
+     "Slab leak? Clog?",
+     "Richard picks up."
+    ],
+    "lede": "Richard and his crew come to you, and the listing shows them open 24 hours. Google reviewers mention emergency leaks, water heaters replaced the same day, clogged main lines, sewer lines and whole-home repipes.",
+    "area": "Comes to you",
+    "hours": [
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours"
+    ],
+    "svc_title": "Leaks first. Then the rest.",
+    "services": [
+     [
+      "Leak repair",
+      "'Leak repair' comes up in 6 Google reviews, including slab leaks and a laundry valve."
+     ],
+     [
+      "Water heaters",
+      "A reviewer had a leaking one replaced the day he called."
+     ],
+     [
+      "Drains and sewer lines",
+      "Reviewers mention a clogged main line and a new sewer line to a back house."
+     ],
+     [
+      "Repiping",
+      "One home was fully repiped after a second slab leak."
+     ]
+    ],
+    "photos": [
+     [
+      28479466,
+      "A water heater mounted in a bright laundry room"
+     ],
+     [
+      8488035,
+      "An old exposed water pipe with valves"
+     ]
+    ],
+    "quotes": [
+     [
+      "Priscilla",
+      "these guys are so hardworking and dedicated to their job"
+     ],
+     [
+      "Angie",
+      "They are friendly, knowledgeable and have reasonable prices."
+     ],
+     [
+      "Katie",
+      "gave us a great deal on fixing our leaks"
+     ],
+     [
+      "Santiago",
+      "Called Richard's best plumbing they responded quickly."
+     ],
+     [
+      "Sergei",
+      "The whole team has always been very professional, responsive"
+     ]
+    ],
+    "call_label": "Call Richard",
+    "look": 147,
+    "hours_note": "Hours as listed on Google."
+   }
+  },
+  {
+   "id": 938,
+   "name": "Brooks Plumbing",
+   "category": "Plumber",
+   "family": "plumb",
+   "city": "Redlands",
+   "address": "404 E Stuart Ave",
+   "phone": "(909) 576-8644",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJJb4BQQuq3IARNbMyOeUZmP0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJb4BQQuq3IARNbMyOeUZmP0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 939,
+   "name": "R & K Roofing",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "Redlands",
+   "address": "346 Sherwood St",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 1,
+   "place_id": "ChIJ8TW1xhiq3IARRNFWUofMb00",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ8TW1xhiq3IARRNFWUofMb00",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 940,
+   "name": "The Don Solutions INC.",
+   "category": "Construction company",
+   "family": "roof",
+   "city": "Redlands",
+   "address": "1565 Joanne St",
+   "phone": "(470) 699-2344",
+   "rating": 5.0,
+   "reviews": 22,
+   "place_id": "ChIJwzZ6-EC7F6wRAJMMJvsG5_0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJwzZ6-EC7F6wRAJMMJvsG5_0",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-17): no website. Listed as 'Construction company' (found in the roofing search, but no reviewer mentions roofing, so the page does not either). 470 is a Georgia area code. The address is on a residential street, so the page says 'Comes to you'. Topics professional team (8), attention to detail (5), quality of work (5), kitchen remodeling (4), fair pricing (3). Reviewers name Vinh. No contractor licence is shown on the listing.",
+   "site": {
+    "folder": "the-don-solutions",
+    "short": "The Don Solutions",
+    "mark": "The Don",
+    "word": "The Don",
+    "kicker": "Home remodeling · Redlands",
+    "h1": [
+     "Kitchens, baths,",
+     "floors and add-ons."
+    ],
+    "lede": "Vinh and his team remodel homes around Redlands. Google reviewers mention kitchens and bathrooms, new floors, interior paint, a patio and an added room, and say the communication stays clear from start to finish.",
+    "area": "Comes to you",
+    "hours": [
+     "6:00 AM – 5:00 PM",
+     "6:00 AM – 5:00 PM",
+     "6:00 AM – 5:00 PM",
+     "6:00 AM – 5:00 PM",
+     "6:00 AM – 5:00 PM",
+     "6:00 AM – 5:00 PM",
+     "Closed"
+    ],
+    "svc_title": "One room or the whole house.",
+    "services": [
+     [
+      "Kitchen remodels",
+      "'Kitchen remodeling' comes up in 4 Google reviews: cabinets, counters, everything."
+     ],
+     [
+      "Bathroom remodels",
+      "Two reviewers had bathrooms done and praise the finish."
+     ],
+     [
+      "Floors and paint",
+      "A reviewer had the entire house done before moving in."
+     ],
+     [
+      "Patios and added rooms",
+      "Vinh's team built both for one investment home."
+     ]
+    ],
+    "photos": [
+     [
+      15124970,
+      "A kitchen in the middle of a renovation"
+     ],
+     [
+      11806490,
+      "A gloved hand setting floor tiles with spacers"
+     ]
+    ],
+    "quotes": [
+     [
+      "Ray",
+      "Vinh really knows his craft."
+     ],
+     [
+      "Andrew",
+      "Quality work at an affordable rate."
+     ],
+     [
+      "Sky",
+      "Vinh and the team were professional, honest, and easy to work with."
+     ],
+     [
+      "Leann",
+      "The quality of work exceeded expectations"
+     ],
+     [
+      "Ryan",
+      "They’re professional, reliable, and very easy to work with."
+     ]
+    ],
+    "call_label": "Call Vinh",
+    "look": 149,
+    "hours_note": "Hours as listed on Google."
+   }
+  },
+  {
+   "id": 941,
+   "name": "Rapid Roofing",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "Redlands",
+   "address": "311 W Lugonia Ave",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJF3NVR2Wq3IARVB4ohLMfJYE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJF3NVR2Wq3IARVB4ohLMfJYE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 942,
+   "name": "Milark Corp.",
+   "category": "Roofing contractor",
+   "family": "roof",
+   "city": "Redlands",
+   "address": "525 New Jersey St",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJbZaGXa2r3IARQdkFx5aX_xM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbZaGXa2r3IARQdkFx5aX_xM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
   }
  ]
 }
