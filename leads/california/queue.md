@@ -65,10 +65,10 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] roofing contractor in Redlands, CA
 - [x] house painter in Redlands, CA
 - [x] house cleaning in Redlands, CA
-- [ ] taqueria in Redlands, CA
-- [ ] bakery in Redlands, CA
-- [ ] barber shop in Redlands, CA
-- [ ] nail salon in Redlands, CA
+- [x] taqueria in Redlands, CA
+- [x] bakery in Redlands, CA
+- [x] barber shop in Redlands, CA
+- [x] nail salon in Redlands, CA
 - [ ] hair salon in Redlands, CA
 
 ## Highland

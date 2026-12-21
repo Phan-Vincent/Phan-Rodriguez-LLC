@@ -1,0 +1,25 @@
+Maison La Jolie|4.7|61|Bakery|330 3rd St Ste 1||ChIJPe5tDQCr3IAR1k3NAMYQfS0
+Sugar Bloom Cakery & Coffee|4.4|401|Bakery|405 W Redlands Blvd||ChIJIxLRRSKr3IARE2zkjhRtSqQ
+Mediterranean Bakery|4.7|255|Bakery|720 Tennessee St||ChIJQZ0fs0Oq3IARU-i0gnOVRXA
+Michelle's|4.3|303|Bakery|615 Tennessee St||ChIJh9ECtkOq3IAROX2cNzrRO_o
+Sugarbee Custom Bake Shop|4.1|97|Cake shop|721 Nevada St Ste 404||ChIJfTcVSwyq3IAROoYBAzc17Z0
+El Nayar Bakery|4.3|230|Bakery|1132 Orange St||ChIJaeG4VXCq3IARwxD1qBU85nw
+Martha Green's|4.4|1313|Bakery|107 E Citrus Ave||ChIJTYpcPwyq3IARmM4CuFZAErE
+Good Glaze Donuts|4.7|83|Bakery|16 W Colton Ave||ChIJ_W8z0Zmr3IARhn0FonwaP2c
+Dough'Lectibles|4.1|49|Bakery|105 E Citrus Ave||ChIJTYpcPwyq3IARlsJPk4f_vNU
+The Meek House|4.6|313|Bakery|27471 San Bernardino Ave Ste 140||ChIJJ_hj1feq3IARCD_u-rFnoz4
+Batter and Banter|5.0|1|Bakery|623 Golden W Dr||ChIJi1eAmrpX24ARD--BIuL0l-o
+Jenny's Donuts|4.7|422|Donuts|1711 W Lugonia Ave #105||ChIJXyglilaq3IARMYvQ4lf18_M
+ugly oats kitchen|4.7|31|Vegan|1400 Barton Rd||ChIJCZeSfRKr3IAREtjvBsfFu_A
+CeeCee's Cakes and Confections|5.0|14|Cake shop|1400 Barton Rd||ChIJ796YBCpVw4ARZfDwvoBVDfA
+Moxie's Cafe|4.9|57|Coffee shop|409 E Palm Ave||ChIJtzbBh5VV24ARDuIi57nY03g
+Saverino's Italian Deli & Market|4.8|1499|Deli|617 W State St||ChIJDcBxQBOq3IARkQ4j4TPCZk0
+deaux|4.6|245|Donuts|501 E Citrus Ave D||ChIJed-Caoyr3IARDYOkgDDYn08
+Bricks and Birch|4.4|817|Bakery|101 Cajon St||ChIJz1bLKQyq3IARc6l_NfrocVg
+Chaiwale & Co Redlands|4.6|52|Coffee shop|233 E State St Ste A||ChIJdVy9S7Kr3IARVnCYIrOeHys
+Chiwee's Cookies And Cake Pops|5.0|49|Bakery|||ChIJ0QOetQ2q3IARNBBqNDQYAs4
+Donut Factory|4.2|101|Donuts|802 W Colton Ave # A||ChIJ08m2SGmq3IARa-77HQQhzoM
+Yummy Donuts & Sub|4.6|198|Bakery|1164 Brookside Ave||ChIJGdN9kz2q3IARzmbImCEVxWE
+12 Eleven Bakery|||Bakery|308 W State St||ChIJV2skhRir3IAR9WM5oaFkrZM
+Rogue Bagels|||Bakery|507 W State St||ChIJdT5nAUKr3IARhRK0Wh6iPAk
+Mr. J's Donut House|4.6|286|Donuts|1591 W Redlands Blvd||ChIJZYYiWkWq3IARMZlYV8KNCvs

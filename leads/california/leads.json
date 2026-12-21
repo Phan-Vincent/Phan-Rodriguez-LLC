@@ -25727,6 +25727,2864 @@
    "priority": "Low",
    "status": "new",
    "added": "2026-12-21"
+  },
+  {
+   "id": 943,
+   "name": "Taqueria Y Panaderia Del Valle",
+   "category": "Restaurant",
+   "family": "food",
+   "city": "Redlands",
+   "address": "1564 Orange St",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 338,
+   "place_id": "ChIJB7eIinyq3IARWwZt_fMu_Xg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJB7eIinyq3IARWwZt_fMu_Xg",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 944,
+   "name": "La Popular",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "32 Al Harris Ln",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 133,
+   "place_id": "ChIJmQ0Eda2r3IARwjYJP6LyAxA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJmQ0Eda2r3IARwjYJP6LyAxA",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 945,
+   "name": "Downtown Tacos",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "345 5th St C",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 265,
+   "place_id": "ChIJHU_BbAqr3IARpFW04s61PLM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJHU_BbAqr3IARpFW04s61PLM",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 946,
+   "name": "Taco Shack",
+   "category": "Tacos",
+   "family": "food",
+   "city": "Redlands",
+   "address": "510 E State St",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 957,
+   "place_id": "ChIJMRUX0guq3IARA4_iJYzHGHw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJMRUX0guq3IARA4_iJYzHGHw",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 947,
+   "name": "Huicho's Tacos",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "416 W Colton Ave",
+   "phone": "(909) 792-6874",
+   "rating": 4.3,
+   "reviews": 993,
+   "place_id": "ChIJ2_af122q3IARWQq6UIdUrng",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ2_af122q3IARWQq6UIdUrng",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-18), not built: no website button, but a bit.ly order/menu link (bit.ly/huichostacoscolton) that was not opened; several recent 1-star reviews about dry carne asada. Check where the link goes first."
+  },
+  {
+   "id": 948,
+   "name": "Don Orange",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "14 E State St",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 958,
+   "place_id": "ChIJWagissmr3IAR4kRLeo_5TRw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJWagissmr3IAR4kRLeo_5TRw",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 949,
+   "name": "El Tepeyac Restaurant",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "1458 Industrial Park Ave",
+   "phone": "(909) 307-0017",
+   "rating": 4.2,
+   "reviews": 711,
+   "place_id": "ChIJx_QUKVuq3IARxjP8VgmYsGI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJx_QUKVuq3IARxjP8VgmYsGI",
+   "priority": "Medium",
+   "status": "skipped",
+   "added": "2026-12-21",
+   "note": "Skipped Dec 21 (CA-18): own website on the listing (eltepeyacca.com)."
+  },
+  {
+   "id": 950,
+   "name": "Machete Taqueria",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "1580 Barton Rd C",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 366,
+   "place_id": "ChIJecXcT-qr3IAR9BqhUGmXodA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJecXcT-qr3IAR9BqhUGmXodA",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 951,
+   "name": "Cha-Cha's Tacos",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "26393 Redlands Blvd",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 1141,
+   "place_id": "ChIJXRiLKK-r3IAR1uGgqssD98U",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXRiLKK-r3IAR1uGgqssD98U",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 952,
+   "name": "Jose's Mexican Food",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "2094 W Redlands Blvd",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 1969,
+   "place_id": "ChIJganPCKyr3IARUnTUsTXsb_M",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJganPCKyr3IARUnTUsTXsb_M",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 953,
+   "name": "Mr. Taco",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "855 Alabama St",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 3286,
+   "place_id": "ChIJSzvoBlCq3IARqHlXpz6JpXM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSzvoBlCq3IARqHlXpz6JpXM",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 954,
+   "name": "Taco 'Bout Sweets",
+   "category": "Ice Cream",
+   "family": "food",
+   "city": "Redlands",
+   "address": "501 W Redlands Blvd Ste. J",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 380,
+   "place_id": "ChIJF8B87uOr3IARRMVkutLF0z4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJF8B87uOr3IARRMVkutLF0z4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 955,
+   "name": "BZ Taco - Vegan Mexican Food",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "414 Orange St #2a",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 208,
+   "place_id": "ChIJ4Ys3YQCr3IAR-sdMXeYN9hI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ4Ys3YQCr3IAR-sdMXeYN9hI",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 956,
+   "name": "Fred's Red Tacos",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "330 3rd St",
+   "phone": "",
+   "rating": 3.8,
+   "reviews": 79,
+   "place_id": "ChIJFQd0ZgCr3IARTKJXz1B5CcQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJFQd0ZgCr3IARTKJXz1B5CcQ",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 957,
+   "name": "Rosa Maria's",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "1154 Brookside Ave AA",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 1239,
+   "place_id": "ChIJBQnbjz2q3IAR6dNp6FOmOF8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJBQnbjz2q3IAR6dNp6FOmOF8",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 958,
+   "name": "Darby's American Cantina",
+   "category": "Restaurant",
+   "family": "food",
+   "city": "Redlands",
+   "address": "1 E State St",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 1001,
+   "place_id": "ChIJCcPTVAyq3IARy5-K8frJzHY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJCcPTVAyq3IARy5-K8frJzHY",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 959,
+   "name": "Little Cuca's Mexican Food",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "527 E State St",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 1324,
+   "place_id": "ChIJm-UYGROq3IARM8ZeElBBL40",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJm-UYGROq3IARM8ZeElBBL40",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 960,
+   "name": "Taco Tia",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "1004 Orange St",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 748,
+   "place_id": "ChIJERXzBjSr3IARhJvGYREllTY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJERXzBjSr3IARhJvGYREllTY",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 961,
+   "name": "La Concha Coastal Mexican Grill",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "621 W Colton Ave",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 821,
+   "place_id": "ChIJdfTlHmyq3IARp8WufyyAO9I",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJdfTlHmyq3IARp8WufyyAO9I",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 962,
+   "name": "Chulos_tacos_1217",
+   "category": "Fast Food",
+   "family": "food",
+   "city": "Redlands",
+   "address": "8203 Alabama St",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 7,
+   "place_id": "ChIJaVnjRQCr3IARtQ-TUm8WN8s",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJaVnjRQCr3IARtQ-TUm8WN8s",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 963,
+   "name": "Abelinos Mexican Food",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "652 E Redlands Blvd",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 482,
+   "place_id": "ChIJsXhOyAmq3IARWCkIuxgVr-4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJsXhOyAmq3IARWCkIuxgVr-4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 964,
+   "name": "Johnny's Tacos & Sports",
+   "category": "Sports bar",
+   "family": "food",
+   "city": "Redlands",
+   "address": "1756 E Lugonia Ave #108",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 464,
+   "place_id": "ChIJXwQYhcdV24ARz1nNr1dSAYg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXwQYhcdV24ARz1nNr1dSAYg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 965,
+   "name": "Primos Mexican Food",
+   "category": "Restaurant",
+   "family": "food",
+   "city": "Redlands",
+   "address": "400 W Stuart Ave",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 89,
+   "place_id": "ChIJBfExXfGr3IARzL4Rw15b_Ys",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJBfExXfGr3IARzL4Rw15b_Ys",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 966,
+   "name": "El Burrito Redlands",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "1095 W Colton Ave",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 2670,
+   "place_id": "ChIJ1TsAbkKq3IAROPJ8Fky8lrI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ1TsAbkKq3IAROPJ8Fky8lrI",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 967,
+   "name": "(Redlands) Cheliz Restaurant",
+   "category": "American",
+   "family": "food",
+   "city": "Redlands",
+   "address": "800 E Lugonia Ave Ste D2",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 583,
+   "place_id": "ChIJDRxDtYlV24ARazYTip3AwQQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJDRxDtYlV24ARazYTip3AwQQ",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 968,
+   "name": "Oscar's Mexican Restaurant",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "256 E Citrus Ave",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 864,
+   "place_id": "ChIJ4b3uRQyq3IARuIEeVudWMKQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ4b3uRQyq3IARuIEeVudWMKQ",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 969,
+   "name": "Tacos el Misho",
+   "category": "Tacos",
+   "family": "food",
+   "city": "Redlands",
+   "address": "3R75+6FR",
+   "phone": "",
+   "rating": 3.0,
+   "reviews": 2,
+   "place_id": "ChIJf-6xkE-r3IAR4srugDoA5IM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJf-6xkE-r3IAR4srugDoA5IM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 970,
+   "name": "Fiesta Tacos Y Mas",
+   "category": "Tacos",
+   "family": "food",
+   "city": "Redlands",
+   "address": "26393 Redlands Blvd",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 6,
+   "place_id": "ChIJubjY58ir3IARVXnsr5Vsu7Y",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJubjY58ir3IARVXnsr5Vsu7Y",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 971,
+   "name": "King's Rotisserie Chicken",
+   "category": "Chicken",
+   "family": "food",
+   "city": "Redlands",
+   "address": "802 W Colton Ave",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 174,
+   "place_id": "ChIJM-fBR2mq3IARmYs_aW3ejNU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJM-fBR2mq3IARmYs_aW3ejNU",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 972,
+   "name": "Tacos tadeo",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Redlands",
+   "address": "1029 Orange St",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 7,
+   "place_id": "ChIJAaC7gfur3IARgoy-X1nLa54",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJAaC7gfur3IARgoy-X1nLa54",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 973,
+   "name": "Maison La Jolie",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Redlands",
+   "address": "330 3rd St Ste 1",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 61,
+   "place_id": "ChIJPe5tDQCr3IAR1k3NAMYQfS0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPe5tDQCr3IAR1k3NAMYQfS0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 974,
+   "name": "Mediterranean Bakery",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Redlands",
+   "address": "720 Tennessee St",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 255,
+   "place_id": "ChIJQZ0fs0Oq3IARU-i0gnOVRXA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJQZ0fs0Oq3IARU-i0gnOVRXA",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 975,
+   "name": "Michelle's",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Redlands",
+   "address": "615 Tennessee St",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 303,
+   "place_id": "ChIJh9ECtkOq3IAROX2cNzrRO_o",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJh9ECtkOq3IAROX2cNzrRO_o",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 976,
+   "name": "Sugarbee Custom Bake Shop",
+   "category": "Cake shop",
+   "family": "food",
+   "city": "Redlands",
+   "address": "721 Nevada St Ste 404",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 97,
+   "place_id": "ChIJfTcVSwyq3IAROoYBAzc17Z0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJfTcVSwyq3IAROoYBAzc17Z0",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 977,
+   "name": "El Nayar Bakery",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Redlands",
+   "address": "1132 Orange St",
+   "phone": "(909) 793-2228",
+   "rating": 4.3,
+   "reviews": 230,
+   "place_id": "ChIJaeG4VXCq3IARwxD1qBU85nw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJaeG4VXCq3IARwxD1qBU85nw",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-18): no website. Topics tamales (85), masa (14), sweet bread (9), pork tamales (5). Several recent 1- and 2-star reviews say the tamales were dry or short on meat, mostly at Christmas, and one mentions phone manners; a 5-star reviewer mentions a $1 debit charge.",
+   "site": {
+    "folder": "el-nayar-bakery",
+    "zip": "92374",
+    "look": 158,
+    "hours_note": "Hours as listed on Google.",
+    "short": "El Nayar Bakery",
+    "mark": "El Nayar",
+    "word": "El Nayar",
+    "kicker": "Mexican bakery · Orange St, Redlands",
+    "h1": [
+     "Tamales, masa",
+     "and soft pan dulce."
+    ],
+    "lede": "A Mexican bakery on Orange Street in Redlands. Tamales come up in 85 of its Google reviews, and families come back for prepared masa and sweet bread that one reviewer calls cloud soft.",
+    "street": "1132 Orange St",
+    "hours": [
+     "7:00 AM – 6:00 PM",
+     "7:00 AM – 6:00 PM",
+     "7:00 AM – 6:00 PM",
+     "7:00 AM – 6:00 PM",
+     "7:00 AM – 6:00 PM",
+     "7:00 AM – 6:00 PM",
+     "7:00 AM – 3:00 PM"
+    ],
+    "svc_title": "By the dozen or by the tray.",
+    "svc_nav": "Menu",
+    "services": [
+     [
+      "Tamales",
+      "'Tamales' comes up in 85 Google reviews; pork, beef, chicken and cheese are all mentioned."
+     ],
+     [
+      "Prepared masa",
+      "A longtime customer says they will make it with vegetable oil instead of lard if you ask."
+     ],
+     [
+      "Pan dulce",
+      "Mexican sweet bread, praised for how soft it is."
+     ],
+     [
+      "Corn tortillas",
+      "Mentioned in 3 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      31843944,
+      "A concha and other Mexican sweet breads in a basket"
+     ],
+     [
+      12334113,
+      "Hands preparing traditional tamales with masa"
+     ]
+    ],
+    "quotes": [
+     [
+      "Via",
+      "The Chicken and Beef Tamales are Always the Best!"
+     ],
+     [
+      "Johnny",
+      "it’s never ever ever anything but cloud soft"
+     ],
+     [
+      "Natty",
+      "We have relied on El Nayar for our prepared masa"
+     ],
+     [
+      "Julia",
+      "I've been coming here for 5 years now n Love the food."
+     ]
+    ],
+    "call_label": "Call to order",
+    "about_label": "The bakery"
+   }
+  },
+  {
+   "id": 978,
+   "name": "Martha Green's",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Redlands",
+   "address": "107 E Citrus Ave",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 1313,
+   "place_id": "ChIJTYpcPwyq3IARmM4CuFZAErE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJTYpcPwyq3IARmM4CuFZAErE",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 979,
+   "name": "Good Glaze Donuts",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Redlands",
+   "address": "16 W Colton Ave",
+   "phone": "(909) 674-0049",
+   "rating": 4.7,
+   "reviews": 83,
+   "place_id": "ChIJ_W8z0Zmr3IARhn0FonwaP2c",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_W8z0Zmr3IARhn0FonwaP2c",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-18): no website. Listed as 'Bakery'. Topics donuts (33), friendly owner (7), fresh donuts (4), kid-friendly (4), ham and cheese croissant (3). Reviewers name Rosette, the owner. The listing says it offers delivery (not claimed on the page).",
+   "site": {
+    "folder": "good-glaze-donuts",
+    "zip": "92374",
+    "look": 164,
+    "hours_note": "Hours as listed on Google.",
+    "short": "Good Glaze Donuts",
+    "mark": "Good Glaze",
+    "word": "Good Glaze",
+    "kicker": "Donut shop · W Colton Ave, Redlands",
+    "h1": [
+     "Loaded donuts and",
+     "breakfast burritos."
+    ],
+    "lede": "A family-owned donut shop on West Colton Avenue in Redlands, open from 5 AM every day. Google reviewers describe jelly and custard donuts filled right to the edge, a clean room and Rosette's warm welcome.",
+    "street": "16 W Colton Ave",
+    "hours": [
+     "5:00 AM – 4:00 PM",
+     "5:00 AM – 4:00 PM",
+     "5:00 AM – 4:00 PM",
+     "5:00 AM – 4:00 PM",
+     "5:00 AM – 4:00 PM",
+     "5:00 AM – 2:00 PM",
+     "5:00 AM – 2:00 PM"
+    ],
+    "svc_title": "Sweet first, then savory.",
+    "svc_nav": "Menu",
+    "services": [
+     [
+      "Filled donuts",
+      "Jelly and custard, well loaded, says one mom."
+     ],
+     [
+      "Strawberry and chocolate",
+      "Reviewers name the strawberry cake donut and the chocolate bar."
+     ],
+     [
+      "Ham and cheese croissants",
+      "Ask for the one with jalapeño."
+     ],
+     [
+      "Breakfast burritos",
+      "A reviewer says the sausage one beat his expectations."
+     ]
+    ],
+    "photos": [
+     [
+      2955820,
+      "Donuts with chocolate glaze and white icing stripes"
+     ],
+     [
+      4686959,
+      "A box of brightly glazed donuts with sprinkles"
+     ]
+    ],
+    "quotes": [
+     [
+      "Sabina",
+      "If you love fully loaded donuts, this is your place!"
+     ],
+     [
+      "Shelby",
+      "The ham and cheese jalapeno croissant was sooooo good"
+     ],
+     [
+      "Mike",
+      "Donuts are fresh and they have an amazing selection."
+     ],
+     [
+      "Chris",
+      "that place had such a welcoming vibe"
+     ],
+     [
+      "Eddy",
+      "First off these donuts are amazing."
+     ]
+    ],
+    "call_label": "Call ahead",
+    "about_label": "The shop"
+   }
+  },
+  {
+   "id": 980,
+   "name": "Dough'Lectibles",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Redlands",
+   "address": "105 E Citrus Ave",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 49,
+   "place_id": "ChIJTYpcPwyq3IARlsJPk4f_vNU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJTYpcPwyq3IARlsJPk4f_vNU",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 981,
+   "name": "The Meek House",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Redlands",
+   "address": "27471 San Bernardino Ave Ste 140",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 313,
+   "place_id": "ChIJJ_hj1feq3IARCD_u-rFnoz4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJ_hj1feq3IARCD_u-rFnoz4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 982,
+   "name": "Batter and Banter",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Redlands",
+   "address": "623 Golden W Dr",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJi1eAmrpX24ARD--BIuL0l-o",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJi1eAmrpX24ARD--BIuL0l-o",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 983,
+   "name": "Jenny's Donuts",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Redlands",
+   "address": "1711 W Lugonia Ave #105",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 422,
+   "place_id": "ChIJXyglilaq3IARMYvQ4lf18_M",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXyglilaq3IARMYvQ4lf18_M",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 984,
+   "name": "ugly oats kitchen",
+   "category": "Vegan",
+   "family": "food",
+   "city": "Redlands",
+   "address": "1400 Barton Rd",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 31,
+   "place_id": "ChIJCZeSfRKr3IAREtjvBsfFu_A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJCZeSfRKr3IAREtjvBsfFu_A",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 985,
+   "name": "CeeCee's Cakes and Confections",
+   "category": "Cake shop",
+   "family": "food",
+   "city": "Redlands",
+   "address": "1400 Barton Rd",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 14,
+   "place_id": "ChIJ796YBCpVw4ARZfDwvoBVDfA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ796YBCpVw4ARZfDwvoBVDfA",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 986,
+   "name": "Moxie's Cafe",
+   "category": "Coffee shop",
+   "family": "food",
+   "city": "Redlands",
+   "address": "409 E Palm Ave",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 57,
+   "place_id": "ChIJtzbBh5VV24ARDuIi57nY03g",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJtzbBh5VV24ARDuIi57nY03g",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 987,
+   "name": "Saverino's Italian Deli & Market",
+   "category": "Deli",
+   "family": "food",
+   "city": "Redlands",
+   "address": "617 W State St",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 1499,
+   "place_id": "ChIJDcBxQBOq3IARkQ4j4TPCZk0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJDcBxQBOq3IARkQ4j4TPCZk0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 988,
+   "name": "deaux",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Redlands",
+   "address": "501 E Citrus Ave D",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 245,
+   "place_id": "ChIJed-Caoyr3IARDYOkgDDYn08",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJed-Caoyr3IARDYOkgDDYn08",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 989,
+   "name": "Bricks and Birch",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Redlands",
+   "address": "101 Cajon St",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 817,
+   "place_id": "ChIJz1bLKQyq3IARc6l_NfrocVg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJz1bLKQyq3IARc6l_NfrocVg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 990,
+   "name": "Chaiwale & Co Redlands",
+   "category": "Coffee shop",
+   "family": "food",
+   "city": "Redlands",
+   "address": "233 E State St Ste A",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 52,
+   "place_id": "ChIJdVy9S7Kr3IARVnCYIrOeHys",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJdVy9S7Kr3IARVnCYIrOeHys",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 991,
+   "name": "Chiwee's Cookies And Cake Pops",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Redlands",
+   "address": "",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 49,
+   "place_id": "ChIJ0QOetQ2q3IARNBBqNDQYAs4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ0QOetQ2q3IARNBBqNDQYAs4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 992,
+   "name": "Donut Factory",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Redlands",
+   "address": "802 W Colton Ave # A",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 101,
+   "place_id": "ChIJ08m2SGmq3IARa-77HQQhzoM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ08m2SGmq3IARa-77HQQhzoM",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 993,
+   "name": "Yummy Donuts & Sub",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Redlands",
+   "address": "1164 Brookside Ave",
+   "phone": "(909) 793-4999",
+   "rating": 4.6,
+   "reviews": 198,
+   "place_id": "ChIJGdN9kz2q3IARzmbImCEVxWE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJGdN9kz2q3IARzmbImCEVxWE",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-18): no website. Listed as 'Bakery'. Topics donuts (39), boba (16), croissants (13), fresh donuts (11), jalapenos (5), vietnamese iced coffee (3). The listing says it offers delivery (not claimed on the page).",
+   "site": {
+    "folder": "yummy-donuts-sub",
+    "zip": "92373",
+    "look": 162,
+    "hours_note": "Hours as listed on Google.",
+    "short": "Yummy Donuts & Sub",
+    "mark": "Yummy",
+    "word": "Yummy",
+    "kicker": "Donuts & subs · Brookside Ave, Redlands",
+    "h1": [
+     "Stuffed croissants,",
+     "fresh donuts, boba."
+    ],
+    "lede": "A family-run neighborhood donut shop on Brookside Avenue in Redlands, open from 5 AM every day. Google reviewers come for croissant sandwiches with jalapeños and avocado, donuts fresh from the fryer and boba.",
+    "street": "1164 Brookside Ave",
+    "hours": [
+     "5:00 AM – 7:00 PM",
+     "5:00 AM – 7:00 PM",
+     "5:00 AM – 7:00 PM",
+     "5:00 AM – 7:00 PM",
+     "5:00 AM – 7:00 PM",
+     "5:00 AM – 6:00 PM",
+     "5:00 AM – 4:00 PM"
+    ],
+    "svc_title": "Breakfast, lunch and something sweet.",
+    "svc_nav": "Menu",
+    "services": [
+     [
+      "Donuts",
+      "In 39 Google reviews, from donut holes to holiday-themed ones."
+     ],
+     [
+      "Croissant sandwiches",
+      "'Croissants' comes up in 13 reviews; add jalapeños or avocado."
+     ],
+     [
+      "Boba and smoothies",
+      "Reviewers order taro milk tea, passion fruit boba and banana smoothies."
+     ],
+     [
+      "Sub sandwiches",
+      "Breakfast and lunch, say regulars."
+     ]
+    ],
+    "photos": [
+     [
+      30846574,
+      "Croissant sandwiches with cheese and vegetables"
+     ],
+     [
+      11160121,
+      "A glass of milk tea with tapioca pearls and a straw"
+     ]
+    ],
+    "quotes": [
+     [
+      "Mario",
+      "BEST CROISSANTS IN THE AREA!!!"
+     ],
+     [
+      "Dixon",
+      "Their doughnuts are super fresh out of the fryer."
+     ],
+     [
+      "Eloisa",
+      "Best donut shop in town."
+     ],
+     [
+      "Prince",
+      "The donuts and pastries are fresh, flavorful, and made with care."
+     ],
+     [
+      "Jameson",
+      "she always serves you with a smile on her face"
+     ]
+    ],
+    "call_label": "Call ahead",
+    "about_label": "The shop"
+   }
+  },
+  {
+   "id": 994,
+   "name": "12 Eleven Bakery",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Redlands",
+   "address": "308 W State St",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJV2skhRir3IAR9WM5oaFkrZM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJV2skhRir3IAR9WM5oaFkrZM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 995,
+   "name": "Rogue Bagels",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Redlands",
+   "address": "507 W State St",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJdT5nAUKr3IARhRK0Wh6iPAk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJdT5nAUKr3IARhRK0Wh6iPAk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 996,
+   "name": "Mr. J's Donut House",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Redlands",
+   "address": "1591 W Redlands Blvd",
+   "phone": "(909) 792-5866",
+   "rating": 4.6,
+   "reviews": 286,
+   "place_id": "ChIJZYYiWkWq3IARMZlYV8KNCvs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJZYYiWkWq3IARMZlYV8KNCvs",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-18): no website. Topics egg rolls (27), boba (8), cream filled donuts (6), Thai tea (5). A reviewer names Randy. The listing says it offers delivery (not claimed on the page).",
+   "site": {
+    "folder": "mr-js-donut-house",
+    "zip": "92373",
+    "look": 160,
+    "hours_note": "Hours as listed on Google.",
+    "short": "Mr. J's Donut House",
+    "mark": "Mr. J's",
+    "word": "Mr. J's",
+    "kicker": "Donut shop · W Redlands Blvd",
+    "h1": [
+     "Cream-filled donuts",
+     "and egg rolls, too."
+    ],
+    "lede": "A family-run donut shop on West Redlands Boulevard, open from 4:30 in the morning until 9 at night. Google reviewers come for cream-filled donuts and apple fritters, and 27 of them bring up the egg rolls.",
+    "street": "1591 W Redlands Blvd",
+    "hours": [
+     "4:30 AM – 9:00 PM",
+     "4:30 AM – 9:00 PM",
+     "4:30 AM – 9:00 PM",
+     "4:30 AM – 9:00 PM",
+     "4:30 AM – 9:00 PM",
+     "4:30 AM – 9:00 PM",
+     "4:30 AM – 9:00 PM"
+    ],
+    "svc_title": "Breakfast to late-night sweet tooth.",
+    "svc_nav": "Menu",
+    "services": [
+     [
+      "Donuts",
+      "White cream, chocolate cream, maple long johns and mixed dozens."
+     ],
+     [
+      "Egg rolls",
+      "The most-mentioned item: 27 Google reviews."
+     ],
+     [
+      "Boba and Thai tea",
+      "Boba comes up in 8 reviews, Thai tea in 5."
+     ],
+     [
+      "Croissant sandwiches and bagels",
+      "Reviewers mention both."
+     ]
+    ],
+    "photos": [
+     [
+      4801058,
+      "A box of frosted chocolate and white donuts"
+     ],
+     [
+      4071422,
+      "Thai milk tea poured over tapioca pearls"
+     ]
+    ],
+    "quotes": [
+     [
+      "Guillermo",
+      "They've got some awesome egg rolls!"
+     ],
+     [
+      "Julia",
+      "They have the best white cream and chocolate cream filled donuts."
+     ],
+     [
+      "Tommy",
+      "Fantastic doughnuts with a wide selection available."
+     ],
+     [
+      "Prince",
+      "A perfect spot for a sweet treat and great coffee!"
+     ],
+     [
+      "Ernie",
+      "This is my favorite all time Donut shop!"
+     ]
+    ],
+    "call_label": "Call ahead",
+    "about_label": "The shop"
+   }
+  },
+  {
+   "id": 997,
+   "name": "In The Cut Barber studio",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "1902 Orange Tree Ln Ste 408",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 51,
+   "place_id": "ChIJ61ds5eOr3IARRIC25ylgU2k",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ61ds5eOr3IARRIC25ylgU2k",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 998,
+   "name": "No Cap Barbershop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "427 E State St",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 241,
+   "place_id": "ChIJY-t_Flur3IARd4Pqmt8cTm8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJY-t_Flur3IARd4Pqmt8cTm8",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 999,
+   "name": "The Empire Barber Company",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "217 E State St",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 79,
+   "place_id": "ChIJ18kM3BKq3IAR4BqHQ7qgd6I",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ18kM3BKq3IAR4BqHQ7qgd6I",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1000,
+   "name": "HIS Barber Shop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "601 W State St Ste D",
+   "phone": "(909) 251-6097",
+   "rating": 4.8,
+   "reviews": 180,
+   "place_id": "ChIJd6FYX-Kr3IAR4ZLgenvUGAk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJd6FYX-Kr3IAR4ZLgenvUGAk",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-18): no website. Topics welcoming atmosphere (54), friendly staff (42), welcoming staff (10), kids' cuts (6), autism-friendly (5), Christian-owned (3), free prayer (3). Reviewers name Mark (owner), Claudia, Julian and Jesus. A reviewer met the owner in Covina, so ask whether there is a second shop.",
+   "site": {
+    "folder": "his-barber-shop",
+    "zip": "92373",
+    "look": 163,
+    "hours_note": "Hours as listed on Google.",
+    "short": "HIS Barber Shop",
+    "mark": "HIS",
+    "word": "HIS Barber",
+    "kicker": "Barber shop · W State St, Redlands",
+    "h1": [
+     "Clean cuts in a",
+     "calm, welcoming shop."
+    ],
+    "lede": "A barber shop on West State Street in Redlands. 'Welcoming atmosphere' comes up in 54 of its Google reviews: families name Claudia, Julian and Jesus, and mention the Bible verses and murals on the walls.",
+    "street": "601 W State St, Ste D",
+    "hours": [
+     "7:30 AM – 5:00 PM",
+     "7:30 AM – 5:00 PM",
+     "7:30 AM – 4:00 PM",
+     "7:30 AM – 5:30 PM",
+     "7:30 AM – 6:00 PM",
+     "6:00 AM – 12:00 PM",
+     "Closed"
+    ],
+    "svc_title": "First haircuts to weekly regulars.",
+    "services": [
+     [
+      "Haircuts and fades",
+      "A regular has Claudia cut his hair every week."
+     ],
+     [
+      "Kids' cuts",
+      "Mentioned in 6 Google reviews, including a 16-month-old's first."
+     ],
+     [
+      "Autism-friendly",
+      "That phrase comes up in 5 reviews from parents."
+     ],
+     [
+      "Early Saturdays",
+      "The shop opens at 6 AM and closes at noon."
+     ]
+    ],
+    "photos": [
+     [
+      7697360,
+      "A barber getting a boy ready for a haircut"
+     ],
+     [
+      8619014,
+      "A barber at work in an old-school barber shop"
+     ]
+    ],
+    "quotes": [
+     [
+      "Tom",
+      "Claudia does amazing work."
+     ],
+     [
+      "Theerayutt",
+      "Found our spot for our sons haircuts!"
+     ],
+     [
+      "Teresa",
+      "my son absolutely loved his haircut"
+     ],
+     [
+      "Lovelly",
+      "Good haircut and good atmosphere"
+     ],
+     [
+      "Ashley",
+      "I highly recommend coming here"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop"
+   }
+  },
+  {
+   "id": 1001,
+   "name": "Best Little Barber Shop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "461 Tennessee St",
+   "phone": "(909) 792-8815",
+   "rating": 4.7,
+   "reviews": 199,
+   "place_id": "ChIJfzeDDUGq3IARJ_rbvzsKS5U",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJfzeDDUGq3IARJ_rbvzsKS5U",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-21",
+   "note": "Skipped Dec 21 (CA-18): own website on the listing (sites.google.com/blbsredlands.com)."
+  },
+  {
+   "id": 1002,
+   "name": "Barber Shop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJjb_oM1uq3IARDFu8DhObbek",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJjb_oM1uq3IARDFu8DhObbek",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1003,
+   "name": "Revive Salon & Barber",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "2094 W Redlands Blvd j",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 181,
+   "place_id": "ChIJO-WrCKyr3IARdocZeBplwrk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJO-WrCKyr3IARdocZeBplwrk",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1004,
+   "name": "Anays Barbershop & Salon",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "1263 Brookside Ave",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 44,
+   "place_id": "ChIJbZFIMoGr3IARm_12hJ37t8U",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbZFIMoGr3IARm_12hJ37t8U",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1005,
+   "name": "Ko's Fades Barbershop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "802 W Colton Ave",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 11,
+   "place_id": "ChIJ5Q5ASzKr3IAR0y4nvxafbFU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ5Q5ASzKr3IAR0y4nvxafbFU",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1006,
+   "name": "Bladez N Shearz",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "1552 Orange St",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 229,
+   "place_id": "ChIJCX96inyq3IARu1W9zARMVcw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJCX96inyq3IARu1W9zARMVcw",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1007,
+   "name": "DTR Cuts Barbershop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "204 Orange St",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 236,
+   "place_id": "ChIJ7WgTHQ2q3IARF9utLMXsx7s",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ7WgTHQ2q3IARF9utLMXsx7s",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1008,
+   "name": "SolyArt Barbershop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "800 E Lugonia Ave D",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 100,
+   "place_id": "ChIJW64b1olV24ARCrI9Vpxmbbo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJW64b1olV24ARCrI9Vpxmbbo",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1009,
+   "name": "Rocket 88 Gentlemen's Barbershop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "19 E Citrus Ave #205",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 129,
+   "place_id": "ChIJD4UnSgyq3IARCEtsMPujT1o",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJD4UnSgyq3IARCEtsMPujT1o",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1010,
+   "name": "Patio Barber Shop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "233 E State St # G",
+   "phone": "(909) 792-6942",
+   "rating": 4.8,
+   "reviews": 198,
+   "place_id": "ChIJuRI0dgyq3IARap_V04fwdDo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJuRI0dgyq3IARap_V04fwdDo",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-18): no website. Topics friendly staff (29), kid-friendly (6), cash only (5), wait time (5), beard trim (4), walk-ins (3). Reviewers name Jeff. A 2-star reviewer found the door locked three times during posted hours, so confirm the hours; two 1-star reviews are about cuts.",
+   "site": {
+    "folder": "patio-barber-shop",
+    "zip": "92373",
+    "look": 159,
+    "hours_note": "Hours as listed on Google.",
+    "short": "Patio Barber Shop",
+    "mark": "Patio",
+    "word": "Patio",
+    "kicker": "Barber shop · E State St, Redlands",
+    "h1": [
+     "Three chairs,",
+     "no appointment needed."
+    ],
+    "lede": "An old-fashioned barber shop on East State Street in Redlands. Google reviewers have been coming for ten years and more, for quick trims at a fair price and the friendly staff that 29 reviews mention.",
+    "street": "233 E State St, Ste G",
+    "hours": [
+     "Closed",
+     "8:00 AM – 4:00 PM",
+     "8:00 AM – 4:00 PM",
+     "8:00 AM – 4:00 PM",
+     "8:00 AM – 4:00 PM",
+     "8:00 AM – 2:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Walk in and take a seat.",
+    "services": [
+     [
+      "Men's haircuts",
+      "Reviewers call it an all-American, old-fashioned shop."
+     ],
+     [
+      "Beard trims",
+      "Mentioned in 4 Google reviews."
+     ],
+     [
+      "Kids' cuts",
+      "'Kid-friendly' comes up in 6 reviews; one mom brought two boys the day before school."
+     ],
+     [
+      "Bring cash",
+      "'Cash only' comes up in 5 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      27405444,
+      "Two vintage green barber chairs against a wall of records"
+     ],
+     [
+      5853394,
+      "A barber trimming a beard with scissors and a comb"
+     ]
+    ],
+    "quotes": [
+     [
+      "Chuck",
+      "Quality men's hair cuts at a great price point."
+     ],
+     [
+      "Jim",
+      "I have never had a bad haircut by Jeff."
+     ],
+     [
+      "Chris",
+      "They are super friendly and treat everyone right."
+     ],
+     [
+      "Don",
+      "They only have three chairs so get ready to wait in line."
+     ],
+     [
+      "Ricardo",
+      "This is definitely a hidden gem worth checking out!"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop"
+   }
+  },
+  {
+   "id": 1011,
+   "name": "Wilson's Classic Barber Shop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "109 Cajon St",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 223,
+   "place_id": "ChIJhXh_Kwyq3IARVzBVpWlshkg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhXh_Kwyq3IARVzBVpWlshkg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1012,
+   "name": "Barbers",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "1752 E Lugonia Ave",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 48,
+   "place_id": "ChIJEcKWd7hV24ARuLlOx7ufcQY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJEcKWd7hV24ARuLlOx7ufcQY",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1013,
+   "name": "Stay Sharp Barbershop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "108 8th St",
+   "phone": "(840) 255-7250",
+   "rating": 4.4,
+   "reviews": 143,
+   "place_id": "ChIJjcjN5NGr3IARFy2u1n5glxg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJjcjN5NGr3IARFy2u1n5glxg",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-18): no website. Topics kid's haircut (5), app for appointments (4), beard trim (4), friendly people (4), walk-ins (3), fade (3). 840 is the newer local area code that overlays 909. Reviewers name David, Carlos, Alexander, Jeremy and Jackie; one says the shop moved from the Tri-City center. Two 2-star reviews about staff manners.",
+   "site": {
+    "folder": "stay-sharp-barbershop",
+    "zip": "92373",
+    "look": 166,
+    "hours_note": "Hours as listed on Google.",
+    "short": "Stay Sharp Barbershop",
+    "mark": "Stay Sharp",
+    "word": "Stay Sharp",
+    "kicker": "Barber shop · 8th St, Redlands",
+    "h1": [
+     "Fades, beards, kids.",
+     "Open seven days."
+    ],
+    "lede": "A barber shop on 8th Street in Redlands, open every day of the week. Google reviewers name David, Carlos, Alexander and Jeremy, and one mom describes the movie, lollipop and balloon that got her nervous 4-year-old through a haircut.",
+    "street": "108 8th St",
+    "hours": [
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 5:00 PM",
+     "10:00 AM – 4:00 PM"
+    ],
+    "svc_title": "Walk-ins welcome, Sundays too.",
+    "services": [
+     [
+      "Fades",
+      "Mentioned in 3 Google reviews."
+     ],
+     [
+      "Beard trims",
+      "In 4 reviews."
+     ],
+     [
+      "Kids' haircuts",
+      "In 5 reviews, from parents of picky and nervous boys."
+     ],
+     [
+      "Appointments",
+      "Reviewers mention booking through an app; call and ask which one."
+     ]
+    ],
+    "photos": [
+     [
+      12464840,
+      "A barber using clippers on a close fade"
+     ],
+     [
+      7447145,
+      "A barber shaping a beard with a trimmer"
+     ]
+    ],
+    "quotes": [
+     [
+      "Rob",
+      "Finally a good spot to get even fade."
+     ],
+     [
+      "Glenn",
+      "All the guys are friendly, funny, and know what they are doing."
+     ],
+     [
+      "Audrey",
+      "he did a great job on both my boys!"
+     ],
+     [
+      "Pamela",
+      "This is my 2nd time going to him and we love it."
+     ],
+     [
+      "Anthony",
+      "did a really great job on my cut"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop"
+   }
+  },
+  {
+   "id": 1014,
+   "name": "Citrus Barber Corp.",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "427 E Citrus Ave",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 59,
+   "place_id": "ChIJhfOD2Quq3IAR55eCKN4UAks",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhfOD2Quq3IAR55eCKN4UAks",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1015,
+   "name": "Boulevard Cuts",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "501 E Redlands Blvd",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 19,
+   "place_id": "ChIJq6pJtwuq3IAROIcbUUlgmfo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJq6pJtwuq3IAROIcbUUlgmfo",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1016,
+   "name": "ASPIRE Salon Studios",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "9950 Alabama St",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 22,
+   "place_id": "ChIJ2SyQqZGr3IAR6FTakVNMkdY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ2SyQqZGr3IAR6FTakVNMkdY",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1017,
+   "name": "The Hair Babe's",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "1 E Redlands Blvd Ste 2",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 14,
+   "place_id": "ChIJqUtgZ2ur3IARpDfWV170YGc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJqUtgZ2ur3IARpDfWV170YGc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1018,
+   "name": "Allure Beauty Bar",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "702 W Colton Ave Ste E",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 23,
+   "place_id": "ChIJ7RaLbMOr3IAReOapaSlf_rI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ7RaLbMOr3IAReOapaSlf_rI",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1019,
+   "name": "Solace & Sage",
+   "category": "Hair extension technician",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "1436 Industrial Park Ave Ste 22",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 218,
+   "place_id": "ChIJ_Srq1guq3IAR2jTkCfOgPmg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_Srq1guq3IAR2jTkCfOgPmg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1020,
+   "name": "316 Barber Shop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "1380 Industrial Park Ave",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJHYVa56ar3IARus4fnCj6Vz8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJHYVa56ar3IARus4fnCj6Vz8",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1021,
+   "name": "MANE Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "19 E Citrus Ave #206",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 77,
+   "place_id": "ChIJL_WdSQyq3IARn2ujAYtcgjE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJL_WdSQyq3IARn2ujAYtcgjE",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1022,
+   "name": "Moon and Mirror Hair Studio",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "111 N 5th St",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 14,
+   "place_id": "ChIJu4fz-xWr3IARyFQ2sFSnioA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJu4fz-xWr3IARyFQ2sFSnioA",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1023,
+   "name": "Unisex Beauty Bar",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "813 Orange St",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 30,
+   "place_id": "ChIJcUR2NXKq3IAR1rCbmE6WcvM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJcUR2NXKq3IAR1rCbmE6WcvM",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1024,
+   "name": "Hair by Sara Chrest",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "720 Brookside Ave Ste 104",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJI1VKGHmr3IARqPvsiPU3GIU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJI1VKGHmr3IARqPvsiPU3GIU",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1025,
+   "name": "Luxe 22 salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "821 Tri City Center Dr",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 114,
+   "place_id": "ChIJ1Yjp5jyr3IAR7yBmS2yQJW0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ1Yjp5jyr3IAR7yBmS2yQJW0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1026,
+   "name": "Magic Place Beauty & Barber Salon",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Redlands",
+   "address": "745 Orange St",
+   "phone": "(909) 307-9710",
+   "rating": 4.7,
+   "reviews": 194,
+   "place_id": "ChIJf55GTnKq3IARhfd-SJJW360",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJf55GTnKq3IARhfd-SJJW360",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-18): no website. Listed as 'Hair salon'. Topics kid-friendly (19), kids' cuts (8), respectful staff (6), vibe (5), cleanliness (4). Reviewers name Irma and Martha.",
+   "site": {
+    "folder": "magic-place-beauty-barber",
+    "zip": "92374",
+    "look": 167,
+    "hours_note": "Hours as listed on Google.",
+    "short": "Magic Place Beauty & Barber",
+    "mark": "Magic Place",
+    "word": "Magic Place",
+    "kicker": "Beauty & barber · Orange St, Redlands",
+    "h1": [
+     "First haircuts,",
+     "updos and patience."
+    ],
+    "lede": "A beauty and barber salon on Orange Street in Redlands. 'Kid-friendly' comes up in 19 Google reviews: parents describe first haircuts and restless two-year-olds, and adults name Irma and Martha for styles matched to a photo.",
+    "street": "745 Orange St",
+    "hours": [
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Bring the kids, bring a picture.",
+    "services": [
+     [
+      "Kids' cuts",
+      "Mentioned in 8 Google reviews, first haircuts included."
+     ],
+     [
+      "Patient with every child",
+      "A mom of a special-needs son says the owner works great with him."
+     ],
+     [
+      "Updos",
+      "Irma fit one reviewer in at the last minute, hours before an event."
+     ],
+     [
+      "Cuts from a photo",
+      "Martha matched the picture a mom showed her."
+     ]
+    ],
+    "photos": [
+     [
+      19664868,
+      "A barber cutting a young boy's hair"
+     ],
+     [
+      3331486,
+      "A hairstylist working on a woman's long hair"
+     ]
+    ],
+    "quotes": [
+     [
+      "Nikki",
+      "The owner was very sweet and patient."
+     ],
+     [
+      "George",
+      "they were so patient and my son did great"
+     ],
+     [
+      "Edgar",
+      "Irma did an amazing job my first time visiting"
+     ],
+     [
+      "Jessica",
+      "My son is very happy with his new haircut"
+     ],
+     [
+      "Samuel",
+      "Clean and friendly environment."
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The salon"
+   }
+  },
+  {
+   "id": 1027,
+   "name": "Hairmony Salon & Spa",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "1548 Barton Rd",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 128,
+   "place_id": "ChIJ6S9NEjqq3IARyer8tjVLRdE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ6S9NEjqq3IARyer8tjVLRdE",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1028,
+   "name": "Troux Studio",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "147 E Vine St Ste 35",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 75,
+   "place_id": "ChIJ85sU9OKr3IAR2N2b6gG04q4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ85sU9OKr3IAR2N2b6gG04q4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1029,
+   "name": "Studio 104 salon spa Aveda",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "720 Brookside Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 35,
+   "place_id": "ChIJD_zuPxGr3IARg7M_IM4U4SA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJD_zuPxGr3IARg7M_IM4U4SA",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1030,
+   "name": "Top Nails Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "1971 W Redlands Blvd # C",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 353,
+   "place_id": "ChIJuWWAMTer3IARkNmp4LDKKmc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJuWWAMTer3IARkNmp4LDKKmc",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1031,
+   "name": "Crystal Nails & Spa RDL",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "1593 W Redlands Blvd B",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 397,
+   "place_id": "ChIJoZyq_qer3IAR-W8nV-qs7z0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJoZyq_qer3IAR-W8nV-qs7z0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1032,
+   "name": "Di Milano Nail Salon - Redlands",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "10010 Alabama St C",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 1132,
+   "place_id": "ChIJO9tuJ1iq3IARky-qyOISlRk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJO9tuJ1iq3IARky-qyOISlRk",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1033,
+   "name": "Ace Nails And Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "2068 W Redlands Blvd C",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 743,
+   "place_id": "ChIJK-ehEaCr3IAR61IUo4Ezuu4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJK-ehEaCr3IAR61IUo4Ezuu4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1034,
+   "name": "Lovely Nails & Spa Redlands",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "2054 W Redlands Blvd Ste F",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 44,
+   "place_id": "ChIJ7SYGG3ar3IAR6_82831SgW4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ7SYGG3ar3IAR6_82831SgW4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1035,
+   "name": "RL Orchid Nails & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "1915 W Redlands Blvd",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 267,
+   "place_id": "ChIJd9R3z6ir3IARuasH_5zyum0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJd9R3z6ir3IARuasH_5zyum0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1036,
+   "name": "Gloss Nail Club",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "25 S 6th St",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 24,
+   "place_id": "ChIJrcFhZRmr3IARx6pYyix0BWQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJrcFhZRmr3IARx6pYyix0BWQ",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1037,
+   "name": "DestiNails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "1615 W Redlands Blvd Ste g",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 90,
+   "place_id": "ChIJifYLipOr3IARga-uJF549F4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJifYLipOr3IARga-uJF549F4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1038,
+   "name": "Five Points Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "438 Orange St",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 376,
+   "place_id": "ChIJhb4qKw2q3IAR-A6O6NOFgP8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhb4qKw2q3IAR-A6O6NOFgP8",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1039,
+   "name": "Totally Nail & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "1637 W Lugonia Ave",
+   "phone": "",
+   "rating": 3.7,
+   "reviews": 360,
+   "place_id": "ChIJa_7ccVeq3IARCqfN1K1T-qc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJa_7ccVeq3IARCqfN1K1T-qc",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1040,
+   "name": "Luxury Nails by Ruby",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "101 S 6th St",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 13,
+   "place_id": "ChIJWZ1j5eyr3IARjDRtbHAo1Hw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJWZ1j5eyr3IARjDRtbHAo1Hw",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1041,
+   "name": "Angel's Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "1470 Industrial Park Ave",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 168,
+   "place_id": "ChIJ6VaOzVKq3IARJ1Dhu3HSscI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ6VaOzVKq3IARJ1Dhu3HSscI",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1042,
+   "name": "Circle A Nails and Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "1530 Barton Rd",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 200,
+   "place_id": "ChIJe_gNGaSr3IARI6Zh5_pVYb0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJe_gNGaSr3IARI6Zh5_pVYb0",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1043,
+   "name": "Talia's Nail and Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "1546 Orange St",
+   "phone": "(909) 335-5777",
+   "rating": 4.9,
+   "reviews": 27,
+   "place_id": "ChIJv_iuAfWr3IARGlb6K6lJew8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJv_iuAfWr3IARGlb6K6lJew8",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-18): no website. Topics kind staff (5), welcoming atmosphere (4), cleanliness (4). Reviewers name Kathy and Susan. One 1-star review about a pedicure visit with a child (felt judged and unsafe).",
+   "site": {
+    "folder": "talias-nail-spa",
+    "zip": "92374",
+    "look": 165,
+    "hours_note": "Hours as listed on Google.",
+    "short": "Talia's Nail and Spa",
+    "mark": "Talia's",
+    "word": "Talia's",
+    "kicker": "Nail salon · Orange St, Redlands",
+    "h1": [
+     "Bring the idea.",
+     "Kathy does the design."
+    ],
+    "lede": "A nail salon on Orange Street in Redlands. Google reviewers ask for Kathy by name for seasonal designs, mention Susan for pedicures, and say the room is clean and the music is good.",
+    "street": "1546 Orange St",
+    "hours": [
+     "Closed",
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 7:00 PM",
+     "11:00 AM – 5:00 PM"
+    ],
+    "svc_title": "Pick a color, or bring a picture.",
+    "services": [
+     [
+      "Nail designs",
+      "A regular gives Kathy the colors and lets her come up with the rest."
+     ],
+     [
+      "Gel pedicures",
+      "A mother and daughter came in together."
+     ],
+     [
+      "Manicures",
+      "A regular of over a year says her nails come out just how she wants."
+     ],
+     [
+      "Colors",
+      "One reviewer found shades she had never seen before."
+     ]
+    ],
+    "photos": [
+     [
+      7755241,
+      "Choosing a nail polish shade from a color fan"
+     ],
+     [
+      18112333,
+      "A nail artist applying polish at a salon table"
+     ]
+    ],
+    "quotes": [
+     [
+      "Amanda",
+      "There are so many colors to choose from"
+     ],
+     [
+      "Alycia",
+      "Kathy did my nails and she listened to what I wanted"
+     ],
+     [
+      "Elina",
+      "My mom and I got gel pedicures and it was a very pleasant experience."
+     ],
+     [
+      "Marina",
+      "Was super friendly and got exactly what I wanted."
+     ],
+     [
+      "Giselle",
+      "My nails always come out looking great"
+     ]
+    ],
+    "call_label": "Call the salon",
+    "about_label": "The salon"
+   }
+  },
+  {
+   "id": 1044,
+   "name": "Josephine Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "20 N 6th St",
+   "phone": "(909) 798-1439",
+   "rating": 4.4,
+   "reviews": 90,
+   "place_id": "ChIJ05IXbQyq3IARA9cvGsiEzqQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ05IXbQyq3IARA9cvGsiEzqQ",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-18): no website. Topics cleanliness (5), gel-x nails (4), family owned (4), pedicure (4), walk-in (3). Reviewers name Andy and Saki. A 3-star review mentions a dated interior and a chemical smell.",
+   "site": {
+    "folder": "josephine-nails",
+    "zip": "92373",
+    "look": 161,
+    "hours_note": "Hours as listed on Google.",
+    "short": "Josephine Nails",
+    "mark": "Josephine",
+    "word": "Josephine",
+    "kicker": "Nail salon · N 6th St, Redlands",
+    "h1": [
+     "Gel-X and pedicures",
+     "in downtown Redlands."
+    ],
+    "lede": "A family-owned nail salon on North 6th Street. Google reviewers walk in for gel-x sets and pedicures, name Andy and Saki, and like the prices and the short walk to coffee afterwards.",
+    "street": "20 N 6th St",
+    "hours": [
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 6:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Sets, soaks and shape fixes.",
+    "services": [
+     [
+      "Gel-X nails",
+      "Mentioned in 4 Google reviews."
+     ],
+     [
+      "Pedicures",
+      "One reviewer calls hers relaxing, another the best she has had."
+     ],
+     [
+      "Gel manicures",
+      "A first-time visitor praises Saki's work."
+     ],
+     [
+      "Shape repairs",
+      "A reviewer had the shape from another salon fixed here."
+     ]
+    ],
+    "photos": [
+     [
+      37033371,
+      "A nail technician painting a fresh manicure"
+     ],
+     [
+      31091766,
+      "A pedicure treatment in a salon"
+     ]
+    ],
+    "quotes": [
+     [
+      "Hilda",
+      "Excellent service and impeccable work."
+     ],
+     [
+      "Melody",
+      "Literally the best pedicure I've ever gotten"
+     ],
+     [
+      "Grace",
+      "Andy did an amazing job!"
+     ],
+     [
+      "Jessica",
+      "This is the best set of gel-x nails I’ve had."
+     ],
+     [
+      "Sudy",
+      "This is my go to place."
+     ]
+    ],
+    "call_label": "Call the salon",
+    "about_label": "The salon",
+    "hero": "poster"
+   }
+  },
+  {
+   "id": 1045,
+   "name": "KW Nail Lounge",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "1764 E Lugonia Ave #103",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 18,
+   "place_id": "ChIJ6VHaj8dV24ARFOeiIDxqI_k",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ6VHaj8dV24ARFOeiIDxqI_k",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1046,
+   "name": "D.S.A Nails & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "800 E Lugonia Ave Ste e",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 89,
+   "place_id": "ChIJG_eAK4hV24AR9nzdVTYLSXk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJG_eAK4hV24AR9nzdVTYLSXk",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1047,
+   "name": "Best Nails & Hair",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "914 Orange St D",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 82,
+   "place_id": "ChIJ29Lq1XOq3IARInInp4EYLlI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ29Lq1XOq3IARInInp4EYLlI",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1048,
+   "name": "Nail Social Salon",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "414 Tennessee St Unit A",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 17,
+   "place_id": "ChIJJwIXjNmr3IAR8OFlfaAZCnk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJwIXjNmr3IAR8OFlfaAZCnk",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1049,
+   "name": "Exchange Nail & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "411 E Palm Ave",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 33,
+   "place_id": "ChIJec8k0v5V24ARMy_1kWFKTyc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJec8k0v5V24ARMy_1kWFKTyc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1050,
+   "name": "NailssbySirena",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "1600 E Citrus Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 28,
+   "place_id": "ChIJHzm6Mb9V24ARXXaJsdlVC10",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJHzm6Mb9V24ARXXaJsdlVC10",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1051,
+   "name": "Pretty Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "1369 E Citrus Ave",
+   "phone": "(909) 792-7678",
+   "rating": 4.4,
+   "reviews": 91,
+   "place_id": "ChIJO_jaLuZV24ARmXFWljv6gb0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJO_jaLuZV24ARmXFWljv6gb0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-18), not built: no website, but four of the first ten reviews are 1-star, one alleging tools are not sterilized. Lower priority."
+  },
+  {
+   "id": 1052,
+   "name": "Botanic Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "1600 E Citrus Ave",
+   "phone": "",
+   "rating": 3.9,
+   "reviews": 176,
+   "place_id": "ChIJpWO_VdxV24ARwVP-twI9zms",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJpWO_VdxV24ARwVP-twI9zms",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1053,
+   "name": "Cherry Tips",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "11245 California St Unit b",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 20,
+   "place_id": "ChIJW9txa4Wr3IARXmsfDBLtrZA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJW9txa4Wr3IARXmsfDBLtrZA",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1054,
+   "name": "Astoria Salon and Day Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "101 E Redlands Blvd Ste 130",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 77,
+   "place_id": "ChIJIXCW_Ayq3IARTxSVhJqgiz0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJIXCW_Ayq3IARTxSVhJqgiz0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1055,
+   "name": "Ben's Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "1150 Brookside Ave M",
+   "phone": "(909) 335-7378",
+   "rating": 4.9,
+   "reviews": 27,
+   "place_id": "ChIJ63hBj1-r3IARx3lT1l_N2EI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ63hBj1-r3IARx3lT1l_N2EI",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-21",
+   "note": "Researched Dec 21 (CA-18): no website. Topics friendly staff (7), job (4), gel pedicure (2). Reviewers name Ben, Natalie, Tina and Lindsey. The listing showed Friday as closed for Christmas, so the page says 'Call to check' for Friday; read it again after the holidays. One 1-star review about a French-tip set.",
+   "site": {
+    "folder": "bens-nails",
+    "zip": "92373",
+    "look": 168,
+    "hours_note": "Hours as listed on Google.",
+    "short": "Ben's Nails",
+    "mark": "Ben's",
+    "word": "Ben's",
+    "kicker": "Nail salon · Brookside Ave, Redlands",
+    "h1": [
+     "Ben, Tina, Natalie",
+     "and Lindsey do nails."
+    ],
+    "lede": "A nail salon on Brookside Avenue in Redlands where Google reviewers know the staff by name. They come for ballerina-shape French tips, sparkle fills and jelly pedicures, and say nobody rushes.",
+    "street": "1150 Brookside Ave, Ste M",
+    "hours": [
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "Call to check",
+     "9:00 AM – 7:00 PM",
+     "10:00 AM – 4:00 PM"
+    ],
+    "svc_title": "Hands, feet and a little waxing.",
+    "services": [
+     [
+      "Acrylics and fills",
+      "A reviewer still gets compliments on her French tips."
+     ],
+     [
+      "Pedicures",
+      "Gel and jelly pedicures both come up."
+     ],
+     [
+      "Manicures",
+      "Reviewers send you to Natalie and Tina."
+     ],
+     [
+      "Waxing",
+      "A 4-year regular lists eyebrows, underarms and upper lip."
+     ]
+    ],
+    "photos": [
+     [
+      13038494,
+      "A hand with classic French tip nails"
+     ],
+     [
+      17056221,
+      "A technician in gloves finishing a pedicure"
+     ]
+    ],
+    "quotes": [
+     [
+      "Valerie",
+      "They never rush and they are ready for you when you have an appointment."
+     ],
+     [
+      "Beatriz",
+      "Tina does the BEST work"
+     ],
+     [
+      "Al",
+      "Ben was able to squeeze me in."
+     ],
+     [
+      "Adriana",
+      "I recommend the jelly pedicure"
+     ],
+     [
+      "Raychel",
+      "Everyone who works at Bens' nails is really nice."
+     ]
+    ],
+    "call_label": "Call the salon",
+    "about_label": "The salon"
+   }
+  },
+  {
+   "id": 1056,
+   "name": "Four Seasons Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "1785 E Lugonia Ave #102",
+   "phone": "",
+   "rating": 3.9,
+   "reviews": 177,
+   "place_id": "ChIJ-7e3DbhV24ARdI8BLfpSTPM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ-7e3DbhV24ARdI8BLfpSTPM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1057,
+   "name": "August Salon and spa",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 60,
+   "place_id": "ChIJU3b6oXOr3IAR9pSvDdKoUkM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJU3b6oXOr3IAR9pSvDdKoUkM",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1058,
+   "name": "The Beauty Lounge Redlands",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "221 E State St",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 11,
+   "place_id": "ChIJt7e_dgyq3IARqwrUZ5VLHHE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJt7e_dgyq3IARqwrUZ5VLHHE",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1059,
+   "name": "The Wild Hair Salon and Spa",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "420 E State St",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 120,
+   "place_id": "ChIJ37isxguq3IAROJOuYRICI_0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ37isxguq3IAROJOuYRICI_0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1060,
+   "name": "The Loft Hair and Nails",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "216 Orange St #209",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 27,
+   "place_id": "ChIJSV_Cd22q3IAR8QhI9RMlEdE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSV_Cd22q3IAR8QhI9RMlEdE",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1061,
+   "name": "J Randall Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "1829 W Redlands Blvd Ste 104",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 76,
+   "place_id": "ChIJyyy98U2q3IARVUyhDdZtVWs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJyyy98U2q3IARVUyhDdZtVWs",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1062,
+   "name": "Sun Nails & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "330 N 6th St",
+   "phone": "",
+   "rating": 3.7,
+   "reviews": 58,
+   "place_id": "ChIJExoAnQyq3IARmpDFbQH7-kc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJExoAnQyq3IARmpDFbQH7-kc",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1063,
+   "name": "International Day Spa",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "325 Cajon St",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 127,
+   "place_id": "ChIJ926xywiq3IARw_gPL7frd8k",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ926xywiq3IARw_gPL7frd8k",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1064,
+   "name": "Nails At Evans And Co",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "101 S 6th St",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 3,
+   "place_id": "ChIJIyyw7our3IARmdkdD-LrM3w",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJIyyw7our3IARmdkdD-LrM3w",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1065,
+   "name": "Shiny Nail Redland",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Redlands",
+   "address": "1372 Industrial Park Ave",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 4,
+   "place_id": "ChIJ224NdFSr3IARWzkL3-c3lUQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ224NdFSr3IARWzkL3-c3lUQ",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-21"
+  },
+  {
+   "id": 1066,
+   "name": "Bliss Salon of Redlands",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "627 W State St",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 17,
+   "place_id": "ChIJ18kM3BKq3IARbLMa1l4Q7qM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ18kM3BKq3IARbLMa1l4Q7qM",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-21"
   }
  ]
 }

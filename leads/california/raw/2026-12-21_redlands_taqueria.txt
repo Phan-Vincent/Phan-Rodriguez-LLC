@@ -1,0 +1,30 @@
+Taqueria Y Panaderia Del Valle|4.1|338|Restaurant|1564 Orange St||ChIJB7eIinyq3IARWwZt_fMu_Xg
+La Popular|4.3|133|Mexican|32 Al Harris Ln||ChIJmQ0Eda2r3IARwjYJP6LyAxA
+Downtown Tacos|4.9|265|Mexican|345 5th St C||ChIJHU_BbAqr3IARpFW04s61PLM
+Taco Shack|4.3|957|Tacos|510 E State St||ChIJMRUX0guq3IARA4_iJYzHGHw
+Huicho's Tacos|4.3|993|Mexican|416 W Colton Ave||ChIJ2_af122q3IARWQq6UIdUrng
+Don Orange|4.3|958|Mexican|14 E State St||ChIJWagissmr3IAR4kRLeo_5TRw
+El Tepeyac Restaurant|4.2|711|Mexican|1458 Industrial Park Ave||ChIJx_QUKVuq3IARxjP8VgmYsGI
+Machete Taqueria|4.5|366|Mexican|1580 Barton Rd C||ChIJecXcT-qr3IAR9BqhUGmXodA
+Cha-Cha's Tacos|4.3|1141|Mexican|26393 Redlands Blvd||ChIJXRiLKK-r3IAR1uGgqssD98U
+Jose's Mexican Food|4.3|1969|Mexican|2094 W Redlands Blvd||ChIJganPCKyr3IARUnTUsTXsb_M
+Mr. Taco|4.2|3286|Mexican|855 Alabama St||ChIJSzvoBlCq3IARqHlXpz6JpXM
+Taco 'Bout Sweets|4.7|380|Ice Cream|501 W Redlands Blvd Ste. J||ChIJF8B87uOr3IARRMVkutLF0z4
+BZ Taco - Vegan Mexican Food|4.9|208|Mexican|414 Orange St #2a||ChIJ4Ys3YQCr3IAR-sdMXeYN9hI
+Fred's Red Tacos|3.8|79|Mexican|330 3rd St||ChIJFQd0ZgCr3IARTKJXz1B5CcQ
+Rosa Maria's|4.4|1239|Mexican|1154 Brookside Ave AA||ChIJBQnbjz2q3IAR6dNp6FOmOF8
+Darby's American Cantina|4.4|1001|Restaurant|1 E State St||ChIJCcPTVAyq3IARy5-K8frJzHY
+Little Cuca's Mexican Food|4.4|1324|Mexican|527 E State St||ChIJm-UYGROq3IARM8ZeElBBL40
+Taco Tia|4.4|748|Mexican|1004 Orange St||ChIJERXzBjSr3IARhJvGYREllTY
+La Concha Coastal Mexican Grill|4.4|821|Mexican|621 W Colton Ave||ChIJdfTlHmyq3IARp8WufyyAO9I
+Chulos_tacos_1217|5.0|7|Fast Food|8203 Alabama St||ChIJaVnjRQCr3IARtQ-TUm8WN8s
+Abelinos Mexican Food|4.4|482|Mexican|652 E Redlands Blvd||ChIJsXhOyAmq3IARWCkIuxgVr-4
+Johnny's Tacos & Sports|4.3|464|Sports bar|1756 E Lugonia Ave #108||ChIJXwQYhcdV24ARz1nNr1dSAYg
+Primos Mexican Food|4.2|89|Restaurant|400 W Stuart Ave||ChIJBfExXfGr3IARzL4Rw15b_Ys
+El Burrito Redlands|4.4|2670|Mexican|1095 W Colton Ave||ChIJ1TsAbkKq3IAROPJ8Fky8lrI
+(Redlands) Cheliz Restaurant|4.6|583|American|800 E Lugonia Ave Ste D2||ChIJDRxDtYlV24ARazYTip3AwQQ
+Oscar's Mexican Restaurant|4.1|864|Mexican|256 E Citrus Ave||ChIJ4b3uRQyq3IARuIEeVudWMKQ
+Tacos el Misho|3.0|2|Tacos|3R75+6FR||ChIJf-6xkE-r3IAR4srugDoA5IM
+Fiesta Tacos Y Mas|4.0|6|Tacos|26393 Redlands Blvd||ChIJubjY58ir3IARVXnsr5Vsu7Y
+King's Rotisserie Chicken|4.1|174|Chicken|802 W Colton Ave||ChIJM-fBR2mq3IARmYs_aW3ejNU
+Tacos tadeo|4.1|7|Mexican|1029 Orange St||ChIJAaC7gfur3IARgoy-X1nLa54

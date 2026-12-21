@@ -436,6 +436,17 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `uris-beauty-barber/` | Uri’s Beauty & Barber | Colton |
 | `el-paraiso-sinaloense/` | El Paraíso Sinaloense | Colton |
 | `j-j-donuts-ice-cream/` | J & J Donuts & Ice Cream | Colton |
+| `el-nayar-bakery/` | El Nayar Bakery | Redlands |
+| `patio-barber-shop/` | Patio Barber Shop | Redlands |
+| `mr-js-donut-house/` | Mr. J's Donut House | Redlands |
+| `josephine-nails/` | Josephine Nails | Redlands |
+| `yummy-donuts-sub/` | Yummy Donuts & Sub | Redlands |
+| `his-barber-shop/` | HIS Barber Shop | Redlands |
+| `good-glaze-donuts/` | Good Glaze Donuts | Redlands |
+| `talias-nail-spa/` | Talia's Nail and Spa | Redlands |
+| `stay-sharp-barbershop/` | Stay Sharp Barbershop | Redlands |
+| `magic-place-beauty-barber/` | Magic Place Beauty & Barber | Redlands |
+| `bens-nails/` | Ben's Nails | Redlands |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 
