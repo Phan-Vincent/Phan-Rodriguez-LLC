@@ -75,10 +75,10 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] auto repair in Highland, CA
 - [x] auto body shop in Highland, CA
 - [x] tire shop in Highland, CA
-- [ ] landscaping in Highland, CA
-- [ ] handyman in Highland, CA
-- [ ] plumber in Highland, CA
-- [ ] electrician in Highland, CA
+- [x] landscaping in Highland, CA
+- [x] handyman in Highland, CA
+- [x] plumber in Highland, CA
+- [x] electrician in Highland, CA
 - [ ] roofing contractor in Highland, CA
 - [ ] house painter in Highland, CA
 - [ ] house cleaning in Highland, CA

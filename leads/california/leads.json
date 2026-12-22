@@ -761,7 +761,8 @@
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJTYz5B2BTw4ARvHY_wMksagA",
    "priority": "High",
    "status": "new",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Auto repair shop, 26035 E Baseline St Ste 3 (San Bernardino address, Highland side). Mon–Fri 8–6, Sat–Sun closed. Topics pricing (17), mechanic (15), timely work (4), fairness, trustworthy, honesty (3 each). Reviewers name George, their mechanic for 10–24+ years; a 4-star says he is hard to reach because he's busy. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
   },
   {
    "id": 18,
@@ -20446,14 +20447,15 @@
    "family": "food",
    "city": "Colton",
    "address": "889 E Valley Blvd",
-   "phone": "",
+   "phone": "(909) 219-5156",
    "rating": 4.3,
    "reviews": 340,
    "place_id": "ChIJafJioYOt3IAROrrHcjuWPcg",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJafJioYOt3IAROrrHcjuWPcg",
    "priority": "High",
    "status": "new",
-   "added": "2026-12-20"
+   "added": "2026-12-20",
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Restaurant, 889 E Valley Blvd, Colton; dine-in and takeout. Mon–Thu and Sun 9 AM–11 PM, Fri–Sat 9 AM–12 AM. Topics live music (13), micheladas (11), seafood (9), Mexican food (7), ceviche (6), molcajete (4), oysters (3). Reviewers: big bar with TVs, spicy salsa, aguachiles, asada nachos, band can be loud, $5 card charge; names Maggie. A 2-star says the ceviche lost its flavor. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
   },
   {
    "id": 802,
@@ -20484,8 +20486,9 @@
    "place_id": "ChIJ55Yc_Lmt3IARhV_s9gwWK_A",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ55Yc_Lmt3IARhV_s9gwWK_A",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "skipped",
+   "added": "2026-12-20",
+   "note": "Checked Dec 22 (CA-20): no website, but the listing shows no phone number."
   },
   {
    "id": 804,
@@ -20683,14 +20686,15 @@
    "family": "food",
    "city": "Colton",
    "address": "531 S La Cadena Dr",
-   "phone": "",
+   "phone": "(909) 222-4576",
    "rating": 4.3,
    "reviews": 89,
    "place_id": "ChIJlWvNLASt3IARa3JSxgyBKB8",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJlWvNLASt3IARa3JSxgyBKB8",
    "priority": "High",
    "status": "new",
-   "added": "2026-12-20"
+   "added": "2026-12-20",
+   "note": "Checked Dec 22 (CA-20): no website on the listing, phone (909) 222-4576. Numbered location (#3) of a group that may have its own site; check the other locations before building (same rule as Los Güeros #6)."
   },
   {
    "id": 812,
@@ -20785,8 +20789,9 @@
    "place_id": "ChIJ9byEaL6t3IARPorMcp84H2c",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ9byEaL6t3IARPorMcp84H2c",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-20"
+   "status": "skipped",
+   "added": "2026-12-20",
+   "note": "Checked Dec 22 (CA-20): the listing shows a website (neighborhoodmarketmenu.net)."
   },
   {
    "id": 818,
@@ -26063,8 +26068,9 @@
    "place_id": "ChIJsXhOyAmq3IARWCkIuxgVr-4",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJsXhOyAmq3IARWCkIuxgVr-4",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-21"
+   "status": "skipped",
+   "added": "2026-12-21",
+   "note": "Checked Dec 22 (CA-20): the listing shows a website (abelinosmexicanfood.com)."
   },
   {
    "id": 964,
@@ -26533,14 +26539,15 @@
    "family": "food",
    "city": "Redlands",
    "address": "1711 W Lugonia Ave #105",
-   "phone": "",
+   "phone": "(909) 792-7433",
    "rating": 4.7,
    "reviews": 422,
    "place_id": "ChIJXyglilaq3IARMYvQ4lf18_M",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXyglilaq3IARMYvQ4lf18_M",
    "priority": "High",
    "status": "new",
-   "added": "2026-12-21"
+   "added": "2026-12-21",
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Donut shop, 1711 W Lugonia Ave #105; dine-in and takeout. Mon–Fri 4 AM–8 PM, Sat–Sun 5 AM–5 PM. Topics vegan options (40), vegan donuts (29), donut holes (22), glaze (13), ham and cheese croissant (12), boba (9), fluffy donuts (7). Reviewers: nearly all donuts are vegan (not the donut holes, bacon/ham items or croissants), call ahead to reserve croissants, crullers, fresh juices, iced latte; names Danny. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
   },
   {
    "id": 984,
@@ -26939,8 +26946,9 @@
    "place_id": "ChIJY-t_Flur3IARd4Pqmt8cTm8",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJY-t_Flur3IARd4Pqmt8cTm8",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-21"
+   "status": "skipped",
+   "added": "2026-12-21",
+   "note": "Checked Dec 22 (CA-20): the listing shows a website (nocapbarbershop.com)."
   },
   {
    "id": 999,
@@ -26949,14 +26957,15 @@
    "family": "barber",
    "city": "Redlands",
    "address": "217 E State St",
-   "phone": "",
+   "phone": "(909) 307-5803",
    "rating": 4.7,
    "reviews": 79,
    "place_id": "ChIJ18kM3BKq3IAR4BqHQ7qgd6I",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ18kM3BKq3IAR4BqHQ7qgd6I",
    "priority": "High",
    "status": "new",
-   "added": "2026-12-21"
+   "added": "2026-12-21",
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website (Booksy booking page only). Barber shop, 217 E State St. Mon–Fri 10–7, Sat 10–3, Sun closed. Topics friendly staff (14), atmosphere (8), beard trim (3), straight razor work, shave, kid-friendly (2 each). Reviewers name owner Ashley, Scott, Lindsay, Javi, Ivy, Justin; $40 teen cuts. 1-stars: walk-ins turned away or kept waiting, closed before posted 7 PM. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
   },
   {
    "id": 1000,
@@ -27099,8 +27108,9 @@
    "place_id": "ChIJO-WrCKyr3IARdocZeBplwrk",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJO-WrCKyr3IARdocZeBplwrk",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-21"
+   "status": "skipped",
+   "added": "2026-12-21",
+   "note": "Checked Dec 22 (CA-20): the listing shows a website (revivesalonbarber.com)."
   },
   {
    "id": 1004,
@@ -27109,14 +27119,15 @@
    "family": "barber",
    "city": "Redlands",
    "address": "1263 Brookside Ave",
-   "phone": "",
+   "phone": "(909) 663-8349",
    "rating": 4.9,
    "reviews": 44,
    "place_id": "ChIJbZFIMoGr3IARm_12hJ37t8U",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbZFIMoGr3IARm_12hJ37t8U",
    "priority": "High",
    "status": "new",
-   "added": "2026-12-21"
+   "added": "2026-12-21",
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website (theCut booking page book.thecut.co/ana-yyy-blj7g3o). Barber shop, 1263 Brookside Ave, opened about a year ago. Open 7 days: Mon 8–6, Tue–Sun 9–6. Topics haircut (14), friendly staff (9), cleanliness (5), welcoming atmosphere (4), kid-friendly (3), fades (3). Reviewers name owner Bianca, Guero, Nate; walk-ins and appointments; cartoons for kids. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
   },
   {
    "id": 1005,
@@ -27147,8 +27158,9 @@
    "place_id": "ChIJCX96inyq3IARu1W9zARMVcw",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJCX96inyq3IARu1W9zARMVcw",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-21"
+   "status": "skipped",
+   "added": "2026-12-21",
+   "note": "Checked Dec 22 (CA-20): the listing shows a website (bladeznshearz.com)."
   },
   {
    "id": 1007,
@@ -27163,8 +27175,9 @@
    "place_id": "ChIJ7WgTHQ2q3IARF9utLMXsx7s",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ7WgTHQ2q3IARF9utLMXsx7s",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-21"
+   "status": "skipped",
+   "added": "2026-12-21",
+   "note": "Checked Dec 22 (CA-20): the listing shows a website (dtrcuts.com)."
   },
   {
    "id": 1008,
@@ -27173,14 +27186,15 @@
    "family": "barber",
    "city": "Redlands",
    "address": "800 E Lugonia Ave D",
-   "phone": "",
+   "phone": "(909) 792-5600",
    "rating": 4.5,
    "reviews": 100,
    "place_id": "ChIJW64b1olV24ARCrI9Vpxmbbo",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJW64b1olV24ARCrI9Vpxmbbo",
    "priority": "High",
    "status": "new",
-   "added": "2026-12-21"
+   "added": "2026-12-21",
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website (Facebook page only). Barber shop, 800 E Lugonia Ave D. Mon–Fri 9–6, Sat 9–4, Sun closed. Topics haircut (17), friendly staff (16), atmosphere (5), value (4), hometown barbershop, fade, beard trim (2 each). Reviewers name Soly, David, Josh, Sandra. 1-stars (5–9 years old): two kids' fades, favoritism. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
   },
   {
    "id": 1009,
@@ -27189,14 +27203,15 @@
    "family": "barber",
    "city": "Redlands",
    "address": "19 E Citrus Ave #205",
-   "phone": "",
+   "phone": "(909) 228-5504",
    "rating": 4.5,
    "reviews": 129,
    "place_id": "ChIJD4UnSgyq3IARCEtsMPujT1o",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJD4UnSgyq3IARCEtsMPujT1o",
    "priority": "High",
    "status": "new",
-   "added": "2026-12-21"
+   "added": "2026-12-21",
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Barber shop, 19 E Citrus Ave #205. Mon closed, Tue–Wed 10–6, Thu–Fri 10–6, Sat 9–3, Sun closed. Topics atmosphere (22), friendly staff (13), appointments (6), attention to detail (5), cash only (2), shave (2). Reviewers name Tim, Leti, Ingrid, Adrian, Mark, Jonathan; old music and jazz, complimentary drinks. 1-stars: an uneven kid's cut, prices. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
   },
   {
    "id": 1010,
@@ -27300,14 +27315,15 @@
    "family": "barber",
    "city": "Redlands",
    "address": "109 Cajon St",
-   "phone": "",
+   "phone": "(909) 793-5203",
    "rating": 4.5,
    "reviews": 223,
    "place_id": "ChIJhXh_Kwyq3IARVzBVpWlshkg",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhXh_Kwyq3IARVzBVpWlshkg",
    "priority": "High",
    "status": "new",
-   "added": "2026-12-21"
+   "added": "2026-12-21",
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Barber shop, 109 Cajon St. Mon–Fri 9–6, Sat 9–2, Sun closed. Topics cash only (11), cuts (9), appointment only (6), old fashioned barbershop (3), kids' haircut, shaves, beard trim (2 each). Reviewers name Pedro, Oscar, Esteban, Sam. A 1-star says Pedro cut too much off. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
   },
   {
    "id": 1012,
@@ -27433,8 +27449,9 @@
    "place_id": "ChIJhfOD2Quq3IAR55eCKN4UAks",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhfOD2Quq3IAR55eCKN4UAks",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-21"
+   "status": "skipped",
+   "added": "2026-12-21",
+   "note": "Checked Dec 22 (CA-20): the listing shows a website (citrusbarbers.com)."
   },
   {
    "id": 1015,
@@ -27609,8 +27626,9 @@
    "place_id": "ChIJ1Yjp5jyr3IAR7yBmS2yQJW0",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ1Yjp5jyr3IAR7yBmS2yQJW0",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-21"
+   "status": "skipped",
+   "added": "2026-12-21",
+   "note": "Checked Dec 22 (CA-20): the listing shows a website (luxe22salon.com)."
   },
   {
    "id": 1026,
@@ -27720,8 +27738,9 @@
    "place_id": "ChIJ6S9NEjqq3IARyer8tjVLRdE",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ6S9NEjqq3IARyer8tjVLRdE",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-21"
+   "status": "skipped",
+   "added": "2026-12-21",
+   "note": "Checked Dec 22 (CA-20): the listing shows a website (hairmonysalon.com)."
   },
   {
    "id": 1028,
@@ -27768,8 +27787,9 @@
    "place_id": "ChIJuWWAMTer3IARkNmp4LDKKmc",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJuWWAMTer3IARkNmp4LDKKmc",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-21"
+   "status": "skipped",
+   "added": "2026-12-21",
+   "note": "Checked Dec 22 (CA-20): the listing shows a website (topnailsredlands.com)."
   },
   {
    "id": 1031,
@@ -27784,8 +27804,9 @@
    "place_id": "ChIJoZyq_qer3IAR-W8nV-qs7z0",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJoZyq_qer3IAR-W8nV-qs7z0",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-21"
+   "status": "skipped",
+   "added": "2026-12-21",
+   "note": "Checked Dec 22 (CA-20): the listing shows a website (crystalnailsrdl.com)."
   },
   {
    "id": 1032,
@@ -27816,8 +27837,9 @@
    "place_id": "ChIJK-ehEaCr3IAR61IUo4Ezuu4",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJK-ehEaCr3IAR61IUo4Ezuu4",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-21"
+   "status": "skipped",
+   "added": "2026-12-21",
+   "note": "Checked Dec 22 (CA-20): the listing shows a website (acenailandspa.com)."
   },
   {
    "id": 1034,
@@ -27880,8 +27902,9 @@
    "place_id": "ChIJifYLipOr3IARga-uJF549F4",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJifYLipOr3IARga-uJF549F4",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-21"
+   "status": "skipped",
+   "added": "2026-12-21",
+   "note": "Checked Dec 22 (CA-20): the listing shows a website (destinails.beauty)."
   },
   {
    "id": 1038,
@@ -30074,6 +30097,248 @@
    "status": "skipped",
    "added": "2026-12-22",
    "note": "Checked Dec 22 (CA-19): listing shows a website (easthighlandautotech.com)."
+  },
+  {
+   "id": 1112,
+   "name": "Efren's Design Gardening",
+   "category": "Landscaper",
+   "family": "land",
+   "city": "Highland",
+   "address": "26307 E 9th St",
+   "phone": "(909) 425-9683",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJhUetjtFUw4ARyvkAku6yclc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhUetjtFUw4ARyvkAku6yclc",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1113,
+   "name": "Arce Landscaping & Maintenance",
+   "category": "Landscaper",
+   "family": "land",
+   "city": "Highland",
+   "address": "7019 Vine St",
+   "phone": "(909) 965-5360",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJlValvU1Vw4AR0lEFBu2w5Qs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJlValvU1Vw4AR0lEFBu2w5Qs",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1114,
+   "name": "Elite Lawn & Landscaping",
+   "category": "Landscaper",
+   "family": "land",
+   "city": "Highland",
+   "address": "26975 5th St",
+   "phone": "(909) 862-9031",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJ01FCJ9Sq3IAReSrX9CR7poI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ01FCJ9Sq3IAReSrX9CR7poI",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1115,
+   "name": "Highland Nursery and Topiary",
+   "category": "Plant nursery",
+   "family": "land",
+   "city": "Highland",
+   "address": "26686 Base Line St",
+   "phone": "(951) 255-4000",
+   "rating": 4.4,
+   "reviews": 24,
+   "place_id": "ChIJUxWIiL5Vw4ARLTxZdXhP-0c",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJUxWIiL5Vw4ARLTxZdXhP-0c",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22",
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Plant nursery, 26686 Base Line St, Highland; 951 number. Mon–Sat 9–4, Sun 10–2. Topics friendly staff (12), selection (3), trees (3), avocado trees, fruit trees, boxes, OfferUp (2 each). Reviewers: big boxed trees (36-inch), fruit and avocado trees, palms, roses, 24-gallon pots; names Mike and Kelly; one says trees were delivered next day (not to be claimed). 1-stars: price, OfferUp stock that wasn't there; a 2-star waited 30 minutes after opening. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
+  },
+  {
+   "id": 1116,
+   "name": "Maxwell Landscaping",
+   "category": "Landscaper",
+   "family": "land",
+   "city": "Highland",
+   "address": "",
+   "phone": "(909) 864-5232",
+   "rating": 4.5,
+   "reviews": 2,
+   "place_id": "ChIJgSWo9-VUw4ARpL9XZvQKAhU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJgSWo9-VUw4ARpL9XZvQKAhU",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1117,
+   "name": "Mh lanscaping",
+   "category": "Gardener",
+   "family": "land",
+   "city": "Highland",
+   "address": "8000 Del Rosa Ave",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJG2upHRdVw4ARdYbZ9U2jLew",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJG2upHRdVw4ARdYbZ9U2jLew",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1118,
+   "name": "Water Wise Landscape Solutions",
+   "category": "Landscape designer",
+   "family": "land",
+   "city": "Highland",
+   "address": "",
+   "phone": "(909) 208-6740",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJ2fq6u7aq3IARrzQUWilR7ks",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ2fq6u7aq3IARrzQUWilR7ks",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1119,
+   "name": "S & G Landscaping",
+   "category": "Landscape designer",
+   "family": "land",
+   "city": "Highland",
+   "address": "6939 Del Rosa Ave",
+   "phone": "(909) 884-8121",
+   "rating": 3.0,
+   "reviews": 1,
+   "place_id": "ChIJIeRW1pVUw4ARm4hBfD5A8dk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJIeRW1pVUw4ARm4hBfD5A8dk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1120,
+   "name": "Ho Lawn Service",
+   "category": "Gardener",
+   "family": "land",
+   "city": "Highland",
+   "address": "7104 Dwight Way",
+   "phone": "(909) 379-8808",
+   "rating": 2.5,
+   "reviews": 2,
+   "place_id": "ChIJ__9TG5hUw4ARw0zGSKyBn1I",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ__9TG5hUw4ARw0zGSKyBn1I",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1121,
+   "name": "US GREEN LANDSCAPING INC",
+   "category": "Landscaper",
+   "family": "land",
+   "city": "Highland",
+   "address": "",
+   "phone": "(562) 326-0129",
+   "rating": 5.0,
+   "reviews": 12,
+   "place_id": "ChIJR9H40zFVw4ARN63FvdA3EkY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJR9H40zFVw4ARN63FvdA3EkY",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1122,
+   "name": "Handyman new view cali",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Highland",
+   "address": "",
+   "phone": "(909) 501-9891",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJBZ9QQuNTw4ARPKkWB0HRciY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJBZ9QQuNTw4ARPKkWB0HRciY",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1123,
+   "name": "Always Ready Plumbing services 24 hours",
+   "category": "Plumber",
+   "family": "plumb",
+   "city": "Highland",
+   "address": "27035 10th St",
+   "phone": "(909) 723-0339",
+   "rating": 5.0,
+   "reviews": 58,
+   "place_id": "ChIJizJBGqpVw4AR1YxD2rEBQ-A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJizJBGqpVw4AR1YxD2rEBQ-A",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Researched Dec 22 (CA-20): no website, open 24 hours, 27035 10th St, Highland. Reviewers call it A&R Plumbing and name Richard, Jay and Robert, the same names as Richards Best plumbing (built in CA-17, 909-716-8645). Looks like a second listing of the same business, so not built; ask Richard which name and number he wants used."
+  },
+  {
+   "id": 1124,
+   "name": "Highland Plumber Pros",
+   "category": "Plumber",
+   "family": "plumb",
+   "city": "Highland",
+   "address": "7223 Church St Unit N",
+   "phone": "(951) 540-8480",
+   "rating": 5.0,
+   "reviews": 8,
+   "place_id": "ChIJy3yqp5NV24ARmZLaBT8KzoI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJy3yqp5NV24ARmZLaBT8KzoI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1125,
+   "name": "Light It Up Electricians Highland",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Highland",
+   "address": "7253 Boulder Ave Suite #600",
+   "phone": "(909) 402-2017",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJc8CKx2dVw4ARadnRQq2FNGQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJc8CKx2dVw4ARadnRQq2FNGQ",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1126,
+   "name": "High Tech Resolutions",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Highland",
+   "address": "7395 Los Feliz Dr",
+   "phone": "(909) 495-5731",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJGXJ3uNBUw4AR5U-b4QRUmpM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJGXJ3uNBUw4AR5U-b4QRUmpM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
   }
  ]
 }
