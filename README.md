@@ -467,6 +467,17 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `rocket-88-barbershop/` | Rocket 88 | Redlands |
 | `solyart-barbershop/` | SolyArt Barbershop | Redlands |
 | `wilsons-classic-barber-shop/` | Wilson's Classic Barber Shop | Redlands |
+| `blessings-barber-shop-highland/` | Blessings Barber Shop | Highland |
+| `chop-stach-barber-highland/` | Chop & Stach Barber | Highland |
+| `ecs-barber-beauty-highland/` | ECS Barber + Beauty | Highland |
+| `in-style-nail-spa-highland/` | In Style Nail Spa | Highland |
+| `slayy-nails-beauty-bar/` | Slayy Nails Beauty Bar | Highland |
+| `kute-nails-highland/` | Kute Nails | Highland |
+| `kims-studio-nails-highland/` | Kim's Studio Nails | Highland |
+| `surreal-salon-day-spa/` | Surreal Salon & Day Spa | Highland |
+| `christys-donuts-highland/` | Christy's Donuts | Highland |
+| `3d-donut-highland/` | 3D Donut | Highland |
+| `carnitas-la-more/` | Carnitas La More | Highland |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

@@ -82,10 +82,10 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] roofing contractor in Highland, CA
 - [x] house painter in Highland, CA
 - [x] house cleaning in Highland, CA
-- [ ] taqueria in Highland, CA
-- [ ] bakery in Highland, CA
-- [ ] barber shop in Highland, CA
-- [ ] nail salon in Highland, CA
+- [x] taqueria in Highland, CA
+- [x] bakery in Highland, CA
+- [x] barber shop in Highland, CA
+- [x] nail salon in Highland, CA
 - [ ] hair salon in Highland, CA
 
 ## Loma Linda

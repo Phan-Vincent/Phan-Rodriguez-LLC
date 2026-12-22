@@ -31214,6 +31214,1680 @@
    "priority": "Low",
    "status": "new",
    "added": "2026-12-22"
+  },
+  {
+   "id": 1134,
+   "name": "Fuego Cravings",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Highland",
+   "address": "27224 Base Line St",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 756,
+   "place_id": "ChIJSychROZVw4AR7u-EATqeZGc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSychROZVw4AR7u-EATqeZGc",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1135,
+   "name": "El Potrero",
+   "category": "Tacos",
+   "family": "food",
+   "city": "Highland",
+   "address": "26483 E Baseline St Suite C",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 84,
+   "place_id": "ChIJSaP5rNBUw4ARR09PyCsSHZ0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSaP5rNBUw4ARR09PyCsSHZ0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1136,
+   "name": "Carnitas La More",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Highland",
+   "address": "26498 E Baseline St Ste F",
+   "phone": "(909) 863-2991",
+   "rating": 4.6,
+   "reviews": 394,
+   "place_id": "ChIJb5K6HdpUw4ARRzTniwMBtIg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJb5K6HdpUw4ARRzTniwMBtIg",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "note": "Researched Dec 22 (CA-22) in the built-in browser: no website (the listing shows a GrubHub ordering ad). Mexican restaurant, 26498 E Baseline St Ste F; dine-in and takeout. Mon–Tue closed, Wed–Sat 8–6, Sun 8–5. Topics carnitas (58), tortas (7), free taco (5), pickled pork skins (5), horchata (3), chile verde, buche, carnitas mix (2 each), family-owned business (2). Reviewers name managers Stephanie, Nicole, Tony; menudo and beans. One review says Riverside (wrong city). Built Dec 22 (CA-22).",
+   "site": {
+    "folder": "carnitas-la-more",
+    "zip": "92346",
+    "short": "Carnitas La More",
+    "mark": "La More",
+    "word": "La More",
+    "kicker": "Carnitas · E Baseline St, Highland",
+    "h1": [
+     "Carnitas tacos",
+     "and tortas."
+    ],
+    "lede": "A small family-owned carnitas spot on East Baseline Street in Highland. 'Carnitas' comes up in 58 of its 394 Google reviews; tortas, chile verde and pickled pork skins come up too.",
+    "street": "26498 E Baseline St, Ste F",
+    "hours": [
+     "Closed",
+     "Closed",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 5:00 PM"
+    ],
+    "svc_title": "From the pot.",
+    "svc_nav": "Menu",
+    "services": [
+     [
+      "Carnitas tacos",
+      "Carnitas come up in 58 Google reviews; buche and the mix too."
+     ],
+     [
+      "Tortas",
+      "Mentioned in 7 reviews."
+     ],
+     [
+      "Chile verde and menudo",
+      "Reviewers mention both, with beans and rice."
+     ],
+     [
+      "Horchata",
+      "Comes up in 3 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      13191277,
+      "Pulled pork tacos with pickled onion"
+     ],
+     [
+      35020127,
+      "A Mexican torta with pickled onions"
+     ]
+    ],
+    "quotes": [
+     [
+      "Valente",
+      "10/10 small family owned spot. The carnita tacos were the best"
+     ],
+     [
+      "Ric",
+      "I ordered a adovada torta. It was fire."
+     ],
+     [
+      "Maxwell",
+      "make sure you try the beans when you go."
+     ],
+     [
+      "YUKI",
+      "But inside is Very clean Colorful !!"
+     ],
+     [
+      "Rose",
+      "Price is great and the customer service is the best!"
+     ]
+    ],
+    "call_label": "Call ahead",
+    "about_label": "The kitchen",
+    "hours_note": "Hours as listed on Google.",
+    "look": 189
+   }
+  },
+  {
+   "id": 1137,
+   "name": "Taco Joe's Mexican Restaurant",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Highland",
+   "address": "26659 Highland Ave",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 1882,
+   "place_id": "ChIJr_2ouuFUw4AR2owJkuaOFJ4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJr_2ouuFUw4AR2owJkuaOFJ4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1138,
+   "name": "Tacos LA Doña VIP",
+   "category": "Fast Food",
+   "family": "food",
+   "city": "Highland",
+   "address": "2625 Valaria Dr",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 24,
+   "place_id": "ChIJk3PtRwBVw4ARPK99f9BsKkM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJk3PtRwBVw4ARPK99f9BsKkM",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1139,
+   "name": "(Highland) Cheliz Restaurant",
+   "category": "Breakfast",
+   "family": "food",
+   "city": "Highland",
+   "address": "7223 Church St #A17",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 84,
+   "place_id": "ChIJ536p2LZV24AReRD0Y_s2_Gk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ536p2LZV24AReRD0Y_s2_Gk",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1140,
+   "name": "Pepito's Drive In",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Highland",
+   "address": "26543 Base Line St",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 490,
+   "place_id": "ChIJtZb3W9dUw4ARYN_pAkKkawI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJtZb3W9dUw4ARYN_pAkKkawI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1141,
+   "name": "Rosa Maria's Mexican Food",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Highland",
+   "address": "7275 Boulder Ave #3d",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 1250,
+   "place_id": "ChIJVagYJUpVw4ARGDUl-UwnlBI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJVagYJUpVw4ARGDUl-UwnlBI",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1142,
+   "name": "Mi Cocina Restaurant",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Highland",
+   "address": "27961 Highland Ave Ste A",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 1580,
+   "place_id": "ChIJqRSeoKqq3IARhffgkCTDXzw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJqRSeoKqq3IARhffgkCTDXzw",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1143,
+   "name": "Albaro's Mexican Kitchen",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Highland",
+   "address": "7955 Webster St",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 435,
+   "place_id": "ChIJayFLubqq3IARQprK8o5DbWM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJayFLubqq3IARQprK8o5DbWM",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1144,
+   "name": "Tacos al Carbon Pepper Steak",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Highland",
+   "address": "26589 Highland Ave",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 1083,
+   "place_id": "ChIJLQ-AFOFUw4ARCRsRgDrxNuo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJLQ-AFOFUw4ARCRsRgDrxNuo",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1145,
+   "name": "Cuca’s Mexican Food",
+   "category": "Mexican",
+   "family": "food",
+   "city": "Highland",
+   "address": "27245 Base Line St",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 130,
+   "place_id": "ChIJR12vEABVw4ARPVi-A051-uo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJR12vEABVw4ARPVi-A051-uo",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1146,
+   "name": "Tacos el Pueblita Jr",
+   "category": "Tacos",
+   "family": "food",
+   "city": "Highland",
+   "address": "Palm Ave and N Pacific Ave",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJ80ujMjtVw4ARW5ojjFtmQ14",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ80ujMjtVw4ARW5ojjFtmQ14",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1147,
+   "name": "Mariscos Espinoza Highland",
+   "category": "Seafood",
+   "family": "food",
+   "city": "Highland",
+   "address": "25755 E Baseline St",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 505,
+   "place_id": "ChIJp2lPPsdUw4ARJsjBi0aGIKk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJp2lPPsdUw4ARJsjBi0aGIKk",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1148,
+   "name": "The Chocolate Bar Highland",
+   "category": "Coffee shop",
+   "family": "food",
+   "city": "Highland",
+   "address": "7249 Boulder Ave Unit A4",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 153,
+   "place_id": "ChIJTXnlZJlVw4ARXmxf7K6Q4cI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJTXnlZJlVw4ARXmxf7K6Q4cI",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1149,
+   "name": "Exe Delicious by Eliga Cake",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Highland",
+   "address": "26589 E Highland Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJhySwOABVw4AR3wX8du7LJy8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhySwOABVw4AR3wX8du7LJy8",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1150,
+   "name": "Corky's Kitchen & Bakery",
+   "category": "Bakery",
+   "family": "food",
+   "city": "Highland",
+   "address": "27822 Greenspot Rd Ste 1",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 281,
+   "place_id": "ChIJjbEX9Qur3IARbrvzo9qJ1ZQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJjbEX9Qur3IARbrvzo9qJ1ZQ",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1151,
+   "name": "Christy's Donuts",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Highland",
+   "address": "26471 E Baseline St",
+   "phone": "(909) 425-1137",
+   "rating": 4.3,
+   "reviews": 197,
+   "place_id": "ChIJtwQSB9pUw4ARFdOYs-eHpK0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJtwQSB9pUw4ARFdOYs-eHpK0",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "note": "Researched Dec 22 (CA-22) in the built-in browser: no website. Donut shop, 26471 E Baseline St. Open daily 5 AM–10 PM; takeout (listing also says delivery, not claimed). Topics ham and cheese croissant (7), kind owners (6), iced mocha (3), jalapeño (3), red velvet, blueberry muffin, warm donuts, egg rolls (2 each). Reviewers name Ron; boba, apple fritters, breakfast sandwiches. A 4-star found the blueberry muffin had berries only on top. Built Dec 22 (CA-22).",
+   "site": {
+    "folder": "christys-donuts-highland",
+    "zip": "92346",
+    "short": "Christy's Donuts",
+    "mark": "Christy's",
+    "word": "Christy's",
+    "kicker": "Donut shop · E Baseline St, Highland",
+    "h1": [
+     "Warm donuts",
+     "until 10 PM."
+    ],
+    "lede": "A donut shop on East Baseline Street in Highland, open 5 AM to 10 PM every day. The ham and cheese croissant is the top topic in its 197 Google reviews, and reviewers call the owners kind.",
+    "street": "26471 E Baseline St",
+    "hours": [
+     "5:00 AM – 10:00 PM",
+     "5:00 AM – 10:00 PM",
+     "5:00 AM – 10:00 PM",
+     "5:00 AM – 10:00 PM",
+     "5:00 AM – 10:00 PM",
+     "5:00 AM – 10:00 PM",
+     "5:00 AM – 10:00 PM"
+    ],
+    "svc_title": "Out of the case.",
+    "svc_nav": "Menu",
+    "services": [
+     [
+      "Donuts",
+      "Red velvet and blueberry come up in reviews."
+     ],
+     [
+      "Ham and cheese croissants",
+      "The top topic, in 7 Google reviews; jalapeño too."
+     ],
+     [
+      "Iced mocha and boba",
+      "Iced mocha comes up in 3 reviews."
+     ],
+     [
+      "Breakfast sandwiches and egg rolls",
+      "Mentioned in reviews."
+     ]
+    ],
+    "photos": [
+     [
+      3872254,
+      "A tray of glazed and iced donuts"
+     ],
+     [
+      11512983,
+      "An iced mocha with whipped cream"
+     ]
+    ],
+    "quotes": [
+     [
+      "Daniel",
+      "They are the nicest people and the best donuts!"
+     ],
+     [
+      "Mzz",
+      "Doughnuts were soft, fresh and really good."
+     ],
+     [
+      "Noel",
+      "The mocha iced coffee was delicious"
+     ],
+     [
+      "Luz",
+      "They are airy and so soft and delicious!"
+     ],
+     [
+      "Sina",
+      "didn't expect warm delicious donuts !!! Best donuts shop in SoCal"
+     ]
+    ],
+    "call_label": "Call ahead",
+    "about_label": "The shop",
+    "hours_note": "Hours as listed on Google.",
+    "look": 190
+   }
+  },
+  {
+   "id": 1152,
+   "name": "Donut Town Highland",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Highland",
+   "address": "7223 Church St # A4",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 158,
+   "place_id": "ChIJqRSeoKqq3IARSocTFL8de_Y",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJqRSeoKqq3IARSocTFL8de_Y",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1153,
+   "name": "Manna Dounuts",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Highland",
+   "address": "7955 Webster St",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 61,
+   "place_id": "ChIJayFLubqq3IARCQvwlDwu-M0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJayFLubqq3IARCQvwlDwu-M0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1154,
+   "name": "3D Donut",
+   "category": "Donuts",
+   "family": "food",
+   "city": "Highland",
+   "address": "27303 Base Line St #102",
+   "phone": "(909) 862-4082",
+   "rating": 4.4,
+   "reviews": 338,
+   "place_id": "ChIJQxoi5TFVw4ARj0h9nUADTOw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJQxoi5TFVw4ARj0h9nUADTOw",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "note": "Researched Dec 22 (CA-22) in the built-in browser: no website. Donut shop, 27303 Base Line St #102. Open daily 4 AM–8 PM; takeout. Topics cash only (12), friendly owners (11), family owned business (5), apple fritters (4), ham and cheese (4), egg rolls (3), affordable (3). A 3-star says no debit cards; a 5-star text says the donuts were greasy for years. Built Dec 22 (CA-22).",
+   "site": {
+    "folder": "3d-donut-highland",
+    "zip": "92346",
+    "short": "3D Donut",
+    "mark": "3D",
+    "word": "3D Donut",
+    "kicker": "Donut shop · Base Line, Highland",
+    "h1": [
+     "Family donuts,",
+     "from 4 AM."
+    ],
+    "lede": "A family-owned donut shop on Base Line in Highland, open from 4 AM every day. 'Friendly owners' comes up in 11 of its 338 Google reviews, and 'cash only' in 12, so bring cash.",
+    "street": "27303 Base Line St, #102",
+    "hours": [
+     "4:00 AM – 8:00 PM",
+     "4:00 AM – 8:00 PM",
+     "4:00 AM – 8:00 PM",
+     "4:00 AM – 8:00 PM",
+     "4:00 AM – 8:00 PM",
+     "4:00 AM – 8:00 PM",
+     "4:00 AM – 8:00 PM"
+    ],
+    "svc_title": "Early and fresh.",
+    "svc_nav": "Menu",
+    "services": [
+     [
+      "Donuts",
+      "Raspberry-filled come up in reviews."
+     ],
+     [
+      "Apple fritters",
+      "Mentioned in 4 Google reviews."
+     ],
+     [
+      "Ham and cheese croissants",
+      "Mentioned in 4 reviews."
+     ],
+     [
+      "Cash only",
+      "'Cash only' comes up in 12 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      24960960,
+      "Glazed donuts on display"
+     ],
+     [
+      5164792,
+      "A chocolate glazed donut in hand"
+     ]
+    ],
+    "quotes": [
+     [
+      "Gino",
+      "Came here as soon as they opened. Everything was fresh & ready to go."
+     ],
+     [
+      "Stephanie",
+      "Best donut place in the area, fresh, tasty, and not greasy."
+     ],
+     [
+      "Jeff",
+      "By far the best doughnut shop around!"
+     ],
+     [
+      "Rebecca",
+      "the family remembers all their usual customers."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop",
+    "hours_note": "Hours as listed on Google.",
+    "look": 191
+   }
+  },
+  {
+   "id": 1155,
+   "name": "Blessings Barber Shop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Highland",
+   "address": "27194 Base Line Ste A",
+   "phone": "(909) 672-7022",
+   "rating": 4.8,
+   "reviews": 203,
+   "place_id": "ChIJsQzro7dVw4ARiO0TjWtiYUw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJsQzro7dVw4ARiO0TjWtiYUw",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "note": "Researched Dec 22 (CA-22) in the built-in browser: no website. Barber shop, 27194 Base Line Ste A. Mon–Fri 10–6, Sat 9–3, Sun closed. Topics welcoming atmosphere (17), cuts (12), kid-friendly (6), fades (5), walk-in availability (4). Reviewers name Obed; walk-ins or appointments. 1-stars: ringworm after a visit, a poor blend; a 2-star says they turned away a woman's fade. Built Dec 22 (CA-22).",
+   "site": {
+    "folder": "blessings-barber-shop-highland",
+    "zip": "92346",
+    "short": "Blessings Barber Shop",
+    "mark": "Blessings",
+    "word": "Blessings",
+    "kicker": "Barber shop · Base Line, Highland",
+    "h1": [
+     "Fades and kids' cuts",
+     "on Base Line."
+    ],
+    "lede": "A barber shop on Base Line in Highland with 203 Google reviews. 'Welcoming atmosphere' is the top topic, and reviewers bring their sons: 'kid-friendly' comes up in 6 reviews.",
+    "street": "27194 Base Line, Ste A",
+    "hours": [
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "9:00 AM – 3:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Cuts for the whole family.",
+    "services": [
+     [
+      "Men's haircuts",
+      "Cuts come up in 12 Google reviews."
+     ],
+     [
+      "Fades",
+      "Mid fades and fresh fades are review topics."
+     ],
+     [
+      "Kids' cuts",
+      "'Kid-friendly' comes up in 6 reviews."
+     ],
+     [
+      "Walk-ins",
+      "A reviewer says you can walk in or book; call to check the wait."
+     ]
+    ],
+    "photos": [
+     [
+      12706272,
+      "A man's fresh fade and beard"
+     ],
+     [
+      7697385,
+      "A young boy getting a haircut in a barbershop"
+     ]
+    ],
+    "quotes": [
+     [
+      "Cesar",
+      "Very well maintained barbershop, Great barbers"
+     ],
+     [
+      "Drew",
+      "Great Barber Shop. Walked in, no wait, price was reasonable"
+     ],
+     [
+      "Jesus",
+      "Everyone here knows how to cut hair. Always very friendly and very polite."
+     ],
+     [
+      "Cynthia",
+      "This place is great all the gentlemen are friendly and professional."
+     ],
+     [
+      "Adrian",
+      "every one welcomed us in and started to talk with us."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop",
+    "hours_note": "Hours as listed on Google.",
+    "look": 192
+   }
+  },
+  {
+   "id": 1156,
+   "name": "Chop & Stach Barber",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Highland",
+   "address": "7354 Stoney Creek Dr",
+   "phone": "(909) 907-5847",
+   "rating": 4.3,
+   "reviews": 142,
+   "place_id": "ChIJY8ThkUpVw4ARp5HCoAijO3o",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJY8ThkUpVw4ARp5HCoAijO3o",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "note": "Researched Dec 22 (CA-22) in the built-in browser: Facebook page only (Chop Stach Vintage Barber), no website. Barber shop, 7354 Stoney Creek Dr. Tue–Fri 9–6, Sat 9–4, Sun–Mon closed. Topics vibe (6), fade (5), appointments (4), friendly barbers (4), walk-ins (3), old school barber shop (2). Reviewers name Marcus, Moe, Jon, Kim, Daniel. A reviewer says it is under new management; a 1-star says Sam and Kim Sandoval no longer run it; another 1-star about an appointment mix-up. Built Dec 22 (CA-22).",
+   "site": {
+    "folder": "chop-stach-barber-highland",
+    "zip": "92346",
+    "short": "Chop & Stach Barber",
+    "mark": "Chop & Stach",
+    "word": "Chop&Stach",
+    "kicker": "Barber shop · Stoney Creek Dr, Highland",
+    "h1": [
+     "Old-school cuts,",
+     "clean fades."
+    ],
+    "lede": "An old-fashioned barber shop on Stoney Creek Drive in Highland, with 142 Google reviews. Reviewers take walk-ins and appointments, and name Marcus, Moe, Jon and Kim.",
+    "street": "7354 Stoney Creek Dr",
+    "hours": [
+     "Closed",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 4:00 PM",
+     "Closed"
+    ],
+    "svc_title": "The barber chair.",
+    "services": [
+     [
+      "Men's haircuts",
+      "An 'old school barber shop', reviewers say."
+     ],
+     [
+      "Fades",
+      "'Fade' comes up in 5 Google reviews."
+     ],
+     [
+      "Beard trims",
+      "Mentioned in reviews."
+     ],
+     [
+      "Walk-ins and appointments",
+      "A reviewer says appointments cost nothing extra; there can be a wait."
+     ]
+    ],
+    "photos": [
+     [
+      41744309,
+      "A classic barber giving a haircut"
+     ],
+     [
+      31395604,
+      "A vintage barber chair"
+     ]
+    ],
+    "quotes": [
+     [
+      "Nick",
+      "Old fashioned barber shop that I thoroughly enjoy going to."
+     ],
+     [
+      "Michael",
+      "Marcus makes sure I leave with the cleanest of fades."
+     ],
+     [
+      "Big",
+      "Great place with some great barbers."
+     ],
+     [
+      "Azeez",
+      "There is no extra charge for appointments but they also take walk ins."
+     ],
+     [
+      "Timothy",
+      "The entire team of barbers and staff members are great people."
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The shop",
+    "hours_note": "Hours as listed on Google.",
+    "look": 193
+   }
+  },
+  {
+   "id": 1157,
+   "name": "Sharp Image Barbers",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Highland",
+   "address": "4110 E Highland Ave",
+   "phone": "(909) 380-1859",
+   "rating": 4.6,
+   "reviews": 47,
+   "place_id": "ChIJd7jIbJNVw4AR9FxXYtUN_HU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJd7jIbJNVw4AR9FxXYtUN_HU",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-22): the listing's website link goes to usayx.top/sharp-image-barbers-…, which looks like an auto-generated directory page, not the shop's own site. Not built; confirm with the shop first."
+  },
+  {
+   "id": 1158,
+   "name": "Boss'd Up Barber-Beauty Salon",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Highland",
+   "address": "7251 Boulder Ave",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 31,
+   "place_id": "ChIJYUoAZ4BVw4AROcCHROPIBDc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJYUoAZ4BVw4AROcCHROPIBDc",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-22): own website on the listing (haircutshighland.com)."
+  },
+  {
+   "id": 1159,
+   "name": "ECS Barber + Beauty",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Highland",
+   "address": "3545 Highland Ave Ste A",
+   "phone": "(909) 425-5080",
+   "rating": 4.7,
+   "reviews": 134,
+   "place_id": "ChIJuT2KDBhVw4ARdpRxtJCsW_M",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJuT2KDBhVw4ARdpRxtJCsW_M",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "note": "Researched Dec 22 (CA-22) in the built-in browser: no website. Listed as Hair salon, 3545 Highland Ave Ste A. Mon–Fri 9–6, Sat 9–5, Sun closed. Topics barber (16), trims (5), friendly owner (5), fades (3), women's hair (3), attention to detail (3), kids' cuts (2). Most reviews name stylist Elizabeth (cuts, color, highlights, layers, bangs, wash and treatment). No negative reviews in the first ten. Built Dec 22 (CA-22).",
+   "site": {
+    "folder": "ecs-barber-beauty-highland",
+    "zip": "92346",
+    "short": "ECS Barber + Beauty",
+    "mark": "ECS",
+    "word": "ECS",
+    "kicker": "Barber + beauty · Highland Ave, Highland",
+    "h1": [
+     "Cuts, color",
+     "and clean fades."
+    ],
+    "lede": "A barber and beauty shop on Highland Avenue with 134 Google reviews. Reviewers come for women's cuts, color and highlights, and men's fades and trims; many name stylist Elizabeth.",
+    "street": "3545 Highland Ave, Ste A",
+    "hours": [
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 5:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Barber side, beauty side.",
+    "services": [
+     [
+      "Women's cuts and trims",
+      "Trims and layers come up in reviews."
+     ],
+     [
+      "Color and highlights",
+      "Reviewers mention dye, highlights and styling."
+     ],
+     [
+      "Men's cuts and fades",
+      "'Barber' comes up in 16 Google reviews."
+     ],
+     [
+      "Kids' cuts",
+      "Mentioned in reviews."
+     ]
+    ],
+    "photos": [
+     [
+      29555468,
+      "A hairdresser applying color highlights"
+     ],
+     [
+      7755216,
+      "A stylist cutting a client's curly hair"
+     ]
+    ],
+    "quotes": [
+     [
+      "Lynn",
+      "My hair always comes out flawlessly."
+     ],
+     [
+      "Santiago",
+      "Great service, welcoming atmosphere, and attention to detail!"
+     ],
+     [
+      "Ariana",
+      "Love love love it every time I come by!!"
+     ],
+     [
+      "Abigail",
+      "everything turned out exactly how I wanted."
+     ],
+     [
+      "Kenndy",
+      "I highly recommend Elizabeth! Wonderful, very kind, and patient with me."
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The shop",
+    "hours_note": "Hours as listed on Google.",
+    "look": 194
+   }
+  },
+  {
+   "id": 1160,
+   "name": "Four Brothers Morgan Barber Shop",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Highland",
+   "address": "27141 Base Line Unit 3",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 31,
+   "place_id": "ChIJW4vx7y5Vw4ARZ0VNyRVpsaE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJW4vx7y5Vw4ARZ0VNyRVpsaE",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-22): own website on the listing (fourbrothersmorganshighland.com)."
+  },
+  {
+   "id": 1161,
+   "name": "Erika salón and barbershop",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "3681 E Highland Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 19,
+   "place_id": "ChIJL6-zCgBVw4ARUj5SmAWWqbA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJL6-zCgBVw4ARUj5SmAWWqbA",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1162,
+   "name": "Red Carpet Cuts",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Highland",
+   "address": "28895 Greenspot Rd #101",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 60,
+   "place_id": "ChIJsxoknlhV24ARqp6djgYcXXM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJsxoknlhV24ARqp6djgYcXXM",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1163,
+   "name": "Trendsetter Salon and Day Spa",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "27969 Greenspot Rd",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 375,
+   "place_id": "ChIJ4ZqR9I9Uw4ARR6Z7ijWQOnU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ4ZqR9I9Uw4ARR6Z7ijWQOnU",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-22): own website on the listing (trendsettersalon.net)."
+  },
+  {
+   "id": 1164,
+   "name": "Morgan barber shop Highland",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Highland",
+   "address": "27141 Base Line St #3",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJM_Q_A8JVw4ARUSSwyDH40FM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJM_Q_A8JVw4ARUSSwyDH40FM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1165,
+   "name": "Golden Clippers Barbershop Highland",
+   "category": "Barber shop",
+   "family": "barber",
+   "city": "Highland",
+   "address": "7740 Palm Ave",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJZw4XodKq3IARgh9AfL2ns0w",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJZw4XodKq3IARgh9AfL2ns0w",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1166,
+   "name": "Curiel Hair Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "7197 Boulder Ave Unit 10",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 52,
+   "place_id": "ChIJFV3Q00tVw4ARrxmWOLjn8Xo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJFV3Q00tVw4ARrxmWOLjn8Xo",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-22): own website on the listing (curielhairsalon.com)."
+  },
+  {
+   "id": 1167,
+   "name": "Nora's Hair Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "7223 Church St Ste a-8",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 17,
+   "place_id": "ChIJqRSeoKqq3IARv4uOcR5FjsA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJqRSeoKqq3IARv4uOcR5FjsA",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1168,
+   "name": "INX Nail Bar",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Highland",
+   "address": "27822 Greenspot Rd Ste 2",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 61,
+   "place_id": "ChIJSXtdRBSr3IARpnQRM9TmQdM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSXtdRBSr3IARpnQRM9TmQdM",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1169,
+   "name": "In Style Nail Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Highland",
+   "address": "27811 Greenspot Rd",
+   "phone": "(909) 864-1002",
+   "rating": 4.3,
+   "reviews": 136,
+   "place_id": "ChIJA9CKBciq3IARv4BDBzMuc3k",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJA9CKBciq3IARv4BDBzMuc3k",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "note": "Researched Dec 22 (CA-22) in the built-in browser: Facebook page only, no website. Nail salon, 27811 Greenspot Rd. Mon–Sat 9–7, Sun 10–6. Topics welcoming staff (11), relaxing atmosphere (11), acrylics (6), comfortable chairs (3), gel manicures (2), walk-ins (2). Reviewers name Ann/Anh and Lucy. 1-stars: hygiene (fish tank, nail clippings) and a $90 French tip set that chipped. Built Dec 22 (CA-22).",
+   "site": {
+    "folder": "in-style-nail-spa-highland",
+    "zip": "92346",
+    "short": "In Style Nail Spa",
+    "mark": "In Style",
+    "word": "InStyle",
+    "kicker": "Nail salon · Greenspot Rd, Highland",
+    "h1": [
+     "Acrylics, gels",
+     "and a calm chair."
+    ],
+    "lede": "A nail salon on Greenspot Road in Highland, open seven days. In its 136 Google reviews, 'welcoming staff' and 'relaxing atmosphere' each come up 11 times.",
+    "street": "27811 Greenspot Rd",
+    "hours": [
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "10:00 AM – 6:00 PM"
+    ],
+    "svc_title": "On the menu.",
+    "services": [
+     [
+      "Acrylic sets",
+      "'Acrylics' comes up in 6 Google reviews."
+     ],
+     [
+      "Gel manicures",
+      "Mentioned in reviews."
+     ],
+     [
+      "Pedicures",
+      "Reviewers mention comfortable chairs."
+     ],
+     [
+      "Nail designs",
+      "Reviewers bring their own designs."
+     ]
+    ],
+    "photos": [
+     [
+      33992068,
+      "Long acrylic nails"
+     ],
+     [
+      18441298,
+      "A beautician giving a pedicure"
+     ]
+    ],
+    "quotes": [
+     [
+      "Ana",
+      "they are so kind and do a great job with her nails"
+     ],
+     [
+      "ChaYah",
+      "One of the best nail salon I've been to."
+     ],
+     [
+      "Angela",
+      "The people are great, the atmosphere is fun"
+     ],
+     [
+      "kathy",
+      "Everyone at the nail shop is so nice."
+     ],
+     [
+      "Ed",
+      "Everyone here is friendly and professional. The owners are involved."
+     ]
+    ],
+    "call_label": "Call the salon",
+    "about_label": "The salon",
+    "hours_note": "Hours as listed on Google.",
+    "look": 195
+   }
+  },
+  {
+   "id": 1170,
+   "name": "Slayy Nails Beauty Bar",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Highland",
+   "address": "3683 Highland Ave",
+   "phone": "(951) 428-5402",
+   "rating": 4.9,
+   "reviews": 69,
+   "place_id": "ChIJgVCGRoRVw4ARAGuM2QuXEeM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJgVCGRoRVw4ARAGuM2QuXEeM",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "note": "Researched Dec 22 (CA-22) in the built-in browser: Instagram only (gwen_slayynails), no website. Nail salon, 3683 Highland Ave. Tue–Fri 10–7, Sat 9–7, Sun–Mon closed. Topics nail art (6), thorough staff (4), attention to detail (3), brow rehab, spa pedicure, gel nails, sanitation, mimosas, kid-friendly (2 each). Reviewers name Gwen and Serena. All ten reviews read were 5-star. 951 number. Built Dec 22 (CA-22).",
+   "site": {
+    "folder": "slayy-nails-beauty-bar",
+    "zip": "92346",
+    "short": "Slayy Nails Beauty Bar",
+    "mark": "Slayy",
+    "word": "Slayy",
+    "kicker": "Nail bar · Highland Ave, Highland",
+    "h1": [
+     "Nail art,",
+     "spa pedicures."
+    ],
+    "lede": "A nail and beauty bar on Highland Avenue with a 4.9 rating from 69 Google reviews. Nail art is the top review topic, and reviewers name nail techs Gwen and Serena.",
+    "street": "3683 Highland Ave",
+    "hours": [
+     "Closed",
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 7:00 PM",
+     "9:00 AM – 7:00 PM",
+     "Closed"
+    ],
+    "svc_title": "At the bar.",
+    "services": [
+     [
+      "Nail art",
+      "The top topic, in 6 Google reviews."
+     ],
+     [
+      "Gel nails and full sets",
+      "Mentioned in reviews."
+     ],
+     [
+      "Spa pedicures",
+      "Reviewers mention spa pedicures with gel polish."
+     ],
+     [
+      "Brows",
+      "'Brow rehab' comes up in reviews."
+     ]
+    ],
+    "photos": [
+     [
+      34885844,
+      "Pink nail art"
+     ],
+     [
+      17056219,
+      "A professional pedicure treatment"
+     ]
+    ],
+    "quotes": [
+     [
+      "Darlene",
+      "Very relaxing atmosphere, and the gal that did my pedicure was very sweet"
+     ],
+     [
+      "Christina",
+      "I got a spa pedicure with gel polish."
+     ],
+     [
+      "Fire",
+      "Everyone is such a vibe and absolutely talented. Its a 90s vibe!"
+     ],
+     [
+      "Yolanda",
+      "She does very nice work! She definitely got my vote!"
+     ],
+     [
+      "Cristtel",
+      "Every time I come here I love the service"
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The bar",
+    "hours_note": "Hours as listed on Google.",
+    "look": 196
+   }
+  },
+  {
+   "id": 1171,
+   "name": "Village Nails & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Highland",
+   "address": "28950 Greenspot Rd",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 119,
+   "place_id": "ChIJfxcokFhV24ARUQ09WsZXjOY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJfxcokFhV24ARUQ09WsZXjOY",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1172,
+   "name": "STYLISH NAILS & SPA",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Highland",
+   "address": "27880 Base Line St",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 295,
+   "place_id": "ChIJWwN4b0pVw4ARGJH9EL2puN0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJWwN4b0pVw4ARGJH9EL2puN0",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1173,
+   "name": "City Nails & Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Highland",
+   "address": "3693 E Highland Ave",
+   "phone": "",
+   "rating": 3.6,
+   "reviews": 90,
+   "place_id": "ChIJaYoPYT1Vw4ARboAPraFDTNk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJaYoPYT1Vw4ARboAPraFDTNk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1174,
+   "name": "Divas Nails Spa",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Highland",
+   "address": "7354 Stoney Creek Dr",
+   "phone": "",
+   "rating": 3.8,
+   "reviews": 176,
+   "place_id": "ChIJXUsxkUpVw4ARQOdgsunKv2g",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXUsxkUpVw4ARQOdgsunKv2g",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1175,
+   "name": "Highland Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Highland",
+   "address": "7235 Boulder Ave",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 102,
+   "place_id": "ChIJmaxOPEpVw4AR0WBhQPpLn1M",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJmaxOPEpVw4AR0WBhQPpLn1M",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1176,
+   "name": "Kute Nails",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "26498 E Baseline St Ste B",
+   "phone": "(909) 425-9957",
+   "rating": 4.5,
+   "reviews": 45,
+   "place_id": "ChIJ2xGvHdpUw4ARVVKRC7Bi964",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ2xGvHdpUw4ARVVKRC7Bi964",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "note": "Researched Dec 22 (CA-22) in the built-in browser: no website. Listed as Beauty salon, 26498 E Baseline St Ste B. Mon 10–6, Tue 10–7, Wed–Fri 10–6, Sat 10–5:30, Sun closed. Topics nails (9), pedicure (5), cleanliness (4), cozy atmosphere, manicures, polite staff, kid-friendly (2 each). Reviewers name Lena (Lina) and her husband; one says to make an appointment, another was told they take walk-ins. 1-star: an over-filed manicure; a 3-star misses the previous owner (Crissy). Built Dec 22 (CA-22).",
+   "site": {
+    "folder": "kute-nails-highland",
+    "zip": "92346",
+    "short": "Kute Nails",
+    "mark": "Kute",
+    "word": "Kute",
+    "kicker": "Nail salon · E Baseline St, Highland",
+    "h1": [
+     "Lena's nail spot",
+     "on Baseline."
+    ],
+    "lede": "A small nail salon on East Baseline Street in Highland, run by Lena and her husband, reviewers say. Pedicures and cleanliness are among the top topics in its 45 Google reviews.",
+    "street": "26498 E Baseline St, Ste B",
+    "hours": [
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 5:30 PM",
+     "Closed"
+    ],
+    "svc_title": "Hands and feet.",
+    "services": [
+     [
+      "Manicures",
+      "Mentioned in reviews."
+     ],
+     [
+      "Pedicures",
+      "Comes up in 5 Google reviews; reviewers like the new chairs."
+     ],
+     [
+      "Nails for kids",
+      "'Kid-friendly' is a review topic."
+     ],
+     [
+      "Appointments",
+      "A long-time client says to book ahead; call to ask about walk-ins."
+     ]
+    ],
+    "photos": [
+     [
+      34930127,
+      "A pedicure in progress"
+     ],
+     [
+      3997375,
+      "A manicurist filing a client's nails"
+     ]
+    ],
+    "quotes": [
+     [
+      "Lesley",
+      "Lena is super sweet and professional!"
+     ],
+     [
+      "Valerie",
+      "they're fast and give you your money's worth."
+     ],
+     [
+      "Ilene",
+      "My feet feel so good after my pedicure."
+     ],
+     [
+      "Jeanna",
+      "They are clean and professional"
+     ],
+     [
+      "Bethanie",
+      "They far exceeded my expectations!"
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The salon",
+    "hours_note": "Hours as listed on Google.",
+    "look": 197
+   }
+  },
+  {
+   "id": 1177,
+   "name": "Shiny Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Highland",
+   "address": "4160 E Highland Ave",
+   "phone": "",
+   "rating": 3.4,
+   "reviews": 143,
+   "place_id": "ChIJiybah0BVw4ARyom27xzZJMk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJiybah0BVw4ARyom27xzZJMk",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1178,
+   "name": "LUV IT NAILS",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Highland",
+   "address": "7223 Church St # A12",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 73,
+   "place_id": "ChIJJet0XlVV24ARzn9pI7ZISiM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJet0XlVV24ARzn9pI7ZISiM",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1179,
+   "name": "Serené salon",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Highland",
+   "address": "7920 Webster St",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 23,
+   "place_id": "ChIJBW6011mr3IARQlc9m2IiGEc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJBW6011mr3IARQlc9m2IiGEc",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-22): same phone and address as Surreal Salon & Day Spa (built), likely a second listing of it."
+  },
+  {
+   "id": 1180,
+   "name": "Kim’s Studio Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Highland",
+   "address": "7955 Webster St SPC 10",
+   "phone": "(909) 863-9636",
+   "rating": 4.4,
+   "reviews": 61,
+   "place_id": "ChIJayFLubqq3IARII7sKN1TJEk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJayFLubqq3IARII7sKN1TJEk",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "note": "Researched Dec 22 (CA-22) in the built-in browser: no website. Nail salon, 7955 Webster St SPC 10. Mon 9–7:30, Tue closed, Wed–Sat 9–7:30, Sun 9–5. Topics work (7), pedicure (7), cleanliness (4), eyebrows (3), same day appointment (2). Reviewers: family business (Kim, her husband, a niece), Kelly for pedicures; fills, dip with tips, acrylic, chrome, brow wax. 1-stars: a bleeding cuticle, bumps after a lip wax. Built Dec 22 (CA-22).",
+   "site": {
+    "folder": "kims-studio-nails-highland",
+    "zip": "92346",
+    "short": "Kim's Studio Nails",
+    "mark": "Kim's",
+    "word": "Kim's",
+    "kicker": "Nail salon · Webster St, Highland",
+    "h1": [
+     "Kim's family",
+     "nail studio."
+    ],
+    "lede": "A family-run nail salon on Webster Street in Highland. Reviewers say Kim, her husband and her niece work here, and some have been coming for 20 years.",
+    "street": "7955 Webster St, Spc 10",
+    "hours": [
+     "9:00 AM – 7:30 PM",
+     "Closed",
+     "9:00 AM – 7:30 PM",
+     "9:00 AM – 7:30 PM",
+     "9:00 AM – 7:30 PM",
+     "9:00 AM – 7:30 PM",
+     "9:00 AM – 5:00 PM"
+    ],
+    "svc_title": "What they do.",
+    "services": [
+     [
+      "Full sets and fills",
+      "Acrylic, dip with tips and chrome, reviewers say."
+     ],
+     [
+      "Pedicures",
+      "Comes up in 7 Google reviews."
+     ],
+     [
+      "Brow waxing",
+      "'Eyebrows' comes up in 3 reviews."
+     ],
+     [
+      "Same-day visits",
+      "Reviewers called ahead and got in the same day."
+     ]
+    ],
+    "photos": [
+     [
+      3997391,
+      "A manicure with gel polish"
+     ],
+     [
+      7446904,
+      "A woman smiling during an eyebrow treatment"
+     ]
+    ],
+    "quotes": [
+     [
+      "Ashley",
+      "Probably the best looking set of nails I've had in my entire life!"
+     ],
+     [
+      "Tina",
+      "Kim did a great job on my nails and finding my perfect nail color"
+     ],
+     [
+      "Claudia",
+      "They're so nice and patient."
+     ],
+     [
+      "Veronica",
+      "This is a family business and her husband and niece also work here."
+     ],
+     [
+      "Elizabeth",
+      "The salon was very clean."
+     ]
+    ],
+    "call_label": "Call ahead",
+    "about_label": "The studio",
+    "hours_note": "Hours as listed on Google.",
+    "look": 198
+   }
+  },
+  {
+   "id": 1181,
+   "name": "1st Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Highland",
+   "address": "27206 Base Line St",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 16,
+   "place_id": "ChIJ_See_rZVw4ARVxwMRn9ovT0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_See_rZVw4ARVxwMRn9ovT0",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1182,
+   "name": "Surreal Salon & Day Spa",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "7920 Webster St",
+   "phone": "(909) 864-6550",
+   "rating": 4.8,
+   "reviews": 53,
+   "place_id": "ChIJxbNinrqq3IARN4BD2dcfITY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJxbNinrqq3IARN4BD2dcfITY",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "note": "Researched Dec 22 (CA-22) in the built-in browser: no website. Listed as Beauty salon, 7920 Webster St. Mon–Sat 9–5, Sun closed. Topics hairstyling (3), stylist (3). Reviewers name Helen, Lorraine, Lynda, Jana, Maryann, Dorothea (hair), Jennifer (manicure, pedicure), Deborah (facials). Shares its phone and address with the 'Serené salon' nail listing. A 4-star says it can be crowded on busy days. Built Dec 22 (CA-22).",
+   "site": {
+    "folder": "surreal-salon-day-spa",
+    "zip": "92346",
+    "short": "Surreal Salon & Day Spa",
+    "mark": "Surreal",
+    "word": "Surreal",
+    "kicker": "Salon and day spa · Webster St, Highland",
+    "h1": [
+     "Hair, nails",
+     "and facials."
+    ],
+    "lede": "A salon and day spa on Webster Street in Highland, rated 4.8 from 53 Google reviews. Reviewers name their stylists, from Helen and Lorraine to Lynda, and one has gone to Helen for about 20 years.",
+    "street": "7920 Webster St",
+    "hours": [
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Under one roof.",
+    "services": [
+     [
+      "Haircuts and styling",
+      "'Hairstyling' and 'stylist' are the review topics."
+     ],
+     [
+      "Manicures and pedicures",
+      "A reviewer names Jennifer."
+     ],
+     [
+      "Facials",
+      "A reviewer names Deborah."
+     ],
+     [
+      "Children's hair",
+      "A reviewer brought her children."
+     ]
+    ],
+    "photos": [
+     [
+      8834068,
+      "A stylist trimming a smiling senior woman's hair"
+     ],
+     [
+      7446659,
+      "An aesthetician giving a facial"
+     ]
+    ],
+    "quotes": [
+     [
+      "Casey",
+      "Have been going here for years. Lorraine is the best hairdresser around!"
+     ],
+     [
+      "Michael",
+      "Best haircare I have ever had, stylist Lynda was great."
+     ],
+     [
+      "Annette",
+      "Helen has been doing my hair for about 20 years."
+     ],
+     [
+      "Rosemary",
+      "Hair dressers are so nice. Especially to the seniors. Very clean."
+     ],
+     [
+      "Donna",
+      "She takes her time and is personable."
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The salon",
+    "hours_note": "Hours as listed on Google.",
+    "look": 199
+   }
+  },
+  {
+   "id": 1183,
+   "name": "Helen's Hair & Nails",
+   "category": "Nail salon",
+   "family": "nails",
+   "city": "Highland",
+   "address": "26481 E Baseline St",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 69,
+   "place_id": "ChIJadTArtBUw4ARvKAvxRdUwCM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJadTArtBUw4ARvKAvxRdUwCM",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
   }
  ]
 }
