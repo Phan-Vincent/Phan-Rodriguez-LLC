@@ -1,0 +1,14 @@
+Five Star Auto Repair|4.3|108|Auto repair shop|24565 Redlands Blvd Ste D|(909) 478-9222|ChIJ6QRnw4Gs3IARqVNBMQXP6sE
+Import Automotive|4.3|126|Auto repair shop|25151 Redlands Blvd|(909) 864-4701|ChIJIQyh-Xer3IARsWmWa_Was74
+Majesty Mobile Auto repair|||Auto repair shop|10960 Campus St|(909) 769-9444|ChIJS81MOk2r3IAR4x1f1tp6xas
+Samy's Auto Repair|3.0|23|Auto repair shop|24732 Redlands Blvd|(818) 510-5654|ChIJ6V9EtkbPwoARNz-Hh8v93_I
+Raf’s Automotive|4.6|27|Auto repair shop|24561 Redlands Blvd|(909) 796-6767|ChIJOxtnw4Gs3IARj6wULWY35lc
+NightWingCuztomz|5.0|1|Auto repair shop|24414 University Ave|(909) 449-7792|ChIJzw0QwaSt3IARALMeKEVlE-g
+Loma Linda Smog Check|4.7|114|Smog inspection station|25153 Redlands Blvd Ste C|(909) 478-3400|ChIJo4OK_ner3IARxD2bqN3XstU
+TUR’S TIRES NEW & USED GENERAL MECHANIC & BODY SHOP SERVICE|5.0|5|Tire shop|24732 Redlands Blvd|(818) 510-5654|ChIJDWEuwAyr3IARU38qD4XONh0
+Loma Linda Tire shop|4.4|252|Tire shop|25153 Redlands Blvd Ste A|(909) 810-0578|ChIJo4OK_ner3IARyxXV3y6Qd2w
+Liberty auto glass|5.0|181|Auto glass shop|24565 Redlands Blvd|(909) 799-5500|ChIJJbt86Hit3IARHHugIUU6bWc
+Gto's Tire Service|5.0|3|Tire shop|25473 Redlands Blvd|(909) 799-8600|ChIJ8XJsFZ6r3IARngxcSZWTrfA
+JDS Auto body Restoration|5.0|1|Auto body shop|10692 Poplar St|(909) 953-5408|ChIJRbK1dLqr3IARxdo5yfdM_bM
+Island Auto Parts Low Mileage Used Japanese Engines & Transmissions|4.1|76|Auto repair shop|24732 Redlands Blvd|(909) 693-6005|ChIJM9jWUH6r3IARgYY4pvLjyPw
+Loma Linda Oil|4.3|109|Auto repair shop|1880 Mountain View Ave|(909) 796-1122|ChIJwUmZLnWr3IARkZDIyYl4NjU

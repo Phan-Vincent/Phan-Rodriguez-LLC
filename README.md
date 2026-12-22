@@ -478,6 +478,16 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `christys-donuts-highland/` | Christy's Donuts | Highland |
 | `3d-donut-highland/` | 3D Donut | Highland |
 | `carnitas-la-more/` | Carnitas La More | Highland |
+| `liberty-auto-glass-loma-linda/` | Liberty Auto Glass | Loma Linda |
+| `loma-linda-tire-shop/` | Loma Linda Tire shop | Loma Linda |
+| `loma-linda-smog-check/` | Loma Linda Smog Check | Loma Linda |
+| `import-automotive-loma-linda/` | Import Automotive | Loma Linda |
+| `five-star-auto-repair-loma-linda/` | Five Star Auto Repair | Loma Linda |
+| `rafs-automotive-loma-linda/` | Raf's Automotive | Loma Linda |
+| `e-ts-hair-salon-highland/` | E T's Hair Salon | Highland |
+| `joyful-hair-and-beauty/` | Joyful Hair And Beauty | San Bernardino |
+| `manna-dounuts-highland/` | Manna Dounuts | Highland |
+| `el-potrero-highland/` | El Potrero | Highland |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

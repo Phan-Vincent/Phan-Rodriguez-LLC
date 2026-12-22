@@ -31238,14 +31238,93 @@
    "family": "food",
    "city": "Highland",
    "address": "26483 E Baseline St Suite C",
-   "phone": "",
+   "phone": "(909) 864-4890",
    "rating": 4.3,
    "reviews": 84,
    "place_id": "ChIJSaP5rNBUw4ARR09PyCsSHZ0",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSaP5rNBUw4ARR09PyCsSHZ0",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-22"
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "el-potrero-highland",
+    "zip": "92346",
+    "short": "El Potrero",
+    "mark": "EP",
+    "word": "Potrero",
+    "kicker": "Tacos and meat market · E Baseline St, Highland",
+    "h1": [
+     "Tacos and carnitas,",
+     "plus a meat counter."
+    ],
+    "lede": "A small family-owned market and taco counter on East Baseline Street in Highland, open every day from 8 to 8. Google reviewers mention the food, the clean store and the quality of the meat, which the owner buys fresh early in the morning.",
+    "street": "26483 E Baseline St, Suite C",
+    "hours": [
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM",
+     "8:00 AM – 8:00 PM"
+    ],
+    "svc_title": "Counter and market.",
+    "services": [
+     [
+      "Tacos and burritos",
+      "'Burritos' and 'Mexican food' are review topics."
+     ],
+     [
+      "Carnitas to go",
+      "A reviewer picks up carnitas instead of cooking."
+     ],
+     [
+      "Fresh meat counter",
+      "'Quality meats' and 'meat market' are review topics."
+     ],
+     [
+      "A small market",
+      "Reviewers buy produce and everyday items here."
+     ]
+    ],
+    "photos": [
+     [
+      9213979,
+      "A plate of tacos with salsa and lime"
+     ],
+     [
+      8444102,
+      "Fresh cuts of meat in a market case"
+     ]
+    ],
+    "quotes": [
+     [
+      "Fred",
+      "Real good tacos wonderful and very nice employees"
+     ],
+     [
+      "Eduardo",
+      "The owner is very courteous and the food is amazing"
+     ],
+     [
+      "Sabrina",
+      "El Potrero Is a local diamond for me."
+     ],
+     [
+      "Yazmin",
+      "Excellent customer service, very friendly and always with a smile"
+     ],
+     [
+      "Juan",
+      "everyone complemented on the quality and juiciness of the meat."
+     ]
+    ],
+    "call_label": "Call to ask what's on today",
+    "about_label": "The market",
+    "hours_note": "Hours as listed on Google.",
+    "look": 209
+   },
+   "note": "Researched Dec 22 (CA-23) in the built-in browser: no website on the listing. Listed as Taco restaurant, 26483 E Baseline St Suite C. Open daily 8 AM–8 PM; dine-in and takeout. Reviewers describe a small family-owned market and carnicería with a taco counter. Topics food (7), cleanliness (4), quality meats, burritos, seafood, meat market, small market (2 each). Negatives: oily fries (2-star), a reviewer who got sick (2-star), prices high (3-star). Built Dec 22 (CA-23)."
   },
   {
    "id": 1136,
@@ -31484,8 +31563,9 @@
    "place_id": "ChIJR12vEABVw4ARPVi-A051-uo",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJR12vEABVw4ARPVi-A051-uo",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-22"
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-23): the listing shows its own website (cucas.com). Skipped."
   },
   {
    "id": 1146,
@@ -31686,14 +31766,93 @@
    "family": "food",
    "city": "Highland",
    "address": "7955 Webster St",
-   "phone": "",
+   "phone": "(909) 863-7955",
    "rating": 4.4,
    "reviews": 61,
    "place_id": "ChIJayFLubqq3IARCQvwlDwu-M0",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJayFLubqq3IARCQvwlDwu-M0",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-22"
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "manna-dounuts-highland",
+    "zip": "92346",
+    "short": "Manna Dounuts",
+    "mark": "Manna",
+    "word": "Manna",
+    "kicker": "Donut shop · Webster St, Highland",
+    "h1": [
+     "Open at 5 AM.",
+     "Fresh, so come early."
+    ],
+    "lede": "A family donut shop on Webster Street in Highland, open from 5 in the morning every day but Sunday. Google reviewers mention fresh donuts and friendly staff most, and say the owners, Linda and Robert, remember their regulars.",
+    "street": "7955 Webster St",
+    "hours": [
+     "5:00 AM – 8:00 PM",
+     "5:00 AM – 8:00 PM",
+     "5:00 AM – 8:00 PM",
+     "5:00 AM – 8:00 PM",
+     "5:00 AM – 8:00 PM",
+     "5:00 AM – 8:00 PM",
+     "6:00 AM – 8:00 PM"
+    ],
+    "svc_title": "Fresh every morning.",
+    "services": [
+     [
+      "Donuts",
+      "'Donuts' comes up in 14 Google reviews."
+     ],
+     [
+      "Apple fritters",
+      "'Apple fritter' is a review topic."
+     ],
+     [
+      "Filled and glazed",
+      "A reviewer singles out the filled glazed-top ones."
+     ],
+     [
+      "Coffee",
+      "A reviewer stops in for coffee and a fresh donut."
+     ]
+    ],
+    "photos": [
+     [
+      15169675,
+      "A case of freshly made donuts"
+     ],
+     [
+      38482401,
+      "A box of glazed donuts"
+     ]
+    ],
+    "quotes": [
+     [
+      "David",
+      "Super fresh donuts at a great price and friendly staff"
+     ],
+     [
+      "Chris",
+      "Donuts are always fresh and are bigger in comparison to other shops."
+     ],
+     [
+      "Tripp",
+      "Be there early or they'll be sold out!"
+     ],
+     [
+      "Gina",
+      "This is now my doughnut shop!"
+     ],
+     [
+      "Caleab",
+      "This is the real deal donut shop."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop",
+    "hours_note": "Hours as listed on Google. Reviewers say it is cash only.",
+    "look": 208
+   },
+   "note": "Researched Dec 22 (CA-23) in the built-in browser: no website on the listing. Donut shop, 7955 Webster St (shares the address with Kim's Studio Nails). Mon–Sat 5 AM–8 PM, Sun 6 AM–8 PM; takeout. Topics donuts (14), friendly staff (10), cash only (3), freshness (3), apple fritter (2), fresh donuts (2). Reviewers name the owners, Linda and Robert. Two 3-stars about day-old or plain donuts; a 1-star about a rude counter worker. Built Dec 22 (CA-23)."
   },
   {
    "id": 1154,
@@ -32888,6 +33047,1122 @@
    "priority": "Medium",
    "status": "new",
    "added": "2026-12-22"
+  },
+  {
+   "id": 1184,
+   "name": "A Blonder Place",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "28938 Greenspot Rd",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 154,
+   "place_id": "ChIJeXIqY1hV24ARZjwO9fUHvgw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJeXIqY1hV24ARZjwO9fUHvgw",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-23): the listing shows its own website (ablonderplace.com). Skipped."
+  },
+  {
+   "id": 1185,
+   "name": "E T's Hair Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "27202 Base Line St",
+   "phone": "(909) 862-0485",
+   "rating": 4.6,
+   "reviews": 41,
+   "place_id": "ChIJad-mRi5Vw4ARwhGEcxLtioY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJad-mRi5Vw4ARwhGEcxLtioY",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "e-ts-hair-salon-highland",
+    "zip": "92346",
+    "short": "E T's Hair Salon",
+    "mark": "ET's",
+    "word": "E T's",
+    "kicker": "Hair salon · Base Line St, Highland",
+    "h1": [
+     "Ask for Leyna.",
+     "Cuts for the family."
+    ],
+    "lede": "A small hair salon on Base Line Street in Highland, open six days a week. Google reviewers mention haircuts and friendly staff most, and many have gone to Leyna for years. A reviewer says it takes cash only.",
+    "street": "27202 Base Line St",
+    "hours": [
+     "Closed",
+     "9:30 AM – 6:00 PM",
+     "9:30 AM – 6:00 PM",
+     "9:30 AM – 6:00 PM",
+     "9:30 AM – 6:00 PM",
+     "9:30 AM – 6:00 PM",
+     "10:00 AM – 5:00 PM"
+    ],
+    "svc_title": "Cuts, trims, brows.",
+    "services": [
+     [
+      "Haircuts",
+      "'Haircut' is the top review topic (6)."
+     ],
+     [
+      "Kids and men's cuts",
+      "Reviewers bring their sons and husbands."
+     ],
+     [
+      "Trims and blow-dry",
+      "A visitor got a trim with a blow-dry for volume."
+     ],
+     [
+      "Eyebrow waxing",
+      "A reviewer says she does his eyebrows too."
+     ]
+    ],
+    "photos": [
+     [
+      3993447,
+      "A stylist cutting hair with scissors and a comb"
+     ],
+     [
+      6135622,
+      "A technician shaping a client's eyebrows"
+     ]
+    ],
+    "quotes": [
+     [
+      "Gaby",
+      "Leyna is very good at her job"
+     ],
+     [
+      "Jordan",
+      "She is very kind and helped me out with my hair."
+     ],
+     [
+      "Brandon",
+      "making sure my hair is the way I like it."
+     ],
+     [
+      "Raul",
+      "Awesome, professional service and a low price for services!"
+     ],
+     [
+      "Angee",
+      "From the first day I came here I was treated like family"
+     ]
+    ],
+    "call_label": "Call the salon",
+    "about_label": "The salon",
+    "hours_note": "Hours as listed on Google. A reviewer says it takes cash only.",
+    "look": 206
+   },
+   "note": "Researched Dec 22 (CA-23) in the built-in browser: no website on the listing. Listed as Beauty salon, 27202 Base Line St. Tue–Sat 9:30–6, Sun 10–5, Mon closed. Topics haircut (6), friendly staff (5), cuts, hair styling, niceness (2 each). Reviewers name Leyna (Leyna Tran; one spells it Lena). A reviewer says it is cash only. Eyebrow waxing, beard trims, kids' cuts and a trim with blow-dry are mentioned. Built Dec 22 (CA-23)."
+  },
+  {
+   "id": 1186,
+   "name": "Alicia's Hair Design",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "27303 Base Line St",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 13,
+   "place_id": "ChIJSZPO-jFVw4AR5rF5Y99EW70",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSZPO-jFVw4AR5rF5Y99EW70",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1187,
+   "name": "Weave Pro Virgin Hair Boutique",
+   "category": "Hair extensions supplier",
+   "family": "hair",
+   "city": "Highland",
+   "address": "27212 Base Line St",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 118,
+   "place_id": "ChIJ5QvSRy5Vw4ARs_OEhWKAKmg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ5QvSRy5Vw4ARs_OEhWKAKmg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1188,
+   "name": "Pretty Hair & Co",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "27194 Base Line e",
+   "phone": "",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJ8TmTxt1Vw4ARhG0GoOwD5_4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ8TmTxt1Vw4ARhG0GoOwD5_4",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1189,
+   "name": "ABC Legacy Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "3694 E Highland Ave Ste 22",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 3,
+   "place_id": "ChIJE7YhVcFVw4ARvQU8ktHESp0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJE7YhVcFVw4ARvQU8ktHESp0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1190,
+   "name": "Threading by Neha at curiel hair salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "7197 Boulder Ave Unit 10",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 10,
+   "place_id": "ChIJGWICnMhVw4ARM5qXMhfWZaM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJGWICnMhVw4ARM5qXMhfWZaM",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1191,
+   "name": "Hortencia's Hair Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "25775 E Baseline St",
+   "phone": "",
+   "rating": 4.0,
+   "reviews": 92,
+   "place_id": "ChIJDz7SGMdUw4ARMTua19QL3rk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJDz7SGMdUw4ARMTua19QL3rk",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1192,
+   "name": "A&J’S BARBER&BEAUTY SALON",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "27880 Base Line St",
+   "phone": "",
+   "rating": 4.4,
+   "reviews": 7,
+   "place_id": "ChIJwSpnyOJVw4ARDmB5QDgY5yA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJwSpnyOJVw4ARDmB5QDgY5yA",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1193,
+   "name": "Aries Hair Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "25374 E Baseline St B",
+   "phone": "",
+   "rating": 4.1,
+   "reviews": 46,
+   "place_id": "ChIJ__-bIrxUw4ARnfd_Qtq5OVI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ__-bIrxUw4ARnfd_Qtq5OVI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1194,
+   "name": "Ashlee's Hair Extensions",
+   "category": "Hair extension technician",
+   "family": "hair",
+   "city": "Highland",
+   "address": "3909 Piedmont Dr",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 5,
+   "place_id": "ChIJPcLTHgNVw4ARXQElSQRxbOU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPcLTHgNVw4ARXQElSQRxbOU",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1195,
+   "name": "Joyful Hair And Beauty",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "San Bernardino",
+   "address": "25955 E 9th St",
+   "phone": "(909) 419-0165",
+   "rating": 4.3,
+   "reviews": 38,
+   "place_id": "ChIJ6UiXKs9Uw4AR9_1Giwguw0Q",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ6UiXKs9Uw4AR9_1Giwguw0Q",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "joyful-hair-and-beauty",
+    "zip": "92410",
+    "short": "Joyful Hair And Beauty",
+    "mark": "Joyful",
+    "word": "Joyful",
+    "kicker": "Hair salon · E 9th St, San Bernardino",
+    "h1": [
+     "Alba knows your cut.",
+     "Men, women and kids."
+    ],
+    "lede": "A neighbourhood beauty salon on East 9th Street, on the Highland side of San Bernardino. Google reviewers say Alba is fast, friendly and affordable, and some have followed her for almost 10 years.",
+    "street": "25955 E 9th St",
+    "hours": [
+     "9:30 AM – 6:30 PM",
+     "Closed",
+     "9:30 AM – 6:30 PM",
+     "9:30 AM – 6:30 PM",
+     "9:30 AM – 6:30 PM",
+     "9:00 AM – 6:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Haircuts, done right.",
+    "services": [
+     [
+      "Haircuts",
+      "'Haircuts' is the review topic."
+     ],
+     [
+      "Men and women",
+      "A reviewer calls it pampering for men and women."
+     ],
+     [
+      "Kids' cuts",
+      "A reviewer loves taking her son there."
+     ],
+     [
+      "Hair wash",
+      "A reviewer says she will wash your hair too."
+     ]
+    ],
+    "photos": [
+     [
+      3356170,
+      "A stylist cutting a client's long dark hair"
+     ],
+     [
+      7518730,
+      "A barber washing a client's hair at the shampoo bowl"
+     ]
+    ],
+    "quotes": [
+     [
+      "Sharon",
+      "Alba is wonderful. She is fast, friendly and affordable."
+     ],
+     [
+      "Cynthia",
+      "Very nice atmosphere, clean inside, excellent, friendly beauticians."
+     ],
+     [
+      "Jeremiah",
+      "I literally sit down and she knows how i want my hair."
+     ],
+     [
+      "Anthony",
+      "I've been getting my haircuts with Joyful since 2011"
+     ],
+     [
+      "Gabriela",
+      "They are really nice love taking my son there"
+     ]
+    ],
+    "call_label": "Call Alba",
+    "about_label": "The salon",
+    "hours_note": "Hours as listed on Google.",
+    "look": 207
+   },
+   "note": "Researched Dec 22 (CA-23) in the built-in browser: no website on the listing. Listed as Beauty salon, 25955 E 9th St, San Bernardino 92410 (Highland side; came up in the Highland search). Mon 9:30–6:30, Tue closed, Wed–Fri 9:30–6:30, Sat 9–6, Sun closed. Only topic chip: haircuts (2). Reviewers name Alba, who used to work at Mt Vernon and Highland; regulars since 2011 and 2014. 1-star: a bad hair appointment. Built Dec 22 (CA-23)."
+  },
+  {
+   "id": 1196,
+   "name": "Style Effects II",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "6818 N Palm Ave",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 7,
+   "place_id": "ChIJF6_FqyRVw4ARW9iqo3nN56w",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJF6_FqyRVw4ARW9iqo3nN56w",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1197,
+   "name": "Noelle African hair braiding",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Highland",
+   "address": "28743 Fox Tail Way",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 5,
+   "place_id": "ChIJb_2Am6Kr3IARjDkZ-lg8U6Y",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJb_2Am6Kr3IARjDkZ-lg8U6Y",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1198,
+   "name": "Five Star Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Loma Linda",
+   "address": "24565 Redlands Blvd Ste D",
+   "phone": "(909) 478-9222",
+   "rating": 4.3,
+   "reviews": 108,
+   "place_id": "ChIJ6QRnw4Gs3IARqVNBMQXP6sE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ6QRnw4Gs3IARqVNBMQXP6sE",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "five-star-auto-repair-loma-linda",
+    "zip": "92354",
+    "short": "Five Star Auto Repair",
+    "mark": "5★",
+    "word": "Five Star",
+    "kicker": "Auto repair · Redlands Blvd, Loma Linda",
+    "h1": [
+     "Ask for Henry.",
+     "Honest, polite staff."
+    ],
+    "lede": "An auto repair shop on Redlands Boulevard in Loma Linda, open six days a week. Google reviewers mention honest, polite staff most, and many have brought their cars to Henry and his crew for years.",
+    "street": "24565 Redlands Blvd, Ste D",
+    "hours": [
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 1:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Repairs, tune-ups, oil.",
+    "services": [
+     [
+      "Alternators and electrical",
+      "'Alternator replacement' comes up in 4 reviews."
+     ],
+     [
+      "Oil changes",
+      "A reviewer says it was quick and hassle-free."
+     ],
+     [
+      "Tune-ups and A/C",
+      "Reviewers mention a Tundra tune-up and an A/C repair."
+     ],
+     [
+      "Brakes and general repair",
+      "'Work quality' and 'great work' each come up in 4 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      5572275,
+      "A mechanic connecting jumper cables to a car battery"
+     ],
+     [
+      3757226,
+      "Close-up of an engine's belt and alternator"
+     ]
+    ],
+    "quotes": [
+     [
+      "Brittainy",
+      "They are honest only fix whats broke, and they do everything!"
+     ],
+     [
+      "Loren",
+      "Henry has always been an excellent mechanic."
+     ],
+     [
+      "Deborah",
+      "They are knowledgable, thorough and honest mechanics!"
+     ],
+     [
+      "Jessica",
+      "they have great customer service and prices are reasonable."
+     ],
+     [
+      "Nathaniel",
+      "the process was quick and hassle-free."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop",
+    "hours_note": "Hours as listed on Google.",
+    "look": 204
+   },
+   "note": "Researched Dec 22 (CA-23) in the built-in browser: no website on the listing. Auto repair shop, 24565 Redlands Blvd Ste D. Mon–Fri 9–6, Sat 9–1, Sun closed. Topics honest staff (6), polite staff (6), alternator replacement (4), work quality (4), honest mechanic (3), oil change (3). Reviewers name Henry and Ismael; several say AAA sent them. 1-stars: brake work followed by warning lights, an alternator job then a drive belt, a long Audi shifter repair (summer 2026). Built Dec 22 (CA-23)."
+  },
+  {
+   "id": 1199,
+   "name": "Import Automotive",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Loma Linda",
+   "address": "25151 Redlands Blvd",
+   "phone": "(909) 864-4701",
+   "rating": 4.3,
+   "reviews": 126,
+   "place_id": "ChIJIQyh-Xer3IARsWmWa_Was74",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJIQyh-Xer3IARsWmWa_Was74",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "import-automotive-loma-linda",
+    "zip": "92354",
+    "short": "Import Automotive",
+    "mark": "IA",
+    "word": "Import",
+    "kicker": "Auto repair · Redlands Blvd, Loma Linda",
+    "h1": [
+     "Kim takes the call.",
+     "20 years of regulars."
+    ],
+    "lede": "An auto repair shop on Redlands Boulevard in Loma Linda. 'Great work' is the top Google review topic, and reviewers say Kim, Mike and Grace explain the options and get cars in fast.",
+    "street": "25151 Redlands Blvd",
+    "hours": [
+     "Closed",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Call to ask",
+     "Call to ask",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Diagnose it, then fix it.",
+    "services": [
+     [
+      "Diagnostics",
+      "'Diagnostic' and 'good advice' are review topics."
+     ],
+     [
+      "General repair",
+      "'Great work' comes up in 12 Google reviews."
+     ],
+     [
+      "Batteries and starters",
+      "A BMW X5 owner came in for both."
+     ],
+     [
+      "Imports and late models",
+      "Reviewers bring Kias, a Mini, a Volvo and a BMW."
+     ]
+    ],
+    "photos": [
+     [
+      8985604,
+      "A mechanic inspecting a car raised on a lift"
+     ],
+     [
+      8985462,
+      "A mechanic in blue overalls at a garage workbench"
+     ]
+    ],
+    "quotes": [
+     [
+      "Alex",
+      "Kim is a dedicated problem solver."
+     ],
+     [
+      "Kaye",
+      "They actually listen to my issues"
+     ],
+     [
+      "Ryan",
+      "They explained everything so I knew what to expect."
+     ],
+     [
+      "Christopher",
+      "I've never seen a cleaner shop."
+     ],
+     [
+      "Melodie",
+      "Import Automotive got me in the next morning."
+     ]
+    ],
+    "call_label": "Call Kim",
+    "about_label": "The shop",
+    "hours_note": "Hours as listed on Google this week, when Thursday and Friday showed holiday closures. Call to ask about other days.",
+    "look": 203
+   },
+   "note": "Researched Dec 22 (CA-23) in the built-in browser: no website on the listing. Auto repair shop, 25151 Redlands Blvd. This holiday week the listing showed Tue–Wed 8–5, Thu–Fri closed (holiday hours), Sat–Mon closed; regular Thu/Fri hours not shown. Topics great work (12), trustworthy mechanic (3), workmanship (3), fairness (3), clean shop, diagnostic, guaranteed work (2 each). Reviewers name Kim, Mike and Grace; AAA referrals; customers of 20 years. 1-star: a $700 quote for 2 tires and a valve. Built Dec 22 (CA-23)."
+  },
+  {
+   "id": 1200,
+   "name": "Majesty Mobile Auto repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Loma Linda",
+   "address": "10960 Campus St",
+   "phone": "(909) 769-9444",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJS81MOk2r3IAR4x1f1tp6xas",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJS81MOk2r3IAR4x1f1tp6xas",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1201,
+   "name": "Samy's Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Loma Linda",
+   "address": "24732 Redlands Blvd",
+   "phone": "(818) 510-5654",
+   "rating": 3.0,
+   "reviews": 23,
+   "place_id": "ChIJ6V9EtkbPwoARNz-Hh8v93_I",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ6V9EtkbPwoARNz-Hh8v93_I",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1202,
+   "name": "Raf’s Automotive",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Loma Linda",
+   "address": "24561 Redlands Blvd",
+   "phone": "(909) 796-6767",
+   "rating": 4.6,
+   "reviews": 27,
+   "place_id": "ChIJOxtnw4Gs3IARj6wULWY35lc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJOxtnw4Gs3IARj6wULWY35lc",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "rafs-automotive-loma-linda",
+    "zip": "92354",
+    "short": "Raf's Automotive",
+    "mark": "Raf's",
+    "word": "Raf's",
+    "kicker": "Auto repair · Redlands Blvd, Loma Linda",
+    "h1": [
+     "Ask for Rafael.",
+     "Fair on pricing."
+    ],
+    "lede": "An auto repair shop on Redlands Boulevard in Loma Linda, open weekdays. Longtime customers knew it as Bob's Automotive, and they say Rafael kept the work just as good after he took over.",
+    "street": "24561 Redlands Blvd",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "Weekday repairs.",
+    "services": [
+     [
+      "Brakes",
+      "Reviewers came in for squeaking and worn brakes."
+     ],
+     [
+      "Oil changes",
+      "One reviewer walked in and was out in 30 minutes."
+     ],
+     [
+      "Engine mounts and exhaust",
+      "Reviewers mention an engine mount and a catalytic converter."
+     ],
+     [
+      "Tires and lug nuts",
+      "'Tire' comes up in 4 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      17574328,
+      "A mechanic working on a car's brakes"
+     ],
+     [
+      8985613,
+      "A mechanic checking the underside of a car"
+     ]
+    ],
+    "quotes": [
+     [
+      "Steve",
+      "He's fair on pricing. Excellent mechanic. Good guy."
+     ],
+     [
+      "Dan",
+      "Rafael is an honest, helpful mechanic."
+     ],
+     [
+      "Mark",
+      "Rafael is a master mechanic and can fix anything."
+     ],
+     [
+      "Gina",
+      "Fit me in. I was out of there in 30 minutes."
+     ],
+     [
+      "Jim",
+      "That's pretty darn honest"
+     ]
+    ],
+    "call_label": "Call Rafael",
+    "about_label": "The shop",
+    "hours_note": "Hours as listed on Google.",
+    "look": 205
+   },
+   "note": "Researched Dec 22 (CA-23) in the built-in browser: no website on the listing. Auto repair shop, 24561 Redlands Blvd (formerly Bob's Automotive; reviewers say Rafael is the new owner). Mon–Fri 8–5, Sat–Sun closed. Topics pricing (6), mechanic (4), tire (4), work (3), oil change (2). Next door to West Coast Smog. 1-star: an ignition switch job that replaced the wrong part. Built Dec 22 (CA-23)."
+  },
+  {
+   "id": 1203,
+   "name": "NightWingCuztomz",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Loma Linda",
+   "address": "24414 University Ave",
+   "phone": "(909) 449-7792",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJzw0QwaSt3IARALMeKEVlE-g",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJzw0QwaSt3IARALMeKEVlE-g",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1204,
+   "name": "Loma Linda Smog Check",
+   "category": "Smog inspection station",
+   "family": "auto",
+   "city": "Loma Linda",
+   "address": "25153 Redlands Blvd Ste C",
+   "phone": "(909) 478-3400",
+   "rating": 4.7,
+   "reviews": 114,
+   "place_id": "ChIJo4OK_ner3IARxD2bqN3XstU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJo4OK_ner3IARxD2bqN3XstU",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "loma-linda-smog-check",
+    "zip": "92354",
+    "short": "Loma Linda Smog Check",
+    "mark": "LLSC",
+    "word": "Smog",
+    "kicker": "Smog checks · Redlands Blvd, Loma Linda",
+    "h1": [
+     "Smog check,",
+     "couch while you wait."
+    ],
+    "lede": "A smog inspection station on Redlands Boulevard in Loma Linda, open six days a week. 'Friendly staff' comes up in 13 Google reviews, and several reviewers say they were in and out in under 30 minutes.",
+    "street": "25153 Redlands Blvd, Ste C",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 3:00 PM",
+     "Closed"
+    ],
+    "svc_title": "One job, done quick.",
+    "services": [
+     [
+      "Smog checks",
+      "'Smog check' comes up in 9 Google reviews."
+     ],
+     [
+      "STAR station",
+      "'STAR certified' is a review topic."
+     ],
+     [
+      "Results sent to the DMV",
+      "A reviewer says the result went straight to the DMV."
+     ],
+     [
+      "Waiting area",
+      "Reviewers mention couches to sit on while they wait."
+     ]
+    ],
+    "photos": [
+     [
+      8985911,
+      "An emissions-testing hose beside a car in a shop"
+     ],
+     [
+      8986172,
+      "A car with its hood open during an inspection"
+     ]
+    ],
+    "quotes": [
+     [
+      "Jacob",
+      "Customer service is outstanding and prices are the best in town."
+     ],
+     [
+      "Lily",
+      "There were couches to sit on while we waited"
+     ],
+     [
+      "Susan",
+      "Test result was sent directly to DMV."
+     ],
+     [
+      "Jeremy",
+      "Quick, chill, straightforward."
+     ],
+     [
+      "Abdur",
+      "Very polite owner. Highly recommend for smog check."
+     ]
+    ],
+    "call_label": "Call before you come",
+    "about_label": "The station",
+    "hours_note": "Hours as listed on Google.",
+    "look": 202
+   },
+   "note": "Researched Dec 22 (CA-23) in the built-in browser: no website on the listing. Smog inspection station, 25153 Redlands Blvd Ste C (same building as Loma Linda Tire shop, Ste A). Mon–Fri 8–5, Sat 8–3, Sun closed. Topics friendly staff (13), smog check (9), star (5), wait time (3), speed (3), STAR certified (2), waiting area (2). Reviewers quote $40–45 prices (not on the page). 1-star: 'incompetent' with no detail. Built Dec 22 (CA-23)."
+  },
+  {
+   "id": 1205,
+   "name": "Loma Linda Tire shop",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Loma Linda",
+   "address": "25153 Redlands Blvd Ste A",
+   "phone": "(909) 810-0578",
+   "rating": 4.4,
+   "reviews": 252,
+   "place_id": "ChIJo4OK_ner3IARyxXV3y6Qd2w",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJo4OK_ner3IARyxXV3y6Qd2w",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "loma-linda-tire-shop",
+    "zip": "92354",
+    "short": "Loma Linda Tire shop",
+    "mark": "LLT",
+    "word": "Tires",
+    "kicker": "New and used tires · Redlands Blvd, Loma Linda",
+    "h1": [
+     "Used or new,",
+     "open seven days."
+    ],
+    "lede": "A tire shop on Redlands Boulevard in Loma Linda, open every day of the week. Google reviewers mention used tires, new tires and kind staff most, and one was patched and back on the road in 15 to 20 minutes.",
+    "street": "25153 Redlands Blvd, Ste A",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 4:30 PM",
+     "9:00 AM – 4:45 PM"
+    ],
+    "svc_title": "Tires, every day.",
+    "services": [
+     [
+      "Used tires",
+      "The top review topic (12)."
+     ],
+     [
+      "New tires",
+      "'New tires' comes up in 10 Google reviews."
+     ],
+     [
+      "Patches and flats",
+      "'Tire patch' and 'tire air' each come up in 3 reviews."
+     ],
+     [
+      "Tire changes",
+      "'Tire change' comes up in 6 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      33653903,
+      "A stack of used tires"
+     ],
+     [
+      5640691,
+      "A tire pressure gauge in hand"
+     ]
+    ],
+    "quotes": [
+     [
+      "Gerald",
+      "Friendly staff, good service."
+     ],
+     [
+      "Damian",
+      "They are very nice, professional, honest"
+     ],
+     [
+      "Dana",
+      "Frankie was very nice"
+     ],
+     [
+      "Samantha",
+      "good service and deal on used tires(:"
+     ],
+     [
+      "Alex",
+      "Great service great price!!"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop",
+    "hours_note": "Hours as listed on Google.",
+    "look": 201
+   },
+   "note": "Researched Dec 22 (CA-23) in the built-in browser: no website on the listing. Tire shop, 25153 Redlands Blvd Ste A (same building as Loma Linda Smog Check). Mon–Fri 8–6, Sat 8–4:30, Sun 9–4:45. Topics used tires (12), new tires (10), kind staff (8), tire change (6), tire quality (4), honest (3), patch (3), air (3). Reviewers name Frankie and Jason. 1-stars: a used tire that turned out bald, an $80 mount quote; a 2-star says a patched tire was overfilled. Built Dec 22 (CA-23)."
+  },
+  {
+   "id": 1206,
+   "name": "Liberty auto glass",
+   "category": "Auto glass shop",
+   "family": "auto",
+   "city": "Loma Linda",
+   "address": "24565 Redlands Blvd",
+   "phone": "(909) 799-5500",
+   "rating": 5.0,
+   "reviews": 181,
+   "place_id": "ChIJJbt86Hit3IARHHugIUU6bWc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJbt86Hit3IARHHugIUU6bWc",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "liberty-auto-glass-loma-linda",
+    "zip": "92354",
+    "short": "Liberty Auto Glass",
+    "mark": "LAG",
+    "word": "Liberty",
+    "kicker": "Auto glass · Redlands Blvd, Loma Linda",
+    "h1": [
+     "Cracked windshield?",
+     "Often fixed same day."
+    ],
+    "lede": "An auto glass shop on Redlands Boulevard in Loma Linda, rated 5.0 from 181 Google reviews. Windshield replacement is the top review topic, and reviewers say the owner orders the glass for their car before they arrive.",
+    "street": "24565 Redlands Blvd",
+    "hours": [
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 3:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Glass, start to finish.",
+    "services": [
+     [
+      "Windshield replacement",
+      "The top review topic (21)."
+     ],
+     [
+      "Side and back windows",
+      "A reviewer had two windows fixed after a break-in."
+     ],
+     [
+      "Window regulators",
+      "A reviewer came in for a window regulator."
+     ],
+     [
+      "Seals and moldings",
+      "A reviewer needed new rubber around the windshield."
+     ]
+    ],
+    "photos": [
+     [
+      11950155,
+      "A technician applying adhesive along a windshield frame"
+     ],
+     [
+      11950157,
+      "Sealant going on around a car windshield"
+     ]
+    ],
+    "quotes": [
+     [
+      "Richard",
+      "These guys know exactly what to do."
+     ],
+     [
+      "Heriberto",
+      "Fair prices and great Service. Will visit again."
+     ],
+     [
+      "Atlas",
+      "Pricing and customer service were amazing."
+     ],
+     [
+      "Loren",
+      "He did an excellent job installing it"
+     ],
+     [
+      "Jerry",
+      "Highly recomend!"
+     ]
+    ],
+    "call_label": "Call for a quote",
+    "about_label": "The shop",
+    "hours_note": "Hours as listed on Google.",
+    "look": 200
+   },
+   "note": "Researched Dec 22 (CA-23) in the built-in browser: no website on the listing. Auto glass shop, 24565 Redlands Blvd (Five Star Auto Repair is Ste D at the same address). Mon–Fri 9–5, Sat 9–3, Sun closed. Rated 5.0 from 181. Topics windshield replacement (21), auto glass repair (11), quality work (5), cleanliness (4), fairness (4), glass cleaning (3). Reviewers name Akram; one says the owner also has a shop in Fontana. Same-day jobs and pre-ordered glass mentioned. Built Dec 22 (CA-23)."
+  },
+  {
+   "id": 1207,
+   "name": "Gto's Tire Service",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Loma Linda",
+   "address": "25473 Redlands Blvd",
+   "phone": "(909) 799-8600",
+   "rating": 5.0,
+   "reviews": 3,
+   "place_id": "ChIJ8XJsFZ6r3IARngxcSZWTrfA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ8XJsFZ6r3IARngxcSZWTrfA",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1208,
+   "name": "JDS Auto body Restoration",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "Loma Linda",
+   "address": "10692 Poplar St",
+   "phone": "(909) 953-5408",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJRbK1dLqr3IARxdo5yfdM_bM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJRbK1dLqr3IARxdo5yfdM_bM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1209,
+   "name": "Island Auto Parts Low Mileage Used Japanese Engines & Transmissions",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Loma Linda",
+   "address": "24732 Redlands Blvd",
+   "phone": "(909) 693-6005",
+   "rating": 4.1,
+   "reviews": 76,
+   "place_id": "ChIJM9jWUH6r3IARgYY4pvLjyPw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJM9jWUH6r3IARgYY4pvLjyPw",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1210,
+   "name": "Loma Linda Oil",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Loma Linda",
+   "address": "1880 Mountain View Ave",
+   "phone": "(909) 796-1122",
+   "rating": 4.3,
+   "reviews": 109,
+   "place_id": "ChIJwUmZLnWr3IARkZDIyYl4NjU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJwUmZLnWr3IARkZDIyYl4NjU",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-23): the listing is a Gas station (1880 Mountain View Ave), not a repair shop. Skipped."
+  },
+  {
+   "id": 1211,
+   "name": "Lindas Tires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Loma Linda",
+   "address": "25449 Redlands Blvd Ste 112",
+   "phone": "(909) 253-1300",
+   "rating": 5.0,
+   "reviews": 32,
+   "place_id": "ChIJQYK_L-yr3IARJ_Y8NFpAMZA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJQYK_L-yr3IARJ_Y8NFpAMZA",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-23): the listing shows its own website (lindastires.com). Skipped."
+  },
+  {
+   "id": 1212,
+   "name": "Servitires",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Loma Linda",
+   "address": "25473 Redlands Blvd",
+   "phone": "(909) 478-0123",
+   "rating": 4.3,
+   "reviews": 3,
+   "place_id": "ChIJQaxgP56r3IAR_8ORh-nU8F8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJQaxgP56r3IAR_8ORh-nU8F8",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1213,
+   "name": "Star Smog Pros Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Loma Linda",
+   "address": "24927 Redlands Blvd",
+   "phone": "(909) 478-9555",
+   "rating": 4.8,
+   "reviews": 442,
+   "place_id": "ChIJufsrJk6q3IARQfzZazuGB3c",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJufsrJk6q3IARQfzZazuGB3c",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-23): the listing shows its own website (starsmogprosautorepair.com). Skipped."
   }
  ]
 }

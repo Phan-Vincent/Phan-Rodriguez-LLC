@@ -86,12 +86,12 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] bakery in Highland, CA
 - [x] barber shop in Highland, CA
 - [x] nail salon in Highland, CA
-- [ ] hair salon in Highland, CA
+- [x] hair salon in Highland, CA
 
 ## Loma Linda
-- [ ] auto repair in Loma Linda, CA
-- [ ] auto body shop in Loma Linda, CA
-- [ ] tire shop in Loma Linda, CA
+- [x] auto repair in Loma Linda, CA
+- [x] auto body shop in Loma Linda, CA
+- [x] tire shop in Loma Linda, CA
 - [ ] landscaping in Loma Linda, CA
 - [ ] handyman in Loma Linda, CA
 - [ ] plumber in Loma Linda, CA
