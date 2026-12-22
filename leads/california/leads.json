@@ -28585,6 +28585,1495 @@
    "priority": "Medium",
    "status": "new",
    "added": "2026-12-21"
+  },
+  {
+   "id": 1067,
+   "name": "Rooted Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "421 W Redlands Blvd",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 92,
+   "place_id": "ChIJJWRI4jur3IARm2m5g4AX1nU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJWRI4jur3IARm2m5g4AX1nU",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1068,
+   "name": "Bombshell Beauty Lounge",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "1436 Industrial Park Ave #20",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 32,
+   "place_id": "ChIJ4exV3Vqr3IAR5zOgDNX6-ZM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ4exV3Vqr3IAR5zOgDNX6-ZM",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1069,
+   "name": "Hot Locks Salon and Day Spa",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "218 Orange St",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 56,
+   "place_id": "ChIJT2TfHQ2q3IAR1S_0ltGcic0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJT2TfHQ2q3IAR1S_0ltGcic0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1070,
+   "name": "Shear Perfection Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "430 E State St",
+   "phone": "",
+   "rating": 4.3,
+   "reviews": 83,
+   "place_id": "ChIJH3HRxQuq3IARrPaMb6wh6dM",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJH3HRxQuq3IARrPaMb6wh6dM",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1071,
+   "name": "Evans and Co. Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "308 W State St #3A",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 86,
+   "place_id": "ChIJn9qMqA6q3IARGKxQuNNIjAI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJn9qMqA6q3IARGKxQuNNIjAI",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1072,
+   "name": "HM SALON",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "104 E State St Ste Q",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 94,
+   "place_id": "ChIJqz487a-r3IAR6t-Fv7a94pY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJqz487a-r3IAR6t-Fv7a94pY",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1073,
+   "name": "Tangles Hair Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "1150 Brookside Ave Ste n",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 39,
+   "place_id": "ChIJNbrS7T2q3IARwrKeRXD0a7A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJNbrS7T2q3IARwrKeRXD0a7A",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1074,
+   "name": "Harlo & State Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "6 E State St",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 36,
+   "place_id": "ChIJtXhRTQyq3IAREo7NE6QeLEk",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJtXhRTQyq3IAREo7NE6QeLEk",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1075,
+   "name": "Palazzo Salon",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "308 W State St #4B",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 30,
+   "place_id": "ChIJkYzumhKq3IARY4r792Ro50A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJkYzumhKq3IARY4r792Ro50A",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1076,
+   "name": "The Rose of Sharon AVEDA salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "16 E Vine St",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 55,
+   "place_id": "ChIJIXCW_Ayq3IARb__Aa4X_H8I",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJIXCW_Ayq3IARb__Aa4X_H8I",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1077,
+   "name": "Salon Shags",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "330 N 6th St",
+   "phone": "",
+   "rating": 4.8,
+   "reviews": 17,
+   "place_id": "ChIJExoAnQyq3IARsauI7TyalG0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJExoAnQyq3IARsauI7TyalG0",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1078,
+   "name": "Seasons Salon Spa",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "1235 Indiana Ct #106",
+   "phone": "",
+   "rating": 4.6,
+   "reviews": 38,
+   "place_id": "ChIJgZfNLVqq3IAR1_8o01Hwk_4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJgZfNLVqq3IAR1_8o01Hwk_4",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1079,
+   "name": "Elsewhere Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "431 E State St",
+   "phone": "",
+   "rating": 4.7,
+   "reviews": 36,
+   "place_id": "ChIJXfR7xguq3IARGGA27zS2xk0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXfR7xguq3IARGGA27zS2xk0",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1080,
+   "name": "Redlands Beauty Room",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "104 E State St T",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 27,
+   "place_id": "ChIJX-3pwYKr3IARV5mTOOTtIu8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJX-3pwYKr3IARV5mTOOTtIu8",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1081,
+   "name": "Hair by Rosa Stacey O",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "104 E State St",
+   "phone": "",
+   "rating": 4.9,
+   "reviews": 28,
+   "place_id": "ChIJ4REofeQD24ARo6jBo99_STg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ4REofeQD24ARo6jBo99_STg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1082,
+   "name": "Capture Your Beauty Redlands",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "9950 Alabama St studio 4",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 9,
+   "place_id": "ChIJaU2f24ar3IARBWFy1268CIw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJaU2f24ar3IARBWFy1268CIw",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1083,
+   "name": "Alexis Victoria Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "1455 Ford St",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 21,
+   "place_id": "ChIJiZ0_Swyq3IAR3NwhZifdn3A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJiZ0_Swyq3IAR3NwhZifdn3A",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1084,
+   "name": "Baby Angel Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "555 W Redlands Blvd Unit B",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 18,
+   "place_id": "ChIJqZspj8Or3IARflAuj2cEcws",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJqZspj8Or3IARflAuj2cEcws",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1085,
+   "name": "House of Saints Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "147 E Vine St #65",
+   "phone": "",
+   "rating": 4.2,
+   "reviews": 19,
+   "place_id": "ChIJnRt8Qwyq3IAR3f52m1JI1eg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJnRt8Qwyq3IAR3f52m1JI1eg",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1086,
+   "name": "Salon 413 Hair Studio",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "308 W State St #2a",
+   "phone": "",
+   "rating": 4.5,
+   "reviews": 21,
+   "place_id": "ChIJbYCaRQSr3IARfuClYmpyOvQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbYCaRQSr3IARfuClYmpyOvQ",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1087,
+   "name": "The Last Tangle Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "414 Tennessee St Ste S",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 21,
+   "place_id": "ChIJo3jqq0Gq3IARbIHCQhVppRg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJo3jqq0Gq3IARbIHCQhVppRg",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1088,
+   "name": "Hair by Zamy Cisneros",
+   "category": "Hairdresser",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "147 E Vine St Ste 35",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 30,
+   "place_id": "ChIJsySIM-6r3IARssJLs0XJR0E",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJsySIM-6r3IARssJLs0XJR0E",
+   "priority": "High",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1089,
+   "name": "The loft hair studio",
+   "category": "Beauty salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "101 S 6th St",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 8,
+   "place_id": "ChIJJ-O2z42r3IARxM4_9WNreoo",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJ-O2z42r3IARxM4_9WNreoo",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1090,
+   "name": "Sabrina Marie @ August Salon",
+   "category": "Hairdresser",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "461 Tennessee St # M",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 7,
+   "place_id": "ChIJF6Z16per3IARyAgy7HwvJLc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJF6Z16per3IARyAgy7HwvJLc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1091,
+   "name": "Couture Salon",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "535 W State St Ste d",
+   "phone": "",
+   "rating": 3.7,
+   "reviews": 68,
+   "place_id": "ChIJi9gdGhOq3IARo-ysMZu2Hqs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJi9gdGhOq3IARo-ysMZu2Hqs",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1092,
+   "name": "Hair by Susie Carranza",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "9950 Alabama St Studio #29",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 13,
+   "place_id": "ChIJJ35ReDer3IARLWSlhX7UEXs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJJ35ReDer3IARLWSlhX7UEXs",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1093,
+   "name": "Jade Beauty Lounge",
+   "category": "Hair salon",
+   "family": "hair",
+   "city": "Redlands",
+   "address": "308 W State St #3A",
+   "phone": "",
+   "rating": 5.0,
+   "reviews": 11,
+   "place_id": "ChIJmacUFluq3IARBlaklbpTQ14",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJmacUFluq3IARBlaklbpTQ14",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1094,
+   "name": "A1 Auto Repair & Smog",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Highland",
+   "address": "27627 Base Line St",
+   "phone": "(909) 907-5626",
+   "rating": 4.6,
+   "reviews": 103,
+   "place_id": "ChIJnb18ETRVw4ARh0gGstvWCRc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJnb18ETRVw4ARh0gGstvWCRc",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "a1-auto-repair-smog-highland",
+    "short": "A1 Auto Repair & Smog",
+    "mark": "A1 Auto",
+    "word": "A1 Auto",
+    "kicker": "Auto repair & smog · Base Line St, Highland",
+    "h1": [
+     "Smog, oil, brakes.",
+     "Plus a free car wash."
+    ],
+    "lede": "An auto repair and smog shop on Base Line Street in Highland, rated 4.6 on Google. Reviewers name Andy, say the prices are fair and quoted up front, and 'free car wash' comes up in 11 reviews.",
+    "street": "27627 Base Line St",
+    "zip": "92346",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Call to check",
+     "8:00 AM – 1:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google. Google shows holiday hours for Christmas Day, so call to check Fridays this week.",
+    "svc_title": "Everyday car care.",
+    "services": [
+     [
+      "Smog checks",
+      "'Smog check' comes up in Google reviews of the shop."
+     ],
+     [
+      "Oil changes",
+      "Mentioned in 6 Google reviews; a reviewer had one done right away."
+     ],
+     [
+      "Brake repair",
+      "A reviewer had brakes fixed the same day."
+     ],
+     [
+      "Routine maintenance",
+      "Reviewers bring cars in for maintenance and transmission fluid service."
+     ]
+    ],
+    "photos": [
+     [
+      4870724,
+      "Soap suds on a black car door during a wash"
+     ],
+     [
+      4895412,
+      "A hand checking an oil dipstick in an engine bay"
+     ]
+    ],
+    "quotes": [
+     [
+      "Anthony",
+      "Andy is a good guy and a great mechanic."
+     ],
+     [
+      "Edwin",
+      "Andy quoted me a very reasonable price and stuck to it."
+     ],
+     [
+      "Laura",
+      "He is upfront about cost and what needs to be done."
+     ],
+     [
+      "Lil",
+      "They are so nice and so friendly here."
+     ],
+     [
+      "Candice",
+      "He is my trusted mechanic"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 169
+   },
+   "note": "Researched Dec 22 (CA-19): no website on the listing. Auto repair shop. Topics friendly staff (24), free car wash (11), oil change (6), smog check (3), no upselling (3), brake repair (2). Reviewers name Andy. One 1-star (a tire bead job, rude service; the reviewer calls it San Bernardino). Friday Dec 25 showed holiday hours (closed)."
+  },
+  {
+   "id": 1095,
+   "name": "JC's Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Highland",
+   "address": "26670 3rd St",
+   "phone": "(909) 425-5621",
+   "rating": 4.5,
+   "reviews": 47,
+   "place_id": "ChIJT5kqHeWr3IAR6o8HTrVoyQE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJT5kqHeWr3IAR6o8HTrVoyQE",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "jcs-auto-repair-highland",
+    "short": "JC's Auto Repair",
+    "mark": "JC's",
+    "word": "JC's",
+    "kicker": "Auto repair · 3rd St, Highland",
+    "h1": [
+     "Johnny's shop,",
+     "honest for 18 years."
+    ],
+    "lede": "A family-owned auto repair shop on 3rd Street in Highland. Google reviewers name Johnny, come back for 15 and 18 years, and mention smog checks, flat tires and repairs other shops turned down.",
+    "street": "26670 3rd St",
+    "zip": "92346",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "9:00 AM – 4:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Repairs, smog, tires.",
+    "services": [
+     [
+      "Smog checks",
+      "'Smog test' comes up in 4 Google reviews, including checks for registration."
+     ],
+     [
+      "Flat tires",
+      "A reviewer got a flat fixed on the way to work."
+     ],
+     [
+      "Repairs and diagnostics",
+      "Reviewers say every step is explained, even on an Alfa Romeo."
+     ],
+     [
+      "Honest advice",
+      "'Honesty' and 'honest techs' each come up in 4 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      34357282,
+      "A tread depth gauge on a car tire"
+     ],
+     [
+      6870298,
+      "A mechanic examining a car engine"
+     ]
+    ],
+    "quotes": [
+     [
+      "Dimitry",
+      "Great shop, very honest and concise."
+     ],
+     [
+      "Rhonda",
+      "Johnny makes you feel like you're his only customer."
+     ],
+     [
+      "Emilio",
+      "His prices are fair and he is very, very knowledgeable."
+     ],
+     [
+      "Kelly",
+      "They have always been great with my smog checks for registration."
+     ],
+     [
+      "Ozzie",
+      "Hands Down my go-to for automotive repairs."
+     ]
+    ],
+    "call_label": "Call JC's",
+    "look": 170
+   },
+   "note": "Researched Dec 22 (CA-19): no website on the listing. Auto repair shop. Topics friendly staff (17), smog test (4), honest techs (4), honesty (4), tires (3). Reviewers name Johnny (JC) and call it family owned. Two 1-star reviews (a smog test run with the engine light on, a costly repair)."
+  },
+  {
+   "id": 1096,
+   "name": "Alvarez Auto Services & Tires",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Highland",
+   "address": "26856 Base Line St SPC 4A",
+   "phone": "(909) 862-4832",
+   "rating": 4.1,
+   "reviews": 72,
+   "place_id": "ChIJv11KZihVw4ARPGNbxdHNbm4",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJv11KZihVw4ARPGNbxdHNbm4",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1097,
+   "name": "Locky's Service Garage",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Highland",
+   "address": "26578 5th St",
+   "phone": "(909) 862-3940",
+   "rating": 4.6,
+   "reviews": 35,
+   "place_id": "ChIJSSbJpyur3IAR1s2pRtPau_8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSSbJpyur3IAR1s2pRtPau_8",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "lockys-service-garage",
+    "short": "Locky's Service Garage",
+    "mark": "Locky's",
+    "word": "Locky's",
+    "kicker": "Auto repair · 5th St, Highland",
+    "h1": [
+     "Locky's garage,",
+     "20 years of regulars."
+    ],
+    "lede": "A small auto repair garage on 5th Street in Highland, open weekdays. Google reviewers name Locky, say families have come here for 15 to 20 years, and call him honest, fast and good at explaining the work.",
+    "street": "26578 5th St",
+    "zip": "92346",
+    "hours": [
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "An old-school garage.",
+    "services": [
+     [
+      "General repairs",
+      "Reviewers say Locky keeps their cars running great."
+     ],
+     [
+      "Engine rebuilds",
+      "A reviewer had an engine completely rebuilt at a reasonable price."
+     ],
+     [
+      "Straight answers",
+      "Reviewers say he explains what needs doing, in detail."
+     ],
+     [
+      "Quick help",
+      "A reviewer stopped by for tire air and wasn't charged."
+     ]
+    ],
+    "photos": [
+     [
+      41080760,
+      "An experienced mechanic in a cluttered workshop"
+     ],
+     [
+      4116203,
+      "A car engine suspended in a workshop"
+     ]
+    ],
+    "quotes": [
+     [
+      "Zetha",
+      "my family has been going here for over 20 years, great work fair prices!"
+     ],
+     [
+      "Neyda",
+      "Amazing mechanic! Very honest and hard working."
+     ],
+     [
+      "Valerie",
+      "Good at explaining what needs to be done and in detail."
+     ],
+     [
+      "Olyviane",
+      "He won’t ever try to upcharge you."
+     ],
+     [
+      "missy",
+      "He completely rebuilt my engine and at a reasonable price ."
+     ]
+    ],
+    "call_label": "Call Locky's",
+    "look": 171
+   },
+   "note": "Researched Dec 22 (CA-19): no website on the listing. Auto repair shop. Topics honesty (4), work (2), mechanic (2). Reviewers name Locky; families have come for 15–20+ years; one engine rebuild. One 1-star (3+ hours, no fix, no charge). Weekdays only."
+  },
+  {
+   "id": 1098,
+   "name": "All Stars Auto Care Services",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Highland",
+   "address": "27236 3rd St Bldg C",
+   "phone": "(909) 864-3776",
+   "rating": 4.7,
+   "reviews": 33,
+   "place_id": "ChIJs69cMdCq3IARUZbvZtiybMs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJs69cMdCq3IARUZbvZtiybMs",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "all-stars-auto-care",
+    "short": "All Stars Auto Care",
+    "mark": "All Stars",
+    "word": "All Stars",
+    "kicker": "Auto repair · 3rd St, Highland",
+    "h1": [
+     "Ali's regulars",
+     "go back 25 years."
+    ],
+    "lede": "An auto repair shop on 3rd Street in Highland, rated 4.7 on Google. Reviewers name the owner, Ali, have trusted him for 10 to 25 years, and mention engine rebuilds, smog trouble codes, brakes, oil changes and A/C.",
+    "street": "27236 3rd St Bldg C",
+    "zip": "92346",
+    "hours": null,
+    "hours_note": "No hours are listed on Google. Call to ask.",
+    "svc_title": "One honest mechanic.",
+    "services": [
+     [
+      "Engine rebuilds",
+      "A reviewer had a 1998 Subaru engine rebuilt instead of replacing the car."
+     ],
+     [
+      "Smog trouble codes",
+      "A reviewer brought in a car with codes before a smog check."
+     ],
+     [
+      "Brakes and oil changes",
+      "Named by reviewers among the repairs they bring here."
+     ],
+     [
+      "Air conditioning",
+      "A reviewer lists A/C work with the family's other maintenance."
+     ]
+    ],
+    "photos": [
+     [
+      29226626,
+      "A camshaft inside an engine block"
+     ],
+     [
+      8985968,
+      "A car engine in an auto repair shop"
+     ]
+    ],
+    "quotes": [
+     [
+      "Jeremy",
+      "By far and away the most honest mechanic you will ever meet!"
+     ],
+     [
+      "Gina",
+      "he really knows his stuff."
+     ],
+     [
+      "Alan",
+      "These guys are honest and know what they are doing."
+     ],
+     [
+      "Melinda",
+      "Fair prices too, and HONEST!"
+     ],
+     [
+      "Tina",
+      "Definitely 5 Stars for All Stars!"
+     ]
+    ],
+    "call_label": "Call Ali's shop",
+    "look": 172
+   },
+   "note": "Researched Dec 22 (CA-19): no website on the listing. Auto repair shop. Lists no hours. Topics mechanic (7), value (3), long-term customer (2), honest (2). Reviewers name Ali (owner), customers of 10–25 years; engine rebuild, smog codes, brakes, oil, A/C. One 1-star ($60 quote for a plate-light bulb). Shares 27236 3rd St with Gma General Collision (Ste A)."
+  },
+  {
+   "id": 1099,
+   "name": "Advanced Car Care",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Highland",
+   "address": "27213 E 5th St",
+   "phone": "(909) 862-2938",
+   "rating": 5.0,
+   "reviews": 20,
+   "place_id": "ChIJN370mNGq3IARKIB0aZYP_NA",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJN370mNGq3IARKIB0aZYP_NA",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "advanced-car-care-highland",
+    "short": "Advanced Car Care",
+    "mark": "Advanced",
+    "word": "Advanced",
+    "kicker": "Auto repair · E 5th St, Highland",
+    "h1": [
+     "Ask for Jerry.",
+     "Found, fixed, explained."
+    ],
+    "lede": "A small auto repair shop on East 5th Street in Highland, rated 5.0 on Google. Reviewers name Jerry, the owner, and mention careful diagnostics, shocks, squeaks and noises found, and fair prices.",
+    "street": "27213 E 5th St",
+    "zip": "92346",
+    "hours": [
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "8:00 AM – 5:30 PM",
+     "Closed",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Small shop, careful work.",
+    "services": [
+     [
+      "Diagnostics",
+      "A reviewer says Jerry was very thorough in finding the problem."
+     ],
+     [
+      "Shocks and suspension",
+      "A reviewer's squeak turned out to be shocks; he replaced them."
+     ],
+     [
+      "General repairs",
+      "Reviewers say he explains what was wrong before the work."
+     ],
+     [
+      "Fair prices",
+      "Reviewers call the rates very reasonable."
+     ]
+    ],
+    "photos": [
+     [
+      14136805,
+      "A vehicle's shock absorber and spring"
+     ],
+     [
+      16303691,
+      "A smartphone showing car diagnostic data"
+     ]
+    ],
+    "quotes": [
+     [
+      "Kris",
+      "Jerry does great work at a good price"
+     ],
+     [
+      "Kay",
+      "Jerry was very thorough in his diagnostics"
+     ],
+     [
+      "Gloria",
+      "Jerry fixed my car and explain what was wrong"
+     ],
+     [
+      "Jynx",
+      "Great little auto shop"
+     ],
+     [
+      "Scott",
+      "Good and honest service! Recommend them highly!"
+     ]
+    ],
+    "call_label": "Call Jerry",
+    "look": 173
+   },
+   "note": "Researched Dec 22 (CA-19): no website on the listing. Auto repair shop, rated 5.0 (20). Topics car care (2). Reviewers name Jerry (owner operator); a reviewer says he no longer advertises. One review names Steve and Ryan and calls it 'Advance Auto Shop' (left off). Weekdays only."
+  },
+  {
+   "id": 1100,
+   "name": "Ray's Auto Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Highland",
+   "address": "27437 5th St",
+   "phone": "(909) 907-5383",
+   "rating": 4.3,
+   "reviews": 14,
+   "place_id": "ChIJF_4Gnher3IARia0UNiNltfY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJF_4Gnher3IARia0UNiNltfY",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1101,
+   "name": "Jay's Auto Body & Repair",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "Highland",
+   "address": "27200 E 3rd St",
+   "phone": "(909) 401-1919",
+   "rating": 4.8,
+   "reviews": 26,
+   "place_id": "ChIJ21i8Waes3IARBh_TKfmaIlg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ21i8Waes3IARBh_TKfmaIlg",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "jays-auto-body-repair",
+    "short": "Jay's Auto Body & Repair",
+    "mark": "Jay's",
+    "word": "Jay's",
+    "kicker": "Auto body & repair · E 3rd St, Highland",
+    "h1": [
+     "Bumpers, paint,",
+     "colors that match."
+    ],
+    "lede": "An auto body shop on East 3rd Street in Highland, rated 4.8 on Google. Reviewers name Jay, the owner, and mention accident repairs, bumper replacements, paint matching and updates while the car is in.",
+    "street": "27200 E 3rd St",
+    "zip": "92346",
+    "hours": [
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 2:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "find": "The entrance is around the back of the building.",
+    "svc_title": "Body work, done right.",
+    "services": [
+     [
+      "Collision repair",
+      "Reviewers dropped cars off the same day after accidents, one through insurance."
+     ],
+     [
+      "Paint matching",
+      "'Color matching' comes up in 4 Google reviews."
+     ],
+     [
+      "Bumpers",
+      "A reviewer had a front bumper replaced and painted."
+     ],
+     [
+      "Aftermarket parts",
+      "A reviewer had a chrome delete installed on the front end."
+     ]
+    ],
+    "photos": [
+     [
+      10747780,
+      "A damaged red car with a scratched panel"
+     ],
+     [
+      5233258,
+      "A mechanic polishing a car with an electric polisher"
+     ]
+    ],
+    "quotes": [
+     [
+      "Eazy-E",
+      "Very good communication and great work."
+     ],
+     [
+      "Mute",
+      "Amazing body/paint work."
+     ],
+     [
+      "Robert",
+      "Made my car looking brand new."
+     ],
+     [
+      "Delilah",
+      "Does great job and good on price"
+     ],
+     [
+      "Ron",
+      "Jay is friendly, fair, knowledgeable, and does a fantastic job."
+     ]
+    ],
+    "call_label": "Call Jay's",
+    "look": 174
+   },
+   "note": "Researched Dec 22 (CA-19): no website on the listing. Auto body shop. Topics car repair (6), quality of work (5), color matching (4), affordable (3), communication (2), body work (2). Reviewers name Jay (owner). One 1-star: the entrance is round the back and hard to find. Near Royal Coach Auto Body (27180 E 3rd St) and Gma (27236)."
+  },
+  {
+   "id": 1102,
+   "name": "Manuel’s Tires Highland",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Highland",
+   "address": "26561 Base Line St",
+   "phone": "(909) 862-4398",
+   "rating": 4.4,
+   "reviews": 44,
+   "place_id": "ChIJU1RjDkhVw4AR2HMig_X9cUw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJU1RjDkhVw4AR2HMig_X9cUw",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "manuels-tires-highland",
+    "short": "Manuel’s Tires",
+    "mark": "Manuel’s",
+    "word": "Manuel’s",
+    "kicker": "Tire shop · Base Line St, Highland",
+    "h1": [
+     "Nails, leaks, flats.",
+     "Manuel finds them."
+    ],
+    "lede": "A family-owned tire shop on Base Line Street in Highland, open seven days. Google reviewers name Manuel and Gabriel, have come since 1999, and mention new and used tires, patches and brake labor.",
+    "street": "26561 Base Line St",
+    "zip": "92346",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 5:00 PM",
+     "9:30 AM – 4:00 PM"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "A family tire shop.",
+    "services": [
+     [
+      "Tire repair",
+      "Reviewers had nails found and leaks patched."
+     ],
+     [
+      "New and used tires",
+      "A reviewer with two flats got a pair of used tires fast."
+     ],
+     [
+      "Brake labor",
+      "A reviewer brought her own pads and rotors and paid labor only."
+     ],
+     [
+      "Open Sundays",
+      "Listed open 9:30 AM to 4 PM on Sundays."
+     ]
+    ],
+    "photos": [
+     [
+      8986177,
+      "A mechanic inspecting a car tire"
+     ],
+     [
+      3417679,
+      "Stacks of tires in a shop"
+     ]
+    ],
+    "quotes": [
+     [
+      "Ben",
+      "This tire shop is one of the best in town!"
+     ],
+     [
+      "Justin",
+      "Best tire and auto shop in the area!"
+     ],
+     [
+      "Richard",
+      "They do what they say and no less."
+     ],
+     [
+      "Russell",
+      "Awesome tire spot Gabe is so cool and trustworthy!"
+     ],
+     [
+      "Joanna",
+      "He was fast and made sure to find me the best ones."
+     ]
+    ],
+    "call_label": "Call Manuel’s",
+    "look": 175
+   },
+   "note": "Researched Dec 22 (CA-19): no website on the listing. Tire shop, open 7 days. Topics family owned (3), leak, honest staff, patched, tire repair, nail, tires (2 each). Reviewers name Manuel (Don Manuel) and Gabriel (Gabe). Two 1-star reviews (a tire plug, a $550 brake quote)."
+  },
+  {
+   "id": 1103,
+   "name": "Peta's Car Care",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Highland",
+   "address": "27177 5th St",
+   "phone": "(909) 864-4151",
+   "rating": 5.0,
+   "reviews": 22,
+   "place_id": "ChIJ2dXEo9Gq3IARFR3P8GCPmxE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ2dXEo9Gq3IARFR3P8GCPmxE",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "petas-car-care",
+    "short": "Peta's Car Care",
+    "mark": "Peta's",
+    "word": "Peta's",
+    "kicker": "Auto repair · 5th St, Highland",
+    "h1": [
+     "Trusted by",
+     "the county's fleet."
+    ],
+    "lede": "An auto repair and fabrication shop on 5th Street in Highland, rated 5.0 on Google. Reviewers say it services San Bernardino County public-safety vehicles, and mention Jeeps, quick diagnosis and honest work.",
+    "street": "27177 5th St",
+    "zip": "92346",
+    "hours": null,
+    "hours_note": "No hours are listed on Google. Call to ask, and ask how far out they are booking.",
+    "svc_title": "Repairs and fabrication.",
+    "services": [
+     [
+      "Fleet vehicles",
+      "Reviewers say the shop services county public-safety vehicles."
+     ],
+     [
+      "Jeeps",
+      "Two reviewers mention their Jeeps being looked after here."
+     ],
+     [
+      "Diagnosis",
+      "A reviewer's problem was found as the car came off the tow truck."
+     ],
+     [
+      "Fabrication",
+      "A reviewer calls them mechanics and fabricators."
+     ]
+    ],
+    "photos": [
+     [
+      9993526,
+      "A classic Jeep on a lift in a repair shop"
+     ],
+     [
+      10551343,
+      "A mechanic welding car engine parts"
+     ]
+    ],
+    "quotes": [
+     [
+      "J",
+      "I would trust them with anything."
+     ],
+     [
+      "Kristopher",
+      "Great place and even better people, the work is always honest."
+     ],
+     [
+      "Noretta",
+      "Excellent service. Very knowledgeable and absolutely honest."
+     ],
+     [
+      "chad",
+      "An honest garage who do great work on vehicles"
+     ],
+     [
+      "Nathan",
+      "Awesome Auto Mechanics and fabricators!"
+     ]
+    ],
+    "call_label": "Call Peta's",
+    "look": 176
+   },
+   "note": "Researched Dec 22 (CA-19): no website on the listing. Auto repair shop, rated 5.0 (22). Lists no hours. Topics knowledgeable staff (3), car repair (3), honest staff (2). Reviewers say it services San Bernardino County public-safety and Sheriff's vehicles and may be booked 3+ months out; Jeeps and fabrication mentioned; one names Kevin."
+  },
+  {
+   "id": 1104,
+   "name": "Royal Coach Auto Body",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "Highland",
+   "address": "27180 E 3rd St",
+   "phone": "(909) 889-1411",
+   "rating": 4.7,
+   "reviews": 19,
+   "place_id": "ChIJcz7D_C1Tw4ARtjzsfhnjPdc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJcz7D_C1Tw4ARtjzsfhnjPdc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1105,
+   "name": "Gma General Collision",
+   "category": "Auto body shop",
+   "family": "body",
+   "city": "Highland",
+   "address": "27236 E 3rd St Ste A",
+   "phone": "(760) 885-1623",
+   "rating": 4.4,
+   "reviews": 26,
+   "place_id": "ChIJ-281tyur3IAR6GmFhL8QLbQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ-281tyur3IAR6GmFhL8QLbQ",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "gma-general-collision",
+    "short": "GMA General Collision",
+    "mark": "GMA",
+    "word": "GMA",
+    "kicker": "Collision & paint · E 3rd St, Highland",
+    "h1": [
+     "Collision work",
+     "and paint that matches."
+    ],
+    "lede": "A collision and paint shop on East 3rd Street in Highland, rated 4.4 on Google. Reviewers say the owner is reasonable to work with, and mention badly damaged cars repaired, a color-matched tailgate and fair estimates.",
+    "street": "27236 E 3rd St Ste A",
+    "zip": "92346",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 2:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Collision and paint.",
+    "services": [
+     [
+      "Collision repair",
+      "A reviewer says they repair badly damaged cars."
+     ],
+     [
+      "Painting",
+      "A reviewer had a Tacoma tailgate color matched and painted."
+     ],
+     [
+      "Estimates",
+      "A reviewer praises the estimate and the prices."
+     ],
+     [
+      "On-time work",
+      "A reviewer says the job was done on time and came out clean."
+     ]
+    ],
+    "photos": [
+     [
+      37809555,
+      "An auto technician working on a vehicle"
+     ],
+     [
+      14615262,
+      "A car panel being polished"
+     ]
+    ],
+    "quotes": [
+     [
+      "Joshua",
+      "The owner is very reasonable and can work with you!"
+     ],
+     [
+      "Eddie",
+      "everything came out clean and above all it was done on time"
+     ],
+     [
+      "Moises",
+      "had my tail gate color matched and painted"
+     ],
+     [
+      "Esteban",
+      "Outstanding customer service and estimate. Very reasonable prices"
+     ],
+     [
+      "Tony",
+      "Great service and honest"
+     ]
+    ],
+    "call_label": "Call GMA",
+    "look": 177
+   },
+   "note": "Researched Dec 22 (CA-19): no website on the listing. Auto body shop. 760 number. No review topics. Reviewers name Miguelito and a reasonable owner. One 1-star (a hood returned 15 months later, not matching). One review is about a pool and a suite (misplaced). Shares 27236 E 3rd St with All Stars Auto Care (Bldg C)."
+  },
+  {
+   "id": 1106,
+   "name": "America New Tires",
+   "category": "Tire repair shop",
+   "family": "tire",
+   "city": "Highland",
+   "address": "27381 5th St",
+   "phone": "(909) 358-7450",
+   "rating": 4.7,
+   "reviews": 33,
+   "place_id": "ChIJrTcuJ2ar3IARP-kAyNBhUEs",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJrTcuJ2ar3IARP-kAyNBhUEs",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "america-new-tires",
+    "short": "America New Tires",
+    "mark": "America",
+    "word": "America",
+    "kicker": "Tires & service · 5th St, Highland",
+    "h1": [
+     "Open every day,",
+     "8 in the morning to 7."
+    ],
+    "lede": "A tire shop on 5th Street in Highland, open seven days a week. Google reviewers mention patches, balancing, alignments, brakes and oil changes, friendly staff and fair prices.",
+    "street": "27381 5th St",
+    "zip": "92346",
+    "hours": [
+     "8:00 AM – 7:00 PM",
+     "8:00 AM – 7:00 PM",
+     "8:00 AM – 7:00 PM",
+     "8:00 AM – 7:00 PM",
+     "8:00 AM – 7:00 PM",
+     "8:00 AM – 7:00 PM",
+     "8:00 AM – 7:00 PM"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Tires and the basics.",
+    "services": [
+     [
+      "Patches and flats",
+      "A reviewer had a tire patched for $20 in no time."
+     ],
+     [
+      "Balancing and alignments",
+      "'Tire balance' comes up in reviews; a reviewer had an alignment done."
+     ],
+     [
+      "Brakes and oil changes",
+      "A reviewer says they also do brakes and oil changes."
+     ],
+     [
+      "Tire sales",
+      "Reviewers buy tires here for the family's cars."
+     ]
+    ],
+    "photos": [
+     [
+      3807649,
+      "A mechanic aligning a car tire"
+     ],
+     [
+      8985723,
+      "A mechanic checking a car on a lift"
+     ]
+    ],
+    "quotes": [
+     [
+      "Mindi",
+      "They were very friendly and did the work quickly."
+     ],
+     [
+      "Dreena",
+      "Trustworthy shop. Employees are friendly, helpful, and fairly priced."
+     ],
+     [
+      "Assael",
+      "Great tire service! Employees are very helpful!"
+     ],
+     [
+      "Joshua",
+      "I got my alignment done by them great Job!"
+     ],
+     [
+      "Maria",
+      "He was very polite and offered me water."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "look": 178
+   },
+   "note": "Researched Dec 22 (CA-19): no website on the listing. Tire repair shop, open 7 days 8–7. Topics affordable pricing (3), oil change (3), tire patching, tire balance, friendly owner, no hassle (2 each). A reviewer names Kevin; a 1-star says it has a new owner and the good reviews date from when George ran it; another says a rim was damaged."
+  },
+  {
+   "id": 1107,
+   "name": "Plus 1 Performance",
+   "category": "Car repair and maintenance service",
+   "family": "auto",
+   "city": "Highland",
+   "address": "3704 E Highland Ave",
+   "phone": "(909) 425-9753",
+   "rating": 4.8,
+   "reviews": 791,
+   "place_id": "ChIJnZljez1Vw4ARhWNthhGCK-Q",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJnZljez1Vw4ARhWNthhGCK-Q",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-19): listing shows a website (plus1tire.com)."
+  },
+  {
+   "id": 1108,
+   "name": "Zapata Tire Shop & Wheels",
+   "category": "Tire shop",
+   "family": "tire",
+   "city": "Highland",
+   "address": "26383 E Baseline St",
+   "phone": "(909) 425-5135",
+   "rating": 3.9,
+   "reviews": 29,
+   "place_id": "ChIJlzg98olVw4ARNZ59i7kd4oY",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJlzg98olVw4ARNZ59i7kd4oY",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1109,
+   "name": "TSR Automotive - Tires Service Repair",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Highland",
+   "address": "27437 5th St Ste 7",
+   "phone": "(909) 915-9446",
+   "rating": 4.7,
+   "reviews": 87,
+   "place_id": "ChIJRxRgEKer3IAR8MxcggeMWOU",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJRxRgEKer3IAR8MxcggeMWOU",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-19): listing shows a website (tsrautoperformance.com)."
+  },
+  {
+   "id": 1110,
+   "name": "Tire and Auto Depot",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Highland",
+   "address": "26856 Base Line St SPC 1A",
+   "phone": "(909) 280-3311",
+   "rating": 5.0,
+   "reviews": 42,
+   "place_id": "ChIJIU4atKZVw4ARu9oSrShZFyg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJIU4atKZVw4ARu9oSrShZFyg",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-19): listing shows a website (tireautodepot.com)."
+  },
+  {
+   "id": 1111,
+   "name": "East Highland Auto Tech",
+   "category": "Auto repair shop",
+   "family": "auto",
+   "city": "Highland",
+   "address": "3708 E Highland Ave",
+   "phone": "(909) 425-2121",
+   "rating": 4.7,
+   "reviews": 289,
+   "place_id": "ChIJ1XIPLRZVw4AR2h4l_6m6ZTc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ1XIPLRZVw4AR2h4l_6m6ZTc",
+   "priority": "High",
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-19): listing shows a website (easthighlandautotech.com)."
   }
  ]
 }

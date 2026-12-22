@@ -69,12 +69,12 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] bakery in Redlands, CA
 - [x] barber shop in Redlands, CA
 - [x] nail salon in Redlands, CA
-- [ ] hair salon in Redlands, CA
+- [x] hair salon in Redlands, CA
 
 ## Highland
-- [ ] auto repair in Highland, CA
-- [ ] auto body shop in Highland, CA
-- [ ] tire shop in Highland, CA
+- [x] auto repair in Highland, CA
+- [x] auto body shop in Highland, CA
+- [x] tire shop in Highland, CA
 - [ ] landscaping in Highland, CA
 - [ ] handyman in Highland, CA
 - [ ] plumber in Highland, CA

@@ -447,6 +447,16 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `stay-sharp-barbershop/` | Stay Sharp Barbershop | Redlands |
 | `magic-place-beauty-barber/` | Magic Place Beauty & Barber | Redlands |
 | `bens-nails/` | Ben's Nails | Redlands |
+| `a1-auto-repair-smog-highland/` | A1 Auto Repair & Smog | Highland |
+| `jcs-auto-repair-highland/` | JC's Auto Repair | Highland |
+| `lockys-service-garage/` | Locky's Service Garage | Highland |
+| `all-stars-auto-care/` | All Stars Auto Care | Highland |
+| `advanced-car-care-highland/` | Advanced Car Care | Highland |
+| `jays-auto-body-repair/` | Jay's Auto Body & Repair | Highland |
+| `manuels-tires-highland/` | Manuel’s Tires | Highland |
+| `petas-car-care/` | Peta's Car Care | Highland |
+| `gma-general-collision/` | GMA General Collision | Highland |
+| `america-new-tires/` | America New Tires | Highland |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 
