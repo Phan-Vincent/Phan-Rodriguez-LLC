@@ -457,6 +457,16 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `petas-car-care/` | Peta's Car Care | Highland |
 | `gma-general-collision/` | GMA General Collision | Highland |
 | `america-new-tires/` | America New Tires | Highland |
+| `anays-barbershop-salon/` | Anays Barbershop & Salon | Redlands |
+| `carlos-gutierrez-construction/` | Carlos Gutierrez Construction | Highland |
+| `d-t-auto-repair/` | D & T Auto Repair | San Bernardino |
+| `empire-barber-company-redlands/` | The Empire Barber Company | Redlands |
+| `highland-nursery-topiary/` | Highland Nursery and Topiary | Highland |
+| `jennys-donuts-redlands/` | Jenny's Donuts | Redlands |
+| `la-sexy-michelada/` | La Sexy Michelada | Colton |
+| `rocket-88-barbershop/` | Rocket 88 | Redlands |
+| `solyart-barbershop/` | SolyArt Barbershop | Redlands |
+| `wilsons-classic-barber-shop/` | Wilson's Classic Barber Shop | Redlands |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 

@@ -79,9 +79,9 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] handyman in Highland, CA
 - [x] plumber in Highland, CA
 - [x] electrician in Highland, CA
-- [ ] roofing contractor in Highland, CA
-- [ ] house painter in Highland, CA
-- [ ] house cleaning in Highland, CA
+- [x] roofing contractor in Highland, CA
+- [x] house painter in Highland, CA
+- [x] house cleaning in Highland, CA
 - [ ] taqueria in Highland, CA
 - [ ] bakery in Highland, CA
 - [ ] barber shop in Highland, CA

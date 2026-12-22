@@ -760,9 +760,83 @@
    "place_id": "ChIJTYz5B2BTw4ARvHY_wMksagA",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJTYz5B2BTw4ARvHY_wMksagA",
    "priority": "High",
-   "status": "new",
+   "status": "built",
    "added": "2026-12-14",
-   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Auto repair shop, 26035 E Baseline St Ste 3 (San Bernardino address, Highland side). Mon–Fri 8–6, Sat–Sun closed. Topics pricing (17), mechanic (15), timely work (4), fairness, trustworthy, honesty (3 each). Reviewers name George, their mechanic for 10–24+ years; a 4-star says he is hard to reach because he's busy. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Auto repair shop, 26035 E Baseline St Ste 3 (San Bernardino address, Highland side). Mon–Fri 8–6, Sat–Sun closed. Topics pricing (17), mechanic (15), timely work (4), fairness, trustworthy, honesty (3 each). Reviewers name George, their mechanic for 10–24+ years; a 4-star says he is hard to reach because he's busy. Built Dec 22 (CA-21).",
+   "site": {
+    "folder": "d-t-auto-repair",
+    "zip": "92410",
+    "short": "D & T Auto Repair",
+    "mark": "D&T",
+    "word": "D&T",
+    "kicker": "Auto repair · E Baseline St, San Bernardino",
+    "h1": [
+     "Ask for George.",
+     "Fair, honest prices."
+    ],
+    "lede": "An auto repair shop on East Baseline Street, on the Highland side of San Bernardino, open Monday to Friday. Google reviewers mention pricing and their mechanic most, and many have taken their cars to George for 10 to 24 years.",
+    "street": "26035 E Baseline St, Ste 3",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "svc_title": "General repair, weekdays.",
+    "services": [
+     [
+      "General auto repair",
+      "'Mechanic' comes up in 15 Google reviews."
+     ],
+     [
+      "Fair, upfront quotes",
+      "Pricing is the top review topic (17)."
+     ],
+     [
+      "Quick turnaround",
+      "'Timely work' comes up in 4 reviews."
+     ],
+     [
+      "Call ahead",
+      "A reviewer says George is busy, so keep trying."
+     ]
+    ],
+    "photos": [
+     [
+      8985727,
+      "A mechanic working under a car"
+     ],
+     [
+      7018494,
+      "A mechanic on a creeper beneath a vehicle"
+     ]
+    ],
+    "quotes": [
+     [
+      "Teddy",
+      "they fixed my car quickly and at a fair price."
+     ],
+     [
+      "Caroline",
+      "They do great work and the price is affordable."
+     ],
+     [
+      "Mary",
+      "good old fashioned good people"
+     ],
+     [
+      "Lynda",
+      "His prices are fair"
+     ]
+    ],
+    "call_label": "Call George",
+    "about_label": "The shop",
+    "look": 179,
+    "hours_note": "Hours as listed on Google."
+   }
   },
   {
    "id": 18,
@@ -20453,9 +20527,88 @@
    "place_id": "ChIJafJioYOt3IAROrrHcjuWPcg",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJafJioYOt3IAROrrHcjuWPcg",
    "priority": "High",
-   "status": "new",
+   "status": "built",
    "added": "2026-12-20",
-   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Restaurant, 889 E Valley Blvd, Colton; dine-in and takeout. Mon–Thu and Sun 9 AM–11 PM, Fri–Sat 9 AM–12 AM. Topics live music (13), micheladas (11), seafood (9), Mexican food (7), ceviche (6), molcajete (4), oysters (3). Reviewers: big bar with TVs, spicy salsa, aguachiles, asada nachos, band can be loud, $5 card charge; names Maggie. A 2-star says the ceviche lost its flavor. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Restaurant, 889 E Valley Blvd, Colton; dine-in and takeout. Mon–Thu and Sun 9 AM–11 PM, Fri–Sat 9 AM–12 AM. Topics live music (13), micheladas (11), seafood (9), Mexican food (7), ceviche (6), molcajete (4), oysters (3). Reviewers: big bar with TVs, spicy salsa, aguachiles, asada nachos, band can be loud, $5 card charge; names Maggie. A 2-star says the ceviche lost its flavor. Built Dec 22 (CA-21).",
+   "site": {
+    "folder": "la-sexy-michelada",
+    "zip": "92324",
+    "short": "La Sexy Michelada",
+    "mark": "La Sexy",
+    "word": "Michelada",
+    "kicker": "Mexican food & micheladas · E Valley Blvd, Colton",
+    "h1": [
+     "Micheladas,",
+     "mariscos, live music."
+    ],
+    "lede": "A Mexican restaurant and bar on East Valley Boulevard in Colton, open from 9 AM every day. Google reviewers mention live music, micheladas and seafood most: aguachiles, ceviche, molcajetes and oysters.",
+    "street": "889 E Valley Blvd",
+    "hours": [
+     "9:00 AM – 11:00 PM",
+     "9:00 AM – 11:00 PM",
+     "9:00 AM – 11:00 PM",
+     "9:00 AM – 11:00 PM",
+     "9:00 AM – 12:00 AM",
+     "9:00 AM – 12:00 AM",
+     "9:00 AM – 11:00 PM"
+    ],
+    "svc_title": "From the bar and the kitchen.",
+    "svc_nav": "Menu",
+    "services": [
+     [
+      "Micheladas",
+      "Mentioned in 11 Google reviews."
+     ],
+     [
+      "Aguachiles and ceviche",
+      "Reviewers say the aguachiles are spicy."
+     ],
+     [
+      "Molcajetes and oysters",
+      "Both come up in reviews."
+     ],
+     [
+      "Asada nachos",
+      "A reviewer calls them excellent."
+     ],
+     [
+      "Live music",
+      "The top review topic (13); call to ask who's playing."
+     ]
+    ],
+    "photos": [
+     [
+      27365303,
+      "A spicy michelada served with chips"
+     ],
+     [
+      28959316,
+      "An aguachile with avocado"
+     ]
+    ],
+    "quotes": [
+     [
+      "Kevin",
+      "This place is a hidden gem."
+     ],
+     [
+      "Anahi",
+      "Got the aguachiles and they were really good and spicy!"
+     ],
+     [
+      "Chris",
+      "The Asada nachos were excellent!!"
+     ],
+     [
+      "Jesse",
+      "The food was delicious and drinks were on point!"
+     ]
+    ],
+    "call_label": "Call ahead",
+    "about_label": "The restaurant",
+    "look": 180,
+    "hours_note": "Hours as listed on Google."
+   }
   },
   {
    "id": 802,
@@ -26545,9 +26698,88 @@
    "place_id": "ChIJXyglilaq3IARMYvQ4lf18_M",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJXyglilaq3IARMYvQ4lf18_M",
    "priority": "High",
-   "status": "new",
+   "status": "built",
    "added": "2026-12-21",
-   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Donut shop, 1711 W Lugonia Ave #105; dine-in and takeout. Mon–Fri 4 AM–8 PM, Sat–Sun 5 AM–5 PM. Topics vegan options (40), vegan donuts (29), donut holes (22), glaze (13), ham and cheese croissant (12), boba (9), fluffy donuts (7). Reviewers: nearly all donuts are vegan (not the donut holes, bacon/ham items or croissants), call ahead to reserve croissants, crullers, fresh juices, iced latte; names Danny. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Donut shop, 1711 W Lugonia Ave #105; dine-in and takeout. Mon–Fri 4 AM–8 PM, Sat–Sun 5 AM–5 PM. Topics vegan options (40), vegan donuts (29), donut holes (22), glaze (13), ham and cheese croissant (12), boba (9), fluffy donuts (7). Reviewers: nearly all donuts are vegan (not the donut holes, bacon/ham items or croissants), call ahead to reserve croissants, crullers, fresh juices, iced latte; names Danny. Built Dec 22 (CA-21).",
+   "site": {
+    "folder": "jennys-donuts-redlands",
+    "zip": "92374",
+    "short": "Jenny's Donuts",
+    "mark": "Jenny's",
+    "word": "Jenny's",
+    "kicker": "Donut shop · W Lugonia Ave, Redlands",
+    "h1": [
+     "Vegan donuts,",
+     "from 4 AM."
+    ],
+    "lede": "A donut shop on West Lugonia Avenue in Redlands, open from 4 AM on weekdays. 'Vegan options' is the top topic in its 422 Google reviews: reviewers say nearly every donut is vegan, except the donut holes and the ham, bacon and croissant items.",
+    "street": "1711 W Lugonia Ave, #105",
+    "hours": [
+     "4:00 AM – 8:00 PM",
+     "4:00 AM – 8:00 PM",
+     "4:00 AM – 8:00 PM",
+     "4:00 AM – 8:00 PM",
+     "4:00 AM – 8:00 PM",
+     "5:00 AM – 5:00 PM",
+     "5:00 AM – 5:00 PM"
+    ],
+    "svc_title": "Out of the fryer.",
+    "svc_nav": "Menu",
+    "services": [
+     [
+      "Vegan donuts",
+      "'Vegan donuts' comes up in 29 Google reviews."
+     ],
+     [
+      "Glazed and crullers",
+      "A reviewer says it's one of the few places with crullers."
+     ],
+     [
+      "Ham and cheese croissants",
+      "Mentioned in 12 reviews; reviewers call ahead to reserve."
+     ],
+     [
+      "Boba, juices and iced lattes",
+      "Boba comes up in 9 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      12659955,
+      "Freshly made donuts with different toppings"
+     ],
+     [
+      28442293,
+      "A ham and cheese croissant sandwich"
+     ]
+    ],
+    "quotes": [
+     [
+      "Ivo",
+      "Friendly staff and delicious donuts!"
+     ],
+     [
+      "Mike",
+      "Great donuts and wonderful staff."
+     ],
+     [
+      "Kyle",
+      "One of the few places out here where I can get crullers!"
+     ],
+     [
+      "Drake",
+      "All the donuts are vegan except the donut holes."
+     ],
+     [
+      "Ben",
+      "The iced coffee latte is strong"
+     ]
+    ],
+    "call_label": "Call ahead",
+    "about_label": "The shop",
+    "look": 181,
+    "hours_note": "Hours as listed on Google."
+   }
   },
   {
    "id": 984,
@@ -26963,9 +27195,83 @@
    "place_id": "ChIJ18kM3BKq3IAR4BqHQ7qgd6I",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ18kM3BKq3IAR4BqHQ7qgd6I",
    "priority": "High",
-   "status": "new",
+   "status": "built",
    "added": "2026-12-21",
-   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website (Booksy booking page only). Barber shop, 217 E State St. Mon–Fri 10–7, Sat 10–3, Sun closed. Topics friendly staff (14), atmosphere (8), beard trim (3), straight razor work, shave, kid-friendly (2 each). Reviewers name owner Ashley, Scott, Lindsay, Javi, Ivy, Justin; $40 teen cuts. 1-stars: walk-ins turned away or kept waiting, closed before posted 7 PM. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website (Booksy booking page only). Barber shop, 217 E State St. Mon–Fri 10–7, Sat 10–3, Sun closed. Topics friendly staff (14), atmosphere (8), beard trim (3), straight razor work, shave, kid-friendly (2 each). Reviewers name owner Ashley, Scott, Lindsay, Javi, Ivy, Justin; $40 teen cuts. 1-stars: walk-ins turned away or kept waiting, closed before posted 7 PM. Built Dec 22 (CA-21).",
+   "site": {
+    "folder": "empire-barber-company-redlands",
+    "zip": "92373",
+    "short": "The Empire Barber Company",
+    "mark": "Empire",
+    "word": "Empire",
+    "kicker": "Barber shop · E State St, Redlands",
+    "h1": [
+     "Ashley's shop",
+     "on State Street."
+    ],
+    "lede": "A barbershop on East State Street in Redlands, run by owner Ashley. Google reviewers mention friendly staff and the atmosphere most, and name Scott, Lindsay, Javi, Ivy and Justin for cuts, beard trims and straight-razor work.",
+    "street": "217 E State St",
+    "hours": [
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 7:00 PM",
+     "10:00 AM – 3:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Cuts, beards and razor work.",
+    "services": [
+     [
+      "Haircuts",
+      "Reviewers bring teenage boys and come back for Lindsay."
+     ],
+     [
+      "Beard trims",
+      "Mentioned in 3 Google reviews."
+     ],
+     [
+      "Straight-razor work and shaves",
+      "A reviewer had a beard shape-up before a wedding."
+     ],
+     [
+      "Booking",
+      "They book through a Booksy page; call to ask about walk-ins."
+     ]
+    ],
+    "photos": [
+     [
+      9153970,
+      "A barber trimming a man's beard with a razor"
+     ],
+     [
+      9992819,
+      "A barber styling a bearded man's hair"
+     ]
+    ],
+    "quotes": [
+     [
+      "Erika",
+      "Good vibes great service"
+     ],
+     [
+      "Chloe",
+      "Everyone here is genuine and nice."
+     ],
+     [
+      "Esther",
+      "Scott was thorough and helpful."
+     ],
+     [
+      "Michael",
+      "She did a great job."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop",
+    "look": 182,
+    "hours_note": "Hours as listed on Google."
+   }
   },
   {
    "id": 1000,
@@ -27125,9 +27431,87 @@
    "place_id": "ChIJbZFIMoGr3IARm_12hJ37t8U",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJbZFIMoGr3IARm_12hJ37t8U",
    "priority": "High",
-   "status": "new",
+   "status": "built",
    "added": "2026-12-21",
-   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website (theCut booking page book.thecut.co/ana-yyy-blj7g3o). Barber shop, 1263 Brookside Ave, opened about a year ago. Open 7 days: Mon 8–6, Tue–Sun 9–6. Topics haircut (14), friendly staff (9), cleanliness (5), welcoming atmosphere (4), kid-friendly (3), fades (3). Reviewers name owner Bianca, Guero, Nate; walk-ins and appointments; cartoons for kids. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website (theCut booking page book.thecut.co/ana-yyy-blj7g3o). Barber shop, 1263 Brookside Ave, opened about a year ago. Open 7 days: Mon 8–6, Tue–Sun 9–6. Topics haircut (14), friendly staff (9), cleanliness (5), welcoming atmosphere (4), kid-friendly (3), fades (3). Reviewers name owner Bianca, Guero, Nate; walk-ins and appointments; cartoons for kids. Built Dec 22 (CA-21).",
+   "site": {
+    "folder": "anays-barbershop-salon",
+    "zip": "92373",
+    "short": "Anays Barbershop & Salon",
+    "mark": "Anays",
+    "word": "Anays",
+    "kicker": "Barbershop & salon · Brookside Ave, Redlands",
+    "h1": [
+     "Seven days",
+     "on Brookside."
+    ],
+    "lede": "A barbershop and salon on Brookside Avenue in Redlands, open every day of the week. Google reviewers name owner Bianca, Guero and Nate, and parents say it is good with kids, cartoons on the big screen included.",
+    "street": "1263 Brookside Ave",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM"
+    ],
+    "svc_title": "Cuts for the whole family.",
+    "services": [
+     [
+      "Haircuts and fades",
+      "'Haircut' is the top Google review topic (14)."
+     ],
+     [
+      "Kids' cuts",
+      "A 3-year-old's first real haircut, cartoons on."
+     ],
+     [
+      "Lineups and beard work",
+      "Reviewers ask for Guero."
+     ],
+     [
+      "Walk-ins or appointments",
+      "They book through theCut; walk-ins come up too."
+     ]
+    ],
+    "photos": [
+     [
+      19664866,
+      "A barber cutting a young boy's hair"
+     ],
+     [
+      4663135,
+      "A barber giving a haircut with clippers"
+     ]
+    ],
+    "quotes": [
+     [
+      "Ismael",
+      "Guero the Barber is top-tier."
+     ],
+     [
+      "Lucio",
+      "Best barbershop in town and the staff is friendly and really cool!"
+     ],
+     [
+      "John",
+      "Simple clean and the place has a nice set up. Cuts are great."
+     ],
+     [
+      "Eric",
+      "Bianca did a fantastic job"
+     ],
+     [
+      "Daniel",
+      "It looks great and feels very clean and professional."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop",
+    "look": 183,
+    "hours_note": "Hours as listed on Google."
+   }
   },
   {
    "id": 1005,
@@ -27192,9 +27576,83 @@
    "place_id": "ChIJW64b1olV24ARCrI9Vpxmbbo",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJW64b1olV24ARCrI9Vpxmbbo",
    "priority": "High",
-   "status": "new",
+   "status": "built",
    "added": "2026-12-21",
-   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website (Facebook page only). Barber shop, 800 E Lugonia Ave D. Mon–Fri 9–6, Sat 9–4, Sun closed. Topics haircut (17), friendly staff (16), atmosphere (5), value (4), hometown barbershop, fade, beard trim (2 each). Reviewers name Soly, David, Josh, Sandra. 1-stars (5–9 years old): two kids' fades, favoritism. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website (Facebook page only). Barber shop, 800 E Lugonia Ave D. Mon–Fri 9–6, Sat 9–4, Sun closed. Topics haircut (17), friendly staff (16), atmosphere (5), value (4), hometown barbershop, fade, beard trim (2 each). Reviewers name Soly, David, Josh, Sandra. 1-stars (5–9 years old): two kids' fades, favoritism. Built Dec 22 (CA-21).",
+   "site": {
+    "folder": "solyart-barbershop",
+    "zip": "92374",
+    "short": "SolyArt Barbershop",
+    "mark": "SolyArt",
+    "word": "SolyArt",
+    "kicker": "Barber shop · E Lugonia Ave, Redlands",
+    "h1": [
+     "A hometown shop",
+     "on Lugonia."
+    ],
+    "lede": "A barbershop on East Lugonia Avenue in Redlands with 100 Google reviews. Reviewers mention friendly staff, the atmosphere and value, and name Soly, David, Josh and Sandra for fades and beard trims.",
+    "street": "800 E Lugonia Ave, Ste D",
+    "hours": [
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 4:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Fades, trims and regulars.",
+    "services": [
+     [
+      "Haircuts",
+      "The top Google review topic (17)."
+     ],
+     [
+      "Fades",
+      "Reviewers send you to Soly."
+     ],
+     [
+      "Beard trims",
+      "Mentioned in reviews."
+     ],
+     [
+      "Fair prices",
+      "'Value' comes up in 4 reviews."
+     ]
+    ],
+    "photos": [
+     [
+      6007400,
+      "A man getting a precise beard trim"
+     ],
+     [
+      4663136,
+      "A barber using clippers on a client's hair"
+     ]
+    ],
+    "quotes": [
+     [
+      "Abraham",
+      "This is your classic, hometown little Barbershop...love this place!"
+     ],
+     [
+      "Jerrod",
+      "Great place for a fade and beard trim! Soly hooks it up"
+     ],
+     [
+      "Hyrum",
+      "David hooked me up with a great cut."
+     ],
+     [
+      "Vince",
+      "Fast, friendly and reliable service"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop",
+    "look": 184,
+    "hours_note": "Hours as listed on Google."
+   }
   },
   {
    "id": 1009,
@@ -27209,9 +27667,83 @@
    "place_id": "ChIJD4UnSgyq3IARCEtsMPujT1o",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJD4UnSgyq3IARCEtsMPujT1o",
    "priority": "High",
-   "status": "new",
+   "status": "built",
    "added": "2026-12-21",
-   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Barber shop, 19 E Citrus Ave #205. Mon closed, Tue–Wed 10–6, Thu–Fri 10–6, Sat 9–3, Sun closed. Topics atmosphere (22), friendly staff (13), appointments (6), attention to detail (5), cash only (2), shave (2). Reviewers name Tim, Leti, Ingrid, Adrian, Mark, Jonathan; old music and jazz, complimentary drinks. 1-stars: an uneven kid's cut, prices. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Barber shop, 19 E Citrus Ave #205. Mon closed, Tue–Wed 10–6, Thu–Fri 10–6, Sat 9–3, Sun closed. Topics atmosphere (22), friendly staff (13), appointments (6), attention to detail (5), cash only (2), shave (2). Reviewers name Tim, Leti, Ingrid, Adrian, Mark, Jonathan; old music and jazz, complimentary drinks. 1-stars: an uneven kid's cut, prices. Built Dec 22 (CA-21).",
+   "site": {
+    "folder": "rocket-88-barbershop",
+    "zip": "92373",
+    "short": "Rocket 88",
+    "mark": "Rocket 88",
+    "word": "Rocket",
+    "kicker": "Gentlemen's barbershop · E Citrus Ave, Redlands",
+    "h1": [
+     "Old music,",
+     "a proper shave."
+    ],
+    "lede": "A gentlemen's barbershop upstairs on East Citrus Avenue in downtown Redlands. Google reviewers talk about the atmosphere most: old music and jazz playing, a drink on offer, and barbers who take their time with cuts and shaves.",
+    "street": "19 E Citrus Ave, #205",
+    "hours": [
+     "Closed",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "10:00 AM – 6:00 PM",
+     "9:00 AM – 3:00 PM",
+     "Closed"
+    ],
+    "svc_title": "Cuts, shaves and a good chair.",
+    "services": [
+     [
+      "Haircuts",
+      "'Attention to detail' comes up in 5 Google reviews."
+     ],
+     [
+      "Straight-razor shaves",
+      "A reviewer calls it the best cut and shave of his life."
+     ],
+     [
+      "Appointments",
+      "Appointments come up in 6 reviews, so call ahead."
+     ],
+     [
+      "Cash only",
+      "Two reviewers say to bring cash."
+     ]
+    ],
+    "photos": [
+     [
+      12302335,
+      "A barber shaving a client's beard with a straight razor"
+     ],
+     [
+      19020383,
+      "A vintage barber chair in a classic shop"
+     ]
+    ],
+    "quotes": [
+     [
+      "Marcelo",
+      "The best hair cut and shave of my life."
+     ],
+     [
+      "Christopher",
+      "She is very friendly and I love the vibe"
+     ],
+     [
+      "Richard",
+      "greeted by the sound of old music and smiles."
+     ],
+     [
+      "John",
+      "great, old-school barbershop environment, good music, complementary beverages"
+     ]
+    ],
+    "call_label": "Call for an appointment",
+    "about_label": "The shop",
+    "look": 185,
+    "hours_note": "Hours as listed on Google."
+   }
   },
   {
    "id": 1010,
@@ -27321,9 +27853,83 @@
    "place_id": "ChIJhXh_Kwyq3IARVzBVpWlshkg",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJhXh_Kwyq3IARVzBVpWlshkg",
    "priority": "High",
-   "status": "new",
+   "status": "built",
    "added": "2026-12-21",
-   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Barber shop, 109 Cajon St. Mon–Fri 9–6, Sat 9–2, Sun closed. Topics cash only (11), cuts (9), appointment only (6), old fashioned barbershop (3), kids' haircut, shaves, beard trim (2 each). Reviewers name Pedro, Oscar, Esteban, Sam. A 1-star says Pedro cut too much off. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Barber shop, 109 Cajon St. Mon–Fri 9–6, Sat 9–2, Sun closed. Topics cash only (11), cuts (9), appointment only (6), old fashioned barbershop (3), kids' haircut, shaves, beard trim (2 each). Reviewers name Pedro, Oscar, Esteban, Sam. A 1-star says Pedro cut too much off. Built Dec 22 (CA-21).",
+   "site": {
+    "folder": "wilsons-classic-barber-shop",
+    "zip": "92373",
+    "short": "Wilson's Classic Barber Shop",
+    "mark": "Wilson's",
+    "word": "Wilson's",
+    "kicker": "Barber shop · Cajon St, Redlands",
+    "h1": [
+     "A classic cut",
+     "on Cajon Street."
+    ],
+    "lede": "A traditional men's barbershop on Cajon Street in downtown Redlands, with 223 Google reviews. Reviewers say it is cash only and by appointment, and they name Pedro, Oscar, Esteban and Sam.",
+    "street": "109 Cajon St",
+    "hours": [
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 6:00 PM",
+     "9:00 AM – 2:00 PM",
+     "Closed"
+    ],
+    "svc_title": "The old-fashioned way.",
+    "services": [
+     [
+      "Men's haircuts",
+      "Cuts are a top Google review topic."
+     ],
+     [
+      "Kids' haircuts",
+      "Mentioned in reviews."
+     ],
+     [
+      "Shaves and beard trims",
+      "Both come up in reviews."
+     ],
+     [
+      "Cash only, by appointment",
+      "'Cash only' comes up in 11 reviews and 'appointment only' in 6."
+     ]
+    ],
+    "photos": [
+     [
+      30807437,
+      "A red, white and blue barber pole"
+     ],
+     [
+      41722891,
+      "A barber giving a client a classic cut"
+     ]
+    ],
+    "quotes": [
+     [
+      "Chris",
+      "A truly traditional men's barbershop still exists!"
+     ],
+     [
+      "Emmitt",
+      "very skilled and friendly barbers"
+     ],
+     [
+      "Erick",
+      "it's a good ol' fashioned barber shop."
+     ],
+     [
+      "William",
+      "We're in and out within an hour"
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The shop",
+    "look": 186,
+    "hours_note": "Hours as listed on Google."
+   }
   },
   {
    "id": 1012,
@@ -30159,9 +30765,83 @@
    "place_id": "ChIJUxWIiL5Vw4ARLTxZdXhP-0c",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJUxWIiL5Vw4ARLTxZdXhP-0c",
    "priority": "High",
-   "status": "new",
+   "status": "built",
    "added": "2026-12-22",
-   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Plant nursery, 26686 Base Line St, Highland; 951 number. Mon–Sat 9–4, Sun 10–2. Topics friendly staff (12), selection (3), trees (3), avocado trees, fruit trees, boxes, OfferUp (2 each). Reviewers: big boxed trees (36-inch), fruit and avocado trees, palms, roses, 24-gallon pots; names Mike and Kelly; one says trees were delivered next day (not to be claimed). 1-stars: price, OfferUp stock that wasn't there; a 2-star waited 30 minutes after opening. Photos not picked yet (built-in browser went offline before the Pexels searches); build next run from the notes in DESIGN.md CA-20."
+   "note": "Researched Dec 22 (CA-20) in the built-in browser: no website. Plant nursery, 26686 Base Line St, Highland; 951 number. Mon–Sat 9–4, Sun 10–2. Topics friendly staff (12), selection (3), trees (3), avocado trees, fruit trees, boxes, OfferUp (2 each). Reviewers: big boxed trees (36-inch), fruit and avocado trees, palms, roses, 24-gallon pots; names Mike and Kelly; one says trees were delivered next day (not to be claimed). 1-stars: price, OfferUp stock that wasn't there; a 2-star waited 30 minutes after opening. Built Dec 22 (CA-21).",
+   "site": {
+    "folder": "highland-nursery-topiary",
+    "zip": "92346",
+    "short": "Highland Nursery and Topiary",
+    "mark": "Highland",
+    "word": "Nursery",
+    "kicker": "Plant nursery · Base Line St, Highland",
+    "h1": [
+     "Boxed trees,",
+     "palms and roses."
+    ],
+    "lede": "A plant nursery on Base Line Street in Highland, open every day. Google reviewers mention friendly staff and the selection: big boxed trees, fruit and avocado trees, palms and roses, and they name Mike and Kelly.",
+    "street": "26686 Base Line St",
+    "hours": [
+     "9:00 AM – 4:00 PM",
+     "9:00 AM – 4:00 PM",
+     "9:00 AM – 4:00 PM",
+     "9:00 AM – 4:00 PM",
+     "9:00 AM – 4:00 PM",
+     "9:00 AM – 4:00 PM",
+     "10:00 AM – 2:00 PM"
+    ],
+    "svc_title": "What's in the yard.",
+    "services": [
+     [
+      "Boxed trees",
+      "Reviewers mention 36-inch boxes."
+     ],
+     [
+      "Fruit and avocado trees",
+      "Both come up in Google reviews."
+     ],
+     [
+      "Palms",
+      "A reviewer found lots to choose from."
+     ],
+     [
+      "Roses and potted plants",
+      "Reviewers mention 24-gallon pots."
+     ]
+    ],
+    "photos": [
+     [
+      27140252,
+      "Young palm trees growing in rows"
+     ],
+     [
+      16021130,
+      "Potted citrus trees in a nursery"
+     ]
+    ],
+    "quotes": [
+     [
+      "Carmen",
+      "They had lots of beautiful palms to choose from."
+     ],
+     [
+      "Richard",
+      "They have a good variety of trees and plants for a small nursery."
+     ],
+     [
+      "Jeanette",
+      "Everyone here is polite and very informative."
+     ],
+     [
+      "Kim",
+      "they are very helpful and friendly"
+     ]
+    ],
+    "call_label": "Call the nursery",
+    "about_label": "The nursery",
+    "look": 187,
+    "hours_note": "Hours as listed on Google."
+   }
   },
   {
    "id": 1116,
@@ -30336,6 +31016,201 @@
    "reviews": 0,
    "place_id": "ChIJGXJ3uNBUw4AR5U-b4QRUmpM",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJGXJ3uNBUw4AR5U-b4QRUmpM",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1127,
+   "name": "Carlos Gutierrez Construction",
+   "category": "Construction company",
+   "family": "roof",
+   "city": "Highland",
+   "address": "7801 Grape St",
+   "phone": "(909) 733-1918",
+   "rating": 4.6,
+   "reviews": 26,
+   "place_id": "ChIJ0c-0-rZUw4AR3DVdxdHsfiw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ0c-0-rZUw4AR3DVdxdHsfiw",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "carlos-gutierrez-construction",
+    "zip": "92346",
+    "short": "Carlos Gutierrez Construction",
+    "mark": "Gutierrez",
+    "word": "Concrete",
+    "kicker": "Concrete & pool work · Highland",
+    "h1": [
+     "Concrete, decks",
+     "and pool tile."
+    ],
+    "lede": "A Highland construction company that comes to you. Google reviewers hire Carlos and his crew for concrete patios, pool decking and drains, pool tile and stone work, and a custom fire pit, and say they keep the site clean.",
+    "area": "Comes to you",
+    "hours": [
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Open 24 hours",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google. Call to set up an estimate.",
+    "svc_title": "Around the house and the pool.",
+    "services": [
+     [
+      "Concrete patios and backyards",
+      "'Cement' comes up in 3 Google reviews."
+     ],
+     [
+      "Pool decking and drains",
+      "A reviewer says the drains work perfectly."
+     ],
+     [
+      "Pool tile and stone",
+      "Including tile repairs years later."
+     ],
+     [
+      "Fire pits",
+      "A reviewer had a custom fire pit built."
+     ],
+     [
+      "Estimates",
+      "A reviewer says Carlos came out to quote."
+     ]
+    ],
+    "photos": [
+     [
+      4134382,
+      "A worker smoothing fresh concrete with a trowel"
+     ],
+     [
+      8143681,
+      "A backyard pool with a concrete patio"
+     ]
+    ],
+    "quotes": [
+     [
+      "Karla",
+      "They are reliable, professional, and take pride in their work."
+     ],
+     [
+      "Jacob",
+      "Always responsive and goes the extra mile for customer service."
+     ],
+     [
+      "Xavier",
+      "He's a professional guy, he finished the job on time"
+     ],
+     [
+      "Kevin",
+      "The best concrete person around."
+     ],
+     [
+      "Shawn",
+      "the drains work perfectly."
+     ]
+    ],
+    "call_label": "Call for an estimate",
+    "about_label": "The crew",
+    "look": 188
+   },
+   "note": "Researched Dec 22 (CA-21) in the built-in browser: no website. Construction company, 7801 Grape St, Highland (residential street; page says Comes to you). Listing shows Mon–Sat Open 24 hours, Sun closed. Topics work (6), quality of work, cement, pool (3 each). Reviewers name Carlos and his crew: concrete patios, pool decking and drains, pool tile and stone, fire pit. One 1-star (2 yrs): cement over old planters, loose pavers, $1300 to redo stairs."
+  },
+  {
+   "id": 1128,
+   "name": "Roger Evans Painting",
+   "category": "Painter",
+   "family": "paint",
+   "city": "Highland",
+   "address": "",
+   "phone": "(909) 864-4540",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJlWb-LDtVw4ARmZXTW9IkZ7Y",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJlWb-LDtVw4ARmZXTW9IkZ7Y",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1129,
+   "name": "Laura's Cleaning Services",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Highland",
+   "address": "29135 Palm View Ln",
+   "phone": "(909) 863-0820",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJPVh4QllV24ARVons09KYiL8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJPVh4QllV24ARVons09KYiL8",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1130,
+   "name": "Always Looking Clean",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Highland",
+   "address": "",
+   "phone": "(909) 856-5353",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJ_5sc_V5V24ARfgFHRPmJves",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ_5sc_V5V24ARfgFHRPmJves",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1131,
+   "name": "Clean and tidey",
+   "category": "House cleaning service",
+   "family": "clean",
+   "city": "Highland",
+   "address": "7160 Vine St",
+   "phone": "(909) 359-1546",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJba--8fNVw4AR_dwm3lSD0q0",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJba--8fNVw4AR_dwm3lSD0q0",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1132,
+   "name": "HIGH LEVEL JANITORIAL SERVICES",
+   "category": "Janitorial service",
+   "family": "clean",
+   "city": "Highland",
+   "address": "28629 Concordia Cir",
+   "phone": "(909) 278-5094",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJZbBbB4ir3IARuqTNDVij0no",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJZbBbB4ir3IARuqTNDVij0no",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1133,
+   "name": "Kings Property Service Inc",
+   "category": "Janitorial service",
+   "family": "clean",
+   "city": "Highland",
+   "address": "7745 Boulder Ave Ste 34",
+   "phone": "(714) 844-2590",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJZ9RdPqmr3IARzFsbYI77I9c",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJZ9RdPqmr3IARzFsbYI77I9c",
    "priority": "Low",
    "status": "new",
    "added": "2026-12-22"
