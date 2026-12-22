@@ -13,8 +13,87 @@
    "place_id": "ChIJe1rUNChTw4ARD5fyE4MlM0s",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJe1rUNChTw4ARD5fyE4MlM0s",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-14"
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "high-tech-auto-repair-sb",
+    "zip": "92410",
+    "short": "High Tech Auto Repair",
+    "mark": "HT",
+    "word": "High Tech",
+    "kicker": "Auto repair · Mt Vernon Ave, San Bernardino",
+    "h1": [
+     "Honest repairs,",
+     "explained in detail."
+    ],
+    "lede": "An auto repair shop on South Mount Vernon Avenue in San Bernardino, open six days a week. Google reviewers mention honesty most, say the mechanics explain what is needed and what is not, and many have come for years.",
+    "street": "257 S Mt Vernon Ave",
+    "hours": [
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 4:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Repairs and smog checks.",
+    "services": [
+     [
+      "General repair",
+      "'Mechanic' and 'honesty' each come up in 7 Google reviews."
+     ],
+     [
+      "Smog checks",
+      "'Smog' is a review topic (5); a reviewer says they are Star Certified."
+     ],
+     [
+      "Inspections",
+      "Reviewers say they check the car and tell you what's wrong."
+     ],
+     [
+      "Family cars",
+      "'Family mechanic' is a review topic."
+     ]
+    ],
+    "photos": [
+     [
+      6720550,
+      "A mechanic shaking hands with a customer"
+     ],
+     [
+      8986134,
+      "A mechanic beside a car on a lift"
+     ]
+    ],
+    "quotes": [
+     [
+      "Daniel",
+      "Great customer service and explain everything in detail that is easy to understand."
+     ],
+     [
+      "Joanna",
+      "the most honest and helpful mechanics I have ever gone to."
+     ],
+     [
+      "Aurelio",
+      "Excellent customer service. Good and fast repairs."
+     ],
+     [
+      "Mo",
+      "If its something small or just needs adjusting they show you."
+     ],
+     [
+      "Luis",
+      "The shop is clean. Great mechanic."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop",
+    "look": 210
+   },
+   "note": "Researched Dec 22 (CA-24) in the built-in browser: no website on the listing. Auto repair shop, 257 S Mt Vernon Ave. Mon–Fri 9–5, Sat 9–4, Sun closed. Topics honesty (7), mechanic (7), smog (5), check (3), family mechanic, detailed explanations (2 each). A reviewer says they offer Star Certified smog checks; Julio named. 1-star about phone calls for a smog check. Two doors from Cesars Auto Repair (145 S Mt Vernon). Built Dec 22 (CA-24)."
   },
   {
    "id": 2,
@@ -384,8 +463,87 @@
    "place_id": "ChIJu5K7IFJSw4AR1KZmsCkI1WM",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJu5K7IFJSw4AR1KZmsCkI1WM",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-14"
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "jorges-auto-repair-sb",
+    "zip": "92411",
+    "short": "Jorge's Auto Repair",
+    "mark": "J",
+    "word": "Jorge's",
+    "kicker": "Auto repair · Cabrera Ave, San Bernardino",
+    "h1": [
+     "Open at 7:30.",
+     "Ask for Jorge."
+    ],
+    "lede": "An auto repair shop on Cabrera Avenue in San Bernardino, open from 7:30 in the morning six days a week. Google reviewers name Jorge and Oscar, and write about brakes, overheating fixes, and body and mechanical work.",
+    "street": "2379 Cabrera Ave",
+    "hours": [
+     "7:30 AM – 6:00 PM",
+     "7:30 AM – 6:00 PM",
+     "7:30 AM – 6:00 PM",
+     "7:30 AM – 6:00 PM",
+     "7:30 AM – 6:00 PM",
+     "7:30 AM – 1:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Fast, honest repairs.",
+    "services": [
+     [
+      "Brakes",
+      "A reviewer had drum brakes done with a price up front."
+     ],
+     [
+      "Overheating and cooling",
+      "A reviewer's Civic was left 'like new'."
+     ],
+     [
+      "Spark plugs and tune work",
+      "Mentioned in reviews."
+     ],
+     [
+      "Body and mechanical work",
+      "A reviewer says Jorge and Oscar do both."
+     ]
+    ],
+    "photos": [
+     [
+      19200977,
+      "A mechanic working under the front of a car"
+     ],
+     [
+      34351909,
+      "A car's radiator up close"
+     ]
+    ],
+    "quotes": [
+     [
+      "Alicia",
+      "Jorge does an amazing job and is fast at service."
+     ],
+     [
+      "Joseph",
+      "Jorge and Oscar have done multiple amazing jobs on my vehicle"
+     ],
+     [
+      "Frank",
+      "Fixed my Honda Civic because of overheating issue and left it like new!"
+     ],
+     [
+      "Robert",
+      "Best mechanic around always fast work with no complaints"
+     ],
+     [
+      "Olivia",
+      "Jorge's Auto is excellent!"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop",
+    "look": 211
+   },
+   "note": "Researched Dec 22 (CA-24) in the built-in browser: no website on the listing. Auto repair shop, 2379 Cabrera Ave, 92411. Mon–Fri 7:30 AM–6 PM, Sat 7:30 AM–1 PM, Sun closed. Topics mechanic (7), honest work, honesty (2 each). Reviewers name Jorge and Oscar; drum brakes, spark plugs, overheating, body and mechanical work. A 1-star about a missed meeting. Built Dec 22 (CA-24)."
   },
   {
    "id": 8,
@@ -574,8 +732,87 @@
    "place_id": "ChIJieVIDChTw4ARsuuVGdbjwOY",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJieVIDChTw4ARsuuVGdbjwOY",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-14"
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "cesars-auto-repair-sb",
+    "zip": "92410",
+    "short": "Cesars Auto Repair",
+    "mark": "C",
+    "word": "Cesar's",
+    "kicker": "Auto repair · Mt Vernon Ave, San Bernardino",
+    "h1": [
+     "Busy for a reason.",
+     "Call ahead."
+    ],
+    "lede": "An auto repair shop on South Mount Vernon Avenue in San Bernardino, open weekdays. Google reviewers call Cesar honest and reliable, one family has brought its cars here for over 30 years, and regulars say to make an appointment because the shop is always busy.",
+    "street": "145 S Mt Vernon Ave",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google. Reviewers suggest making an appointment.",
+    "svc_title": "Careful car repair.",
+    "services": [
+     [
+      "General car repair",
+      "'Mechanic' comes up in 7 Google reviews."
+     ],
+     [
+      "Honest diagnosis",
+      "'Honest' is a review topic (4)."
+     ],
+     [
+      "Repeat customers",
+      "A reviewer's father has come for 30+ years."
+     ],
+     [
+      "By appointment",
+      "'Busy' is a review topic; call ahead."
+     ]
+    ],
+    "photos": [
+     [
+      6720541,
+      "A mechanic and a customer going over a repair"
+     ],
+     [
+      4116168,
+      "A mechanic checking an engine with the hood up"
+     ]
+    ],
+    "quotes": [
+     [
+      "Jenny",
+      "they are very careful when repairing my vehicle, and I am very satisfied."
+     ],
+     [
+      "Robert",
+      "he is honest reliable and hard working great prices!!"
+     ],
+     [
+      "Martha",
+      "I recommend you make an appointment. They're Always busy."
+     ],
+     [
+      "Valerie",
+      "very reasonable on prices very courteous service"
+     ],
+     [
+      "Princess",
+      "he has been my go to ever since."
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The shop",
+    "look": 212
+   },
+   "note": "Researched Dec 22 (CA-24) in the built-in browser: no website on the listing. Auto repair shop, 145 S Mt Vernon Ave. Mon–Fri 8–5, Sat–Sun closed. Topics mechanic (7), honest (4), reliable (3), car repair (3), busy (2). Reviewers say it is busy and to make an appointment; one family has gone 30+ years. 1-star about an oil leak; a 3-star about a car not fixed after two visits. Two doors from High Tech Auto Repair. Built Dec 22 (CA-24)."
   },
   {
    "id": 13,
@@ -851,8 +1088,83 @@
    "place_id": "ChIJmxPCQ-RSw4ARIuwpiQQH6jk",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJmxPCQ-RSw4ARIuwpiQQH6jk",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-14"
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "meles-auto-repair",
+    "zip": "92411",
+    "short": "Mele's Auto Repair",
+    "mark": "M",
+    "word": "Mele's",
+    "kicker": "Auto repair · Medical Center Dr, San Bernardino",
+    "h1": [
+     "Ask for Mele.",
+     "Even the classics."
+    ],
+    "lede": "An auto repair shop on Medical Center Drive in San Bernardino, open six days a week. Google reviewers name Mele as the mechanic, say he works on everything from daily drivers to classics, and call his prices fair.",
+    "street": "861 Medical Center Dr",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google. A reviewer says to call to set up an appointment.",
+    "svc_title": "Belts, plugs, transmissions.",
+    "services": [
+     [
+      "Belts and spark plugs",
+      "'Belt' is a review topic; a reviewer had plugs and a drive belt done."
+     ],
+     [
+      "Transmissions",
+      "A reviewer had a transmission switched fast."
+     ],
+     [
+      "Classic cars",
+      "A reviewer brings all her cars, classics included."
+     ],
+     [
+      "Oil leaks and general repair",
+      "'Mechanic' comes up in 16 Google reviews."
+     ]
+    ],
+    "photos": [
+     [
+      15684925,
+      "Close-up of an engine's belt and pulleys"
+     ],
+     [
+      29284926,
+      "A mechanic working on a classic car's engine"
+     ]
+    ],
+    "quotes": [
+     [
+      "Diana",
+      "His honesty with his work is excellent"
+     ],
+     [
+      "Alba",
+      "Pricing is very fair. Service is great, fast and reliable."
+     ],
+     [
+      "Fernado",
+      "Good shop cheap price and they fix it good and do it fast"
+     ],
+     [
+      "Racneee",
+      "Great mechanic does everything fast and doesn't charge to much"
+     ]
+    ],
+    "call_label": "Call Mele",
+    "about_label": "The shop",
+    "look": 213
+   },
+   "note": "Researched Dec 22 (CA-24) in the built-in browser: no website on the listing. Auto repair shop, 861 Medical Center Dr, 92411. Mon–Fri 8–6, Sat 8–5, Sun closed. Topics mechanic (16), quality of work, fair pricing, belt, dependable, speed, oil (2 each). Mele named throughout; classics, transmissions, spark plugs and drive belts in reviews; 'always busy, call to set up an appointment'. 1-stars: a Subaru part not found in 2 months, a $700 transmission clean. Built Dec 22 (CA-24)."
   },
   {
    "id": 19,
@@ -1117,8 +1429,87 @@
    "place_id": "ChIJEQN4BVxTw4ARoi0KlnygUps",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJEQN4BVxTw4ARoi0KlnygUps",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-14"
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "tony-auto-services",
+    "zip": "92410",
+    "short": "Tony Auto Services",
+    "mark": "T",
+    "word": "Tony's",
+    "kicker": "Auto repair · E 9th St, San Bernardino",
+    "h1": [
+     "Repairs and tires",
+     "on East 9th Street."
+    ],
+    "lede": "A father-and-son auto shop on East 9th Street in San Bernardino, open weekdays. Google reviewers name Alfredo for repairs like alternators and Omar for tire installs and balancing, and call the shop clean and affordable.",
+    "street": "591 E 9th St",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Under the hood and at the wheel.",
+    "services": [
+     [
+      "Alternators",
+      "A reviewer had Alfredo change an alternator."
+     ],
+     [
+      "Tire installs and balancing",
+      "Two reviewers ask for Omar."
+     ],
+     [
+      "General repair",
+      "Reviewers call it low-price, quality repair."
+     ],
+     [
+      "Ask Tony",
+      "Call to ask what they can fit in."
+     ]
+    ],
+    "photos": [
+     [
+      8815800,
+      "A mechanic tightening a car wheel"
+     ],
+     [
+      37809583,
+      "A mechanic at work on a car"
+     ]
+    ],
+    "quotes": [
+     [
+      "Orlando",
+      "Low price quality repair, only person I will go to"
+     ],
+     [
+      "Anita",
+      "Both father & son were very courteous, professional,& helpful"
+     ],
+     [
+      "John",
+      "Omar was really friendly and quick."
+     ],
+     [
+      "Roberto",
+      "Amazing person the owner and workers"
+     ],
+     [
+      "Cyn",
+      "Great service & great prices."
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop",
+    "look": 214
+   },
+   "note": "Researched Dec 22 (CA-24) in the built-in browser: no website on the listing. Auto repair shop, 591 E 9th St. Mon–Fri 8–5, Sat–Sun closed. Only topic mechanic (2). Reviewers name Alfredo (an alternator) and Omar (tire installs and balancing), and a father and son. Reviewer prices ($45, $260) not on the page. One 1-star. Built Dec 22 (CA-24)."
   },
   {
    "id": 26,
@@ -1229,8 +1620,87 @@
    "place_id": "ChIJ9z4Us-hTw4ARsyDKsYfHrII",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ9z4Us-hTw4ARsyDKsYfHrII",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-14"
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "a-1-lift-auto-repair",
+    "zip": "92407",
+    "short": "A-1 Lift Auto Repair",
+    "mark": "A-1",
+    "word": "A-1 Lift",
+    "kicker": "Auto repair · N Sierra Way, San Bernardino",
+    "h1": [
+     "Family-run shop.",
+     "English y español."
+    ],
+    "lede": "A family auto repair shop on North Sierra Way in San Bernardino, open six days a week. Google reviewers call the crew honest and humble, say they speak English and Spanish, and recommend making an appointment because they are busy.",
+    "street": "4342 N Sierra Way",
+    "hours": [
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "8:00 AM – 6:00 PM",
+     "Call to check",
+     "Call to check",
+     "8:00 AM – 3:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google. This week the listing shows Thursday and Friday (Dec 24–25) closed for the holidays.",
+    "svc_title": "Brakes, rotors, diagnosis.",
+    "services": [
+     [
+      "Brakes and rotors",
+      "'Brake repair' and 'rotor repair' are review topics."
+     ],
+     [
+      "Check-engine diagnosis",
+      "A reviewer says they were the only shop to get the light off."
+     ],
+     [
+      "Work trucks and family cars",
+      "Reviewers bring Tacomas and work trucks."
+     ],
+     [
+      "English and Spanish",
+      "Mentioned in reviews."
+     ]
+    ],
+    "photos": [
+     [
+      41678228,
+      "A wheel off a car raised on a lift"
+     ],
+     [
+      13350036,
+      "A brake caliper behind an alloy wheel"
+     ]
+    ],
+    "quotes": [
+     [
+      "Geoff",
+      "Good mechanics. Friendly and honest."
+     ],
+     [
+      "Vidans",
+      "Great experience, best prices I have found."
+     ],
+     [
+      "Angel",
+      "Great service done right the first time!!!"
+     ],
+     [
+      "Jonny",
+      "good mechanics and all around good people."
+     ],
+     [
+      "Gio",
+      "Best mechanic I've been to, best prices I've seen."
+     ]
+    ],
+    "call_label": "Call to book",
+    "about_label": "The shop",
+    "look": 215
+   },
+   "note": "Researched Dec 22 (CA-24) in the built-in browser: no website on the listing. Auto repair shop, 4342 N Sierra Way, 92407. Mon–Fri 8–6, Sat 8–3, Sun closed; listing showed holiday hours, closed Thu Dec 24 and Fri Dec 25. Topics mechanics (6), honest staff, honesty, trustworthy (3 each), brake repair, rotor repair, humble staff (2 each). Reviewers: a family business, the uncle is head mechanic, English and Spanish spoken, busy so make an appointment. Built Dec 22 (CA-24)."
   },
   {
    "id": 33,
@@ -1245,8 +1715,87 @@
    "place_id": "ChIJDX1xGKJVw4AR_lrCr5agnDE",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJDX1xGKJVw4AR_lrCr5agnDE",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-14"
+   "status": "built",
+   "added": "2026-12-14",
+   "site": {
+    "folder": "caesarboost-garage",
+    "zip": "92410",
+    "short": "Caesarboost Garage",
+    "mark": "CB",
+    "word": "Caesarboost",
+    "kicker": "Turbo and SRT-4 specialist · E 9th St",
+    "h1": [
+     "SRT-4 specialist.",
+     "Turbos and rebuilds."
+    ],
+    "lede": "A small garage on East 9th Street in San Bernardino run by Cesar, known to Google reviewers as the Dodge Neon SRT-4 specialist. Reviewers bring turbocharged cars for engine and transmission rebuilds, big-turbo installs and boost-leak fixes, and everyday repairs too.",
+    "street": "1180 E 9th St, Unit A2",
+    "hours": [
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "8:00 AM – 5:00 PM",
+     "9:00 AM – 2:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Boost, builds and repairs.",
+    "services": [
+     [
+      "SRT-4 work",
+      "'SRT-4 specialist' comes up in 8 Google reviews."
+     ],
+     [
+      "Engine and transmission rebuilds",
+      "'Engine rebuild' is a review topic (6)."
+     ],
+     [
+      "Big turbo installs",
+      "Plus boost-leak repairs."
+     ],
+     [
+      "Everyday repairs",
+      "Reviewers mention oil changes and electrical issues too."
+     ]
+    ],
+    "photos": [
+     [
+      7565163,
+      "A mechanic's hand on a turbocharger"
+     ],
+     [
+      12765654,
+      "A turbocharger in an engine bay"
+     ]
+    ],
+    "quotes": [
+     [
+      "Christopher",
+      "An absolute legend of the SRT4s!"
+     ],
+     [
+      "Kevin",
+      "The shop is a Dodge Neon SRT4 heaven."
+     ],
+     [
+      "Fernando",
+      "Finding someone who specializes in SRT4 's was a blessing."
+     ],
+     [
+      "Valerie",
+      "Honest, efficient, and reasonably priced."
+     ],
+     [
+      "Alejandro",
+      "Great mechanic, knows what he's doing and trustworthy."
+     ]
+    ],
+    "call_label": "Call Cesar",
+    "about_label": "The garage",
+    "look": 216
+   },
+   "note": "Researched Dec 22 (CA-24) in the built-in browser: no website on the listing. Mechanic, 1180 E 9th St Unit A2. Mon–Fri 8–5, Sat 9–2, Sun closed. Topics srt-4 specialist (8), engine rebuild (6), trusted mechanic (6), srt4 work (3), turnaround time (3), big turbo installation, boost leak repair, engine build (2 each). Cesar/Caesar named; reviewers say he sends photos and videos; one mentions financing (not claimed). Built Dec 22 (CA-24)."
   },
   {
    "id": 34,
@@ -1310,7 +1859,8 @@
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJIQOtJ0xVw4ARHZ9q1cAel-M",
    "priority": "High",
    "status": "new",
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "note": "Checked Dec 22 (CA-24): no website on the listing; phone on the listing is (951) 481-6464. Not yet researched."
   },
   {
    "id": 38,
@@ -31228,8 +31778,9 @@
    "place_id": "ChIJSychROZVw4AR7u-EATqeZGc",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSychROZVw4AR7u-EATqeZGc",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-22"
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-24): own website on the listing (fuegocravings.com)."
   },
   {
    "id": 1135,
@@ -31435,8 +31986,9 @@
    "place_id": "ChIJr_2ouuFUw4AR2owJkuaOFJ4",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJr_2ouuFUw4AR2owJkuaOFJ4",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-22"
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-24): own website on the listing (mytacojoes.com)."
   },
   {
    "id": 1138,
@@ -31451,8 +32003,9 @@
    "place_id": "ChIJk3PtRwBVw4ARPK99f9BsKkM",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJk3PtRwBVw4ARPK99f9BsKkM",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-22"
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-24): no phone on the listing."
   },
   {
    "id": 1139,
@@ -31467,8 +32020,9 @@
    "place_id": "ChIJ536p2LZV24AReRD0Y_s2_Gk",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ536p2LZV24AReRD0Y_s2_Gk",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-22"
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-24): own website on the listing (chelizrestaurant.com)."
   },
   {
    "id": 1140,
@@ -31499,8 +32053,9 @@
    "place_id": "ChIJVagYJUpVw4ARGDUl-UwnlBI",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJVagYJUpVw4ARGDUl-UwnlBI",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-22"
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-24): own website on the listing (rosamarias.com)."
   },
   {
    "id": 1142,
@@ -31515,8 +32070,9 @@
    "place_id": "ChIJqRSeoKqq3IARhffgkCTDXzw",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJqRSeoKqq3IARhffgkCTDXzw",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-22"
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-24): own website on the listing (micocinahighland.com)."
   },
   {
    "id": 1143,
@@ -31596,8 +32152,9 @@
    "place_id": "ChIJp2lPPsdUw4ARJsjBi0aGIKk",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJp2lPPsdUw4ARJsjBi0aGIKk",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-22"
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-24): own website on the listing (mariscosespinozahighland.com)."
   },
   {
    "id": 1148,
@@ -31612,8 +32169,9 @@
    "place_id": "ChIJTXnlZJlVw4ARXmxf7K6Q4cI",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJTXnlZJlVw4ARXmxf7K6Q4cI",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-22"
+   "status": "skipped",
+   "added": "2026-12-22",
+   "note": "Checked Dec 22 (CA-24): own website on the listing (thechocolatebar.us)."
   },
   {
    "id": 1149,
@@ -31750,14 +32308,93 @@
    "family": "food",
    "city": "Highland",
    "address": "7223 Church St # A4",
-   "phone": "",
+   "phone": "(909) 425-0233",
    "rating": 4.6,
    "reviews": 158,
    "place_id": "ChIJqRSeoKqq3IARSocTFL8de_Y",
    "maps": "https://www.google.com/maps/place/?q=place_id:ChIJqRSeoKqq3IARSocTFL8de_Y",
    "priority": "High",
-   "status": "new",
-   "added": "2026-12-22"
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "donut-town-highland",
+    "zip": "92346",
+    "short": "Donut Town",
+    "mark": "DT",
+    "word": "Donut Town",
+    "kicker": "Donut shop · Church St, Highland",
+    "h1": [
+     "Family-owned.",
+     "Custom donuts too."
+    ],
+    "lede": "A family-owned donut shop on Church Street in Highland, open from 6 in the morning. Google reviewers mention the family most, then custom and specialty donuts; one says the owner's mother makes them, and another worked with Angela on custom donuts for a wedding.",
+    "street": "7223 Church St, #A4",
+    "hours": [
+     "6:00 AM – 4:00 PM",
+     "6:00 AM – 4:00 PM",
+     "6:00 AM – 4:00 PM",
+     "6:00 AM – 4:00 PM",
+     "Call to check",
+     "6:00 AM – 3:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google. This week the listing shows Christmas Day (Friday) closed, so call to check.",
+    "svc_title": "Classics and specialty.",
+    "services": [
+     [
+      "Custom donuts",
+      "'Custom donuts' comes up in 6 Google reviews; ask Angela."
+     ],
+     [
+      "Maple bacon bars",
+      "A review topic (5)."
+     ],
+     [
+      "Fritters and specialty donuts",
+      "Blueberry fritters, seasonal flavors, baklava."
+     ],
+     [
+      "Coffee and drinks",
+      "Reviewers mention lattes and a Kona mocha frappe."
+     ]
+    ],
+    "photos": [
+     [
+      36198288,
+      "A box of colorful decorated donuts"
+     ],
+     [
+      9582084,
+      "A pink sprinkle donut with toppings"
+     ]
+    ],
+    "quotes": [
+     [
+      "Tracey",
+      "Had to go back for the best donuts and coffee in Highland!"
+     ],
+     [
+      "Luke",
+      "Very pleasant family owned donut shop!"
+     ],
+     [
+      "Jennifer",
+      "This is our go to donut shop!"
+     ],
+     [
+      "Chris",
+      "The gentleman behind the counter was polite, accommodating and super friendly."
+     ],
+     [
+      "Michelle",
+      "THE BEST DONUTS IN THE WORLD!"
+     ]
+    ],
+    "call_label": "Call the shop",
+    "about_label": "The shop",
+    "look": 217
+   },
+   "note": "Researched Dec 22 (CA-24) in the built-in browser: no website (Facebook page m.facebook.com/donuttownhighland only). Donut shop, 7223 Church St #A4. Mon–Fri 6 AM–4 PM, Sat 6 AM–3 PM, Sun closed; listing showed Christmas Day closed (holiday hours). Topics family owned (11), custom donuts (6), maple bacon bars (5), blueberry fritter, decorative and specialty donuts, baklava (3 each). Reviewers name Angela (custom wedding donuts); a reviewer says the owner's mother makes the donuts. Listing shows delivery (not claimed). Built Dec 22 (CA-24)."
   },
   {
    "id": 1153,
@@ -34163,6 +34800,400 @@
    "status": "skipped",
    "added": "2026-12-22",
    "note": "Checked Dec 22 (CA-23): the listing shows its own website (starsmogprosautorepair.com). Skipped."
+  },
+  {
+   "id": 1214,
+   "name": "One Stop Landscape Supply Center",
+   "category": "Landscaping supply store",
+   "family": "land",
+   "city": "Redlands",
+   "address": "13024 San Timoteo Canyon Rd",
+   "phone": "(909) 798-1278",
+   "rating": 4.5,
+   "reviews": 73,
+   "place_id": "ChIJ03CygZGp3IARIIHzL4yY9h8",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ03CygZGp3IARIIHzL4yY9h8",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "one-stop-landscape-supply",
+    "zip": "92373",
+    "short": "One Stop Landscape Supply",
+    "mark": "1S",
+    "word": "One Stop",
+    "kicker": "Landscape supply · San Timoteo Canyon Rd",
+    "h1": [
+     "Compost, mulch,",
+     "green-waste drop-off."
+    ],
+    "lede": "A landscape supply yard on San Timoteo Canyon Road in Redlands. Google reviewers come for compost and mulch by the truckload, rock and sand, and to drop off green waste instead of waiting at the landfill.",
+    "street": "13024 San Timoteo Canyon Rd",
+    "hours": [
+     "7:30 AM – 3:00 PM",
+     "7:30 AM – 3:00 PM",
+     "7:30 AM – 3:00 PM",
+     "7:30 AM – 3:00 PM",
+     "7:30 AM – 3:00 PM",
+     "7:30 AM – 12:00 PM",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google. A reviewer says to call first to check what is in stock.",
+    "svc_title": "For yards and gardens.",
+    "services": [
+     [
+      "Compost",
+      "'Compost' comes up in 7 Google reviews."
+     ],
+     [
+      "Garden mulch",
+      "Reviewers fill trucks with it for beds and hillsides."
+     ],
+     [
+      "Green-waste drop-off",
+      "A review topic (4). A reviewer says no palm trees."
+     ],
+     [
+      "Rock, gravel and sand",
+      "Mentioned in reviews."
+     ]
+    ],
+    "photos": [
+     [
+      7728714,
+      "Shoveling dark compost"
+     ],
+     [
+      9890699,
+      "Brown bark mulch in the sun"
+     ]
+    ],
+    "quotes": [
+     [
+      "Chris",
+      "In and out every time. Never a long wait."
+     ],
+     [
+      "William",
+      "It is an easy economical and reliable place to get garden mulch."
+     ],
+     [
+      "Michael",
+      "Their compost is a great way to jump start your garden."
+     ],
+     [
+      "Oscar",
+      "Good prices, fast service"
+     ]
+    ],
+    "call_label": "Call the yard",
+    "about_label": "The yard",
+    "look": 218
+   },
+   "note": "Researched Dec 22 (CA-24) in the built-in browser: no website on the listing. Landscaping supply store, 13024 San Timoteo Canyon Rd, Redlands 92373 (found in the Loma Linda landscaping search; lead city now Redlands). Mon–Fri 7:30 AM–3 PM, Sat 7:30 AM–12 PM, Sun closed. Topics staff (11), compost (7), green waste disposal (4), dump (3), gravel (2). Reviewers: compost by the truckload, mulch, green-waste drop-off (not palm trees), rock and sand. A 1-star about dry compost and curt phone manner. Listing shows delivery (not claimed). Built Dec 22 (CA-24)."
+  },
+  {
+   "id": 1215,
+   "name": "JAIMES LANDSCAPING AND TREE SERVICE",
+   "category": "Landscape designer",
+   "family": "land",
+   "city": "Loma Linda",
+   "address": "820 Harvard Ct",
+   "phone": "(909) 528-9718",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJq0JxpzBV24ARhPX5UEAImlQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJq0JxpzBV24ARhPX5UEAImlQ",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1216,
+   "name": "Condons landscaping",
+   "category": "Landscape designer",
+   "family": "land",
+   "city": "Loma Linda",
+   "address": "214 N Grove St",
+   "phone": "(909) 900-1539",
+   "rating": 2.8,
+   "reviews": 4,
+   "place_id": "ChIJSZq1R-5V24ARuUrmAa_Ny9s",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJSZq1R-5V24ARuUrmAa_Ny9s",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1217,
+   "name": "24/7 Tech Handy Services",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Loma Linda",
+   "address": "",
+   "phone": "(909) 285-1120",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJR-vOO-mr3IARhakG_EYOktw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJR-vOO-mr3IARhakG_EYOktw",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1218,
+   "name": "Dave Anderson Handyman Services",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Loma Linda",
+   "address": "",
+   "phone": "(909) 838-7956",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJYf5XigVW24ARM7wpXZi40dg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJYf5XigVW24ARM7wpXZi40dg",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1219,
+   "name": "ok home repair",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Loma Linda",
+   "address": "",
+   "phone": "(909) 747-4989",
+   "rating": null,
+   "reviews": 0,
+   "place_id": "ChIJRXnc6BSr3IARdBykx37FomQ",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJRXnc6BSr3IARdBykx37FomQ",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1220,
+   "name": "Quality First Plumbing",
+   "category": "Plumber",
+   "family": "plumb",
+   "city": "Grand Terrace",
+   "address": "21797 Vivienda Ave",
+   "phone": "(909) 514-4538",
+   "rating": 4.8,
+   "reviews": 24,
+   "place_id": "ChIJIRu006Wt3IARZFnMbQqXJkg",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJIRu006Wt3IARZFnMbQqXJkg",
+   "priority": "High",
+   "status": "built",
+   "added": "2026-12-22",
+   "site": {
+    "folder": "quality-first-plumbing",
+    "zip": "92313",
+    "short": "Quality First Plumbing",
+    "mark": "QF",
+    "word": "Quality First",
+    "kicker": "Plumber · Grand Terrace",
+    "h1": [
+     "Ask for Mike.",
+     "Faucets, pipes, sinks."
+    ],
+    "lede": "A plumber based in Grand Terrace who comes to you. Google reviewers name Mike and Richard, and write about pipe repairs, new kitchen faucets, sink and disposal installs, and fair prices.",
+    "area": "Comes to you",
+    "hours": [
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "9:00 AM – 5:00 PM",
+     "Closed",
+     "Closed"
+    ],
+    "hours_note": "Hours as listed on Google.",
+    "svc_title": "Plumbing repairs and installs.",
+    "services": [
+     [
+      "Pipe repair",
+      "'Plumbing pipe repair' comes up in 4 Google reviews."
+     ],
+     [
+      "Faucets",
+      "A reviewer loves her new kitchen faucet."
+     ],
+     [
+      "Sinks and disposals",
+      "A reviewer had a new sink, disposal and plumbing put in."
+     ],
+     [
+      "Water pressure and softeners",
+      "Reviewers mention a shower pressure fix and a softener install."
+     ]
+    ],
+    "photos": [
+     [
+      32588556,
+      "A plumber at work on pipes"
+     ],
+     [
+      10117702,
+      "A modern kitchen faucet"
+     ]
+    ],
+    "quotes": [
+     [
+      "Martha",
+      "Absolutely love my new kitchen faucet. Best prices in town!"
+     ],
+     [
+      "Della-Marie",
+      "They did quality work and they were very professional."
+     ],
+     [
+      "Juan",
+      "Mike did great work, was very reasonably priced."
+     ],
+     [
+      "Brandon",
+      "They've always done a fantastic job and have given me fair prices."
+     ],
+     [
+      "Salvatore",
+      "The best plumbing experience ever."
+     ]
+    ],
+    "call_label": "Call for service",
+    "about_label": "The plumber",
+    "look": 219
+   },
+   "note": "Researched Dec 22 (CA-24) in the built-in browser: no website on the listing. Plumber, 21797 Vivienda Ave, Grand Terrace 92313 (found in the Loma Linda handyman/plumber searches; lead city now Grand Terrace). Mon–Fri 9–5, Sat–Sun closed. Topics plumbing pipe repair (4), quality work (3). Reviewers name Mike and Richard; faucet and sink/disposal installs, a water softener, shower water pressure; one review calls it 'Quality First Plumbing, Heating & Air' (HVAC not claimed). A 1-star about a scheduling call. Built Dec 22 (CA-24)."
+  },
+  {
+   "id": 1221,
+   "name": "Marvin's Construction Painting & Handyman Services",
+   "category": "Handyman/Handywoman/Handyperson",
+   "family": "handy",
+   "city": "Loma Linda",
+   "address": "",
+   "phone": "(714) 200-4153",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJ7Qfeuh6u3IAR6XzrIcuXs7A",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJ7Qfeuh6u3IAR6XzrIcuXs7A",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1222,
+   "name": "Active Plumbing Solutions LLC",
+   "category": "Plumber",
+   "family": "plumb",
+   "city": "Loma Linda",
+   "address": "",
+   "phone": "(909) 999-0523",
+   "rating": 4.9,
+   "reviews": 8,
+   "place_id": "ChIJscxRY_et3IARbAhKYv0lAkc",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJscxRY_et3IARbAhKYv0lAkc",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1223,
+   "name": "Rays Plumbing",
+   "category": "Plumber",
+   "family": "plumb",
+   "city": "Loma Linda",
+   "address": "471 S Allen St",
+   "phone": "(909) 501-2593",
+   "rating": 5.0,
+   "reviews": 7,
+   "place_id": "ChIJj03qTx-t3IARYZc0-F6Uq2w",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJj03qTx-t3IARYZc0-F6Uq2w",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1224,
+   "name": "Highway 18 plumbing company",
+   "category": "Plumber",
+   "family": "plumb",
+   "city": "Loma Linda",
+   "address": "199 Carlin Ln",
+   "phone": "(951) 323-3320",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJs57XU66t3IARJld8_wnIh5U",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJs57XU66t3IARJld8_wnIh5U",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1225,
+   "name": "Inland Empire Electric",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Loma Linda",
+   "address": "24735 Redlands Blvd",
+   "phone": "(909) 796-2235",
+   "rating": 5.0,
+   "reviews": 2,
+   "place_id": "ChIJic_wTX6r3IARuSRpVMxW3Zw",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJic_wTX6r3IARuSRpVMxW3Zw",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1226,
+   "name": "Michael A Jedrysek Electric",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Loma Linda",
+   "address": "25417 Van Leuven St",
+   "phone": "(909) 799-1921",
+   "rating": 5.0,
+   "reviews": 1,
+   "place_id": "ChIJM4_uh5mr3IARuxqde35vc3U",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJM4_uh5mr3IARuxqde35vc3U",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1227,
+   "name": "Electric Patrol Inc",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Loma Linda",
+   "address": "",
+   "phone": "(909) 292-8666",
+   "rating": 4.6,
+   "reviews": 10,
+   "place_id": "ChIJxb5q6SOq3IARtnqphXinDRI",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJxb5q6SOq3IARtnqphXinDRI",
+   "priority": "Medium",
+   "status": "new",
+   "added": "2026-12-22"
+  },
+  {
+   "id": 1228,
+   "name": "Boadway Electric",
+   "category": "Electrician",
+   "family": "electric",
+   "city": "Loma Linda",
+   "address": "",
+   "phone": "(951) 543-3145",
+   "rating": 3.7,
+   "reviews": 6,
+   "place_id": "ChIJgbYTsm6r3IARZkwZ1Jwz0jE",
+   "maps": "https://www.google.com/maps/place/?q=place_id:ChIJgbYTsm6r3IARZkwZ1Jwz0jE",
+   "priority": "Low",
+   "status": "new",
+   "added": "2026-12-22"
   }
  ]
 }

@@ -1,0 +1,5 @@
+Inland Empire Electric|5.0|2|Electrician|24735 Redlands Blvd|(909) 796-2235|ChIJic_wTX6r3IARuSRpVMxW3Zw
+Michael A Jedrysek Electric|5.0|1|Electrician|25417 Van Leuven St|(909) 799-1921|ChIJM4_uh5mr3IARuxqde35vc3U
+Safeway Electric|4.5|2|Electrician||(909) 792-0611|ChIJ0QOetQ2q3IARUbBSo8xmZnw
+Electric Patrol Inc|4.6|10|Electrician||(909) 292-8666|ChIJxb5q6SOq3IARtnqphXinDRI
+Boadway Electric|3.7|6|Electrician||(951) 543-3145|ChIJgbYTsm6r3IARZkwZ1Jwz0jE

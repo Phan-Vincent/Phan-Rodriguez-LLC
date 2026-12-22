@@ -92,10 +92,10 @@ are in leads/california/leads.json (raw lines saved under leads/california/raw/)
 - [x] auto repair in Loma Linda, CA
 - [x] auto body shop in Loma Linda, CA
 - [x] tire shop in Loma Linda, CA
-- [ ] landscaping in Loma Linda, CA
-- [ ] handyman in Loma Linda, CA
-- [ ] plumber in Loma Linda, CA
-- [ ] electrician in Loma Linda, CA
+- [x] landscaping in Loma Linda, CA
+- [x] handyman in Loma Linda, CA
+- [x] plumber in Loma Linda, CA
+- [x] electrician in Loma Linda, CA
 - [ ] roofing contractor in Loma Linda, CA
 - [ ] house painter in Loma Linda, CA
 - [ ] house cleaning in Loma Linda, CA

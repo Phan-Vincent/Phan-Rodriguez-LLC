@@ -488,6 +488,16 @@ Live (GitHub Pages): https://phan-vincent.github.io/Phan-Rodriguez-LLC/
 | `joyful-hair-and-beauty/` | Joyful Hair And Beauty | San Bernardino |
 | `manna-dounuts-highland/` | Manna Dounuts | Highland |
 | `el-potrero-highland/` | El Potrero | Highland |
+| `a-1-lift-auto-repair/` | A-1 Lift Auto Repair | San Bernardino |
+| `caesarboost-garage/` | Caesarboost Garage | San Bernardino |
+| `cesars-auto-repair-sb/` | Cesars Auto Repair | San Bernardino |
+| `donut-town-highland/` | Donut Town | Highland |
+| `high-tech-auto-repair-sb/` | High Tech Auto Repair | San Bernardino |
+| `jorges-auto-repair-sb/` | Jorge's Auto Repair | San Bernardino |
+| `meles-auto-repair/` | Mele's Auto Repair | San Bernardino |
+| `one-stop-landscape-supply/` | One Stop Landscape Supply | Redlands |
+| `quality-first-plumbing/` | Quality First Plumbing | Grand Terrace |
+| `tony-auto-services/` | Tony Auto Services | San Bernardino |
 
 These are mockups for sales pitches, not the businesses' official websites. Content comes from each business's public listings (Google Maps, Yelp excerpts, Facebook reviews, SureCritic). Review quotes name their source. Confirm services and hours with the owner before a site goes live.
 
